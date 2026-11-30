@@ -1,21 +1,21 @@
 #Chance for a player-killed hostile mob to drop an affixed Tinkers part outside Font dimensions.
 #Range: 0.0 ~ 1.0
-hostileDropChance = 0.01
-#Chance for a player-killed hostile mob in a Font dimension to drop an origin part.
+hostileDropChance = 0.015
+#Chance for an eligible kill in the Nether, Aether, or Bumblezone to drop an affixed part. Bumblezone uses the shared pool.
 #Range: 0.0 ~ 1.0
-fontDropChance = 0.03
+fontDropChance = 0.04
 #Chance for a player-killed hostile mob to drop one reforging currency outside Font dimensions.
 #Range: 0.0 ~ 1.0
-hostileCurrencyChance = 0.01
-#Chance for a player-killed hostile mob in a Font dimension to drop one reforging currency.
+hostileCurrencyChance = 0.10
+#Chance for an eligible kill in the Nether, Aether, or Bumblezone to drop one reforging currency.
 #Range: 0.0 ~ 1.0
-fontCurrencyChance = 0.04
+fontCurrencyChance = 0.16
 #Chance for a chests/* loot table to contain an Affixed Part Cache.
 #Range: 0.0 ~ 1.0
-chestCacheChance = 0.03
+chestCacheChance = 0.06
 #Chance for a chests/* loot table to contain a non-seal reforging currency.
 #Range: 0.0 ~ 1.0
-chestCurrencyChance = 0.03
+chestCurrencyChance = 0.15
 #Relative weights for TConstruct material tiers 1 through 4.
 materialTierWeights = [8000, 1700, 290, 10]
 #Allowed material IDs for tier 1.

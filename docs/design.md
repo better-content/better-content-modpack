@@ -266,6 +266,16 @@ The remaining entries are unresolved proposals or remaining scope, not a release
 
 The earlier isolated Cold Sweat + Physiology pilot checked all five dry bands at midnight and noon and showed body heat returning to neutral after immersion beside one magma block. With two magma blocks, immersion lowered WORLD without making it habitable. This does not establish full-pack starter access, equipped travel or freezing behavior; check those before adopting the balance for the shared world. Expanding into caves, other dimensions or rare unlisted biomes remains deferred. The separate climate-noise exception above does not cover this work.
 
+### Rail Beetle crawler model
+
+**Narrow feature-freeze exception approved — 2026-11-30.** The user reports that the current model and textures are off-putting enough to discourage using the Rail Beetle during Lineage preparation. The approved scope covers the client model, texture, and visual articulation needed to resemble the compact armored crawler in the [main-menu illustration](../../mod_source/better-discovery-guides/src/main/resources/assets/better_discovery_guides/textures/gui/menu_sketches/works_rail_beetle.png). Use the existing Forge visual harness to compare the silhouette and running gear from several angles, at rest and in motion, with coupled carts for scale. Check client/server rendering and compare frame times. Gameplay, hitboxes, coupling, registries, and save data remain outside the exception. Restore the baseline renderer and texture to roll back the visual change without rolling back a world. The [earlier visual lab recovery](../../.tmp/rail-beetle-visual-recovery-20261121/) preserves a renderer reconstruction and comparison captures.
+
+**Client source implemented.** The approved renderer now uses a low, patinated teal shell, copper straps, and three articulated rail assemblies per side. The [comparison](../../feature-labs/rail-beetle-visual/evidence/crawler-comparison.png) shows the illustration, the baseline, and two in-game iterations. The [disposable Forge fixture](../../feature-labs/rail-beetle-visual/evidence/crawler/metadata.json) captured forward and reverse translation, neutral and braked states, work modes, a slope, and the installed searchlight in both states. Create verified three coupled carts in the fixture. Across six matched views, median per-view 95th-percentile frame time was 35.0 ms for the baseline and 34.9 ms for the crawler on software OpenGL with a 30 FPS cap. This records source and isolated fixture evidence during preparation.
+
+### Rail Beetle upgrade inventory icons
+
+**Item sprites implemented in mod source.** The user reviewed the [inventory contact sheet](../../feature-labs/rail-beetle-visual/upgrade-icon-review/contact-sheet.png) and approved its 26 sprites for the seven replacement engines and 19 modules. Each family uses its working part as the 16×16 silhouette. Graded modules share the same silhouette with one or two high-contrast marks in the upper-left corner. The source uses the existing item texture paths and models.
+
 ### Further aspect presentation polish
 
 **Deferred — not approved for implementation.** Beyond the source-complete [five-aspect identity mapping](world-and-player.md#canonical-identity-matrix), retain the earlier aspiration for context-sensitive audio mixes and more legible non-colour cues. The smallest useful scope is a targeted cue adjustment supported by observed confusion, not another identity merger or new shared infrastructure. Defer optional audiovisual redesign while preparing the friends' world; reconsider if actual players cannot distinguish important cues using the existing motifs, badges and teaching surfaces. The separately approved gameplay consolidation below does not authorize this optional presentation polish. Geological deposits and the owning systems' resource pools remain independent.
@@ -340,6 +350,16 @@ Pinned KubeJS cancels the vanilla recipe-loading path when script listeners exis
 ### Death stats screen color overhaul
 
 **Deferred — not approved for implementation.** Revisit the death stats screen's color palette so the recap is easier to read and its visual emphasis better supports the transition from final death to a new life. Keep the smallest useful scope to screen colors and contrast; do not change death mechanics, tracked statistics or save data. Defer while the friends' playtest prioritizes continuity and blockers. Reconsider if players report that the screen's colors obscure important information or detract from the death/respawn experience, or when visual polish is explicitly prioritized after stabilization.
+
+### Survival Journal screenshot review
+
+**Deferred — not approved for implementation.** Open discussion list from the full Build 92 client at 1920×1080, GUI Scale 2, in a disposable Survival world. These are visual review observations, not findings from the friends' playtest.
+
+- [ ] **Eliminate cream from the Journal chrome.** Start with the cream backing behind the crafting arrow: remove it or replace it with a dark surface from the shared Journal palette, keeping the arrow easy to read. Check adjacent controls for the same cream treatment. This applies to UI chrome, not item art or intentional gameplay colors. The screenshot does not establish which asset or draw path supplies the backing.
+- [ ] **Excess space at the bottom of both panels.** The Record and EMI panels have more blank space than they need, even allowing room for EMI Favorites. Compare the layout with empty and populated Favorites, keeping the Scale 2 benefit of showing the full fresh-player Record without scrolling. Don't add filler content just to use the space.
+- [ ] **Attribute rows don't communicate their roles.** Power, Motion, Endurance, Renewal, and Control look like a generic list of labels and numbers. Explore distinct motifs or icons that suggest what each actually does, with a short explanation where the visual cue isn't enough. Check the cues against current mechanics; no changes to effects or balance.
+
+Keep these as presentation work while the playtest prioritizes blockers. Revisit if contrast or attribute confusion interferes with play, or when Journal polish is explicitly prioritized.
 
 ### Cached Curios preview while the Journal inventory opens
 

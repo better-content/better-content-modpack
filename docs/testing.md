@@ -91,20 +91,20 @@ Epic ParCool's animation accessor returns a client-only ParCool class, although 
 
 **Earlier generated pairs containing a derivative are immutable local evidence**, and neither a package-ready nor Smoke-ready marker authorizes uploading them. Historical recipes and scripts remain in recovery and under `docs/historical/`; old Git history is retained, not the active pack index. No binary publication or redistribution authorization is granted by this change; review bundled dependency terms and produce fresh exact-pair runtime evidence before any release claim.
 
+Better Spawns and Better Discovery Guides still compile against the optional World Management API, but World Management is not in the active runtime manifest. Supply the reviewed World Management JAR as a **compile-only** fixture; do not put it in `mods/`. For the current workspace, the canonical sibling `build/libs` output matched the previous candidate's recorded fixture hash (`2b7083ba50fb09e5681baeebb4b2648528057dfe83a2e9744b97dda3e551bfda`). Use a directory containing only that reviewed JAR, not the whole sibling output directory.
+
 ```sh
-./release.main.kts                                  # package-only; no runtime tier
-./release.main.kts --runtime-tiers smoke            # first new-source candidate: Smoke only
-./release.main.kts --runtime-tiers smoke,overworld-tele-soak
-./release.main.kts --runtime-tiers smoke,overworld-tele-soak,tele-soak
-# Package current bundled JARs rather than inspecting sibling sources:
-./release.main.kts --use-bundled-mods --runtime-tiers smoke
+fixtures=$(mktemp -d "${TMPDIR:-/tmp}/bc-release-fixtures.XXXXXX")
+cp ../mod_source/better-world-management/build/libs/better-world-management-0.1.0.jar "$fixtures/"
+BC_RELEASE_COMPILE_FIXTURE_DIR="$fixtures" BC_RELEASE_FORCE_REBUILD_ALL=1 \
+  ./release.main.kts --runtime-tiers smoke
 ```
+
+Omit `BC_RELEASE_FORCE_REBUILD_ALL=1` for an incremental source-aware dist; omit `--runtime-tiers smoke` for package-only. Additional runtime tiers may be selected explicitly, e.g. `--runtime-tiers smoke,overworld-tele-soak,tele-soak`.
 
 Fresh release preparation reuses source-identical bundled custom JARs and stages changed runtime sources in dependency order. Building uses `stageRuntimeJar`, not `clean`, `verifyFull` or a blanket repository test sweep. Native staging uses the shared `$HOME/.tmp/better-content-gradle.lock` and caps each Gradle invocation at two workers; the preparation job count does not bypass Forge/MCP cache serialization. Local verification belongs to the owning repository and is deliberately separate from release acceptance.
 
-`--use-bundled-mods` explicitly packages the JARs already present in this pack, without inspecting or upgrading sibling source checkouts. Use it for runner/content-only work when rolling forward all newer source repositories is outside scope. It records `runtime_inputs=bundled` in provenance and observes the same explicitly selected runtime tiers; it does not imply that unselected tiers passed.
-
-The ordinary release route can seed staging from source-identical bundled provider JARs. This consolidation instead requires fresh isolated rebuilds of every included source-owned JAR, with provider hashes bound before consumers compile. After accepting and staging that complete cohort, use the existing `--use-bundled-mods --runtime-tiers smoke` route to package those exact bytes without an additional incremental source build. This does not select or relax the strict Build 1 inventory/third-party checks in `runFreshSourceRelease`, nor satisfy separate owner publication gates. Optional compile-only fixtures may be supplied explicitly through `BC_RELEASE_COMPILE_FIXTURE_DIR`; they are recorded inputs, never activated by that fixture path. Celestial Events is an active typed provider for Fonts in the candidate manifest. See [custom mod workspace](implementation.md#custom-mod-workspace).
+The ordinary route can reuse source-identical bundled JARs. The force switch instead rebuilds every active source-owned JAR with Gradle's `--no-build-cache --rerun-tasks`, in provider order, before packaging. Compile-only inputs are recorded in `release/provider-inputs.tsv` under the run's evidence directory and are not deployed. The current Cooking-retired source route rejects `--use-bundled-mods`; the force switch does not select or relax `--fresh-source-plan` qualification and does not run the owning repositories' test suites. Celestial Events is an active typed provider for Fonts in the candidate manifest. See [custom mod workspace](implementation.md#custom-mod-workspace).
 
 The release flow refreshes Packwiz, snapshots existing releases, invokes the packager **once**, selects exactly one newly created complete ZIP pair, validates the archive inventory and unchanged hashes, then atomically writes `dist/<release>/package-ready.json`. This means packaged only, not client/server tested. The default `--runtime-tiers none` runs no runtime tier. Explicitly select ordered, nonduplicate `smoke`, `overworld-tele-soak`, and/or `tele-soak` with `--runtime-tiers`; neither `--soak-minutes` nor standalone `soak` is supported. Every selected tier runs on the **same unchanged ZIP pair**, with a fresh world/real client, shared runner lock and its ordinary full validation. No repackaging occurs after packaging. Previous accepted and failed releases are retained.
 
