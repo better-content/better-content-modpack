@@ -39,9 +39,9 @@ Current inventory: **114 scripts** — 11 client, 91 server, and 12 startup.
 - `kubejs/server_scripts/compat/retained/refactor__balance__165_protection_pixel_post_ae2_gates.js` — Makes Protection Pixel armor a post-AE2 branch requiring advanced manufacturing and chemistry.
 - `kubejs/server_scripts/compat/retained/refactor__balance__166_tome_of_blood_post_ae2_gates.js` — Makes Tome of Blood a post-AE2 hybrid combat-magic progression branch.
 - `kubejs/server_scripts/compat/retained/refactor__balance__169_backpack_post_ae2_utility_gates.js` — Gates backpack automation and body-logistics upgrades behind AE2-era components.
-- `kubejs/server_scripts/compat/retained/refactor__balance__171_tacz_manufacturing_gates.js` — Gates TaCZ workbenches and weapon packs behind appropriate manufacturing milestones.
+- `kubejs/server_scripts/compat/retained/refactor__balance__171_tacz_manufacturing_gates.js` — Makes TaCZ benches issue only paper work orders for Pressure Chamber production.
 - `kubejs/server_scripts/compat/retained/refactor__balance__172_storage_recipe_distinction.js` — Gives wood barrels and chests distinct construction recipes while retaining their verified storage capacity.
-- `kubejs/server_scripts/compat/retained/refactor__balance__174_tacz_turrets_electrical_gate.js` — Moves TaCZ Turrets behind electrical instrumentation and AE control components.
+- `kubejs/server_scripts/compat/retained/refactor__balance__174_tacz_turrets_electrical_gate.js` — Pressure-builds the legacy turret bench with electrical and AE components.
 - `kubejs/server_scripts/compat/retained/refactor__balance__63_fonts_hexerei_occultism_chalk.js` — Connects Hexerei chalk preparation to dimension materials while preserving Occultism’s ritual hierarchy.
 - `kubejs/server_scripts/compat/retained/refactor__balance__80_magic_progression_blood_slate_gates.js` — Gates native magic systems and Ars depth crossings behind Blood Magic slates and other magical proofs.
 - `kubejs/server_scripts/compat/retained/refactor__balance__82_blood_magic_lifeforce_rework.js` — Makes Still-Beating Hearts the early LP route and pushes stronger Blood Magic throughput deeper.

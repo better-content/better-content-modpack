@@ -7730,7 +7730,7 @@ hash = "19167e554c44791c1be8056c0fefb458760179cb91cbd15694d99d9a15a58981"
 
 [[files]]
 file = "kubejs/config/hover_annotations.json"
-hash = "c531209064a338448edccb3bec5244d1ab28974eb73d3c7dfe0c12a5e6fede5d"
+hash = "3a5ad23f0ebb8a3a6b4058eef471dc95926026cc887cf62ddb6c82c18b4f02be"
 
 [[files]]
 file = "kubejs/config/input_rewrites.json"
@@ -10158,7 +10158,7 @@ hash = "cf47d22623f9ecc27660f459511618683fc1969d5c24c8d07b43a538f923403f"
 
 [[files]]
 file = "kubejs/data/forge/loot_modifiers/global_loot_modifiers.json"
-hash = "0f91fd310b620a2ec94f1c080bdeb46c03ad729cf1ca4336bc9f7d2248c8fc5b"
+hash = "9b0ed9960fe69febf4d07b517fa8afac28b002bdf322acd91e363629c453dcf3"
 
 [[files]]
 file = "kubejs/data/forge/tags/blocks/farmland.json"
@@ -13630,7 +13630,7 @@ hash = "1b9fd2b7afcc2a39777b347690e7e554e9af35864f7211b11a134aad5d6435a8"
 
 [[files]]
 file = "kubejs/server_scripts/compat/retained/refactor__balance__171_tacz_manufacturing_gates.js"
-hash = "0149c08408b68d41355bd843ac912ebc8853aea9232aba33b8c1edaebc02a4b3"
+hash = "fac843d3bd22693cdc124b30669022adad59cb1e053423d9d0b20fef5be23ec0"
 
 [[files]]
 file = "kubejs/server_scripts/compat/retained/refactor__balance__172_storage_recipe_distinction.js"
@@ -13638,7 +13638,7 @@ hash = "9f53c735e39cd1b3d089b5fb721ccc61a6a6c0627cb6ed1a4cda35d1cf3765fa"
 
 [[files]]
 file = "kubejs/server_scripts/compat/retained/refactor__balance__174_tacz_turrets_electrical_gate.js"
-hash = "b9a7a6d58de232769582015a881e52ca53fe9e368eb71ee4bd5853369effdc22"
+hash = "78e8be944ae1b00a3bf3b9ae10d932a2176dbf24e5c609846635068752e09c56"
 
 [[files]]
 file = "kubejs/server_scripts/compat/retained/refactor__balance__63_fonts_hexerei_occultism_chalk.js"
@@ -13842,7 +13842,7 @@ hash = "fc5d7d5003882551077a3507f3dae86d6209fca0900d8bcb32c33bbebd5a2532"
 
 [[files]]
 file = "kubejs/server_scripts/progression/70_transition_components.js"
-hash = "b8499364e94248abd71f7f6aa0665b2fd54dededd3e8fa8448c3a2edda33dd35"
+hash = "25bc730e6c97da0a75ac93d2361a72577c99dd4a277ec9d9bccdae0d367dc084"
 
 [[files]]
 file = "kubejs/server_scripts/progression/80_tech_palette.js"
@@ -14060,107 +14060,107 @@ metafile = true
 
 [[files]]
 file = "mods/better-abyssal-city-0.1.0.jar"
-hash = "e364d71baacb07d6a52c26ec9277178a42a49997899323a037b25bdd7c45de66"
+hash = "f2047537265eb08aa0b09f24088d080f4692393fbbaa14236524f2873db0b32c"
 
 [[files]]
 file = "mods/better-block-placement-preview-0.1.0.jar"
-hash = "118faa83a814ee24b693e7fa448f5d16c6e45d79de3226ab645fd41df7216273"
+hash = "abaa9aeac6fbd131d9e2c2c5557b698917bf0ea61dee7b5180655b1bfad18bd5"
 
 [[files]]
 file = "mods/better-bumblezone-crops-0.1.0.jar"
-hash = "20ca7b511c5b4544cb0a8eb43c28d26e4e3b2653b198d51ca965ef4d5ad22188"
+hash = "06be845ae7d15367be42d23b752216b4494053b0a85f60063196104bfe6390ff"
 
 [[files]]
 file = "mods/better-buried-encounters-0.1.0.jar"
-hash = "72e81cc9fb524dfeb7f019123df07099999ab3f1cbe317ed94c7c761e27de5df"
+hash = "76533b688177995d2e71b8c9a81faeb00fb5040b5aa3f15df88d20a0fb30b67a"
 
 [[files]]
 file = "mods/better-cave-encounters-0.2.1.jar"
-hash = "a5139ce3ba1d8d2c293d09c2b3809f7d59bfea214f17d55d10ecdd7df9b77cbd"
+hash = "1ece103de06af55288c66d67086863abb8e1f114d771489d5c0846208e4fe965"
 
 [[files]]
 file = "mods/better-celestial-events-0.1.0.jar"
-hash = "c67b414052c3bb5fcb95b6ffb0a46b1274ff67b02555c657961cb165c7539bdc"
+hash = "650fc8fa21ad851c0c54bc32586f4d8913d14481aca820291b4513886ca70c9c"
 
 [[files]]
 file = "mods/better-compat-fixes-0.1.9.jar"
-hash = "e97ccc780f8c5603f183b7614c31164f11468de5e5ff607f13be470c41b44732"
+hash = "a4363e16ea048d04790775e7ae8f1b6e72b0a6ea82802b185401e3207d8140ef"
 
 [[files]]
 file = "mods/better-craftable-bouquets-0.1.0.jar"
-hash = "bfaaab30621ac67919000b7d9228d57244e29133d0cdd317e6e3fa886d62621d"
+hash = "df405cd122e74ff28c41c600ef8eb95b8e9fbed05d013c3898997f8aad493b26"
 
 [[files]]
 file = "mods/better-create-kinetic-loss-0.1.0.jar"
-hash = "0f4540d1918dcda73868de856d606d079230b9458094422078fe4bc94dd96953"
+hash = "ea9b199f4263e637b31083b386c50420786fb42ffd50d22b61df1ac67f6e3cdf"
 
 [[files]]
 file = "mods/better-create-train-fuel-0.1.0.jar"
-hash = "56ebf967ef2bd782fa7057158c9f7c6831479f83a9f211dd88acaac33b064c8c"
+hash = "e911ed36b74efa863f67f312fe162f95d8eefed6f5ecb00c3dffa7273fbf85e6"
 
 [[files]]
 file = "mods/better-deaths-door-1.0.0.jar"
-hash = "443240be462d4bc0dce880ec5047811c735d5356a5d8c56cd768dc30d3c31697"
+hash = "2999b997f372fc70116365ab4b0fafaa615eb997adeb35a4865cb2771a455013"
 
 [[files]]
 file = "mods/better-dimension-fonts-1.0.0.jar"
-hash = "f652ec9f21389d22f6430245e7fd456a5b2fff92f10e78ba1729297e5d4de6b4"
+hash = "629cbc48949bef902a2ed0fbe84d80b6bfa3b1fb4467e40044c8e354f0a8cf44"
 
 [[files]]
 file = "mods/better-discovery-guides-1.0.0.jar"
-hash = "77941f3ef33707bd984939b2fcad8ab47a8aba81170300d4e414a36244e8b611"
+hash = "5f8f00f7c0781fcab0faf5f565604309666537bf79fddced95ad4d0774996a56"
 
 [[files]]
 file = "mods/better-drinking-water-1.1.0.jar"
-hash = "3768a27d04a63e387535acb5ec2f10dff50189220b702261c47d2f1f5ebdebc6"
+hash = "f379c8e46d384004b8fbf8a15c8d03be159544fe7415b6a4976e2df1c218378f"
 
 [[files]]
 file = "mods/better-exploration-load-control-0.1.0.jar"
-hash = "86274108e8481893049de661f711626e47f32e9c272eefc006c46b3584efdbf1"
+hash = "ced50183dbd8d1baa1c0081e076e07c6c8ff74f7d6a21b32ea38f0b516ea7321"
 
 [[files]]
 file = "mods/better-gameplay-notices-1.0.1.jar"
-hash = "5d05a2c0b2e2b6ea6af03cef4370744f0ae8e10b095942d9b72902cef5751901"
+hash = "99d81d1513f4367d8083191aa0a5f285c41c69ef8c3fe227063aee9a61ffb228"
 
 [[files]]
 file = "mods/better-hexerei-dynamic-trees-1.0.1.jar"
-hash = "1c3f2225cd4e85ed7242661f27b4498615d0a56a976a2f1ba8519f71c55b8427"
+hash = "28683e9c68f5dd69cf6ca9cc438a1ad93eabb737afb753d018817d4df35ab3ec"
 
 [[files]]
 file = "mods/better-industrial-heat-0.1.0.jar"
-hash = "994aae8ee7ceda9f7402b8277f998c010253ae2f6e0f576468ba77060ffe09bf"
+hash = "50d63af309a60c57526092ef5e39ea2632058c0597e38db6e2c6b7155c91d610"
 
 [[files]]
 file = "mods/better-journal-inventory-0.1.0.jar"
-hash = "cf99582712836f603a8220ce94b461878e58c41d1b409462c1bc24c5454adb13"
+hash = "19ecc43b866f5d3c66e8dbd6c67f7fc215275adab661ce359f11d41e39e71519"
 
 [[files]]
 file = "mods/better-magic-chunk-anchors-0.1.0.jar"
-hash = "e8a760146cabde66612f86eec755e21ac6161626abc73606a92866180c7925e6"
+hash = "6e54f18d27022221f9517129eeae92145c442d6bdcc6ac36ee2a581f66827fab"
 
 [[files]]
 file = "mods/better-malum-dynamic-trees-1.0.1.jar"
-hash = "f932854255eeddde66b0a31ea858c1047010ee0b274f5270732d9ea06a410245"
+hash = "e63c4336263ac5b4e1e977af8706f5c06f8f73389dbb583be9456b700f3456da"
 
 [[files]]
 file = "mods/better-manufacturing-0.1.0.jar"
-hash = "643854f4382a2f4bf7598da2c6379259e20c9ac9c8034debec1d7761684f6c32"
+hash = "222048072bc8083b8d2b5cba41a5b4c349195e3a20cdbf5b14ada06ff09fb888"
 
 [[files]]
 file = "mods/better-mining-lamp-0.1.0.jar"
-hash = "8c845e02c4afffeea6ccd5d1780f5353629893d55a08c61731bac85c6aaeef90"
+hash = "1dbb21d19676962746514c70459870db1d8f0b4738ae3b1ac339fab1fd540148"
 
 [[files]]
 file = "mods/better-oc2r-create-controls-0.1.0.jar"
-hash = "5202acfae6af2a637baf9ab1b7d77eeff495a1ca445e9d9ab7d078750515f892"
+hash = "9bbd10d02b26d40687786ea2827e15868a36c9ca112d39d69af968afa38af07c"
 
 [[files]]
 file = "mods/better-oc2r-wireless-messaging-1.0.0.jar"
-hash = "0c74b99614605d006734206c1897b8597d824436d936395312949de57c3b083d"
+hash = "b7e55d7bd5d572ce1c98e1828ab4ad98e351566906ab4440b742fd6cfed0cccb"
 
 [[files]]
 file = "mods/better-ore-geology-0.3.0.jar"
-hash = "3be264918cc5820af7c83ff8f0345a48e0159e8cc8a1c71d12efa8e652668e3d"
+hash = "6d99d8ce8b14f01b835b270e38f884e63275fa68593e30aad2dd0c69c0361a52"
 
 [[files]]
 file = "mods/better-party.pw.toml"
@@ -14169,87 +14169,87 @@ metafile = true
 
 [[files]]
 file = "mods/better-pillager-campaigns-0.5.4.jar"
-hash = "b719bf923aa0c9ff84073138bd22b86cfd2e8cf2dec93c8d7610f48ddfad35a7"
+hash = "5807cd66a855d9b652576a972bea6e562d3de77b06007ae80f154e86b34c3a48"
 
 [[files]]
 file = "mods/better-player-traces-0.1.0.jar"
-hash = "cfbf7c17af44c0d2c4c04cf9da99db819fb25007a82e11d62ad695cdc37b2204"
+hash = "9e4fec0054a8f7b8327cdfeca63ea69e1e83b4084911d4183f30bf623cd5323a"
 
 [[files]]
 file = "mods/better-rail-beetle-0.1.0.jar"
-hash = "a9d1cf24eb58a6de8c58fa49188bb2723ebc35daa7e12f62fc36247b6f0abeb9"
+hash = "461442e272c405978ec1a3cc95ca31a5e0cd6a67bf347d51dc100374c11fc345"
 
 [[files]]
 file = "mods/better-regolith-farming-0.1.0.jar"
-hash = "2f438db5baac43830bf97bdb444720f3323ea58037144e510ac2306931a009ca"
+hash = "e721ca9268662df67198c7002c4ffa663f2ce75f526958efeba12f27b11b1d34"
 
 [[files]]
 file = "mods/better-rehooked-grappling-0.1.0.jar"
-hash = "8001ef2bd8ef20acac5d28edc634d6cc255237b75021c5348505f65d45ff22e8"
+hash = "bc0fa676fe2b4330f1147b571f920fceb4f41705976e97938f65c46a6a736652"
 
 [[files]]
 file = "mods/better-rpg-progression-1.0.1.jar"
-hash = "a44bd50a346f7612e67c33805794274c542d697df42e37ec8cd1618852b26ca6"
+hash = "0bbcefc7e5812f35e09fac46746c007094012290a850ef5c14e7db1c751a67f2"
 
 [[files]]
 file = "mods/better-runtime-diagnostics-0.1.0.jar"
-hash = "08641501cd242e2865438290237092c0ceb34e3b79b40cd44a57a116650dc8ab"
+hash = "ebd183e87292c2393915810a84990170c01c060776a6086519af498734554371"
 
 [[files]]
 file = "mods/better-seasonal-daylight-0.1.0.jar"
-hash = "17eb882cf126267b4b78a25fe40458a116e9888aaac9787c422600311e3cb380"
+hash = "c2bdb6a633decf6b25b8ec92e93ced85ee4ffacb7c08ecaa77efa011ee873f9b"
 
 [[files]]
 file = "mods/better-seasonal-trees-0.1.0.jar"
-hash = "8673607e96e0215b4d12fe565d23fc372fffd2ded8d5de4a679caa24811dd866"
+hash = "69439da7c3760ac8d41e6d1bdc0fff39c739ccec5471c43f5e58d30383541da1"
 
 [[files]]
 file = "mods/better-settlement-roads-0.1.0.jar"
-hash = "f0162237d156f9b63ac0e2fb85739b0ecf867dd2ef991a82c82733e277b7f219"
+hash = "ebce254c99dcb92ac8e0d05bd7e3ae2f14b1532544968dcbfe27d716ad524f63"
 
 [[files]]
 file = "mods/better-spaceflight-0.1.0.jar"
-hash = "cbaf26efdfefae1819aba9566a9ff80a98e492f0ba3d8ff4ef0a17a9af7f8f18"
+hash = "9c382f91a70696df9a827cfe27262fbbca69ce60ddd5f6d1b767fb104979416d"
 
 [[files]]
 file = "mods/better-spawns-1.0.0.jar"
-hash = "2644b53eb6ccbdfe48d4499ea964b15af5ccc42c015863ba0919b7a3e349137f"
+hash = "e22cc53463005c272968d4816a2093106506128ea594285d6ba3bded9c9892dc"
 
 [[files]]
 file = "mods/better-spicy-farmers-0.1.0.jar"
-hash = "87007e29321ccfdaaa14a946c2ad21b2a6af68cd8be0f2dff6a8e7727e64e386"
+hash = "8b5d3a2baf2673a4cbdd1b98f96b677ea813f4e69e21d5c3c0c1a877fff00d26"
 
 [[files]]
 file = "mods/better-spirit-commerce-1.0.1.jar"
-hash = "6d96532a0113d187692073cdd8f67cc4943800f57b95c38d209ddb9f79ca9161"
+hash = "50b680142c130b3c33fc350825895aacf90846e779e08273f252eb1ddb58b7fe"
 
 [[files]]
 file = "mods/better-survival-hud-1.0.0.jar"
-hash = "2c3a1684ae564bd4ce50d34239bc714d3225907e65ef93fdcbcc39c12a7e1e9b"
+hash = "93d4ba394304feda04ae74ca188af6eed6b633c26ae98e5c3e856643cda7660a"
 
 [[files]]
 file = "mods/better-survival-physiology-0.1.1.jar"
-hash = "dea0c364580142fbcc2816fb737d221c05c8cbcfbcae632c1311b98becf654d7"
+hash = "d6432d481e8638a18cbec07b95d438e6b0124f684ac70e7fc1b5c746f77a3825"
 
 [[files]]
 file = "mods/better-tinkers-loot-affixes-1.0.0.jar"
-hash = "a0f60671de255507fc2386ac7d69951578a3abd355420be2f6a07a2af74505cf"
+hash = "475a978cb39de9ba7111130245576ba94b2032bdf621179480440ae5790fd1d9"
 
 [[files]]
 file = "mods/better-village-fortifications-1.0.0.jar"
-hash = "13a72e56e27b836129171b24392c7dbace55a7a0a1f1a1b2729cd9a38a52123c"
+hash = "3fd799046fdb959f7931c29b2ea0550d9b09b38a933cb5ad4bde4a1550142d21"
 
 [[files]]
 file = "mods/better-weathering-offline-progress-0.1.0.jar"
-hash = "ee4e29d6284218d9df73a625e838bd06f74364c7edd57ec29eaee690150f4e76"
+hash = "d92710718991ce00ca06c42d52afdb0b79884f7db0f25c0897bae5f33ad8a59f"
 
 [[files]]
 file = "mods/better-wild-fruit-trees-0.1.1.jar"
-hash = "5f20a2adc9867c9d65731600ce7a2231dd21f6f2f65451f69a27f484843ca170"
+hash = "83fd477c7c8e3a399f7082375b78b83ad0559b94ce045f6ce7ba40bae1caa2bd"
 
 [[files]]
 file = "mods/better-wildfire-0.1.0.jar"
-hash = "23be7017999bc9f6896da3e0e920b0adf41635222e278292863b8a649443c651"
+hash = "c89e3056da3ef40671b146e3d475d92c0df4943084b0b8c08c4bab5e8736be2b"
 
 [[files]]
 file = "mods/bettergrassify.pw.toml"
@@ -15068,7 +15068,7 @@ metafile = true
 
 [[files]]
 file = "mods/scalable-tnt-0.1.0.jar"
-hash = "4b0b7455e00bc574ecdde4c07574e269186de86f85c2bf26ea1172abc05992c9"
+hash = "8e89b88fba14ea81ba91415d9a387cf9b9b05113b1633403c1e503a1744c1e82"
 
 [[files]]
 file = "mods/searchables.pw.toml"

@@ -4,15 +4,15 @@ ServerEvents.recipes(function (event) {
     if (!Platform.isLoaded('tacz_turrets')) return
 
     event.remove({ id: 'tacz_turrets:turret_workbench' })
-    event.shaped(Item.of('tacz:workbench_b', '{BlockId:"tacz_turrets:turret_workbench"}'), [
-        'ICI',
-        'RMR',
-        'CSC'
-    ], {
-        I: 'kubejs:electrical_instrumentation_module',
-        C: 'powergrid:conductive_casing',
-        R: 'powergrid:redstone_relay',
-        M: 'powergrid:electric_motor',
-        S: 'kubejs:ae_logic_package'
+    event.custom({
+        type: 'pneumaticcraft:pressure_chamber', pressure: 4,
+        inputs: [
+            global.bcPncrStack('kubejs:electrical_instrumentation_module', 2),
+            global.bcPncrStack('powergrid:conductive_casing', 3),
+            global.bcPncrStack('powergrid:redstone_relay', 2),
+            global.bcPncrStack('powergrid:electric_motor', 1),
+            global.bcPncrStack('kubejs:ae_logic_package', 1)
+        ],
+        results: [{ item: 'tacz:workbench_b', nbt: { BlockId: 'tacz_turrets:turret_workbench' } }]
     }).id('kubejs:tacz_turrets/electrical_turret')
 })

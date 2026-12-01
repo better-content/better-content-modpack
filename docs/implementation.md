@@ -622,10 +622,18 @@ and witch hazel trees. The CurseForge Dynamic Trees addons for Aether and Twilig
 active, along with `better_malum_dynamic_trees`.
 
 TaCZ 1.1.8 is active with playerAnimator and client-only Accelerated Rendering. Create Armorer,
-Applied Armorer, and Immersive Armorer remain external gun-pack ZIPs under `tacz/`. Their benches
-progress from brass factory manufacture through post-AE2 Impossible and Electrical milestones.
-Their content namespaces are TaCZ pack IDs, not Forge mod IDs; recipe guards use the loaded TaCZ
-mod, while candidate validation checks that the three packaged ZIPs match their manifests.
+Applied Armorer, and Immersive Armorer remain external gun-pack ZIPs under `tacz/`. Manufacture
+weapons, ammunition, attachments, ammo boxes, and turret hardware in PneumaticCraft Pressure
+Chambers. Build the base Gunsmith Table in the chamber, then use its **Misc** tab to issue a
+paper work order for the desired variant. Load the order and the materials listed in the
+chamber recipe. Large bills return an updated order for the next pressure step. The table
+never manufactures equipment; ammo boxes and benches have direct chamber recipes.
+The gates remain brass for base TaCZ, precision assemblies for Create Armorer, electrical
+instrumentation for Immersive Armorer, and AE logic for Applied Armorer and turrets. Shared
+technology recipes, such as PowerGrid's Mechanical Crafter recipe for integrated circuits,
+are unchanged. Existing items and placed benches keep their IDs, and the spawn bonus chest
+no longer grants a starter gun. Candidate validation checks the three gun-pack ZIPs against
+their manifests.
 
 The pinned Valkyrien Skies transport family is active on both sides:
 

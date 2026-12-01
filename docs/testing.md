@@ -140,6 +140,7 @@ passed after pruning; no test or world run was performed for this change.
 ```sh
 ./gradlew test
 python3 .github/scripts/test_prepare_provider_jars.py
+node scripts/test_tacz_machine_recipes.js
 ```
 
 The small pack-local checks protect retained process cleanup, lifecycle/duration behavior, artifact materialization, provider staging and release-result identity. Local checks also require Node.js to execute the real KubeJS culinary policy consumer against its quarantined audit policy, proving that retained historical IDs install no recipes. The Python materializer checks retain their 30-second local test-process budget. The separate supervisor transaction check has its own three-minute local test-process budget; neither changes any pack runtime acceptance deadline. They do not start Minecraft and are not runtime-tier dependencies.

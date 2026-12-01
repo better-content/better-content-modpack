@@ -11,17 +11,14 @@ ServerEvents.recipes(function (event) {
         .cookingTime(600)
         .id('kubejs:transition/metallurgy/steel_ingot')
 
-    // Precision Factory support used by TaCZ's two base manufacturing benches.
-    event.shaped('2x kubejs:brass_utility_assembly', [
-        'SES',
-        'BPB',
-        'SES'
-    ], {
-        S: '#forge:plates/brass',
-        E: 'create:electron_tube',
-        B: 'create:brass_casing',
-        P: 'create:precision_mechanism'
-    }).id('kubejs:transition/precision_factory/brass_utility_assembly')
+    // Precision Factory support for TaCZ. Keep the cost and two-unit yield.
+    global.bcPncrPressure(event, 'kubejs:transition/precision_factory/brass_utility_assembly',
+        'kubejs:brass_utility_assembly', 2, 1.5, [
+            { id: '#forge:plates/brass', count: 4 },
+            { id: 'create:electron_tube', count: 2 },
+            { id: 'create:brass_casing', count: 2 },
+            'create:precision_mechanism'
+        ])
 
     // Electrical support modules require pressure-era electronics, but do not
     // consume another one-time Machine Block proof.
