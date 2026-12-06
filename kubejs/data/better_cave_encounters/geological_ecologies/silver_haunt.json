@@ -1,36 +1,6 @@
 {
   "schema_version": 1,
   "raw_rock_tag": "better_cave_encounters:geology/silver_haunt",
-  "ordinary_admission": 0.25,
-  "ordinary": [
-    {
-      "entity": "goety:wraith",
-      "role": "common",
-      "minimum_depth": 0.25,
-      "cost": 2,
-      "maximum_per_packet": 3,
-      "maximum_per_encounter": 8,
-      "weight": 8
-    },
-    {
-      "entity": "born_in_chaos_v1:restless_spirit",
-      "role": "common",
-      "cost": 2,
-      "maximum_per_packet": 3,
-      "maximum_per_encounter": 12,
-      "weight": 8,
-      "spawn_gamerule": "restlessSpiritSpawn"
-    },
-    {
-      "entity": "goety:border_wraith",
-      "role": "line",
-      "minimum_depth": 0.35,
-      "weight": 1,
-      "cost": 4,
-      "maximum_per_packet": 1,
-      "maximum_per_encounter": 4
-    }
-  ],
   "director": [
     {
       "entity": "goety:wraith",

@@ -1,4 +1,10 @@
 
+[deathsDoor]
+	# Each active maim adds 10 percentage points to the next Death's Door hit.
+	deathPerMaim = 0.1
+	# A head maim adds 20 extra percentage points (30 total).
+	additionalDeathPerHeadMaim = 0.2
+
 [better_deaths_door]
 	#Ticks before an unaided player bleeds out.
 	#Range: 20 ~ 12000

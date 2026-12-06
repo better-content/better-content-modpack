@@ -148,6 +148,18 @@ class WorldAxiomSupervisorTests(unittest.TestCase):
         self.assertEqual(boot['runtime']['selected'], [])
         self.assertIn('level-type=minecraft:normal', (fixture.root / 'server.properties').read_text())
 
+    def test_generation_zero_launches_without_initial_spawn_candidate_script(self):
+        fixture = SupervisorFixture()
+        self.addCleanup(shutil.rmtree, fixture.root)
+        for name in ('reset-request-v5.tsv', 'reset-perks-v2.tsv', 'world-axiom-reset-v1.json'):
+            (fixture.control / name).unlink()
+        shutil.rmtree(fixture.root / 'world')
+        result = fixture.run()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        boot = json.loads((fixture.root / 'boots.jsonl').read_text())
+        self.assertFalse(boot['successor'])
+        self.assertFalse((fixture.root / '.better_world_management/initial-spawn').exists())
+
     def test_legacy_extra_line_still_rejected(self):
         fixture = SupervisorFixture()
         with (fixture.control / 'reset-request-v5.tsv').open('a') as stream:

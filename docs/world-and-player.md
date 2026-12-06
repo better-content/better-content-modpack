@@ -531,7 +531,7 @@ completed respawn are different lifecycle moments.
 | Vanilla gamerule | `keep_inventory=false`; Global Game Rules reapplies it on world load. The pack relies on Configurable Death for ordinary item retention rather than the vanilla rule | [Global Game Rules](../config/globalgamerules-common.toml) |
 | Curios slots | Curios has `keepCurios="DEFAULT"`, which follows the false vanilla gamerule. KeepCuriosInventory's bundled mixin forces the Curios drop decision to keep unless an item is blacklisted; the pack blacklist is empty. The combined runtime outcome still needs an observed final death before promising every slot survives | [Curios](../defaultconfigs/curios-server.toml), [KeepCuriosInventory](../config/keepcuriosinventory-common.toml) |
 | Food and hunger | Configurable Death does not retain food level or saturation. Diet's installed `2.1.1` JAR defaults to a 100-percentage-point loss of each nutrient group on death, floored at zero (`deathPenaltyMethod=AMOUNT`); the pack does not pin a Diet server override | [Configurable Death](../defaultconfigs/configurabledeath-server.toml), [Diet manifest](../mods/diet.pw.toml) |
-| Health progression | Spice of Life: Carrot Edition starts at five hearts, adds one heart per configured milestone, and retains its eaten-food list through death (`resetOnDeath=false`) | [Sol Carrot server defaults](../defaultconfigs/solcarrot-server.toml) |
+| Health progression | Spice of Life: Carrot Edition starts at four hearts, adds one heart per configured milestone, and retains its eaten-food list through death (`resetOnDeath=false`) | [Sol Carrot server defaults](../defaultconfigs/solcarrot-server.toml) |
 | Per-life development | RPG Stats allocations clear on death; its separately stored Auto plan persists so later earned points can follow the plan | [RPG Stats source](https://github.com/better-content/better-rpg-progression) |
 | Bodily injury | Current-life injuries and treatment history clear on confirmed final death; a recap remains while dead and clears on respawn | [Revival source](https://github.com/better-content/better-deaths-door) |
 | Lineage and discoveries | Ordinary death does not reset Threads discovery generations or the World Lifecycle Manager lineage | [Threads](world-and-player.md#threads), [World Lifecycle Manager source](https://github.com/better-content/better-world-management) |
@@ -644,25 +644,23 @@ For the endgame aspiration, see [Optional late-game threats](design.md#optional-
 
 ## Threads
 
-Threads answers “what just happened to me?” through 53 discoveries. Each card gives the
+Threads answers “what just happened to me?” through seven active discoveries. Each card gives the
 experienced event, its cause, and a useful next step. Gameplay does not have separate
 reveal and completion stages. Exact recipes and apparatus remain in EMI, Ponder, and
 native guides; survival fundamentals remain in the 18 loading/Lessons entries.
 
 The canonical definitions, trigger routes, and art scene specifications live in
 [`Learning Surfaces authoring roster`](../../mod_source/better-discovery-guides/authoring/discoveries.json).
-All 53 cards have reviewed Journal copperplate illustrations. Their intended scenes
-remain in the authoring roster. The packaged card
-catalogue is `bc.better_discovery_guides.cards.v1`; the mod network protocol is 1. The new mod
-identity starts fresh without saved-history migration. Cards, lessons, and tips are fixed
-packaged catalogues for each release.
+The active roster is Return Point, First Hand Axe, Tinkers Tools, Backpack, Cultivars Abroad,
+Tinkers Tool Maintenance, and Dimensional Font. The packaged catalogue contains only these
+seven cards. Retired entries are dropped when discovery history loads, and retired card
+copies no longer have unique artwork. Cards, lessons, and tips are fixed for each release.
 
 ### Evidence and attribution
 
-Outcome cards follow committed native events. First-use cards
-also use personal points of need: closing an EMI recipe view, approaching a Font,
-completed food use, and the first positive cave-pressure increment. Accepted movement
-triggers bounded approach checks; inventory changes trigger bounded item checks. Providers
+Outcome cards follow committed native events. First-use cards use personal points of need,
+such as acquiring a Tinkers pickaxe or noticing a worn Tinkers tool. Accepted movement triggers
+bounded approach checks; inventory changes trigger bounded item checks. Providers
 publish domain events; Learning Surfaces translates them. Outcome adapters remain pinned to
 actual output, movement, or work boundaries. Another player's activity cannot stand
 in for personal evidence.
@@ -675,9 +673,8 @@ signals and repeated attempts cannot inflate the score.
 
 There is no hourly quota, quiet-period requirement, or discovery backlog scheduler.
 The catalogue shapes pacing by choosing meaningful outcomes. Legitimate bursts remain
-possible. All cards can be earned without another human. The World Condenser successor
-card remains; integrated single-player Condenser lifecycle support is a separate future
-work item, and current dedicated-server support does not require a second player.
+possible. All active cards can be earned without another human. The retired World Condenser
+successor card is not required for lineage continuity.
 
 ### Reader and lineage
 
@@ -694,28 +691,22 @@ Re-encountering a known card may remind the player once in a successor without t
 old artwork unread again. The fallback server SavedData supports offline credit without
 relying on death-cloned player NBT.
 
-Native doorways appear only for installed working targets. The active roster retains
-one Death's Door card; Body's six-region overview and contextual tips explain injury
-details. Card copies remain cosmetic and grant no discovery to
-their recipients.
+Native doorways appear only for installed working targets. Body's six-region overview and
+contextual tips explain injury details. Card copies remain cosmetic and grant no discovery
+to their recipients.
 
 ### Death's Door and other teaching
 
-The Death's Door card opens when the player enters that state. Native Body and
-contextual tips cover persistent injuries, trauma, and treatment. Injury type chooses
-medicine; region chooses impairment. HP healing, trauma expiry, and injury treatment
+Native Body and contextual tips cover Death's Door, persistent injuries, trauma, and treatment. Injury region determines impairment. The inventory’s Mend action treats injuries in sequence without consuming medicine. HP healing, trauma expiry, and injury treatment
 remain different systems.
 
 Main-menu tips are stable per application launch. Esc-menu tips are disabled.
 Final-death advice uses the committed final cause and shares
-measured space with the native injury/treatment recap. The previously cited source
-teaching guide is absent from the selected Learning Surfaces tree; the
-[learning-surfaces contract](#learning-surfaces) and its linked authoring roster record
-the available teaching definitions. The missing guide supplies no qualification claim.
+measured space with the native injury/treatment recap. See the [learning-surfaces contract](#learning-surfaces) for the teaching definitions.
 
 ### Review
 
-All 53 card illustrations and 18 loading illustrations follow the
+Card illustrations and the 18 loading illustrations follow the
 [no-humans art direction](world-and-player.md#thread-art-direction). The Learning Surfaces repository's required
 local gate is `./gradlew verifyFull stageRuntimeJar`; isolated real-client fixtures
 review compact/wide journal and native death-screen rendering. Provider repositories
@@ -758,8 +749,8 @@ copy. Possession must not be described as operating a machine, and intended futu
 behavior must not be presented as implemented.
 
 Preserve stable concept, Thread, and lesson identities when their meaning is unchanged.
-Learning Surfaces has 53 live cards across seven topics; the Lessons reference and loading
-rotation share 18 lessons. The main-menu and death contexts draw from a 199-tip
+Learning Surfaces has seven active cards across World, Materials, and Travel. The Lessons
+reference and loading rotation share 18 lessons. The main-menu and death contexts draw from the packaged advice
 catalogue (Esc tips are disabled). Follow [Threads](world-and-player.md#threads)
 for the single-explanation schema, personal trigger evidence, native doorways,
 and lineage persistence. Domain mods
@@ -831,8 +822,8 @@ change artwork but cannot reload copy or trigger rules while running.
 
 All card and loading illustrations exclude humans, humanoids, humanlike spirits, body parts,
 silhouettes and mannequins. Use concrete objects, mechanisms, environments, and nonhumanoid
-creatures to explain the event. All 53 card illustrations and 18 loading/Lessons
-illustrations use reviewed Journal copperplate art; the card copy and triggers are active.
+creatures to explain the event. Card illustrations and the 18 loading/Lessons illustrations
+use reviewed Journal copperplate art.
 
 ### Review and validation
 
@@ -851,7 +842,7 @@ framework. Durable guidance belongs here; raw evidence belongs outside living do
 
 ### Main-menu and death tips
 
-The fixed 199-tip catalogue declares each tip's eligible surface, requirements, relevant
+The fixed advice catalogue declares each tip's eligible surface, requirements, relevant
 mods, concept, and mechanical source. The main menu chooses one stable preparation or
 possibility tip per application launch. Esc-menu tips are disabled; existing pause
 entries remain in the catalogue but are not shown. Death uses the committed final
@@ -893,7 +884,7 @@ they do not require a whole-image tint or the retired four-suit composition rule
 
 ### Editable source and review
 
-The 53 card scenes and teaching definitions are maintained in
+Card scenes and teaching definitions are maintained in
 [`authoring/discoveries.json`](../../mod_source/better-discovery-guides/authoring/discoveries.json).
 The previously cited `authoring/art-grammar.txt` is absent from the selected source;
 the [art direction above](#thread-art-direction) records the available visual rules.

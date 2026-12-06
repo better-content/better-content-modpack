@@ -1,6 +1,9 @@
 // Better Content's single item-local annotation surface. EMI uses the normal
 // tooltip pipeline, so the same concise facts appear there and in inventories.
 
+// Static rows: follow each hover_annotations.json `owner` path relative to the pack root.
+// Glyph origin overrides also drive compat/retained/refactor__questionable__70_formal_magic_domains.js
+// under kubejs/server_scripts. Combat handling comes from the actual capability JSON read below.
 var BC_HOVER_DATA = JsonIO.read('kubejs/config/hover_annotations.json') || {}
 var BC_FORMAL_DATA = JsonIO.read('kubejs/config/formal_magic_domains.json') || {}
 var BC_COMBAT_DATA = JsonIO.read('kubejs/config/tcon_edps_catalogue.json') || {}

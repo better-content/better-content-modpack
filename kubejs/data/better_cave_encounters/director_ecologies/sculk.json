@@ -20,17 +20,18 @@
   "roster": [
     {
       "entity": "minecraft:silverfish",
-      "role": "swarm",
-      "cost": 1,
-      "maximum_per_packet": 4,
-      "maximum_per_encounter": 12
+      "role": "line",
+      "cost": 3,
+      "maximum_per_packet": 1,
+      "maximum_per_encounter": 3,
+      "minimum_depth": 0.55
     },
     {
       "entity": "minecraft:spider",
       "role": "common",
       "cost": 1,
       "maximum_per_packet": 4,
-      "maximum_per_encounter": 12
+      "maximum_per_encounter": 16
     },
     {
       "entity": "minecraft:cave_spider",

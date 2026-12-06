@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import tomllib
 import unittest
+import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SUBWILD = "config/subwild-common.toml"
@@ -21,7 +22,34 @@ REMOVAL = (
 )
 
 
+# Calibrated against saved blocks, not a quota of successful writes per chunk.
+HOME_ATTEMPTS = {'black_shale': 9, 'brassroot': 14, 'coal_measures': 29, 'copper_bloom': 25,
+                 'evaporite_beds': 14, 'hotstone': 6, 'ironstone': 25, 'tin_quartz': 14}
+PLACED = Path('kubejs/data/better_ore_geology/worldgen/placed_feature')
+
+
 class OreWorldgenContractTests(unittest.TestCase):
+    def test_overworld_frequency_only(self):
+        """Fail on stale pack overrides when the ore mod changes a shape, band or rate."""
+        names = {f'{family}_{profile}.json' for family in HOME_ATTEMPTS for profile in ('home', 'echo')}
+        self.assertEqual(names, {p.name for p in (ROOT / PLACED).glob('*.json')})
+        jar, = (ROOT / 'mods').glob('better-ore-geology-*.jar')
+        with zipfile.ZipFile(jar) as geology:
+            for name in sorted(names):
+                with self.subTest(name=name):
+                    expected = json.loads(geology.read(f'data/better_ore_geology/worldgen/placed_feature/{name}'))
+                    placement = expected['placement']
+                    if name.endswith('_home.json'):
+                        self.assertEqual(placement[0]['type'], 'minecraft:count')
+                        placement[0]['count'] = HOME_ATTEMPTS[name.removesuffix('_home.json')]
+                    elif placement[0]['type'] == 'minecraft:count':
+                        placement[0]['count'] *= 3
+                    else:
+                        self.assertEqual(placement[0]['type'], 'minecraft:rarity_filter')
+                        # Roll rarity independently three times, not one roll for a cluster of three.
+                        placement.insert(0, {'type': 'minecraft:count', 'count': 3})
+                    self.assertEqual(expected, json.loads((ROOT / PLACED / name).read_text()))
+
     def test_biome_ore_removal_remains_active(self):
         modifier = json.loads((ROOT / REMOVAL).read_text())
         self.assertEqual(modifier["type"], "forge:remove_features")
@@ -51,7 +79,7 @@ class OreWorldgenContractTests(unittest.TestCase):
         self.assertEqual(pack["index"]["hash-format"], "sha256")
         self.assertEqual(pack["index"]["hash"], hashlib.sha256(index_bytes).hexdigest())
         records = tomllib.loads(index_bytes.decode())["files"]
-        for path in (SUBWILD, VEIN_TOGGLE):
+        for path in [SUBWILD, VEIN_TOGGLE, *(str(p.relative_to(ROOT)) for p in (ROOT / PLACED).glob('*.json'))]:
             matches = [record for record in records if record["file"] == path]
             self.assertEqual(len(matches), 1, path)
             self.assertEqual(matches[0]["hash"],

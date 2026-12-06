@@ -1,0 +1,28 @@
+{
+  "feature": "better_ore_geology:copper_bloom",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 25
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": 16
+        },
+        "max_inclusive": {
+          "absolute": 112
+        },
+        "plateau": 32
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

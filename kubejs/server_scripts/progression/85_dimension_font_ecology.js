@@ -44,6 +44,8 @@ ServerEvents.recipes(function (event) {
 
     // The sole thermopneumatic plant root pays Nether magma and consumes a
     // configured liner part; duplicate earlier roots would bypass this gate.
+    // The Thermopneumatic Plant Patchouli page points to EMI: the Manufacturing route
+    // below is not a crafting-grid recipe. Keep the guide aligned if its station changes.
     event.remove({ output: 'pneumaticcraft:thermopneumatic_processing_plant' })
     if (partVariants) {
         event.custom({ type: 'better_manufacturing:mechanical_part_variant',

@@ -14,7 +14,7 @@ Copy that JAR into `../../better-content-modpack/mods/` only when deployment is 
 
 For ordinary pack implementation changes, run `./gradlew test` and `git diff --check` as relevant. Local verification is separate from Smoke, Overworld Tele Soak, full Tele Soak and fresh-distribution acceptance; none automatically runs all source-repository suites. Packwiz refresh belongs only to explicit fresh-distribution preparation after deployment settles.
 
-An explicitly requested fresh distribution uses `./release.main.kts`. The ordinary source-aware route stages changed active runtime sources in dependency order with `stageRuntimeJar` (not `clean` or `verifyFull`), reuses matching bundled artifacts, refreshes Packwiz and packages exactly once. By default it runs **no** runtime tier and writes `package-ready.json` for the unchanged ZIP pair. Select `--runtime-tiers smoke` for Smoke-certified `ready.json`; `--runtime-tiers overworld-tele-soak` and/or `tele-soak` opt into other complete tests on the same pair. A ready marker requires selected Smoke to pass, and never implies unrun tiers. The stricter `--fresh-source-plan` route requires a fresh qualified source and raw JAR for **every** approved active mod, including separately qualified World Management/supervisor bytes, even for a package-only candidate. The earlier permission for an **incomplete Cooking JAR** applied to the existing unchanged installed candidate, not to the next source release. The next source release retires Cooking from the active manifest and excludes its old JAR from both candidate archives; the installed JAR and index remain untouched until a separately authorized release. Historical pass-through evidence never qualified Cooking gameplay or World Condenser. There is no `--skip-tests`, legacy Debug selector or targeted-release bypass. For a real all-source rebuild on the non-strict route, set `BC_RELEASE_FORCE_REBUILD_ALL=1` and supply the compile-only World Management input described in [fresh distributions](testing.md#fresh-distributions-explicit-optional-runtime-tiers). The current Cooking-retired source route rejects `--use-bundled-mods`. Independent visual review is a separate optional tier; see [testing](testing.md#smoke-overworld-tele-soak-tele-soak-and-fresh-distributions).
+An explicitly requested fresh distribution uses `./release.main.kts`. The ordinary source-aware route stages changed active runtime sources in dependency order with `stageRuntimeJar` (not `clean` or `verifyFull`), reuses matching bundled artifacts, refreshes Packwiz and packages exactly once. By default it runs **no** runtime tier and writes `package-ready.json` for the unchanged ZIP pair. Select `--runtime-tiers smoke` for Smoke-certified `ready.json`; `--runtime-tiers overworld-tele-soak` and/or `tele-soak` opt into other complete tests on the same pair. A ready marker requires selected Smoke to pass, and never implies unrun tiers. The stricter `--fresh-source-plan` route requires a fresh qualified source and raw JAR for **every** approved active mod, including separately qualified World Management/supervisor bytes, even for a package-only candidate. The earlier permission for an **incomplete Cooking JAR** applied to the existing unchanged installed candidate, not to the next source release. The next source release retires Cooking from the active manifest and excludes its old JAR from both candidate archives; the installed JAR and index remain untouched until a separately authorized release. Historical pass-through evidence never qualified Cooking gameplay or World Condenser. There is no `--skip-tests`, legacy Debug selector or targeted-release bypass. For a real all-source rebuild on the non-strict route, set `BC_RELEASE_FORCE_REBUILD_ALL=1` and supply the nonshipping Hazards API fixture described in [fresh distributions](testing.md#fresh-distributions-explicit-optional-runtime-tiers). The current Cooking-retired source route rejects `--use-bundled-mods`. Independent visual review is a separate optional tier; see [testing](testing.md#smoke-overworld-tele-soak-tele-soak-and-fresh-distributions).
 
 The machine-readable active set is `gradle/active-custom-mods.json`. Its `dependsOn` graph orders typed providers before consumers; existing bundled providers seed release staging, and newly staged active providers replace them before consumers build. Optional compile-only fixtures can be supplied through `BC_RELEASE_COMPILE_FIXTURE_DIR`; they are recorded build inputs, never implicitly activated or deployed. Celestial Events is now an active typed provider for Fonts and is ordered before that consumer.
 
@@ -66,7 +66,7 @@ checkout is unchanged, changed, or based on a legacy JAR without an identity. Pr
 
 ### Canonical Active Inventory
 
-The next-source candidate manifest has **50 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired from this cohort); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City and Better Spaceflight. Spaceflight uses the available `e3591959d2c614b71ca96d478ada43f8ac597f81` feasibility source; its unrecovered survival-preview flight, oxygen and destination code is retired. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water remains excluded; Creating Space and Undergarden are removed. No gameplay qualification, world migration or source-test result follows from manifest membership.
+The next-source candidate manifest has **48 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City and Better Spaceflight. Spaceflight uses the available `e3591959d2c614b71ca96d478ada43f8ac597f81` feasibility source; its unrecovered survival-preview flight, oxygen and destination code is retired. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water remains excluded; Creating Space and Undergarden are removed. No gameplay qualification, world migration or source-test result follows from manifest membership.
 
 | Repository | Mod ID | Runtime artifact | Local validation and staging |
 |---|---|---|---|
@@ -77,10 +77,10 @@ The next-source candidate manifest has **50 custom mods** in `gradle/active-cust
 | [better-gameplay-notices](https://github.com/better-content/better-gameplay-notices) | `better_gameplay_notices` | `better-gameplay-notices-1.0.1.jar` | `./gradlew verifyFast stageRuntimeJar` |
 | [better-discovery-guides](https://github.com/better-content/better-discovery-guides) | `better_discovery_guides` | `better-discovery-guides-1.0.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-bumblezone-crops](https://github.com/better-content/better-bumblezone-crops) | `better_bumblezone_crops` | `better-bumblezone-crops-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
-| [better-buried-encounters](https://github.com/better-content/better-buried-encounters) | `better_buried_encounters` | `better-buried-encounters-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | better-wildfire | `better_wildfire` | `better-wildfire-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-journal-inventory](https://github.com/better-content/better-journal-inventory) | `better_journal_inventory` | `better-journal-inventory-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-spawns](https://github.com/better-content/better-spawns) | `better_spawns` | `better-spawns-1.0.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
+| [better-world-management](https://github.com/better-content/better-world-management) | `better_world_management` | `better-world-management-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` with reviewed World Axiom API fixtures |
 | [better-create-train-fuel](https://github.com/better-content/better-create-train-fuel) | `better_create_train_fuel` | `better-create-train-fuel-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-create-kinetic-loss](https://github.com/better-content/better-create-kinetic-loss) | `better_create_kinetic_loss` | `better-create-kinetic-loss-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-cave-encounters](https://github.com/better-content/better-cave-encounters) | `better_cave_encounters` | `better-cave-encounters-0.2.1.jar` | `./gradlew verifyFull stageRuntimeJar` |
@@ -699,21 +699,23 @@ Runtime recipe-audit and block-hardness diagnostics ship disabled. An explicitly
 atomically refreshes ignored `generated/runtime-dumps/`. Incomplete snapshots never replace the
 last complete one.
 
-### Shader block motion classification
+### Shader defaults
 
-The active Complementary Reimagined archive limits `block.10005` grass motion to flexible plants.
-Full cubes and rigid assemblies—including Better Content Fire/Ice and Fire grass blocks, Tinkers' Construct slime
-grass blocks, tree roots and branches, hedges, planters, flower boxes, pots, doors, and cactus
-structures—must remain outside that class so their vertices do not deform like grass. Additions need
-a model-shape audit: plant stems, crops, vines, flowers, ferns, and saplings may use grass motion;
-host blocks, wood, containers, and multipart rigid supports may not. The focused static archive
-contract freezes both the 81 audited exclusions and representative flexible inclusions.
+Oculus starts with [Mellow v3.5](https://modrinth.com/shader/mellow/version/DmXr7SxM) enabled.
+`shaderpacks/Mellow-v3.5.zip.txt` supplies its settings; the basename must match the bundled archive.
+The archive has a local Overworld `gbuffers_particles` pass: it reuses `gbuffers_textured_lit`
+without the Distant Horizons terrain-distance discard, since DH does not replace Weather2 cloud
+particles with LODs. Terrain still uses the upstream transition. On shader updates, check a known
+Weather2 storm from ground level with DH enabled.
+Keep rigid host blocks and assemblies out of plant-motion mappings. Ordinary ores, including
+SubWild-hosted deposits, should not glow; Mellow maps only lit redstone ore states to a light class
+(`scripts/test_shader_ore_glow_disabled.py`).
 
-Realistic Ores uses Complementary's `block.10024` modded-ore material class rather than the
-full-block emissive class. The active shader options set `GLOWING_ORE_MASTER=2`, so the shader
-detects and emits only contrasting mineral pixels. The focused archive contract freezes all 16
-canonical stone/deepslate deposits and all 312 generated Excavated Variants deposits across the
-39 active host stones; an ore family or host-stone change must update that classification together.
+Better Ore Geology's optional EV substrate data covers SubWild's full terrain lining blocks and
+its vanilla surface palettes. The private lining type matches only the eight geological deposits.
+Gravel, blackstone and basalt reuse their existing EV IDs and retain their other type. No ore
+placement frequencies or height bands change. See the owning mod's `tools/check_subwild_chunks.py`
+for the distinction between block registration and naturally exposed matching ore in saved chunks.
 
 ### C2ME, Distant Horizons, and world generation
 
@@ -799,13 +801,13 @@ deserialize old pieces.
 
 `better_pillager_campaigns` bounds its loaded-column sampling, route search, and spawn production; it must
 never load terrain to seek a route. `better_settlement_roads` and `better_village_fortifications` likewise keep tick work
-bounded and clean transient state. `better-spawns` owns first-join spectator scouting and permanent spawn locking. With
-World Lifecycle Manager deferred from the active pack, its configured `progression`
-mode falls back to spawn-only selection: no class, kit or Embark selection. The
-World Management successor-world and initial-spawn policies and supervisor remain
-retained source work, not active pack behavior. The nine-neighbor initial-spawn
-candidate is untested and was not packaged. Do not open an existing World
-Management world in this reduced pack without a separate save-compatibility review.
+bounded and clean transient state. `better-spawns` owns first-join spectator scouting and permanent spawn locking. The
+active pack includes World Management and launches the dedicated server through its
+supervisor for succession. Generation zero uses normal Minecraft/Forge spawn selection;
+the custom initial-spawn search is not shipped. The supervisor still refuses automatic
+startup if an interrupted legacy spawn stage needs manual recovery. Successor-world
+landing behavior is separate and unchanged. Back up the complete server directory
+and review save compatibility before opening an existing world with the restored mod.
 
 ### Heat and pollution authority
 

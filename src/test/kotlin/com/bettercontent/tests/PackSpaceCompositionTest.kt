@@ -16,15 +16,13 @@ class PackSpaceCompositionTest {
     @Test fun newSourcesAreExplicitAndCreatingSpaceIsNotADeclaredDownload() {
         val manifest = jacksonObjectMapper().readTree(root.resolve("gradle/active-custom-mods.json").toFile())
         val mods = manifest.path("mods")
-        // World Management remains excluded; Electrochemistry, Arena Trials, Airtight Machines,
-        // ChemLib Hazards and Cooking are retired from the active source inventory.
+        // World Management replaces Buried Encounters in the current candidate.
+        // ChemLib Hazards is a compile-only fixture and must not ship.
         assertEquals(48, mods.size())
         val rows = mods.associateBy { it.path("repository").asText() }
         assertEquals(mods.size(), rows.size, "active repository identities must be unique")
-        assertFalse(rows.containsKey("better-world-management"))
         val indexed = Files.readString(root.resolve("index.toml"))
-        assertFalse(indexed.contains("mods/better-world-management-"))
-        for (repository in listOf("better-electrochemistry", "better-arena-trials")) {
+        for (repository in listOf("better-electrochemistry", "better-arena-trials", "better-buried-encounters", "better-chemlib-hazards")) {
             assertFalse(rows.containsKey(repository), "$repository must remain inactive")
             assertFalse(indexed.contains("mods/$repository-"), "$repository must not be exported")
             Files.list(root.resolve("mods")).use { files ->
@@ -42,7 +40,8 @@ class PackSpaceCompositionTest {
             "better-spaceflight" to "better_spaceflight",
             "better-manufacturing" to "better_manufacturing",
             "better-seasonal-daylight" to "better_seasonal_daylight",
-            "better-seasonal-trees" to "better_seasonal_trees"
+            "better-seasonal-trees" to "better_seasonal_trees",
+            "better-world-management" to "better_world_management"
         )) {
             val row = rows.getValue(repository)
             assertEquals(id, row.path("modId").asText())

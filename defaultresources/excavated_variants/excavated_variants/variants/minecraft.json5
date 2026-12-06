@@ -13,7 +13,7 @@
       },
       block_id: 'minecraft:gravel',
       types: [
-        'gravel',
+        'gravel', 'better_ore_geology_subwild_lining',
       ],
     },
     {
@@ -123,7 +123,7 @@
       },
       block_id: 'minecraft:basalt',
       types: [
-        'nether',
+        'nether', 'better_ore_geology_subwild_lining',
       ],
     },
     {
@@ -153,7 +153,7 @@
       },
       block_id: 'minecraft:blackstone',
       types: [
-        'nether',
+        'nether', 'better_ore_geology_subwild_lining',
       ],
     },
     {

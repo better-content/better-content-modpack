@@ -91,11 +91,11 @@ Epic ParCool's animation accessor returns a client-only ParCool class, although 
 
 **Earlier generated pairs containing a derivative are immutable local evidence**, and neither a package-ready nor Smoke-ready marker authorizes uploading them. Historical recipes and scripts remain in recovery and under `docs/historical/`; old Git history is retained, not the active pack index. No binary publication or redistribution authorization is granted by this change; review bundled dependency terms and produce fresh exact-pair runtime evidence before any release claim.
 
-Better Spawns and Better Discovery Guides still compile against the optional World Management API, but World Management is not in the active runtime manifest. Supply the reviewed World Management JAR as a **compile-only** fixture; do not put it in `mods/`. For the current workspace, the canonical sibling `build/libs` output matched the previous candidate's recorded fixture hash (`2b7083ba50fb09e5681baeebb4b2648528057dfe83a2e9744b97dda3e551bfda`). Use a directory containing only that reviewed JAR, not the whole sibling output directory.
+Better World Management is an active runtime provider for Better Spawns and Better Discovery Guides. Its custom initial-spawn search remains removed. For the ordinary source-aware build, supply a reviewed `better-chemlib-hazards-0.2.0.jar` as the **nonshipping** feasibility API fixture. Use a directory containing only that reviewed JAR; do not put Hazards in `mods/`.
 
 ```sh
 fixtures=$(mktemp -d "${TMPDIR:-/tmp}/bc-release-fixtures.XXXXXX")
-cp ../mod_source/better-world-management/build/libs/better-world-management-0.1.0.jar "$fixtures/"
+cp ../mod_source/better-chemlib-hazards/build/libs/better-chemlib-hazards-0.2.0.jar "$fixtures/"
 BC_RELEASE_COMPILE_FIXTURE_DIR="$fixtures" BC_RELEASE_FORCE_REBUILD_ALL=1 \
   ./release.main.kts --runtime-tiers smoke
 ```

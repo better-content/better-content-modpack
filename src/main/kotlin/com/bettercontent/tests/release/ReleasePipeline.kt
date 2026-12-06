@@ -372,6 +372,11 @@ internal fun build(
                 "better-bumblezone-crops-0.1.0.jar", "better-celestial-events-0.1.0.jar",
                 "better-spirit-commerce-1.0.1.jar")
             names.forEach { name -> Files.copy(staging.resolve(name), fixture.resolve(name)) }
+            val hazards = "better-chemlib-hazards-0.2.0.jar"
+            require(Files.isRegularFile(staging.resolve(hazards))) {
+                "World Management needs $hazards as a nonshipping API fixture; set BC_RELEASE_COMPILE_FIXTURE_DIR"
+            }
+            Files.copy(staging.resolve(hazards), fixture.resolve(hazards))
             val lodestone = Path.of(System.getProperty("user.home"), ".cache/bc/packwiz-downloads/mods/lodestone-1.20.1-1.6.4.1.jar")
             Files.copy(lodestone, fixture.resolve(lodestone.fileName))
             mapOf("BC_WORLD_AXIOM_COMPILE_JAR_DIR" to fixture.toString())

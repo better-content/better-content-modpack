@@ -3,6 +3,8 @@
 ServerEvents.recipes(function (event) {
     var partVariants = Platform.isLoaded('better_manufacturing')
     event.remove({ output: 'pneumaticcraft:air_compressor' })
+    // Air Compressor guide: the assembled parts affect output through
+    // better-manufacturing's PneupressureSettings and PneupressureFuelCompressorMixin.
     // Basic air still starts at the pressure seal; two duplicate iron plates
     // become actual working parts only with Manufacturing present.
     if (partVariants) {

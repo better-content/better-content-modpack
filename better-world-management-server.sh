@@ -753,13 +753,7 @@ if [[ ! -e "$RESET_FILE" ]]; then
     || die "interrupted initial-spawn stage; inspect protected attempts and server.properties backup before manual recovery: $INITIAL_SPAWN_ACTIVE"
   if [[ ! -e "$ACTIVE_WORLD" && ! -L "$ACTIVE_WORLD" ]]; then
     (( GENERATION == 0 )) || die "established-world save is missing; refusing new generation"
-    [[ -f "$SCRIPT_DIR/better-world-management-initial-spawn.py" && ! -L "$SCRIPT_DIR/better-world-management-initial-spawn.py" ]] \
-      || die "missing protected initial-spawn stage supervisor"
-    event INFO "preparing generation-zero world in closed, isolated candidates"
-    python3 "$SCRIPT_DIR/better-world-management-initial-spawn.py" --root "$SCRIPT_DIR" \
-      --world "$ACTIVE_WORLD_NAME" -- "$@" \
-      || die "initial-spawn preparation failed; no candidate was admitted or published"
-    [[ -f "$ACTIVE_WORLD/level.dat" ]] || die "initial-spawn promotion did not produce a saved world"
+    event INFO "generation-zero world missing; letting Forge create it with normal spawn selection"
   elif [[ ! -d "$ACTIVE_WORLD" || ! -f "$ACTIVE_WORLD/level.dat" ]]; then
     die "world name is occupied by a non-world path; refusing generation"
   fi

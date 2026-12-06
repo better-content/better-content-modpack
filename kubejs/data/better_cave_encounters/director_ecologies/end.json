@@ -22,10 +22,11 @@
   "roster": [
     {
       "entity": "minecraft:endermite",
-      "role": "swarm",
-      "cost": 1,
-      "maximum_per_packet": 4,
-      "maximum_per_encounter": 12
+      "role": "line",
+      "cost": 3,
+      "maximum_per_packet": 1,
+      "maximum_per_encounter": 3,
+      "minimum_depth": 0.55
     },
     {
       "entity": "tconstruct:ender_slime",
@@ -74,6 +75,13 @@
       "cost": 14,
       "maximum_per_packet": 1,
       "maximum_per_encounter": 1
+    },
+    {
+      "entity": "minecraft:spider",
+      "role": "common",
+      "cost": 1,
+      "maximum_per_packet": 4,
+      "maximum_per_encounter": 12
     }
   ]
 }

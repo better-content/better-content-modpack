@@ -1,45 +1,6 @@
 {
   "schema_version": 1,
   "raw_rock_tag": "better_cave_encounters:geology/ochre_tombs",
-  "ordinary_admission": 1.0,
-  "ordinary": [
-    {
-      "entity": "goety:rattled",
-      "role": "common",
-      "minimum_depth": 0.05,
-      "cost": 1,
-      "maximum_per_packet": 4,
-      "maximum_per_encounter": 12,
-      "weight": 8
-    },
-    {
-      "entity": "goety:frayed",
-      "role": "common",
-      "minimum_depth": 0.15,
-      "cost": 2,
-      "maximum_per_packet": 4,
-      "maximum_per_encounter": 10,
-      "weight": 8
-    },
-    {
-      "entity": "cataclysm:koboleton",
-      "role": "line",
-      "minimum_depth": 0.35,
-      "weight": 1,
-      "cost": 4,
-      "maximum_per_packet": 1,
-      "maximum_per_encounter": 4
-    },
-    {
-      "entity": "cataclysm:draugr",
-      "role": "common",
-      "minimum_depth": 0.15,
-      "weight": 3,
-      "cost": 2,
-      "maximum_per_packet": 2,
-      "maximum_per_encounter": 6
-    }
-  ],
   "director": [
     {
       "entity": "goety:rattled",

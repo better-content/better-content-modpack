@@ -7,7 +7,7 @@
 		#Enable water splash particles
 		waterSplash = false
 		#Enable cascade particles
-		cascades = true
+		cascades = false
 		#Enable waterfall spray particles
 		waterfallSpray = true
 		#Enable firefly particles

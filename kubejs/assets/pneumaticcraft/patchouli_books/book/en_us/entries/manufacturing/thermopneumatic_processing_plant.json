@@ -21,9 +21,9 @@
       "link_text": "CraftTweaker Docs"
     },
     {
-      "type": "crafting",
-      "text": "Crafting a Thermopneumatic Processing Plant",
-      "recipe": "kubejs:tech/pneumatic/thermopneumatic_processing"
+      "type": "spotlight",
+      "item": "pneumaticcraft:thermopneumatic_processing_plant",
+      "text": "Look up the plant in EMI for its assembly recipe and liner."
     }
   ]
 }

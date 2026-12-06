@@ -1,0 +1,28 @@
+{
+  "feature": "better_ore_geology:evaporite_beds",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 14
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": 72
+        },
+        "max_inclusive": {
+          "absolute": 176
+        },
+        "plateau": 34
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

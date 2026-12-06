@@ -5,7 +5,7 @@
       id: 'gravel',
       lang: { en_us: 'Gravel' },
       block_id: 'minecraft:gravel',
-      types: ['gravel'],
+      types: ['gravel', 'better_ore_geology_subwild_lining'],
     },
     {
       id: 'aether_holystone',

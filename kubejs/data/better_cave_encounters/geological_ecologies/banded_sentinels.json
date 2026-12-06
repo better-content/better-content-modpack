@@ -1,27 +1,6 @@
 {
   "schema_version": 1,
   "raw_rock_tag": "better_cave_encounters:geology/banded_sentinels",
-  "ordinary_admission": 1.0,
-  "ordinary": [
-    {
-      "entity": "goety:frayed",
-      "role": "common",
-      "minimum_depth": 0.15,
-      "cost": 2,
-      "maximum_per_packet": 4,
-      "maximum_per_encounter": 10,
-      "weight": 8
-    },
-    {
-      "entity": "born_in_chaos_v1:decrepit_skeleton",
-      "role": "common",
-      "cost": 1,
-      "maximum_per_packet": 4,
-      "maximum_per_encounter": 12,
-      "weight": 8,
-      "spawn_gamerule": "decrepitSkeletonSpawn"
-    }
-  ],
   "director": [
     {
       "entity": "goety:frayed",
