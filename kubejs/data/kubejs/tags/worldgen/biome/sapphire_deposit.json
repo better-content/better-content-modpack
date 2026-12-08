@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#kubejs:sapphire_snowy_dry",
+    {"id": "terralith:wintry_forest", "required": false},
+    {"id": "terralith:wintry_lowlands", "required": false}
+  ]
+}

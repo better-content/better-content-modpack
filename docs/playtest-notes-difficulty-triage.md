@@ -2,7 +2,7 @@
 
 Discussion snapshot, 2026-11-14. Not implementation approval or a second feature backlog: deferred proposals remain owned by [Aspirational features](design.md#aspirational-features). These estimates concern the user's local playtest notes, not results from the friends' Lineage playtest.
 
-**Discussion source:** [this chat's local transcript](/home/dev/.codex/sessions/2026/11/14/rollout-2026-11-14T12-27-29-01a1d7aa-aea9-7fb1-b4d1-9c23f10d4ca3.jsonl). Codex session/thread ID: `01a1d7aa-aea9-7fb1-b4d1-9c23f10d4ca3`; resume locally with `codex resume 01a1d7aa-aea9-7fb1-b4d1-9c23f10d4ca3`. This is a local transcript link, not a public share URL. Earlier notes were also loaded from the [original Pi session](/home/dev/.pi/agent/sessions/--home-dev-better-content-modpack--/2026-11-09T07-32-36-661Z_01a1bf39-28b5-754d-a010-5c37d7eb1b84.jsonl).
+**Discussion source:** the user's local observations discussed on November 14, including notes from November 9. The transcripts are private; the actionable observations are recorded below.
 
 ## Tentative selection — 2026-11-14
 

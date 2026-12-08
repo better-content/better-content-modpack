@@ -100,7 +100,7 @@ active achievement ledger or replacement reward system.
 
 ### Spirit commerce
 
-**Five-spirit source foundation authored and reviewed; not staged or release-qualified.** Ordinary
+**Five core shards are represented in the locally staged Commerce JAR; staging is not gameplay qualification.** Ordinary
 markets, professions and payments use **Power, Motion, Endurance, Renewal and
 Control**. The five registered core shard items are
 `better_spirit_commerce:{power,motion,endurance,renewal,control}_spirit`; they are
@@ -224,7 +224,7 @@ EMI Loot excludes only Untamed's baleen whale preview. Its client worker otherwi
 
 ### Checks and tuning
 
-The Dev suite checks file contracts without launching the pack. The targeted join test verifies startup with the full client and server pack and rejects log errors. It does not measure wildlife population, underwater placement, biome selection, or the live clam interaction; those still need a dedicated runtime check. If replenishment needs tuning, edit `config/incontrol/spawner.json` and the matching `kubejs/data/kubejs/tags/worldgen/biome/untamed_spawn/` filter; keep the JAR's species biome data and the disabled native fauna features as the authority for habitat and duplicate control.
+`./test.main.kts smoke` checks startup, a real client join, save and shutdown on the selected packaged pair. Nonfatal log messages remain diagnostics, not automatic failures. It does not measure wildlife population, underwater placement, biome selection, or the live clam interaction; those still need a dedicated runtime check. If replenishment needs tuning, edit `config/incontrol/spawner.json` and the matching `kubejs/data/kubejs/tags/worldgen/biome/untamed_spawn/` filter; keep the JAR's species biome data and the disabled native fauna features as the authority for habitat and duplicate control.
 
 ## Cataclysm and Depth Director placement
 
@@ -307,7 +307,7 @@ the correct art in another.
 All eight deposits, their morphology and processing outputs remain distinct.
 Eldritch and Umbral remain specialist spirits outside the five ordinary types
 (seven spirit types total). Stamina, mana, souls, Life allocations and nutrition
-remain independent native pools. See the [exact lean Life packages](progression.md#life-attributes--staged-pack-candidate-not-gameplay-accepted).
+remain independent native pools. See the [exact lean Life packages](progression.md#life-attributes--five-choice-source-candidate-not-gameplay-accepted).
 Glyph, name, morphology and behavior supplement color.
 
 Font aspect metadata remains Nether=Power/Endurance, Aether=Motion/Renewal and
@@ -362,7 +362,7 @@ Endurance, Renewal and Control**, using `F(p)=p/(p+10)` and
 point is earned per new Life level peak; final death resets allocations, while
 non-death clones and reconnects preserve fresh five-choice characters. Obsolete
 allocation requests must fail atomically, including mixed old/valid IDs. See the
-[exact effects and independent resource pools](progression.md#life-attributes--staged-pack-candidate-not-gameplay-accepted).
+[exact effects and independent resource pools](progression.md#life-attributes--five-choice-source-candidate-not-gameplay-accepted).
 
 Five-choice Life source and regression tests are authored and compile-only checked.
 Historical Build 55 Smoke and singleplayer checks used the older candidate and
@@ -403,10 +403,7 @@ not invented ingredient weights. Paid preparation provenance resolves each ingre
 before aggregation. Canonical five-key vectors are explicitly typed and never
 remapped; mirrors, quality and portions are resolved once.
 
-Unmanaged consumption stays Diet-owned. Managed Cooking/Drinking Water completion
-owns its committed paid serving; previews and cancellation award nothing. Cooking
-uses actual completion identities to reject duplicate callbacks, not item/tick
-heuristics that merge distinct portions. Fractional water intake advances its paid
+Ordinary consumption stays native/Diet-owned; Better Cooking is not active. For native KC placed bites, Spice observes the debit and owns seasoning, Physiology owns five-group nutrition, and Water owns hydration. Managed drinks use paid serving facts; previews and cancellation award nothing. Fractional water intake advances its paid
 reserve before releasing the serving. Native Carbs/Alcohol decay multipliers are
 zero because their existing metabolic clocks update the native values directly;
 Protein, Spice and Vegetables retain ordinary Diet decay and applicable upper-band
@@ -502,19 +499,7 @@ especially for solo and multiplayer travel, distant deaths, and repeated deaths.
    location, with scripted sound and particle effects. Its personal spawn takes
    priority over ordinary non-forced bed and anchor changes. The native death
    screen remains visible because `do_immediate_respawn=false` in
-   [Global Game Rules](../config/globalgamerules-common.toml). The configured
-   World Lifecycle Manager selects a fresh world's initial shared-spawn biome by
-   Cold Sweat's loaded habitable base-temperature bounds and rejects all
-   `#minecraft:is_ocean` biomes plus any extra initial-spawn biome IDs in
-   [`config/better_world_management-initial-spawn-blacklist.txt`](../config/better_world_management-initial-spawn-blacklist.txt).
-   The saved spawn and the two blocks above it must all qualify, because vanilla
-   can lift a first-join spectator into a vertically different biome. The spawn's
-   chunk and all eight neighboring chunks must each have one qualifying biome
-   column; the eight neighbors are sampled at their chunk centers and predicted
-   surface heights. This is not a guarantee of contiguous land or effective comfort.
-   This blacklist does not affect successor or personal spawns. The shared spawn
-   radius is zero; first-join players scout in spectator mode, so terrain safety
-   is not a condition for publishing an uninhabited initial world. The player's permanent personal respawn can
+   [Global Game Rules](../config/globalgamerules-common.toml). Generation zero uses normal Minecraft/Forge shared-spawn selection, not a staged Cold Sweat biome search. Better Spawns' first-join scouting and permanent personal respawn are separate from the shared spawn and from World Management's successor-world landing. The player's permanent personal respawn can
    be selected in any biome; `spawn_radius=256` remains the configured fallback on established
    worlds where no personal spawn governs the return.
 
@@ -609,7 +594,7 @@ boundary. [Enhanced AI](../mods/enhanced-ai.pw.toml),
 [Farsighted Mobs](../mods/farsighted-mobs-forge.pw.toml),
 [In Control](../mods/in-control.pw.toml), [The Deep Void](../mods/the-deep-void.pw.toml),
 [Cataclysm](../mods/cataclysm.pw.toml) affect where and how dangerous encounters
-occur. World Lifecycle Manager selects the initial shared spawn in fresh worlds.
+occur. Forge selects the initial shared spawn normally in fresh worlds.
 [Tectonic](../mods/tectonic.pw.toml), [Nature's Spirit](../mods/natures-spirit.pw.toml),
 [Large Ore Deposits](../mods/large-ore-deposits.pw.toml), and
 [Excavated Variants](../mods/excavated-variants.pw.toml) affect the spatial

@@ -10,7 +10,7 @@
     "entity": "starcatcher:fish",
     "fish_bucket": "starcatcher:starcaught_bucket",
     "item": "starcatcher:icetooth_sturgeon",
-    "treasure": "starcatcher:waterlogged_satchel"
+    "treasure": "cold_sweat:thermometer"
   },
   "daytime": "all",
   "difficulty": {

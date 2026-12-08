@@ -12,7 +12,7 @@
     "entity": "starcatcher:fish",
     "fish_bucket": "starcatcher:starcaught_bucket",
     "item": "starcatcher:sludge_catfish",
-    "treasure": "starcatcher:waterlogged_satchel"
+    "treasure": "hexerei:herb_jar"
   },
   "daytime": "all",
   "difficulty": {

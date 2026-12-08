@@ -6,7 +6,7 @@ All 53 source repositories represented by the build-69 provenance received a sep
 
 This index is tied to the draft build-69 inventory, not a floating latest checkout. Its hashes do not prove that current edited sources match the packaged JARs. The candidate failed an independent Smoke attempt; no playtest qualification exists.
 
-A static membership cross-check against the current `gradle/active-custom-mods.json` found the same 53 repository IDs. That is membership agreement only, not equality of edited sources, configurations, tests or staged artifacts.
+A static membership cross-check against `gradle/active-custom-mods.json` at that checkpoint found the same 53 repository IDs. That is membership agreement only, not equality of edited sources, configurations, tests or staged artifacts.
 
 ## Source ownership
 
@@ -53,7 +53,7 @@ A static membership cross-check against the current `gradle/active-custom-mods.j
 | `better-seasonal-daylight` | [Source contract](../../mod_source/better-seasonal-daylight/docs/playtest-qualification.md) | Document authored; concrete suite integration pending |
 | `better-seasonal-trees` | [Source contract](../../mod_source/better-seasonal-trees/docs/playtest-qualification.md) | Document authored; concrete suite integration pending |
 | `better-settlement-roads` | [Source contract](../../mod_source/better-settlement-roads/docs/playtest-qualification.md) | Document authored; concrete suite integration pending |
-| `better-spaceflight` | [Source contract](../../mod_source/better-spaceflight/docs/playtest-qualification.md) | Document authored; concrete suite integration pending |
+| `better-spaceflight` | [Historical gap sections](../src/test/resources/playtest/build-71-missing-assertions.json); standalone assessment unavailable here | See also the [current source matrix](../../mod_source/better-spaceflight/qualification/coverage-matrix.md), not a historical qualification receipt |
 | `better-spawns` | [Source contract](../../mod_source/better-spawns/docs/playtest-qualification.md) | Document authored; concrete suite integration pending |
 | `better-spicy-farmers` | [Source contract](../../mod_source/better-spicy-farmers/docs/playtest-qualification.md) | Document authored; concrete suite integration pending |
 | `better-spirit-commerce` | [Source contract](../../mod_source/better-spirit-commerce/docs/playtest-qualification.md) | Document authored; concrete suite integration pending |

@@ -2,7 +2,7 @@
 """Create an exclusive, source-cited 54-owner repository obligation matrix.
 
 Read-only source inventory; never discovers/tests/builds/packages a candidate. Every
-short excerpt links back to the full historical assessment, which is not rewritten.
+short excerpt cites an assessment; frozen gap sections remain in the Build 71 inputs.
 """
 import argparse
 import json
@@ -32,7 +32,7 @@ def main():
     rows = [
         "# Repository source assertion and qualification-gap matrix — static authoring only",
         "",
-        "Source inventory: `build-71-oracles.json` (54 source-level mappings), `build-71-missing-assertions.json` (53 complete open assessment sections) and `build-71-coverage.json` (53 immutable artifact hashes, **all 53 production fingerprints null**). The linked assessments retain full obligation text. The snippets here are explicitly truncated; they are pointers, **not substitutes** for the whole promise or review. Pack owner is the 54th row. This matrix has **zero candidate-attested executed IDs** and **zero complete shipped promises**. Source-method names below are annotated candidates, NOT exact observed native registrations or nonzero JUnit membership. Do not use them as a report whitelist until reviewed registration and a fresh candidate bind them. Historical build-71 Smoke is not imported.",
+        "Source inventory: `build-71-oracles.json` (54 source-level mappings), `build-71-missing-assertions.json` (53 complete open assessment sections) and `build-71-coverage.json` (53 immutable artifact hashes, **all 53 production fingerprints null**). For the historical obligation text and line numbers use the frozen Build 71 gap sections; owner docs may have changed. The snippets here are explicitly truncated; they are pointers, **not substitutes** for the whole promise or review. Pack owner is the 54th row. This matrix has **zero candidate-attested executed IDs** and **zero complete shipped promises**. Source-method names below are annotated candidates, NOT exact observed native registrations or nonzero JUnit membership. Do not use them as a report whitelist until reviewed registration and a fresh candidate bind them. Historical build-71 Smoke is not imported.",
         "",
         "The owner-local `.promise` obligation is only the narrow source assertion shown below; its named open qualification gaps remain required. `.scale` needs independently replayed exact-candidate 8/16/32 workload attribution (not a generic source test); `.ci` needs reviewed exact task→observed nonzero test-ID membership plus six-category source/tests/providers/toolchain/configuration/artifact fingerprints. These remain unresolved separately for **every** row. A complete source-to-packaged-artifact receipt is missing for all 53. Generic `repo.<id>.*` historical assertions remain `implementation.state=missing`, never executable simply because a local test is named.",
         "",
@@ -54,6 +54,8 @@ def main():
                 if line.strip().startswith(("- ", "1. ", "2. ", "3. ", "4. "))]
             excerpt = " ".join(fragments[:2]) if fragments else section["exact_assessment_text"]
             assessment_link = f"../../mod_source/{owner}/docs/playtest-qualification.md"
+            if owner == "better-spaceflight":  # Standalone historical assessment absent in this checkout.
+                assessment_link = "../src/test/resources/playtest/build-71-missing-assertions.json"
             gap = f"[{cell(section['heading'], 70)}]({assessment_link}) lines {section['start_line']}–{section['end_line']}: {cell(excerpt, 290)}"
             artifact = sources[owner]
             candidate = f"build-71 `{artifact['artifact']}` SHA-256 `{artifact['artifact_sha256']}`; bundled-input production_fingerprint=null. Review whole local source method/native registration, exact installed artifact and open gap; author per-owner nonzero expected IDs before any test run."

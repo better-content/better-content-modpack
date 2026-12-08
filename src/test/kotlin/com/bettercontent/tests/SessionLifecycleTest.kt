@@ -15,11 +15,12 @@ class SessionLifecycleTest {
         override fun nanos() = now
         override fun sleep(duration: Duration) { now += duration.toNanos() }
     }
-    private class Driver(val clock: Clock, val failAt: String? = null) : SessionDriver {
+    private class Driver(val clock: Clock, val failAt: String? = null) : SessionDriver, DimensionFontDriver {
         val calls = mutableListOf<String>()
         var verifiedAt = -1L
         var disconnectedAt = -1L
         private fun action(name: String) { calls += name; check(name != failAt) { "failed $name" } }
+        override fun testDimensionFonts() = action("dimension-fonts")
         override fun startServer() = action("start")
         override fun awaitServerReady() { action("ready"); clock.now += Duration.ofMinutes(3).toNanos() }
         override fun connectClient() = action("connect")
@@ -36,6 +37,23 @@ class SessionLifecycleTest {
         runLifecycle(SessionRequest(SessionTier.SMOKE), driver, clock)
         assertEquals(listOf("start", "ready", "connect", "joined", "heartbeat", "connected", "disconnect", "save-stop", "validate"), driver.calls)
         assertEquals(driver.verifiedAt, driver.disconnectedAt)
+    }
+
+    @Test fun fontSuiteRunsBeforeDisconnectAndPropagatesScenarioFailure() {
+        val clock = Clock(); val request = SessionRequest(SessionTier.DIMENSION_FONTS)
+        val driver = Driver(clock)
+        runLifecycle(request, driver, clock)
+        assertEquals(listOf("start", "ready", "connect", "joined", "heartbeat", "dimension-fonts", "disconnect", "save-stop", "validate"), driver.calls)
+        val failed = Driver(clock, "dimension-fonts")
+        assertThrows(IllegalStateException::class.java) { runLifecycle(request, failed, clock) }
+        assertFalse("validate" in failed.calls)
+    }
+
+    @Test fun fontSuiteRejectsMissingExtraOrDuplicateLiveRoutes() {
+        val roster = "nether=0.3333, aether=0.3333, bumblezone=0.3333"
+        DimensionFonts.requireAudit(roster)
+        for (invalid in listOf("none", roster.substringBeforeLast(", "), "$roster, end=0.0001", "$roster, nether=0.3333"))
+            assertThrows(IllegalArgumentException::class.java) { DimensionFonts.requireAudit(invalid) }
     }
 
     @Test fun longRunRequiresInstrumentedWorldDriver() {
@@ -139,6 +157,7 @@ class SessionLifecycleTest {
             listOf("test.main.kts", "overworld-tele-soak", "--minutes", "60"),
             listOf("test.main.kts", "overworld-tele-soak", "--diagnose-from", "old/run.json"),
             listOf("test.main.kts", "smoke", "--client", "one.zip"),
+            listOf("test.main.kts", "dimension-fonts", "--diagnose-from", "old/run.json"),
             listOf("release.main.kts", "--skip-tests"), listOf("release.main.kts", "--soak-minutes", "10081"),
             listOf("release.main.kts", "--runtime-tiers", "soak"),
             listOf("release.main.kts", "--use-bundled-mods", "--skip-tests"),

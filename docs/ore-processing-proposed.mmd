@@ -1,0 +1,11 @@
+---
+title: Proposed family processing — crushing then splitting (not live recipes)
+---
+flowchart LR
+    Core[Hosted ore core block] -->|Kaleidoscope Millstone or later Crushing Wheels| Chunk[Full family ore chunk]
+    Chunk -->|Kaleidoscope Millstone early| Feed[Crushed family ore]
+    Chunk -->|Create Millstone or Crushing Wheels later| Feed
+    Feed -->|Early Create Sifting mesh or basic Sifter| Products[Separated products: concentrates, minerals or chips]
+    Feed -->|Later wet graded mesh| Products
+    Feed -->|Create Spout with water| Rinsed[Rinsed family feed]
+    Rinsed -->|Pressure Chamber batch split| Products

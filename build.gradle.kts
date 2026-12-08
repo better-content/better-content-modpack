@@ -90,6 +90,17 @@ tasks.register<Test>("emiProducerConsumerContract") {
     outputs.cacheIf { false }
 }
 
+tasks.register<JavaExec>("startStopStress") {
+    group = "verification"
+    description = "Standalone dedicated-server restart stress; invoke through test.main.kts."
+    dependsOn(tasks.classes)
+    classpath = sourceSets.main.get().runtimeClasspath
+    mainClass.set("com.bettercontent.tests.StartStopStressKt")
+    args(layout.projectDirectory.asFile.absolutePath, providers.gradleProperty("stressServer").orElse("").get(),
+        providers.gradleProperty("stressWorld").orElse("same").get(), providers.gradleProperty("stressMinutes").orElse("60").get(),
+        providers.gradleProperty("stressTimeout").orElse("30").get())
+}
+
 tasks.register<JavaExec>("packSession") {
     group = "verification"
     description = "Runs one Smoke, Soak or separate Tele Soak session on existing packaged artifacts; invoke through test.main.kts."

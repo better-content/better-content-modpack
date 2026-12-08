@@ -15,21 +15,23 @@ class GroutRecipeContractTest {
     private val root = Path.of("").toAbsolutePath()
     private fun text(path: String) = Files.readString(root.resolve(path))
 
-    @Test fun distinctOverworldRockPairsProduceOrdinaryGrout(@TempDir temp: Path) {
+    @Test fun threeDistinctMilledPaletteRocksAndClayProduceOrdinaryGrout(@TempDir temp: Path) {
         Commands.run(listOf("node", "-e", """
             const fs = require('fs'), vm = require('vm');
-            const tags = new Map(), recipes = new Map(), removals = [];
+            const recipes = new Map(), removals = [];
             const record = data => ({id: id => {
                 if (recipes.has(id)) throw Error('duplicate recipe ' + id);
                 recipes.set(id, data);
             }});
             vm.runInNewContext(fs.readFileSync('kubejs/server_scripts/progression/10_hand_workshop.js', 'utf8'), {
+                JsonIO: {read: path => {
+                    const data = JSON.parse(fs.readFileSync(path, 'utf8'));
+                    // Rhino exposes Java List.forEach(Consumer), without a JS array index.
+                    data.values.forEach = consumer => { for (const id of data.values) consumer(id); };
+                    return data;
+                }},
                 Platform: {isLoaded: () => false},
                 ServerEvents: {
-                    tags: (type, fn) => {
-                        if (type !== 'item') throw Error(type);
-                        fn({add: (id, values) => tags.set(id, values)});
-                    },
                     recipes: fn => fn({
                         remove: filter => removals.push(filter),
                         shaped: (result, pattern, key) => record({result, pattern, key}),
@@ -40,35 +42,90 @@ class GroutRecipeContractTest {
                     })
                 }
             });
-            const families = ['gabbro', 'slate', 'phyllite', 'quartzite', 'schist'];
-            if (tags.size !== families.length) throw Error('missing stone family tag');
+            const palette = JSON.parse(fs.readFileSync('kubejs/data/kubejs/tags/items/grout_linings.json', 'utf8')).values;
+            if (palette.length !== 109 || new Set(palette).size !== 109 ||
+                palette.some(id => typeof id !== 'string' || !/^(minecraft|unearthed|subwild|natures_spirit):[a-z_]+$/.test(id)))
+                throw Error('expected 109 unique exact item IDs in the approved palette');
+            const eligible = new Set(palette);
+            for (const id of ['minecraft:granite', 'minecraft:magma_block', 'minecraft:mossy_cobblestone', 'unearthed:rhyolite', 'subwild:mossy_stone', 'natures_spirit:white_chalk',
+                'unearthed:gabbro', 'unearthed:slate', 'unearthed:cobbled_slate', 'unearthed:phyllite',
+                'unearthed:cobbled_phyllite', 'unearthed:quartzite', 'unearthed:schist']) {
+                if (!eligible.has(id)) throw Error('missing grout ingredient ' + id);
+            }
+            for (const id of ['minecraft:moss_block', 'natures_spirit:red_moss_block', 'minecraft:fire_coral_block', 'minecraft:blue_ice', 'minecraft:snow_block', 'minecraft:clay',
+                'minecraft:gravel', 'minecraft:sand', 'subwild:mossy_gravel', 'natures_spirit:sandy_soil', 'unearthed:slate_regolith']) {
+                if (eligible.has(id)) throw Error('excluded block added to grout palette: ' + id);
+            }
             const annotations = JSON.parse(fs.readFileSync('kubejs/config/hover_annotations.json', 'utf8')).annotations;
-            const ingredientRows = annotations.filter(row => row.concept_id === 'matter.metallurgy.grout_ingredient');
-            if (ingredientRows.length !== 1) throw Error('expected one grout ingredient annotation');
-            const ingredientRow = ingredientRows[0];
-            const eligible = families.flatMap(family => tags.get('kubejs:refractory_stone/' + family));
-            const annotated = ingredientRow.selector.items;
-            if (!Array.isArray(annotated) || annotated.length !== eligible.length ||
-                new Set(annotated).size !== eligible.length ||
-                eligible.some(item => !annotated.includes(item)))
-                throw Error('grout tooltip targets differ from recipe stone ingredients');
-            if (ingredientRow.lines.length !== 1 || ingredientRow.lines[0] !== 'Valid ingredient for the Grout recipe.')
-                throw Error('grout ingredient tooltip differs from the requested annotation');
-            let count = 0;
-            for (let i = 0; i < families.length; i++) {
-                for (let j = i + 1; j < families.length; j++) {
-                    const left = families[i], right = families[j];
-                    const recipe = recipes.get('kubejs:hand_workshop/grout/' + left + '_' + right);
-                    if (!recipe || recipe.result !== '2x tconstruct:grout' ||
-                        recipe.ingredients.length !== 2 ||
-                        recipe.ingredients[0] !== '#kubejs:refractory_stone/' + left ||
-                        recipe.ingredients[1] !== '#kubejs:refractory_stone/' + right)
-                        throw Error('invalid distinct-family grout recipe ' + left + '_' + right);
-                    count++;
+            if (annotations.some(row => row.concept_id === 'matter.metallurgy.grout_ingredient' ||
+                row.selector.item === 'tconstruct:grout' || row.selector.items?.includes('tconstruct:grout')))
+                throw Error('retired grout tooltips still present');
+            const routes = [...recipes].filter(([id]) => id.startsWith('kubejs:hand_workshop/grout/linings_'));
+            if (routes.length !== 42 ||
+                [...recipes.keys()].filter(id => id.startsWith('kubejs:hand_workshop/grout/')).length !== routes.length + 2)
+                throw Error('unexpected grout recipe count (including obsolete routes)');
+            const byItem = new Map(), registered = new Map();
+            const io = {read:p=>JSON.parse(fs.readFileSync(p,'utf8'))};
+            vm.runInNewContext(fs.readFileSync('kubejs/startup_scripts/progression/grout_aggregate.js','utf8'), {
+                JsonIO:io, StartupEvents:{registry:(type,fn)=>fn({create:id=>{
+                    if(type!=='item' || registered.has(id)) throw Error('duplicate aggregate '+id);
+                    const attrs={}; registered.set(id,attrs);
+                    return {displayName(){return this},texture(v){attrs.sprite=v;return this},color(layer,v){attrs.tint=v;return this}};
+                }})}
+            });
+            vm.runInNewContext(fs.readFileSync('kubejs/server_scripts/processing/grout_aggregate.js','utf8'), {
+                JsonIO:io, ServerEvents:{recipes:fn=>fn({custom:record,remove:f=>removals.push(f)})}
+            });
+            // No native polish/smooth recipe may compete for the same mill input.
+            const prefix='kaleidoscope_cookery:millstone/';
+            for (const suffix of ['polished_andesite_from_andesite','polished_basalt_from_basalt','polished_blackstone_from_blackstone',
+                'polished_deepslate_from_cobbled_deepslate','polished_diorite_from_diorite','polished_granite_from_granite',
+                'smooth_red_sandstone_from_red_sandstone','smooth_sandstone_from_sandstone']) {
+                if (!removals.some(f=>f.id===prefix+suffix)) throw Error('native mill overlap: '+suffix);
+            }
+            for (const [suffix,base] of [['cobblestone_from_stone','forge:stone'],['smooth_stone_from_cobblestone','forge:cobblestone']]) {
+                const ing=recipes.get(prefix+suffix)?.ingredient;
+                if (!removals.some(f=>f.id===prefix+suffix) || ing?.type!=='forge:difference' ||
+                    ing.base.tag!==base || ing.subtracted.tag!=='kubejs:grout_linings') throw Error('broad mill overlap: '+suffix);
+            }
+            for (const [index,source] of palette.entries()) {
+                const id='crushed_lining_'+source.replace(':','_'), attrs=registered.get(id);
+                const mill=recipes.get('kubejs:grout_milling/'+source.replace(':','/'));
+                if(!attrs || attrs.sprite!=='better_ore_geology:item/crushed_evaporite_beds' || !/^#[0-9a-f]{6}$/.test(attrs.tint) ||
+                    mill?.type!=='kaleidoscope_cookery:millstone' || mill.ingredient.item!==source || mill.result.item!=='kubejs:'+id)
+                    throw Error('bad milling or item definition: '+source);
+                byItem.set('kubejs:'+id,index);
+            }
+            for (const retired of ['minecraft:moss_block','natures_spirit:red_moss_block']) {
+                if (!registered.has('crushed_lining_'+retired.replace(':','_')) ||
+                    recipes.has('kubejs:grout_milling/'+retired.replace(':','/'))) throw Error('retired moss contract: '+retired);
+            }
+            const triples = new Set();
+            const n = palette.length;
+            for (const [id, recipe] of routes) {
+                if (recipe.type !== 'minecraft:crafting_shapeless' || recipe.result?.item !== 'tconstruct:grout' ||
+                    recipe.result?.count !== 3 || recipe.ingredients?.length !== 4 ||
+                    recipe.ingredients[3].item !== 'minecraft:clay_ball')
+                    throw Error('invalid grout result or slots: ' + id);
+                const used = new Set();
+                const slots = recipe.ingredients.slice(0,3).map(group => {
+                    if (!Array.isArray(group) || group.length === 0) throw Error('empty ingredient group: ' + id);
+                    return group.map(ingredient => {
+                        const index = byItem.get(ingredient.item);
+                        if (Object.keys(ingredient).length !== 1 || index === undefined || used.has(index))
+                            throw Error('overlapping slots or non-palette ingredient: ' + id);
+                        used.add(index);
+                        return index;
+                    });
+                });
+                for (const a of slots[0]) for (const b of slots[1]) for (const c of slots[2]) {
+                    const lo = Math.min(a, b, c), hi = Math.max(a, b, c);
+                    const mid = a + b + c - lo - hi;
+                    triples.add((lo * n + mid) * n + hi);
                 }
             }
-            if (count !== 10 || [...recipes.keys()].filter(id => id.startsWith('kubejs:hand_workshop/grout/')).length !== 12)
-                throw Error('unexpected grout recipe count');
+            // Disjoint slots prove repeats cannot match. Count all covered unordered triples.
+            if (triples.size !== n * (n - 1) * (n - 2) / 6) throw Error('some distinct triples cannot craft grout');
             for (const [suffix, type] of [['seared_brick', 'smelting'], ['seared_brick_blasting', 'blasting']]) {
                 const recipe = recipes.get('kubejs:hand_workshop/grout/' + suffix);
                 if (!recipe || recipe.type !== type || recipe.result !== 'tconstruct:seared_brick' || recipe.input !== 'tconstruct:grout')

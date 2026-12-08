@@ -41,7 +41,7 @@ LootJS.modifiers(event => {
     }
 
     Object.entries(placement).forEach(([name, tables]) => {
-        const item = `better_compat_fixes:${name}`
+        const item = `better_rehooked_grappling:${name}`
         if (!Item.exists(item)) return
         tables.forEach(table => {
             const chance = earlyTables[table]

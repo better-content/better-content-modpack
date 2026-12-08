@@ -98,14 +98,16 @@ ServerEvents.recipes(function (event) {
     if (has('alloy_testament')) {
         // Pinned casting reads one output item, not a count. Approved physical
         // batch preserves native copper90 + zinc90 -> brass180 using ONE billet,
-        // then ordinary unpacking to TWO ingots. The zinc cast is consumed.
+        // then remelting to 180 mB to cast TWO ingots. The zinc cast is consumed.
         custom('alloy_testament/brass_billet', {
             type: 'tconstruct:casting_basin', cast: { item: 'create:zinc_ingot' }, cast_consumed: true,
             fluid: { tag: 'forge:molten_copper', amount: 90 },
             result: 'kubejs:brass_billet', cooling_time: 60
         })
-        event.shapeless('2x create:brass_ingot', ['kubejs:brass_billet'])
-            .id('kubejs:world_axioms/alloy_testament/unpack_billet')
+        custom('alloy_testament/remelt_billet', {
+            type: 'tconstruct:melting', ingredient: {item: 'kubejs:brass_billet'},
+            result: {fluid: 'tconstruct:molten_brass', amount: 180}, temperature: 950, time: 120
+        })
     }
     if (has('captive_hearth')) {
         if (Platform.isLoaded('better_manufacturing')) {

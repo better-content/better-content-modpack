@@ -55,6 +55,10 @@
       "primary_role": "presentation",
       "support_state": "not_applicable"
     },
+    "chunksfadein": {
+      "primary_role": "presentation",
+      "support_state": "not_applicable"
+    },
     "configured": {
       "primary_role": "presentation",
       "support_state": "not_applicable"

@@ -27,15 +27,15 @@ import kotlin.io.path.readText
 import kotlin.io.path.writeText
 
 fun main(args: Array<String>) {
-    require(args.size == 6) { "usage: PackSession ROOT smoke|overworld-tele-soak|tele-soak MINUTES CLIENT_ZIP SERVER_ZIP DIAGNOSTIC_SOURCE_OR_EMPTY" }
+    require(args.size == 6) { "usage: PackSession ROOT smoke|overworld-tele-soak|tele-soak|dimension-fonts MINUTES CLIENT_ZIP SERVER_ZIP DIAGNOSTIC_SOURCE_OR_EMPTY" }
     require(!System.getenv("BC_PACK_TEST_LOCK_TOKEN").isNullOrBlank()) { "invoke ./test.main.kts so the session mutex is held" }
     val root = Path.of(args[0]).toAbsolutePath().normalize()
-    val tier = SessionTier.entries.singleOrNull { it.selector == args[1] } ?: error("select smoke, overworld-tele-soak or tele-soak")
+    val tier = SessionTier.entries.singleOrNull { it.selector == args[1] } ?: error("unknown session tier ${args[1]}")
     val request = SessionRequest(tier, args[2].toLong())
     require(args[3].isBlank() == args[4].isBlank()) { "supply both artifact paths" }
     val pair = if (args[3].isBlank()) CandidateLocator.locate(root) else CandidateLocator.locate(Path.of(args[3]), Path.of(args[4]))
-    require(tier != SessionTier.OVERWORLD_TELE_SOAK || args[5].isBlank()) {
-        "one-hour Overworld Tele Soak must start from the beginning; diagnostic replay is unsupported"
+    require(args[5].isBlank() || tier in setOf(SessionTier.SMOKE, SessionTier.TELE_SOAK)) {
+        "$tier must start from the beginning; diagnostic replay is unsupported"
     }
     val replay = args[5].takeIf(String::isNotBlank)?.let { loadDiagnosticReplay(root, tier, Path.of(it)) }
     val runId = System.getenv("BC_TEST_RUN_ID")?.takeIf(String::isNotBlank)
@@ -47,7 +47,7 @@ fun main(args: Array<String>) {
         "acceptance_eligible" to false)) }
     val session = PackSession(evidence, request, replay)
     val driver: SessionDriver = session
-    require(tier == SessionTier.SMOKE || driver is TeleSoakDriver) {
+    require(!tier.isTeleSoak || driver is TeleSoakDriver) {
         "Tele Soak requires actual instrumented server/client dimension and TPS probes; no world was created"
     }
     var failure: Throwable? = null
@@ -98,7 +98,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
     private val replay: DiagnosticReplay? = null,
     private val instrumentation: SuiteInstrumentation? = null,
     private val epochRuntime: SuiteEpochRuntime? = null,
-    private val clientInstrumentation: SuiteInstrumentation? = null) : TeleSoakDriver, AutoCloseable {
+    private val clientInstrumentation: SuiteInstrumentation? = null) : TeleSoakDriver, DimensionFontDriver, AutoCloseable {
     init {
         require(epochRuntime == null || instrumentation != null) { "epoch runtime requires explicit suite instrumentation" }
         require(clientInstrumentation == null || epochRuntime != null) { "client observer is explicitly epoch-owned" }
@@ -169,17 +169,19 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         // Fresh remote chunks in modded Overworld can generate faster than a
         // 9x9 server view can finish; a 5x5 view still loads fresh terrain on
         // every move without pre-generating it or relaxing the TPS threshold.
-        val distance = if (request.tier != SessionTier.SMOKE) "2" else "4"
+        val distance = if (request.tier.isTeleSoak) "2" else "4"
         values.setProperty("view-distance", if (instrumentation != null) "10" else distance)
         values.setProperty("simulation-distance", if (instrumentation != null) "10" else distance)
         if (instrumentation != null) values.setProperty("level-seed", "424242")
         Files.newOutputStream(props).use { values.store(it, "Disposable session profile; packaged inputs remain unchanged") }
-        val serverHeap = if (request.tier != SessionTier.SMOKE) "-Xms4G\n-Xmx10G\n"
+        val serverHeap = if (request.tier.isTeleSoak) "-Xms4G\n-Xmx10G\n"
             else "-Xms1G\n-Xmx6G\n"
         serverRoot.resolve("user_jvm_args.txt").writeText(serverHeap + "-XX:+UseG1GC\n-Dfile.encoding=UTF-8\n" +
-            if (request.tier != SessionTier.SMOKE)
-                "-Dbc.pack_test.debug=true\n-Xlog:gc*:file=tele-soak-gc.log:time,uptime,level,tags:filecount=3,filesize=10m\n"
-            else "")
+            when {
+                request.tier.isTeleSoak -> "-Dbc.pack_test.debug=true\n-Xlog:gc*:file=tele-soak-gc.log:time,uptime,level,tags:filecount=3,filesize=10m\n"
+                request.tier == SessionTier.DIMENSION_FONTS -> "-Dbc.pack_test.debug=true\n"
+                else -> ""
+            })
         instrumentation?.let {
             val policyOverlay = it.install(serverRoot, restored)
             serverRoot.resolve("user_jvm_args.txt").writeText(it.jvmText(if (epochRuntime != null) serverRoot else null))
@@ -210,7 +212,8 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         }
         evidence.event("prepared", mapOf("fresh_world" to !restored, "restored_epoch" to restored, "server_port" to port,
             "visual_profile" to epochRuntime?.visualProfile, "sandbox_sha256" to epochRuntime?.sandboxSha256,
-            "profile" to if (instrumentation == null) "loopback offline authentication, server distances 4 (both Tele Soaks 2), client render 4/simulation 5, software-rendered client; Tele Soak server heap 4-10 GiB and all client heaps 2-8 GiB; no feature scenarios"
+            "profile" to if (request.tier == SessionTier.DIMENSION_FONTS) "disposable real-client Font round trips; charged fixture origins, native interactions, server distance 4"
+                else if (instrumentation == null) "loopback offline authentication, server distances 4 (both Tele Soaks 2), client render 4/simulation 5, software-rendered client; Tele Soak server heap 4-10 GiB and all client heaps 2-8 GiB; no feature scenarios"
                 else "instrumented test-support session; seed 424242; server distances 10, heap 4-16 GiB; client heap 2-8 GiB if required; not uninstrumented lifecycle evidence",
             "requested_connected_seconds" to request.connectedDuration.seconds,
             "diagnostic_remaining_seconds" to replay?.remainingSeconds(request)))
@@ -230,8 +233,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         val dh = clientRoot.resolve("config/DistantHorizons.toml")
         if (Files.isRegularFile(dh)) dh.writeText(dh.readText()
             .replace(Regex("(?m)^numberOfThreads = \\d+$"), "numberOfThreads = 1")
-            .replace("enableDistantGeneration = true", "enableDistantGeneration = false")
-            .replace("rendererMode = \"DEFAULT\"", "rendererMode = \"DISABLED\""))
+            .replace("enableDistantGeneration = true", "enableDistantGeneration = false"))
     }
 
     override fun startServer() {
@@ -309,6 +311,20 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         connectionRemainder = initial.text.substringAfterLast('\n', "")
         joined = true
         evidence.event("client_joined")
+        if (instrumentation == null && request.tier == SessionTier.SMOKE) {
+            // A chat receipt alone can arrive before the first DH render pass.
+            val gameLog = clientRoot.resolve("logs/latest.log")
+            var receipt: String? = null
+            client!!.waitUntil(Duration.ofMinutes(3), "Distant Horizons in-world renderer setup; see $gameLog") {
+                ensureConnected()
+                receipt = if (!Files.isRegularFile(gameLog)) null else Files.lines(gameLog).use { lines ->
+                    lines.filter { it.contains("[Render thread/INFO]") && it.endsWith(": Renderer setup complete") }
+                        .findFirst().orElse(null)
+                }
+                receipt != null
+            }
+            evidence.event("dh_renderer_ready", mapOf("line" to receipt))
+        }
     }
 
     override fun ensureConnected() {
@@ -350,6 +366,48 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         evidence.event("heartbeat", mapOf("marker" to marker, "server_alive" to true, "client_received" to true,
             "verified_dimension" to dimension,
             "server_process_tree_rss_bytes" to processTreeMemory(server!!), "client_process_tree_rss_bytes" to processTreeMemory(client!!)))
+    }
+
+    override fun testDimensionFonts() {
+        val overworld = "minecraft:overworld"
+        fun probe(command: String, pattern: Regex): MatchResult {
+            ensureConnected()
+            val offset = Files.size(serverLog)
+            server!!.send(command)
+            var receipt: MatchResult? = null
+            server!!.waitUntil(responseTimeout, "$command: $pattern") {
+                ensureConnected()
+                val fresh = readLogFrom(serverLog, offset).text
+                check("BC_FONT_HARNESS_ENTER_FAILED" !in fresh) { "Font entry failed: $command; see $serverLog" }
+                receipt = pattern.find(fresh)
+                receipt != null
+            }
+            return requireNotNull(receipt)
+        }
+        val weights = probe("font audit", Regex("Font candidate weights: ([^\\r\\n]+)\\r?\\n")).groupValues[1]
+        DimensionFonts.requireAudit(weights)
+        evidence.event("font_roster", mapOf("audit" to weights, "destinations" to DimensionFonts.destinations))
+        heartbeatFor(overworld)
+        for ((font, destination) in DimensionFonts.destinations) {
+            evidence.event("font_case_started", mapOf("font" to font, "destination" to destination))
+            val asPlayer = "execute as $username at @s run font"
+            val entry = probe("$asPlayer harness_enter $font", Regex(
+                "BC_FONT_HARNESS_ENTER player=$username template=$font origin=BlockPos\\{x=(-?\\d+), y=(-?\\d+), z=(-?\\d+)\\}"))
+            val (x, y, z) = entry.destructured
+            heartbeatFor(destination)
+            probe("$asPlayer harness_return", Regex(
+                "BC_FONT_HARNESS_RETURN player=$username template=$font seal=[^\\r\\n]+ destination=minecraft:overworld\\s"))
+            heartbeatFor(overworld)
+            val landing = readPlayerLanding()
+            check(kotlin.math.abs(landing.x - (x.toInt() + 0.5)) <= 1 &&
+                kotlin.math.abs(landing.y - (y.toInt() + 1)) <= 1 &&
+                kotlin.math.abs(landing.z - (z.toInt() + 0.5)) <= 1) {
+                "$font returned to $landing instead of its origin at $x,$y,$z"
+            }
+            probe("font list_runs", Regex("No active or pending font runs\\."))
+            evidence.event("font_round_trip_passed", mapOf("font" to font, "destination" to destination,
+                "origin" to listOf(x.toInt(), y.toInt(), z.toInt()), "returned" to listOf(landing.x, landing.y, landing.z)))
+        }
     }
 
     override fun registeredDimensions(progress: () -> Unit): List<String> {
@@ -608,6 +666,15 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
                 (it.parent?.fileName?.toString() == "crash-reports" && it.fileName.toString().endsWith(".txt"))) }.toList()
         }
         check(crashes.isEmpty()) { "runtime crash artifacts: $crashes" }
+        if (request.tier == SessionTier.DIMENSION_FONTS) {
+            // Minecraft logs packet-task exceptions and can keep playing with missing chunks.
+            val gameLog = clientRoot.resolve("logs/latest.log")
+            Files.lines(gameLog).use { lines ->
+                val failure = lines.filter { it.contains("[Render thread/") && it.endsWith(": Error executing task on Client") }
+                    .findFirst()
+                check(failure.isEmpty) { "Client task failed during the Font session: ${failure.get()}; see $gameLog" }
+            }
+        }
         pair.assertUnchanged()
         evidence.event("validated", mapOf("world_save" to data.toString(), "candidate_hashes_unchanged" to true,
             "log_policy" to "warnings and nonfatal ERROR messages retained as diagnostics, not blanket failures"))

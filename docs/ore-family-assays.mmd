@@ -1,0 +1,20 @@
+---
+title: Deposit → primary product → guaranteed pressure coproducts
+---
+flowchart LR
+    %% Metal names denote concentrates; coproduct lists are types, not counts.
+    Coal[Coal Measures] --> P1([Coal]) --> C1[Iron]
+    Iron[Ironstone] --> P2([Iron]) --> C2[Nickel]
+    Copper[Copper Bloom] --> P3([Copper]) --> C3[Sulfur · Iron · Gold]
+    Tin[Tin Quartz] --> P4([Tin]) --> C4[Quartz · Aluminum · Amethyst chip<br/>Lapis · Emerald chip]
+    Brass[Brassroot] --> P5([Zinc]) --> C5[Lead · Cadmium · Silver]
+    Salt[Evaporite Beds] --> P6([Rock salt]) --> C6[Saltpeter]
+    Hot[Hotstone] --> P7([Uranium]) --> C7[Thorium · Lead · Titanium · Nickel<br/>Cobalt · Iron · Osmium · Sulfur]
+    Shale[Black Shale] --> P8([Redstone]) --> C8[Copper · Iron · Soul sand · Sulfur · Gold]
+
+    classDef deposit fill:#fff1d6,stroke:#a46721,color:#442b13;
+    classDef primary fill:#e7f1fa,stroke:#44789f,color:#17364d;
+    classDef coproduct fill:#e3f4e9,stroke:#428465,color:#193e2b;
+    class Coal,Iron,Copper,Tin,Brass,Salt,Hot,Shale deposit;
+    class P1,P2,P3,P4,P5,P6,P7,P8 primary;
+    class C1,C2,C3,C4,C5,C6,C7,C8 coproduct;

@@ -263,15 +263,13 @@ point does not receive a guaranteed cache.
 ### Era 1 — Hand Workshop
 
 Ore separation starts here rather than at the furnace. Use a String Mesh by hand
-on a geological chunk to recover one canonical primary unit. Heat remains a
-four-nugget emergency exit for metal chunks, but nonmetals emerge directly from
-separation and never require ceremonial smelting.
+on crushed family feed from the Kaleidoscope mill to recover its primary product. Sifted nuggets can pay nugget ingredients immediately. To change metal stock size, melt and cast it: the solid-fuel Seared Heater handles copper and iron, and most other metals need lava. Nonmetals still emerge directly from separation.
 
-Build native Tinkers' Construct tools and acquire two different underground
-rock families among Gabbro, Slate, Phyllite, Quartzite, and Schist. One stone
-from each family makes two ordinary TConstruct Grout; smelting or blasting one
-grout makes a Seared Brick. The old named Font grouts and Refractory Compound
-are no longer registered. Seared metallurgy owns alloy composition: the
+Build native Tinkers' Construct tools and gather three different block types from
+the [filtered cave-lining palette](../kubejs/data/kubejs/tags/items/grout_linings.json).
+Mill each rock in the Kaleidoscope mill for one matching crushed aggregate. The [lining split table](crushed-lining-split-plan.md) gives optional material recovery instead of grout: dry-sift chert for flint, wash kaolin for a clay ball or prismarine for a shard. On the dry Brass Mesh, crushed magma pays one magma cream. Whole obsidian goes directly to Wheels for powder; milling it makes only grout aggregate. In a crafting grid, combine **three different crushed aggregates + one clay ball → three grout** (shapeless). Whole rocks, generic gravel and repeats do not count. The 109 eligible sources include magma and mossy stone, but not pure moss or red moss; their old crushed items remain registered only for save compatibility. Each aggregate uses the existing Better Ore Geology crushed Evaporite Beds sprite tinted to the source rock. Smelting or blasting one grout makes a
+Seared Brick. The old named Font grouts and Refractory Compound are no longer
+registered. Seared metallurgy owns alloy composition: the
 automated path alloys molten stone with molten iron or zinc, then casts molten
 Andesite Alloy. A Melter can
 instead consume one andesite with 10 mB of either molten metal to cast one
@@ -472,7 +470,7 @@ loot denylist. Config, guides, trades, worldgen, and custom hooks need focused
 inspection of their owning sources; the generic runtime suite does not assert every
 acquisition edge.
 
-The partial Cooking Smoke cohort classifies `better_cooking` as a dormant integration and the newly loaded `kaleidoscope_cookery` and `createhorsepower` namespaces as content, all with `not_applicable` support state. This only closes the loaded-namespace inventory; it does not certify their recipe graphs or promote Cooking's incomplete catalogue. Unknown future namespaces still block startup.
+In the historical partial Cooking Smoke cohort (not today's manifest; Better Cooking is retired), the policy classified `better_cooking` as a dormant integration and the newly loaded `kaleidoscope_cookery` and `createhorsepower` namespaces as content, all with `not_applicable` support state. This only closes the loaded-namespace inventory; it does not certify their recipe graphs or promote Cooking's incomplete catalogue. Unknown future namespaces still block startup.
 
 The live pack also classifies Better Content Notifications as presentation,
 Create: Aquatic Ambitions as content, and Upgrade Aquatic as world content.
@@ -636,18 +634,17 @@ The Aether has rare ironstone in Holystone. Twilight Forest has rare Coal Measur
 Ironstone, Copper Bloom, and Tin Quartz in ordinary stone. The pack removes
 Twilight's legacy coal, iron, and copper placed features only in its own biomes;
 the matching Realistic Ores deposits provide their ordinary material routes in
-new chunks. Twilight gold remains until an authored gold-bearing replacement is
-available. Create zinc and Occultism silver add modifiers are already scoped to
+new chunks. Better Ore Geology also authors `add_twilight_gold_home` and `add_twilight_gold_echo`; their placement is not by itself evidence that all native gold features are disabled. Create zinc and Occultism silver add modifiers are already scoped to
 the deliberately empty `#kubejs:no_biomes` tag; their processing outputs remain.
 
 Each family exposes authored stone and deepslate blocks, a surface sample whose
 item identity is `small_ore_chunk_<family>`, a full `ore_chunk_<family>`, and a
 `crushed_<family>` processing feed. Native and Excavated Variants hosts separate
-and reassemble losslessly. Scattered family worldgen and ADLODS deposits remain
-complementary exploration layers. ADLODS mirrors the same home and echo bands: the home
-configuration carries about 85% of expected large-body supply (95% for Hotstone), while
-the distant echo is 1.5 times larger per body (2 times for Hotstone). Aggregate expected
-yield remains within 1% of the prior configuration for every family.
+and reassemble losslessly. All eight families retain scattered generation. Only Ironstone, Coal Measures,
+Copper Bloom and Hotstone also have ADLODS bodies in their home and echo bands.
+In newly generated terrain these bodies target one tenth the former frequency and
+100 times the former block count, with surface indicator continuity raised from
+25% to 75%. These are generation settings, not measured yields or sample counts.
 
 ADLODS deposit `Indicator` circles place matching Realistic Ores surface samples near
 the corresponding underground body. A sample is a useful local clue to prospect
@@ -656,25 +653,18 @@ from that particular body. The sample can also be collected for a small chunk.
 
 ### Processing depth
 
-1. Ordinary mining yields one host-independent chunk; Silk Touch preserves the
-   exact ore block. Nine small chunks combine into one full chunk.
-2. A String Mesh can hand-sift a chunk for one primary recovery unit before
-   rotational power. A Millstone produces two crushed feeds and Crushing Wheels
-   produce three, which makes comminution the first recovery multiplier.
-3. Dry Sifting recovers the primary product. Waterlogged Zinc Sifting adds major
-   and minor coproducts at 12.5% and 6.25% per feed. Waterlogged Brass Sifting
-   exposes major, minor, trace, and precious grades at 25%, 12.5%, 5%, and 1.25%.
+1. Mining a margin normally yields a family chunk; player harvest can also return the host rock. A core drops intact ore even without Silk Touch. Silk Touch can preserve the margin block instead of separating it. Nine small chunks combine into one full chunk.
+2. Use Kaleidoscope’s mill twice: intact native core → chunk + host, then chunk → one crushed feed. Keep the grid route for alternate hosts. Create Millstone and Wheels yield two and three feeds per chunk later.
+3. String Mesh hand-sifts crushed feed. Matching feed, mesh and wet/dry state use one recipe by hand or in a placed Sifter. Dry recovers the primary unless selecting a specialist fraction: dry Zinc pays Fallout aluminum from Copper Bloom or lead from Brassroot; dry Brass on Brassroot pays silver dust. Wet Andesite selects one guaranteed fraction instead of the primary. Wet String adds a 12.5% coproduct; wet Zinc/Brass add a 25% roll. Tin Quartz on wet Brass can also pay an amethyst chip at 12.5%. See [the split table](overworld-ore-coverage-plan.md#1-what-the-player-should-get-from-each-family).
 4. The maximum-recovery technical route fills each crushed feed with 250 mB of water, then
    pressure-separates four matching rinsed feeds at 2 bar. It returns four primary
    recovery units plus the family's complete curated coproduct set. PneumaticCraft's
    result format has no chance field, so listed technical coproducts are deliberate
    deterministic outputs rather than misleading pseudo-probabilities.
-5. Blood Magic, Hexerei, Ars Nouveau, and Occultism process unsplit chunks into
-   the same canonical primary products. Their apparatus costs and side bonuses
-   differ, but they cannot stack with Create's comminution multiplier.
-6. Heat is a low-yield fallback and finishing operation for metals only. One metal
-   chunk or concentrate yields four nuggets. Quartz, gems, salts, carbon, sulfur,
-   redstone, lapis, and other nonmetals leave separation in their usable item form.
+5. Ars and Occultism crush chunks to feed. ARC and heated Hexerei split the feed instead. Keep the intact Black Shale Soulstone branch separate.
+6. **Stock sizing is hot work.** A nugget represents 10 mB, an ingot 90 mB and a storage block 810 mB. No cold packing/unpacking between these sizes. Cast on a table with an ingot or nugget cast (sand is consumed); pour blocks into the basin. A solid-fuel Seared Heater (800 °C) handles copper and iron, including enough iron for the first bucket. Most other metal melts require 950 °C: use a lava fuel tank (1,000 °C). Already hotter recipes keep their native requirement. Ordinary grout still fires in a furnace. A native nugget remains valid as a component without remelting.
+
+   The [stock policy](../kubejs/server_scripts/processing/metal_stock.js) preserves exact Fallout tin, lead and aluminum casting products. Assays retain specific concentrate payments (gold, uranium/thorium and the silver ritual path) rather than forcing all constituents through a custom concentrate. Raw ore storage, gems, component assembly and native acquisition of specialty metals are not stock resizing. Specialty metals without a native recast use dedicated tank-only fluids, with no bucket, world block or cheap new source. Ironwood and Fiery stock remelt to their own metal instead of decomposing into iron and a byproduct. Raw ironwood now melts into castable ironwood instead of firing in a furnace; existing equipment salvage remains separate. These fluid IDs must remain registered for saved tanks. Changes to the stock policy need a full restart, not just `/reload`. To check the loaded grout and stock recipes, run `python scripts/check_loaded_grout_and_metals.py <runtime-dumps-directory>` on the restarted candidate’s matching registry, recipe and tag dumps. This is separate from an in-world mill, burner, casting and saved-tank check.
 
 Tin Quartz folds gem-bearing pegmatite assays into its industrial depth, while
 Hotstone uses route-specific assay variants, so legible deposits can reveal
@@ -682,27 +672,25 @@ several late technical profiles without multiplying blocks.
 The retained catalogue is 24 audited outputs plus rock salt, sodium chloride,
 and saltpeter.
 
-Acids remain authored chemistry products for their own consumers, but are not a
-second ore-separation matrix. There are no acid permutations, grinding media,
+The ChemLib acid chain is retired; ore separation does not use an acid matrix. There are no acid permutations, grinding media,
 or hidden "best ball" ladder to memorize.
 
 ### Immediate utility
 
-The processing backend is deep but begins without machinery: every chunk can be
-hand-sifted with a String Mesh. Coal chunks also burn directly, Black Shale blocks
+Once a chunk has been milled, its feed can be hand-sifted with a String Mesh; no powered Sifter is required. Coal chunks also burn directly, Black Shale blocks
 support soul fire, and Hotstone emits light, hurts on contact, and can be consolidated
 into magma. Direct Rock Salt and Soul Sand crafting shortcuts are intentionally gone;
 their recovery now teaches the shared separation system.
 
-### Four salient routes
+### Technical and four alternative processing routes
 
 | Route | Input | Outcome |
 | --- | --- | --- |
 | Technical | four rinsed feeds at 2 bar | four primary units plus the complete deterministic assay |
-| Blood | one chunk and ARC cutting fluid | two primary units plus a 25% corrupted tiny-dust chance |
-| Hexerei | four chunks, four selenite shards, water, and heat | eight primary units |
-| Ars | one chunk | two primary units plus a 25% family essence chance; Tin Quartz may also yield Source Gem |
-| Occultism | one chunk | two primary units, modified by the summoned crusher's tier |
+| Blood | one crushed feed and ARC cutting fluid | one canonical primary unit plus a 25% corrupted tiny-dust chance |
+| Hexerei | four crushed feeds, four selenite shards, water and heat | four canonical primary units; Tin Quartz yields one diamond chip **instead** |
+| Ars | one chunk | two feeds plus a 25% family essence chance; Tin Quartz may also yield Source Gem |
+| Occultism | one chunk | one feed, modified by the summoned crusher’s tier |
 
 These are alternative approaches to shared resource results, not isolated resource
 economies. Recipe viewers show exact outputs and apparatus costs; the version-3
@@ -729,7 +717,7 @@ Systemic Salience does not turn ores into neon aspect tokens.
 | Gold, redstone, quartz, lapis | familiar technical and magical crafting economies |
 | Diamond, emerald, amethyst | deeper Tin Quartz assays and ordinary gem uses; no diamond ore generates |
 | Rock salt, sodium chloride, saltpeter | cooking/preservation first; chemical and nitrate depth later |
-| Soul sand, sulfur, vanadium | immediate Black Shale/soul utility; sulfur and vanadium supply the supported contact-process acid chain |
+| Soul sand, sulfur, vanadium | immediate Black Shale/soul utility; do not count the retired ChemLib acid chain as a sulfur or vanadium consumer |
 | Aluminum, cobalt, osmium, silver | live TConstruct materials and pack metallurgy/electrum routes |
 | Nickel | Retained molten material and historical source; no active space gate |
 | Titanium | Retained molten material and thermal plate; no active space gate |

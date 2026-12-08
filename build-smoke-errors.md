@@ -1,8 +1,10 @@
-# Build and Smoke error log
+# Historical build and Smoke error log — November 2026
+
+Build numbers, “latest” statuses and upgrade holds below refer to those runs only. For present release procedures see [testing](docs/testing.md).
 
 ## Third-party 1.20.1 Forge upgrade (2026-11-04, Smoke-passing candidate)
 
-User requested all compatible third-party updates and a new Smoke-passing distribution. The read-only upstream inventory at `generated/third-party-update-audit-20261104.{json,md}` identified 79 newer CurseForge 1.20.1+Forge files (72 releases, 7 betas) among 242 third-party manifests. Existing `dist/build-34` stays untouched; upgrades target a new distribution and fresh disposable Smoke world only. A passing Smoke does not prove save migration, world-gen continuity, or gameplay compatibility. Record observed blockers, bounded fixes, and remaining caveats below. Of 79 available updates, 44 are pinned in the accepted candidate; 35 remain held for documented compatibility risks.
+User requested all compatible third-party updates and a new Smoke-passing distribution. The read-only upstream inventory (historical pack commit `b1877e8e`, paths `generated/third-party-update-audit-20261104.{json,md}`) identified 79 newer CurseForge 1.20.1+Forge files (72 releases, 7 betas) among 242 third-party manifests. Existing `dist/build-34` stays untouched; upgrades target a new distribution and fresh disposable Smoke world only. A passing Smoke does not prove save migration, world-gen continuity, or gameplay compatibility. Record observed blockers, bounded fixes, and remaining caveats below. Of 79 available updates, 44 are pinned in the accepted candidate; 35 remain held for documented compatibility risks.
 
 Held update descriptors (35, not included in build 48): `tinkers-construct`, `dynamictrees`, `structure-generation-improver-sgi-foundations`, `mantle`, `power-grid`, `occultism`, `pneumaticcraft-repressurized`, `pollution-of-the-realms`, `ubes-delight`, `goety`, `the-bumblezone`, `farmers-delight`, `yungs-better-caves`, `epic-fight-mod`, `blood-magic`, `sophisticated-storage`, `sophisticated-core`, `supplementaries`, `applied-energistics-2`, `parcool`, `starcatcher`, `constructs-arsenal`, `sophisticated-backpacks`, `tinkers-battle-spades`, `tinkers-katanas`, `tinkers-things-json`, `tinkers-weaponry`, `oc2r`, `the-deep-void`, `cold-sweat`, `selene` (Moonlight), `dawn-of-time`, `ping-wheel`, `distant-horizons`, `unloaded-activity`. Serene Seasons is **upgraded**, not held; its three custom dependency ranges were checked and adjusted.
 

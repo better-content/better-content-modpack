@@ -1,0 +1,47 @@
+---
+title: Ore processing surfaces · what handles which feed?
+---
+flowchart LR
+    %% This is a phase index, not a chain of mandatory workstations.
+    Key["Choose a phase<br/>Solid = our families or their stock<br/>Dashed = other feeds or fit only"]
+    Key --> Field["01 · Find and harvest"]
+    Key --> Break["02 · Split, bundle and grind"]
+    Key --> Separate["03 · Separate and recover"]
+    Key --> Rinse["04 · Rinse and pressure-assay"]
+    Key --> Heat["05 · Smelt, melt and refine"]
+    Key --> Finish["06 · Cast, polish and form"]
+
+    Field --> Samples["Exposed ore faces · ADLODS indicator samples<br/>Optional Prospector’s Eye spyglass · player mining tools"]
+    Field -.-> Mining["Adjacent · Scrying, divination, Ore Map and Ore Magnet<br/>Vein Hammer, Create Drill, Jackhammer, dig drones,<br/>rat and magnetic quarries, mining rituals, ME plane"]
+
+    Break --> Release["Host → chunk + rock<br/>Native stone/deepslate: Crushing Wheels<br/>Excavated Variants: crafting grid"]
+    Break --> Bundle["Crafting grid / table<br/>Match rock to reassemble · 9 small chunks → 1 full"]
+    Break --> Mill["Full chunk → crushed feed<br/>Create Millstone: 2 · Crushing Wheels: 3"]
+    Break -.-> OtherGrind["Adjacent · Kaleidoscope Millstone, Goety Pulverize,<br/>AE2 Inscriber, Crumble Horn, FD Cutting Board<br/>Fit only · Hexerei Pestle and Mortar"]
+
+    Separate --> Mesh["Hand mesh · Sifter · Brass Sifter<br/>String: chunk · Andesite / Zinc / Brass: crushed<br/>Wet Zinc / Brass add coproducts"]
+    Separate --> Magic["Unsplit chunks · Blood Magic ARC, Hexerei Mixing Cauldron,<br/>Ars Crush, Occultism summoned crusher"]
+    Separate --> Gems["Selective cauldron assays<br/>Crushed Tin Quartz → diamond chip<br/>Black Shale blocks + reagents → raw Soulstone"]
+    Separate -.-> OtherSeparation["Adjacent · PowerGrid Electromagnet: Create crushed raw iron<br/>Centrifuge / Gyrofuge: mineral combs<br/>Malum Crucible: nodes · Blood Alchemy Table: sands / gravels"]
+
+    Rinse --> Spout["Create Spout over belt or Depot<br/>250 mB water per crushed feed → rinsed feed"]
+    Spout --> Chamber["PNCR Pressure Chamber<br/>4 matching rinsed feeds at 2 bar → full technical assay"]
+    Rinse -.-> OtherWet["Adjacent · PNCR Fluid Mixer, thermal plant and Heat Frame,<br/>Aether Freezer, Mechanical Conduit: specific native feeds<br/>Fit only · Drying Rack; no ore-leaching or flotation line"]
+
+    Heat --> Furnace["Furnace / Blast Furnace<br/>4 eligible full-chunk families · 8 concentrates<br/>4 nuggets or shards each"]
+    Heat --> Melt["Tinkers’ Melter / Smeltery / Foundry<br/>5 full families or 15 concentrates: 40 mB<br/>5 small-chunk families: 4 mB"]
+    Heat --> Vat["Heated Create Mixer + Basin<br/>Gold concentrate → precious-metal residue<br/>Rinsed Hotstone + rinsed Black Shale + basalt → Scorched Bricks"]
+    Heat -.-> OtherHeat["Other heat executors · lava fan, hot Heat Frame, ARC furnace,<br/>Ars Smelt, furnace variants and portable smelting"]
+
+    Finish --> Metal["Tinkers’ alloying: Smeltery / Alloyer<br/>Casting table / basin → supported solid stock<br/>Create Press → sheets; press + basin → compacts"]
+    Finish --> Bench["Crafting table · 9 matching chips → gem or shard<br/>Nonmetal primary products can leave separation ready to use"]
+    Finish -.-> OtherFinish["Adjacent · sandpaper, AE2 charging / water growth routes,<br/>Ars Imbuement, Spirit Fire, Aether Altar, Dragonforges,<br/>Malum / Goety / Deep Void metallurgy, diesel hammer and molds"]
+
+    classDef index fill:#253948,stroke:#182a37,color:#ffffff;
+    classDef phase fill:#fae7c4,stroke:#9e6e32,color:#3a2919;
+    classDef direct fill:#e2f3ec,stroke:#39775e,color:#153d30;
+    classDef adjacent fill:#ebeff7,stroke:#657d9c,color:#26394e,stroke-dasharray:4 3;
+    class Key index;
+    class Field,Break,Separate,Rinse,Heat,Finish phase;
+    class Samples,Release,Bundle,Mill,Mesh,Magic,Gems,Spout,Chamber,Furnace,Melt,Vat,Metal,Bench direct;
+    class Mining,OtherGrind,OtherSeparation,OtherWet,OtherHeat,OtherFinish adjacent;

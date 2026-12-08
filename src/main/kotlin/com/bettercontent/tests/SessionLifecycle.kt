@@ -3,7 +3,9 @@ package com.bettercontent.tests
 import java.time.Duration
 
 enum class SessionTier(val selector: String) {
-    SMOKE("smoke"), OVERWORLD_TELE_SOAK("overworld-tele-soak"), TELE_SOAK("tele-soak")
+    SMOKE("smoke"), OVERWORLD_TELE_SOAK("overworld-tele-soak"), TELE_SOAK("tele-soak"), DIMENSION_FONTS("dimension-fonts");
+
+    val isTeleSoak: Boolean get() = this == OVERWORLD_TELE_SOAK || this == TELE_SOAK
 }
 
 data class SessionRequest(val tier: SessionTier, val minutes: Long = 0) {
@@ -44,16 +46,13 @@ internal fun runLifecycle(request: SessionRequest, driver: SessionDriver, clock:
     driver.connectClient()
     driver.awaitClientJoined()
     driver.heartbeat()
-    if (request.tier != SessionTier.SMOKE) {
-        runTeleSoak(driver as? TeleSoakDriver ?: error("Tele Soak requires an instrumented real-client driver"),
+    when (request.tier) {
+        SessionTier.DIMENSION_FONTS -> (driver as? DimensionFontDriver ?: error("Font suite requires a real-client Font driver")).testDimensionFonts()
+        SessionTier.TELE_SOAK, SessionTier.OVERWORLD_TELE_SOAK -> runTeleSoak(
+            driver as? TeleSoakDriver ?: error("Tele Soak requires an instrumented real-client driver"),
             clock, replay, overworldOnly = request.tier == SessionTier.OVERWORLD_TELE_SOAK)
-        driver.disconnectClient()
-        driver.saveAndStopServer()
-        driver.validate()
-        return
+        SessionTier.SMOKE -> driver.ensureConnected()
     }
-    // Smoke has no dwell. A diagnostic Smoke still starts a fresh lifecycle.
-    driver.ensureConnected()
     driver.disconnectClient()
     driver.saveAndStopServer()
     driver.validate()

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:empty",
+  "pools": [{
+    "rolls": 1,
+    "entries": [
+      {"type":"minecraft:item", "name":"upgrade_aquatic:mulberry_jam_bottle", "weight":8},
+      {"type":"minecraft:item", "name":"brewinandchewin:flaxen_cheese_wedge", "weight":8},
+      {"type":"minecraft:item", "name":"better_drinking_water:bayberry_juice", "weight":8},
+      {"type":"minecraft:item", "name":"hexerei:dried_sage", "weight":8},
+      {"type":"minecraft:item", "name":"better_spicy_farmers:ground_cinnamon", "weight":8},
+      {"type":"minecraft:item", "name":"farmersdelight:wooden_basket", "weight":3},
+      {"type":"minecraft:item", "name":"farmersdelight:skillet", "weight":3},
+      {"type":"minecraft:item", "name":"better_spicy_farmers:spice_mortar", "weight":3},
+      {"type":"minecraft:item", "name":"better_spicy_farmers:spice_grater", "weight":3},
+      {"type":"minecraft:item", "name":"kaleidoscope_cookery:chopping_board", "weight":3},
+      {"type":"minecraft:item", "name":"complicated_bees:scoop", "weight":3},
+      {"type":"minecraft:item", "name":"supplementaries:flute", "weight":1},
+      {"type":"minecraft:item", "name":"supplementaries:pulley_block", "weight":1},
+      {"type":"minecraft:item", "name":"upgrade_aquatic:bedroll", "weight":1},
+      {"type":"minecraft:item", "name":"better_mining_lamp:better_mining_lamp", "weight":1},
+      {"type":"minecraft:item", "name":"starcatcher:fish_radar", "weight":1}
+    ]
+  }]
+}

@@ -1,19 +1,31 @@
-// Ordinary grout needs two independently acquired underground rock families.
-// Raw/cobbled forms belong to one family; Schist axes are not separate families.
 // The ordinary Create workshop does not depend on these metallurgical recipes.
-var BC_REFRACTORY_FAMILIES = [
-    ['gabbro', ['unearthed:gabbro']],
-    ['slate', ['unearthed:slate', 'unearthed:cobbled_slate']],
-    ['phyllite', ['unearthed:phyllite', 'unearthed:cobbled_phyllite']],
-    ['quartzite', ['unearthed:quartzite']],
-    ['schist', ['unearthed:schist']]
-]
-
-ServerEvents.tags('item', function (event) {
-    BC_REFRACTORY_FAMILIES.forEach(function (family) {
-        event.add('kubejs:refractory_stone/' + family[0], family[1])
-    })
-})
+function bcRegisterDistinctGroutRecipes(event) {
+    var palette = JsonIO.read('kubejs/data/kubejs/tags/items/grout_linings.json').values
+    // Any three distinct indexes have two bit positions that project them onto
+    // three different corners of a square. Merge one of the two diagonals:
+    // exactly one of those merges keeps the three occupied corners separate.
+    // Each vanilla shapeless recipe then has three disjoint ingredient groups.
+    for (var low = 1; low < palette.length; low *= 2) {
+        for (var high = low * 2; high < palette.length; high *= 2) {
+            for (var flip = 0; flip < 2; flip++) {
+                var groups = [[], [], []]
+                // JsonIO returns a Java list; its forEach callback has no index.
+                for (var index = 0; index < palette.length; index++) {
+                    var first = (index & low) ? 1 : 0
+                    var second = (index & high) ? 1 : 0
+                    groups[first + (second ^ flip)].push({ item: 'kubejs:crushed_lining_' + String(palette[index]).replace(':', '_') })
+                }
+                if (groups[0].length && groups[1].length && groups[2].length) {
+                    event.custom({
+                        type: 'minecraft:crafting_shapeless',
+                        ingredients: groups.concat([{ item: 'minecraft:clay_ball' }]),
+                        result: { item: 'tconstruct:grout', count: 3 }
+                    }).id('kubejs:hand_workshop/grout/linings_' + low + '_' + high + '_' + flip)
+                }
+            }
+        }
+    }
+}
 
 ServerEvents.recipes(function (event) {
     // TCon's native cast recipes consume these blanks in the Part Builder
@@ -30,21 +42,13 @@ ServerEvents.recipes(function (event) {
     // Replace clay/sand defaults, keeping the same native grout and Seared Brick IDs.
     event.remove({ output: 'tconstruct:grout' })
     event.remove({ input: 'tconstruct:grout' })
-    // Unordered distinct-family pairs: two union-tag slots would accept duplicates.
-    BC_REFRACTORY_FAMILIES.forEach(function (left, index) {
-        BC_REFRACTORY_FAMILIES.slice(index + 1).forEach(function (right) {
-            event.shapeless('2x tconstruct:grout', [
-                '#kubejs:refractory_stone/' + left[0],
-                '#kubejs:refractory_stone/' + right[0]
-            ]).id('kubejs:hand_workshop/grout/' + left[0] + '_' + right[0])
-        })
-    })
+    bcRegisterDistinctGroutRecipes(event)
     event.smelting('tconstruct:seared_brick', 'tconstruct:grout')
         .id('kubejs:hand_workshop/grout/seared_brick')
     event.blasting('tconstruct:seared_brick', 'tconstruct:grout')
         .id('kubejs:hand_workshop/grout/seared_brick_blasting')
 
-    // Close surface synthesis and cross-family conversions, not cobble restoration.
+    // Keep the existing stone conversion restrictions; grout no longer relies on them.
     ;[
         'unearthed:slate_from_smooth_stone',
         'unearthed:quartzite_from_smooth_sandstone',

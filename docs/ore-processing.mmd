@@ -1,0 +1,47 @@
+flowchart LR
+    Sample[Surface sample] --> Small[Small chunk]
+    Small -->|9 to 1| Chunk([Full ore chunk])
+    Margin[Mine a margin] --> Chunk
+    Core[Core or Silk-Touched margin] -->|Separate host rock| Chunk
+
+    Chunk --> Hand[String Mesh · dry or wet]
+    Hand --> One([1 primary unit · no power needed])
+    Chunk --> Mill[Millstone]
+    Chunk --> Wheels[Crushing Wheels]
+    Mill -->|2 per chunk| Feed([Crushed feed])
+    Wheels -->|3 per chunk| Feed
+
+    Feed --> Dry[Dry Andesite, Zinc or Brass mesh<br/>or wet Andesite mesh]
+    Dry --> Base([1 primary only])
+    Feed --> Zinc[Wet Zinc Mesh]
+    Zinc --> Zout([1 primary + coproduct rolls<br/>Major 12.5% · minor 6.25%])
+    Feed --> Brass[Wet Brass Mesh]
+    Brass --> Bout([1 primary + coproduct rolls<br/>Major 25% · minor 12.5%<br/>Trace 5% · precious 1.25%])
+    Feed -->|Tin Quartz only| Chip[Heated Hexerei Mixing Cauldron<br/>4 crushed feeds + 4 selenite + 250 mB water → 1 diamond chip]
+    Chip -->|9 chips at crafting table| Diamond([Diamond])
+    Feed --> Spout[Spout · 250 mB water per feed]
+    Spout --> Pressure[Pressure chamber<br/>4 matching rinsed feeds · 2 bar]
+    Pressure --> Assay([4 primary units + guaranteed family coproducts])
+
+    Chunk --> Magic{Magic route · unsplit chunks}
+    Magic --> Blood[Blood Magic · 1 chunk + ARC cutting fluid<br/>2 primary + 25% corrupted tiny-dust chance]
+    Magic --> Hex[Hexerei · 4 chunks + 4 selenite shards<br/>Water + heat → 8 primary]
+    Magic --> Ars[Ars Nouveau · 1 chunk → 2 primary<br/>25% family essence chance<br/>Tin Quartz can also yield Source Gem]
+    Magic --> Occ[Occultism · 1 chunk → 2 primary base<br/>Summoned crusher tier modifies yield]
+
+    Chunk -->|4 eligible families| Heat[Furnace or Blast Furnace]
+    Conc[Recovered metal concentrate] -->|8 eligible concentrates| Heat
+    Heat --> Nuggets([4 nuggets or uranium shards])
+    Chunk -->|5 metal families · 40 mB| Melt[Tinkers’ melting]
+    Small -->|Same 5 families · 4 mB| Melt
+    Conc -->|15 concentrates · 40 mB| Melt
+    Melt --> Stock([Molten stock · alloy or cast where supported])
+
+    classDef raw fill:#fff1d6,stroke:#a46721,color:#442b13;
+    classDef machine fill:#e7f1fa,stroke:#44789f,color:#17364d;
+    classDef arcane fill:#f2eafa,stroke:#9163ac,color:#432555;
+    classDef result fill:#e3f4e9,stroke:#428465,color:#193e2b;
+    class Sample,Small,Margin,Core,Chunk,Conc raw;
+    class Hand,Mill,Wheels,Feed,Dry,Zinc,Brass,Spout,Pressure,Heat,Melt machine;
+    class Magic,Blood,Hex,Ars,Occ,Chip arcane;
+    class One,Base,Zout,Bout,Assay,Nuggets,Diamond,Stock result;

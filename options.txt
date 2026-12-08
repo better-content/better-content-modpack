@@ -36,7 +36,7 @@ simulationDistance:12
 entityDistanceScaling:1.0
 guiScale:2
 particles:0
-maxFps:180
+maxFps:90
 graphicsMode:1
 ao:true
 prioritizeChunkUpdates:0

@@ -1,6 +1,6 @@
 # Retired meta-tests — 2026-11-17
 
-## Current active suite: 309 methods, down from 481
+## Active suite immediately after the 2026-11-17 pruning: 309 methods, down from 481
 
 The user requested pruning the Kotlin tests by maintenance value, while preserving the actual new in-game scenarios. Two passes removed **172 test methods from active compilation/execution**, leaving **309 methods in 73 test files**. These are Kotlin `@Test fun` declarations, not executed/passing results. Custom-mod, native Java, Python and Node tests are outside this count and unchanged.
 

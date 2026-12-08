@@ -36,8 +36,8 @@ class ReleaseResultGateTest {
             mapper.writeValue(it.toFile(), mapOf("run_id" to run, "status" to status, "tier" to tier,
                 "candidates" to pair.document()))
             if (tier == "smoke") {
-                Files.writeString(root.resolve("client.log"), "[client] real raw client log fixture\n")
-                Files.writeString(root.resolve("server.log"), "[server] real raw server log fixture\n")
+                for (side in listOf("client", "server")) Files.writeString(root.resolve("$side.log"),
+                    "[INFO] Loaded 13/13 KubeJS startup scripts in 0.205 s with 0 errors and 0 warnings\n")
             }
         }
 
@@ -97,6 +97,30 @@ class ReleaseResultGateTest {
         val pair = pair()
         val started = Instant.now().minusSeconds(1)
         assertDoesNotThrow { validateSmokeEvidence(evidence(pair), "fresh", pair, started) }
+    }
+
+    @Test fun bothSidesRequireCleanKubeJsStartup() {
+        val pair = pair()
+        for (side in listOf("client", "server")) for (summary in listOf("",
+            "Loaded 12/13 KubeJS startup scripts in 0.361 s with 1 errors and 0 warnings",
+            "Loaded 12/13 KubeJS startup scripts in 0.361 s with 0 errors and 0 warnings",
+            "Loaded 13/13 KubeJS startup scripts in 0.361 s with 1 errors and 0 warnings")) {
+            val receipt = evidence(pair)
+            Files.writeString(root.resolve("$side.log"), summary)
+            assertThrows(IllegalArgumentException::class.java) { validateSmokeEvidence(receipt, "fresh", pair, Instant.EPOCH) }
+        }
+    }
+
+    @Test fun aCleanStartupDoesNotExcuseAnAbortedRecipeCallback() {
+        val pair = pair()
+        val receipt = evidence(pair)
+        Files.writeString(root.resolve("server.log"),
+            "[main/ERROR] [KubeJS Server/]: processing/metal_stock.js#46: Error in 'ServerEvents.recipes': TypeError\n",
+            java.nio.file.StandardOpenOption.APPEND)
+        val failed = assertThrows(IllegalArgumentException::class.java) {
+            validateSmokeEvidence(receipt, "fresh", pair, Instant.EPOCH)
+        }
+        assertTrue(failed.message.orEmpty().contains("KubeJS recipe callback failed"))
     }
 
     @Test fun emiRecipeScreenMixinWarningCannotAuthorizeSmoke() {

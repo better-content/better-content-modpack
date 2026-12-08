@@ -2,7 +2,7 @@
 
 This inventory covers every `.js` file under the three executable KubeJS roots. A listed file is loaded from its root, but a guard, placeholder or inert file may add no live recipe. `compat/retained` and `compat/reviewed` are review-history names, not disabled directories. `kubejs/inactive_review` is outside these roots and is excluded.
 
-Current inventory: **114 scripts** — 11 client, 91 server, and 12 startup.
+Current inventory: **117 scripts** — 11 client, 93 server, and 13 startup.
 
 ## Client scripts
 
@@ -53,7 +53,7 @@ Current inventory: **114 scripts** — 11 client, 91 server, and 12 startup.
 - `kubejs/server_scripts/compat/retained/refactor__questionable__70_formal_magic_domains.js` — Generates formal-magic tier, domain, origin, and glyph-provenance tags.
 - `kubejs/server_scripts/compat/retained/remove__10_ae2_skystone_tier.js` — Adjusts block tags so AE2 skystone occupies the intended mining tier.
 - `kubejs/server_scripts/compat/retained/remove__10_campfire_recipe.js` — Replaces the native campfire recipe with the pack’s explicit crafting route.
-- `kubejs/server_scripts/compat/reviewed/chemistry_fluid_compat.js` — Unifies the exact shared chemistry fluids used by installed processing mods.
+- `kubejs/server_scripts/compat/stone_conversion.js` — Uses an explicit ordinary-stone roster for one-way crafting conversions.
 - `kubejs/server_scripts/compat/reviewed/furnace_policy.js` — Applies the reviewed furnace recipe and fuel policy.
 - `kubejs/server_scripts/compat/reviewed/ingot_rewrites.js` — Rewrites exact ingot recipes to the pack's canonical material forms.
 - `kubejs/server_scripts/compat/reviewed/kettle_rune_swap.js` — Replaces kettle bucket requirements with Blood Magic altar-capacity runes.
@@ -86,9 +86,11 @@ Current inventory: **114 scripts** — 11 client, 91 server, and 12 startup.
 - `kubejs/server_scripts/progression/22_underwater_works.js` — Routes marine workshop recipes through Conduit and underwater materials without replacing geological recovery.
 - `kubejs/server_scripts/progression/30_precision_factory.js` — Authors the Precision Factory brass, deployment, and mechanical-crafting roots.
 - `kubejs/server_scripts/progression/40_thermal_pressure.js` — Authors processed-geology Scorched Brick production, compressed-air entry, and airtight machinery while disabling native Nether grout.
-- `kubejs/server_scripts/progression/45_acid_chemistry.js` — Authors canonical acid acquisition, renewable acetic uses, airtight gas containment, and removes native etching acid and coal-compression diamonds.
-- `kubejs/server_scripts/progression/46_polymer_manufacturing.js` — Authors separate PLA and polypropylene process chains with explicit fluid and packet accounting.
-- `kubejs/server_scripts/progression/50_electrical_control.js` — Authors Electrical Control generation, circuits, sensors, and advanced chemistry roots.
+- `kubejs/server_scripts/progression/45_acid_chemistry.js` — Removes coal-compression diamonds without replacing native etching acid.
+- `kubejs/server_scripts/progression/50_electrical_control.js` — Gates electrical components and machines, including PowerGrid conductive casings.
+- `kubejs/server_scripts/progression/51_powergrid_cutting.js` — Preserves PowerGrid saw work and circuit yield, using a plate-prepared wooden slab.
+- `kubejs/server_scripts/progression/52_clockwork_blade_cutting.js` — Retains native Clockwork saw work and charges physical parts for the Manufacturing variants.
+- `kubejs/server_scripts/progression/assembly_lines.js` — Applies assembly-line routes after pack recipe rewrites without reviving removed routes.
 - `kubejs/server_scripts/progression/50_malum_soulstone_bootstrap.js` — Makes first raw Soulstone from Black Shale in Hexerei before the Spirit Altar, preserving native later processing.
 - `kubejs/server_scripts/progression/60_aerospace.js` — Inert placeholder: Creating Space rocket recipes are retired and non-flight processing is owned elsewhere.
 - `kubejs/server_scripts/progression/70_transition_components.js` — Authors reachable cross-mod components used by factory, electrical, aerospace, AE2, geology, and post-AE2 transitions.
@@ -96,7 +98,7 @@ Current inventory: **114 scripts** — 11 client, 91 server, and 12 startup.
 - `kubejs/server_scripts/progression/81_pneumaticcraft_progression.js` — Places PneumaticCraft air machines, assembly and upgrades in the pressure and electrical progression.
 - `kubejs/server_scripts/progression/82_food_drying.js` — Moves seven raw meats and fish to Hexerei drying racks for Heat Sync dried-food outputs.
 - `kubejs/server_scripts/progression/82_pneumaticcraft_acquisition.js` — Replaces low-tier emerald-only PneumaticCraft service offers with authored pressure acquisition routes.
-- `kubejs/server_scripts/progression/83_culinary_policy.js` — Guarded culinary migration planner; unqualified discovery policy leaves original recipes intact.
+- `kubejs/server_scripts/progression/83_culinary_policy.js` — Inert historical stub; `84_cooking_recipes.js` is the sole active cooking recipe installer.
 - `kubejs/server_scripts/progression/83_station_crafting.js` — Provides one-for-one crafting-table and TConstruct station exchanges while closing alternate station crafts.
 - `kubejs/server_scripts/progression/84_cooking_recipes.js` — Guarded recipe-only Cooking migration that validates exact source recipes before applying approved replacements.
 - `kubejs/server_scripts/progression/85_certus_quartz_components.js` — Substitutes meteor Certus in selected existing quartz component recipes while preserving provider shapes and costs.
@@ -123,6 +125,7 @@ Current inventory: **114 scripts** — 11 client, 91 server, and 12 startup.
 - `kubejs/startup_scripts/policy/disable_trickster_weight.js` — Removes the incompatible Trickster Weight effect from the startup registry surface.
 - `kubejs/startup_scripts/policy/enderman_armor.js` — Sets Enderman base armor on joins without stacking repeated modifiers.
 - `kubejs/startup_scripts/policy/hide_vanilla_tools_from_creative.js` — Removes replaced vanilla tools from creative tabs while leaving registry identities intact.
+- `kubejs/startup_scripts/progression/assembly_workpieces.js` — Registers distinct intermediate blanks for the assembly lines.
 - `kubejs/startup_scripts/progression/10_machine_blocks.js` — Registers six structural Machine Block identities, including a retired but save-compatible Space Machine Block; recipes are elsewhere.
 - `kubejs/startup_scripts/progression/20_transition_items.js` — Registers pack intermediates and molten Andesite Alloy; retained Font grout identities have no live metallurgy routes.
 - `kubejs/startup_scripts/progression/22_fish_families.js` — Registers cooked fish-family item identities; native Diet computes nutrition.

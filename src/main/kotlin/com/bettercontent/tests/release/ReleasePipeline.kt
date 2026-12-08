@@ -603,6 +603,20 @@ internal fun validateSmokeEvidence(path: Path, runId: String, candidates: Candid
     // Cold Sweat's ambient-only rate seam fails closed when its pinned WORLD
     // modifier order changes. A passing login must not certify that disabled path.
     requireAmbientAttributionEnabled(serverLog)
+    val summary = Regex("""Loaded (\d+)/(\d+) KubeJS startup scripts in [\d.]+ s with (\d+) errors? and \d+ warnings?\b""")
+    for (log in listOf(clientLog, serverLog)) {
+        var seen = false
+        Files.newBufferedReader(log).useLines { lines -> lines.forEach { line ->
+            require(log != serverLog || "Error in 'ServerEvents.recipes'" !in line) {
+                "KubeJS recipe callback failed in $log: $line"
+            }
+            summary.find(line)?.destructured?.let { (loaded, total, errors) ->
+                require(loaded == total && total != "0" && errors == "0") { "Failed KubeJS startup in $log: $line" }
+                seen = true
+            }
+        } }
+        require(seen) { "Missing KubeJS startup summary in $log" }
+    }
 }
 
 internal fun packageResolveCommand(root: Path, target: Path): List<String> = listOf(
