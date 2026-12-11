@@ -13,7 +13,7 @@ import java.security.MessageDigest
 class PackSpaceCompositionTest {
     private val root = Path.of(System.getProperty("bc.repo.root"))
 
-    @Test fun newSourcesAreExplicitAndCreatingSpaceIsNotADeclaredDownload() {
+    @Test fun activeSourcesAndPinnedCreatingSpaceAreExplicit() {
         val manifest = jacksonObjectMapper().readTree(root.resolve("gradle/active-custom-mods.json").toFile())
         val mods = manifest.path("mods")
         // World Management replaces Buried Encounters in the current candidate.
@@ -22,7 +22,7 @@ class PackSpaceCompositionTest {
         val rows = mods.associateBy { it.path("repository").asText() }
         assertEquals(mods.size(), rows.size, "active repository identities must be unique")
         val indexed = Files.readString(root.resolve("index.toml"))
-        for (repository in listOf("better-electrochemistry", "better-arena-trials", "better-buried-encounters", "better-chemlib-hazards")) {
+        for (repository in listOf("better-electrochemistry", "better-arena-trials", "better-buried-encounters", "better-chemlib-hazards", "better-spaceflight")) {
             assertFalse(rows.containsKey(repository), "$repository must remain inactive")
             assertFalse(indexed.contains("mods/$repository-"), "$repository must not be exported")
             Files.list(root.resolve("mods")).use { files ->
@@ -37,7 +37,8 @@ class PackSpaceCompositionTest {
         }
         for ((repository, id) in listOf(
             "better-abyssal-city" to "better_abyssal_city",
-            "better-spaceflight" to "better_spaceflight",
+            "better-bee-swarms" to "better_bee_swarms",
+            "better-compat-fixes" to "better_compat_fixes",
             "better-manufacturing" to "better_manufacturing",
             "better-seasonal-daylight" to "better_seasonal_daylight",
             "better-seasonal-trees" to "better_seasonal_trees",
@@ -61,18 +62,36 @@ class PackSpaceCompositionTest {
         assertFalse(rows.containsKey("dynamic-trees-dimension-compat"))
         assertFalse(Files.exists(root.resolve("mods/dynamic-trees-dimension-compat-0.1.1.jar")))
         assertFalse(Files.exists(root.resolve("mods/simpledaylengthextender.pw.toml")))
-        assertFalse(Files.exists(root.resolve("mods/create-creating-space.pw.toml")))
+        val dependency = "mods/create-creating-space.pw.toml"
+        val pin = Files.readString(root.resolve(dependency))
+        assertTrue(pin.contains("7b341b9c32fec9fcf020ae6d8429c59917415f7b"))
+        assertTrue(pin.contains("file-id = 7850072"))
+        assertTrue(indexed.contains("file = \"$dependency\""))
         for (path in listOf("config/creatingspace-common.toml", "config/creatingspace-client.toml",
             "defaultconfigs/creatingspace-server.toml")) {
             assertFalse(Files.exists(root.resolve(path)), path)
         }
         val policy = jacksonObjectMapper().readTree(root.resolve("kubejs/config/crafting_policy.json").toFile()).path("namespaces")
         assertEquals("world", policy.path("better_abyssal_city").path("primary_role").asText())
-        assertEquals("gameplay_system", policy.path("better_spaceflight").path("primary_role").asText())
-        assertFalse(policy.has("creatingspace"))
+        assertEquals("gameplay_system", policy.path("creatingspace").path("primary_role").asText())
+        assertFalse(policy.has("better_spaceflight"))
         assertFalse(policy.has("better_electrochemistry"))
         assertFalse(policy.has("better_arena_trials"))
-        val aerospace = Files.readAllLines(root.resolve("kubejs/server_scripts/progression/60_aerospace.js"))
-        assertTrue(aerospace.all { it.isBlank() || it.startsWith("//") }, "retired aerospace placeholder must contain comments only")
+        val parser = jacksonObjectMapper()
+        fun route(ns: String, name: String) = parser.readTree(root.resolve(
+            "kubejs/data/$ns/creatingspace/rocket_accessible_dimension/$name.json").toFile())
+        val orbit = route("creatingspace", "earth_orbit").path("adjacentDimensions")
+        val original = mapOf("minecraft:overworld" to 200, "creatingspace:moon_orbit" to 600,
+            "creatingspace:mars_orbit" to 1000, "creatingspace:venus" to 2200)
+        val peers = mapOf("twilightforest" to "twilight_forest", "better_abyssal_city" to "abyssal",
+            "fallout_wastelands_" to "wastelands")
+        assertEquals(original.size + peers.size, orbit.size())
+        for ((id, cost) in original) assertEquals(cost, orbit.path(id).path("deltaV").asInt())
+        for ((ns, name) in peers) {
+            assertEquals(3000, orbit.path("$ns:$name").path("deltaV").asInt())
+            val inbound = route(ns, name).path("adjacentDimensions")
+            assertEquals(1, inbound.size())
+            assertEquals(2000, inbound.path("creatingspace:earth_orbit").path("deltaV").asInt())
+        }
     }
 }

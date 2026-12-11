@@ -58,6 +58,13 @@
   ],
   provided_ores: [
     {
+      id: 'iceandfire_sapphire_ore',
+      block_id: ['iceandfire:sapphire_ore'],
+      lang: { en_us: 'Sapphire Ore' },
+      types: ['stone'],
+      stone: ['stone'],
+    },
+    {
       id: 'jade_ore',
       block_id: ['goety:jade_ore'],
       lang: { en_us: 'Jade Ore' },

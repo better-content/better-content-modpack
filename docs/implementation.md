@@ -66,13 +66,14 @@ checkout is unchanged, changed, or based on a legacy JAR without an identity. Pr
 
 ### Canonical Active Inventory
 
-The next-source candidate manifest has **48 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City and Better Spaceflight. The locally staged Spaceflight feasibility JAR identifies `861726de` (`e3591959` was the earlier source baseline); its unrecovered survival-preview flight, oxygen and destination code is retired. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water remains excluded; Creating Space and Undergarden are removed. No gameplay qualification, world migration or source-test result follows from manifest membership.
+The next-source candidate manifest has **48 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City. Better Spaceflight is retired; the old local JAR is kept outside the export under `disabled/better-spaceflight/` and the merged source archive is private. Creating Space 1.7.13 is a pinned third-party download, not an active custom build. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water and Undergarden remain excluded. No gameplay qualification, world migration or source-test result follows from manifest membership.
 
 | Repository | Mod ID | Runtime artifact | Local validation and staging |
 |---|---|---|---|
 | better-manufacturing | `better_manufacturing` | `better-manufacturing-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar`; local staged JAR identifies `4c4c3722`; staging does not qualify gameplay |
 | [better-magic-chunk-anchors](https://github.com/better-content/better-magic-chunk-anchors) | `better_magic_chunk_anchors` | `better-magic-chunk-anchors-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-spirit-commerce](https://github.com/better-content/better-spirit-commerce) | `better_spirit_commerce` | `better-spirit-commerce-1.0.1.jar` | `./gradlew verifyFull stageRuntimeJar`; resident/settlement simulation and Player Stalls removed from the source candidate; private [better-villager-society](https://github.com/better-content/better-villager-society) is a non-compiling, non-packaged preservation snapshot, not an active dependency |
+| [better-bee-swarms](https://github.com/better-content/better-bee-swarms) | `better_bee_swarms` | `better-bee-swarms-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar`; deploy with the BC Fixes build that no longer registers colony particles. Roll back both JARs together. |
 | [better-compat-fixes](https://github.com/better-content/better-compat-fixes) | `better_compat_fixes` | `better-compat-fixes-0.1.9.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-gameplay-notices](https://github.com/better-content/better-gameplay-notices) | `better_gameplay_notices` | `better-gameplay-notices-1.0.1.jar` | `./gradlew verifyFast stageRuntimeJar` |
 | [better-discovery-guides](https://github.com/better-content/better-discovery-guides) | `better_discovery_guides` | `better-discovery-guides-1.0.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
@@ -115,7 +116,6 @@ The next-source candidate manifest has **48 custom mods** in `gradle/active-cust
 | [better-wild-fruit-trees](https://github.com/better-content/better-wild-fruit-trees) | `better_wild_fruit_trees` | `better-wild-fruit-trees-0.1.1.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [scalable-tnt](https://github.com/better-content/scalable-tnt) | `scalable_tnt` | `scalable-tnt-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-abyssal-city](https://github.com/better-content/better-abyssal-city) | `better_abyssal_city` | `better-abyssal-city-0.1.0.jar` | isolated `scripts/verify_generation.sh` → reobfuscated output; gameplay unqualified |
-| [better-spaceflight](https://github.com/better-content/better-spaceflight) | `better_spaceflight` | `better-spaceflight-0.1.0.jar` | `./gradlew test stageRuntimeJar`; feasibility source only; gameplay unqualified |
 | [better-seasonal-daylight](https://github.com/better-content/better-seasonal-daylight) | `better_seasonal_daylight` | `better-seasonal-daylight-0.1.0.jar` | `./gradlew test stageRuntimeJar`; sole clock owner in new worlds, pending gates |
 | [better-seasonal-trees](https://github.com/better-content/better-seasonal-trees) | `better_seasonal_trees` | `better-seasonal-trees-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar`; new-world activation pending gates |
 
@@ -527,15 +527,16 @@ indexes, not migration instructions or substitutes for recipes, registries, or
 custom-mod source. When a row disagrees with executable content, fix the row and
 the closest living design document in the same change.
 
+Complicated Bees forage flights and wild-nest loops are owned by `better-bee-swarms`, not BC Fixes or KubeJS. The legacy particle IDs are unchanged. A client with a customized swarm density can copy `complicatedBees.swarmDensity` into `better_bee_swarms-client.toml`.
+
 ### Executable KubeJS surface
 
 KubeJS executes JavaScript recursively under `kubejs/client_scripts`,
 `kubejs/server_scripts` and `kubejs/startup_scripts`. The current candidate has
-**117 executable-root JavaScript files**: 11 client, 93 server and 13 startup.
-[`../kjs-script-summaries.md`](../kjs-script-summaries.md) lists each exact path
-once. This is a file inventory, not a claim that every loaded script installs a
-live recipe: the retired aerospace file and duplicate logistics path are inert,
-and other scripts may be conditional.
+**124 executable-root JavaScript files**: 11 client, 97 server and 16 startup.
+See the [script summaries](../kjs-script-summaries.md) for their roles. This is a file inventory, not a claim that every loaded script installs a
+live recipe: the duplicate logistics path is inert, and some scripts are conditional.
+The current aerospace script is active with Creating Space.
 
 The `compat/retained` and `compat/reviewed` names classify ownership history;
 they do not disable execution. `kubejs/inactive_review` is outside every active
@@ -569,7 +570,7 @@ The five active Machine Block IDs are:
 - `kubejs:airtight_machine_block`
 - `kubejs:electrical_machine_block`
 
-The former `kubejs:space_machine_block` is retired with Creating Space.
+The former `kubejs:space_machine_block` stays retired; Creating Space uses the existing electrical control and pressure machinery.
 
 Old Machine Casing identities, generic washed/tailings forms, duplicate ore
 catalogues, and universal recipe-introspection scripts have no active owner.
@@ -752,7 +753,7 @@ profiles, measurements, and sorted SHA-256 manifest under
 `workspace_artifacts/evidence/performance-fonts/<UTC>/`; do not treat paused time, maintenance
 commands, or the pre-event-driven Heat Sync profile as a gameplay baseline.
 
-Creating Space destinations are retired. Twilight Forest and Fallout Wastelands rocket-only access and the Ruined Citadel encounter are deferred; no new portal or Font route is added. The Flesh That Hates is retained only in `the_deep_void:deep_void`. Six pack structure overrides target the Deep Void flesh-biome tag, and `better_exploration_load_control` gates the pinned native incubator and servant paths to that dimension. Its ordinary site search samples at most 4,096 positions in loaded chunks; its servant column walk is capped at 32 block-state reads per attempt. The native callers handle missing sites. Exact-artifact runtime verification still must prove mixin application, structure placement and exclusive habitat; no existing saved entities are removed.
+Creating Space has range-gated Earth-orbit routes to Twilight Forest, Fallout Wastelands and Abyssal City. The Ruined Citadel encounter remains deferred; no portal or Font route is added. The Flesh That Hates is retained only in `the_deep_void:deep_void`. Six pack structure overrides target the Deep Void flesh-biome tag, and `better_exploration_load_control` gates the pinned native incubator and servant paths to that dimension. Its ordinary site search samples at most 4,096 positions in loaded chunks; its servant column walk is capped at 32 block-state reads per attempt. The native callers handle missing sites. Exact-artifact runtime verification still must prove mixin application, structure placement and exclusive habitat; no existing saved entities are removed.
 
 `datapacks/hyle_deep` owns the exhaustive Hyle/Unearthed deep-stone pass beginning at Y -64.
 `better_compat_fixes` moves Hyle and SGI terrain conforming to decoration tail, completes only

@@ -27,7 +27,7 @@ import kotlin.io.path.readText
 import kotlin.io.path.writeText
 
 fun main(args: Array<String>) {
-    require(args.size == 6) { "usage: PackSession ROOT smoke|overworld-tele-soak|tele-soak|dimension-fonts MINUTES CLIENT_ZIP SERVER_ZIP DIAGNOSTIC_SOURCE_OR_EMPTY" }
+    require(args.size == 6) { "usage: PackSession ROOT smoke|overworld-tele-soak|tele-soak|dimension-fonts|emi-pages MINUTES CLIENT_ZIP SERVER_ZIP DIAGNOSTIC_SOURCE_OR_EMPTY" }
     require(!System.getenv("BC_PACK_TEST_LOCK_TOKEN").isNullOrBlank()) { "invoke ./test.main.kts so the session mutex is held" }
     val root = Path.of(args[0]).toAbsolutePath().normalize()
     val tier = SessionTier.entries.singleOrNull { it.selector == args[1] } ?: error("unknown session tier ${args[1]}")
@@ -98,7 +98,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
     private val replay: DiagnosticReplay? = null,
     private val instrumentation: SuiteInstrumentation? = null,
     private val epochRuntime: SuiteEpochRuntime? = null,
-    private val clientInstrumentation: SuiteInstrumentation? = null) : TeleSoakDriver, DimensionFontDriver, AutoCloseable {
+    private val clientInstrumentation: SuiteInstrumentation? = null) : TeleSoakDriver, DimensionFontDriver, EmiPagesDriver, AutoCloseable {
     init {
         require(epochRuntime == null || instrumentation != null) { "epoch runtime requires explicit suite instrumentation" }
         require(clientInstrumentation == null || epochRuntime != null) { "client observer is explicitly epoch-owned" }
@@ -205,6 +205,11 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
                 if (!restored) Files.copy(epochRuntime.launcherWheel, wheel)
                 require(Hashes.sha256(wheel) == epochRuntime.launcherSha256) { "restored launcher artifact changed" }
             }
+            if (request.tier == SessionTier.EMI_PAGES) {
+                val scripts = clientRoot.resolve("kubejs/startup_scripts").createDirectories()
+                val probe = Files.copy(root.resolve("src/main/resources/emi_page_sweep.js"), scripts.resolve("emi_page_sweep.js"))
+                evidence.event("emi_probe_installed", mapOf("sha256" to Hashes.sha256(probe)))
+            }
             clientInstrumentation?.install(clientRoot, restored)
             if (!restored || epochRuntime != null) configureClientProfile()
             Commands.run(listOf("xauth", "-f", authority.toString(), "add", displayAddress, "MIT-MAGIC-COOKIE-1", UUID.randomUUID().toString().replace("-", "")),
@@ -213,6 +218,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         evidence.event("prepared", mapOf("fresh_world" to !restored, "restored_epoch" to restored, "server_port" to port,
             "visual_profile" to epochRuntime?.visualProfile, "sandbox_sha256" to epochRuntime?.sandboxSha256,
             "profile" to if (request.tier == SessionTier.DIMENSION_FONTS) "disposable real-client Font round trips; charged fixture origins, native interactions, server distance 4"
+                else if (request.tier == SessionTier.EMI_PAGES) "real client; fixture-only EMI index scroll observer"
                 else if (instrumentation == null) "loopback offline authentication, server distances 4 (both Tele Soaks 2), client render 4/simulation 5, software-rendered client; Tele Soak server heap 4-10 GiB and all client heaps 2-8 GiB; no feature scenarios"
                 else "instrumented test-support session; seed 424242; server distances 10, heap 4-16 GiB; client heap 2-8 GiB if required; not uninstrumented lifecycle evidence",
             "requested_connected_seconds" to request.connectedDuration.seconds,
@@ -366,6 +372,11 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         evidence.event("heartbeat", mapOf("marker" to marker, "server_alive" to true, "client_received" to true,
             "verified_dimension" to dimension,
             "server_process_tree_rss_bytes" to processTreeMemory(server!!), "client_process_tree_rss_bytes" to processTreeMemory(client!!)))
+    }
+
+    override fun testEmiPages() {
+        awaitEmiPageSweep(clientRoot.resolve("logs/latest.log"), client!!, evidence, ::ensureConnected)
+        heartbeat()
     }
 
     override fun testDimensionFonts() {

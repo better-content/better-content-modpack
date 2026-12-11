@@ -23,7 +23,7 @@ runtime logic.
 | Pressure, plastic, and PCB processing | PneumaticCraft | Native compressed-air, petroleum/plastic, and PCB etching routes remain; ChemLib acids and gas-containment upgrades are absent |
 | Electrical components and stationary generation | PowerGrid and MoreRed | Electrical Block starts PowerGrid's first generator/design roots; competing stationary generators are cut |
 | Dragon ecology and materials | Ice and Fire | Replaces vanilla dragon-boss products; rare Overworld ecology supplies tagged products and equal-stat Dragonsteel TCon materials |
-| Spaceflight feasibility | Better Spaceflight | Experimental feasibility-only source; no survival flight, oxygen or destination route is claimed |
+| Space expeditions | Creating Space | Electrical controls and native fuel/thrust checks; Twilight, Wastelands and Abyssal City are equal range-gated routes, not Fonts. Gameplay qualification is separate. |
 
 ### Stable pack IDs
 
@@ -33,7 +33,7 @@ runtime logic.
 - `kubejs:airtight_machine_block`
 - `kubejs:electrical_machine_block`
 
-`kubejs:space_machine_block` is retired with Creating Space; the five IDs above remain active.
+`kubejs:space_machine_block` remains retired even with Creating Space restored; the five IDs above remain active.
 
 These are clean-break identities. Old `*_machine_casing`, seared/scorched,
 circuited, Raw Impossible, and Impossible casing IDs are not part of the public
@@ -200,7 +200,7 @@ The pack recipe source is `kubejs/server_scripts/progression/85_dimension_font_e
 
 ## Ordinary Rats and retired Ratlantis rehoming
 
-Normal players cannot enter Ratlantis. The Rats 8.1.3 bundled datapack stays enabled for native item, recipe, structure and loot definitions, but the retired Font is not restored and both token and portal outputs remain closed. Better Ratlantis Logistics and its custom abyss, sunken vaults, bait rule and three custom components are removed. Native cheese and rat taming follow Rats' own behavior. Existing player worlds are preserved; this candidate supplies no automated Ratlantis migration.
+Normal players cannot enter Ratlantis. Rats 8.1.3 is installed, but the stopped Build 115 save lists its optional `ratlantis` built-in datapack under **Disabled**. Its biome, ores and optional loot are not active just because the JAR contains them. The retired Font is not restored and both token and portal outputs remain closed. See the [mining-access audit](audits/build-115-mining/README.md). Better Ratlantis Logistics and its custom abyss, sunken vaults, bait rule and three custom components are removed. Native cheese and rat taming follow Rats' own behavior. Existing player worlds are preserved; this candidate supplies no automated Ratlantis migration.
 
 The earlier Ratlantis rehoming into Overworld coastal and cave biomes is retired. Pack-authored Ratlantis ores, plants, structures, special spawns and fishing injections are removed; ordinary Rats remains installed with its native non-Ratlantis gameplay. Saved structures and entities are not deleted. The exact runtime recipe, loot and visibility surface still needs candidate-matched verification.
 

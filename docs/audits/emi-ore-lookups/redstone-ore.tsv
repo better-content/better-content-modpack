@@ -1,0 +1,60 @@
+lookup	category	display_id	disposition
+R	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_redstone	hide: unattached placement
+R	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_redstone_lower	hide: unattached placement
+R	emi_ores:oregen	emi_ores:/ore/twilightforest/legacy_redstone_ore	hide: unattached placement
+R	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_redstone_extra	hide: unattached placement
+R	emi_ores:oregen	emi_ores:/ore/minecraft/ore_redstone_lower	hide: unattached placement
+R	emi_ores:oregen	emi_ores:/ore/minecraft/ore_redstone	hide: unattached placement
+R	twilightforest:uncrafting	jei:/twilightforest/carminite_reactor	retain / no removal proposed
+R	ars_nouveau:scry_ritual	jei:/ars_nouveau/redstone_ores	retain / no removal proposed
+R	emi_loot:block_drops	emi_loot:/block_drops/minecraft/blocks/redstone_ore	retain / no removal proposed
+U	minecraft:crafting	null	retain / no removal proposed
+U	create:crushing	jei:/create/crushing/redstone_ore	retain / no removal proposed
+U	emi_loot:block_drops	emi_loot:/block_drops/minecraft/blocks/redstone_ore	retain / no removal proposed
+U	kaleidoscope_cookery:millstone	kaleidoscope_cookery:millstone/redstone_from_redstone_ore	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/minecraft//redstone_ores	hide: duplicate item-tag listing
+U	emi:tag	emi:/tag/item/minecraft/redstone_ores	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/iceandfire//dragon_cave_uncommon_ores	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/forge//ore_rates/dense	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/forge//ore_rates/dense	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/tconstruct//non_singular_ore_rates	hide: duplicate item-tag listing
+U	emi:tag	emi:/tag/item/tconstruct/non_singular_ore_rates	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/forge//ores_in_ground/stone	hide: duplicate item-tag listing
+U	minecraft:tag_recipes/block	jei:/forge//ores_in_ground/stone	retain / no removal proposed
+U	emi:tag	emi:/tag/item/forge/ores_in_ground/stone	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/forge//ores/redstone	hide: duplicate item-tag listing
+U	ars_nouveau:scry_ritual	jei:/ars_nouveau/redstone_ores	retain / no removal proposed
+U	emi:tag	emi:/tag/item/forge/ores/redstone	retain / no removal proposed
+U	occultism:crushing	occultism:crushing/redstone_dust	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/minecraft//redstone_ores	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/forge//ores/redstone	retain / no removal proposed
+U	minecraft:crafting	twilightforest:carminite_reactor	retain / no removal proposed
+U	create:automatic_shaped	jei:/twilightforest/carminite_reactor	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/the_deep_void//ores	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/endermanoverhaul//cave_enderman_holdable	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/c//ores	hide: duplicate item-tag listing
+U	emi:tag	emi:/tag/item/c/ores	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/forge//ores	hide: duplicate item-tag listing
+U	minecraft:tag_recipes/item	jei:/balm//ores	retain / no removal proposed
+U	emi:tag	emi:/tag/item/forge/ores	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/minecraft//needs_iron_tool	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/malum//prospectors_treasure	hide: duplicate item-tag listing
+U	emi:tag	emi:/tag/item/malum/prospectors_treasure	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/excavated_variants//stone_ores	retain / no removal proposed
+U	minecraft:tag_recipes/item	jei:/excavated_variants//stone_ores	hide: duplicate item-tag listing
+U	emi:tag	emi:/tag/item/excavated_variants/stone_ores	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/c//ores	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/forge//ores	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/goety//prisoner_mineable	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/incontrol//cave_block	optional: hide technical listing
+U	minecraft:tag_recipes/block	jei:/pneumaticcraft//jackhammer_ores	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/tinkers_things//hemotoxin_blocks	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/twilightforest//druid_projectile_replaceable	optional: hide technical listing
+U	minecraft:tag_recipes/block	jei:/projectvibrantjourneys//groundcover_cannot_generate_on	optional: hide technical listing
+U	minecraft:tag_recipes/item	jei:/diet//ingredients	hide: duplicate item-tag listing
+U	emi:tag	emi:/tag/item/diet/ingredients	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/minecraft//mineable/pickaxe	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/goety//redstone_cube_detect	optional: hide technical listing
+U	minecraft:tag_recipes/block	jei:/tconstruct//mineable/pickadze	retain / no removal proposed
+U	minecraft:tag_recipes/block	jei:/better_compat_fixes//death_worm_burrowable	optional: hide technical listing
+U	minecraft:tag_recipes/block	jei:/artifacts//mineable/digging_claws	retain / no removal proposed

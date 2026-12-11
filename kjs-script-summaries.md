@@ -2,7 +2,7 @@
 
 This inventory covers every `.js` file under the three executable KubeJS roots. A listed file is loaded from its root, but a guard, placeholder or inert file may add no live recipe. `compat/retained` and `compat/reviewed` are review-history names, not disabled directories. `kubejs/inactive_review` is outside these roots and is excluded.
 
-Current inventory: **117 scripts** — 11 client, 93 server, and 13 startup.
+Current inventory: **124 scripts** — 11 client, 97 server, and 16 startup. Complicated Bees forage flights are implemented in `better-bee-swarms`; they add no executable KubeJS script.
 
 ## Client scripts
 
@@ -92,7 +92,7 @@ Current inventory: **117 scripts** — 11 client, 93 server, and 13 startup.
 - `kubejs/server_scripts/progression/52_clockwork_blade_cutting.js` — Retains native Clockwork saw work and charges physical parts for the Manufacturing variants.
 - `kubejs/server_scripts/progression/assembly_lines.js` — Applies assembly-line routes after pack recipe rewrites without reviving removed routes.
 - `kubejs/server_scripts/progression/50_malum_soulstone_bootstrap.js` — Makes first raw Soulstone from Black Shale in Hexerei before the Spirit Altar, preserving native later processing.
-- `kubejs/server_scripts/progression/60_aerospace.js` — Inert placeholder: Creating Space rocket recipes are retired and non-flight processing is owned elsewhere.
+- `kubejs/server_scripts/progression/60_aerospace.js` — Electrical flight controls, cryogenic tanks, canonical stock and TCon aerospace metallurgy; leaves native blueprint assembly intact.
 - `kubejs/server_scripts/progression/70_transition_components.js` — Authors reachable cross-mod components used by factory, electrical, aerospace, AE2, geology, and post-AE2 transitions.
 - `kubejs/server_scripts/progression/80_tech_palette.js` — Bridges Nether and meteor components into early AE2 machinery without requiring an existing ME network.
 - `kubejs/server_scripts/progression/81_pneumaticcraft_progression.js` — Places PneumaticCraft air machines, assembly and upgrades in the pressure and electrical progression.
@@ -125,6 +125,7 @@ Current inventory: **117 scripts** — 11 client, 93 server, and 13 startup.
 - `kubejs/startup_scripts/policy/disable_trickster_weight.js` — Removes the incompatible Trickster Weight effect from the startup registry surface.
 - `kubejs/startup_scripts/policy/enderman_armor.js` — Sets Enderman base armor on joins without stacking repeated modifiers.
 - `kubejs/startup_scripts/policy/hide_vanilla_tools_from_creative.js` — Removes replaced vanilla tools from creative tabs while leaving registry identities intact.
+- `kubejs/startup_scripts/progression/aerospace_alloys.js` — Registers four tank-only aerospace melts; copronickel uses existing TCon constantan.
 - `kubejs/startup_scripts/progression/assembly_workpieces.js` — Registers distinct intermediate blanks for the assembly lines.
 - `kubejs/startup_scripts/progression/10_machine_blocks.js` — Registers six structural Machine Block identities, including a retired but save-compatible Space Machine Block; recipes are elsewhere.
 - `kubejs/startup_scripts/progression/20_transition_items.js` — Registers pack intermediates and molten Andesite Alloy; retained Font grout identities have no live metallurgy routes.

@@ -1,0 +1,7 @@
+{
+  "adjacentDimensions": {"creatingspace:earth_orbit": {"deltaV": 2000}},
+  "arrivalHeight": 264,
+  "gravity": 9.81,
+  "orbitedBody": "minecraft:overworld",
+  "distanceToOrbitingBody": 600
+}

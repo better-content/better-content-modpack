@@ -1,0 +1,569 @@
+disposition	category	display_id	target_or_control	queried_R_items	queried_U_items	touches_ore_suffix_EV_or_BOG
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/alexscaves/blocks/galena_iron_ore	alexscaves:galena_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/minecraft/blocks/copper_ore	minecraft:copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/minecraft/blocks/deepslate_copper_ore	minecraft:deepslate_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/minecraft/blocks/deepslate_gold_ore	minecraft:deepslate_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/minecraft/blocks/deepslate_iron_ore	minecraft:deepslate_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/minecraft/blocks/gold_ore	minecraft:gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/minecraft/blocks/iron_ore	minecraft:iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/natures_spirit/blocks/chert_copper_ore	natures_spirit:chert_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/natures_spirit/blocks/chert_gold_ore	natures_spirit:chert_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/natures_spirit/blocks/chert_iron_ore	natures_spirit:chert_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_gold_ore	subwild:basalt_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_iron_ore	subwild:basalt_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_gold_ore	subwild:blackstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_iron_ore	subwild:blackstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_gold_ore	subwild:brown_terracotta_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_iron_ore	subwild:brown_terracotta_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_gold_ore	subwild:dirt_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_iron_ore	subwild:dirt_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_gold_ore	subwild:ice_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_iron_ore	subwild:ice_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_gold_ore	subwild:light_gray_terracotta_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_iron_ore	subwild:light_gray_terracotta_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_gold_ore	subwild:orange_terracotta_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_iron_ore	subwild:orange_terracotta_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_gold_ore	subwild:red_sandstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_iron_ore	subwild:red_sandstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_gold_ore	subwild:red_terracotta_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_iron_ore	subwild:red_terracotta_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_gold_ore	subwild:sandstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_iron_ore	subwild:sandstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_gold_ore	subwild:smooth_red_sandstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_iron_ore	subwild:smooth_red_sandstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_gold_ore	subwild:smooth_sandstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_iron_ore	subwild:smooth_sandstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_gold_ore	subwild:snow_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_iron_ore	subwild:snow_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_gold_ore	subwild:terracotta_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_iron_ore	subwild:terracotta_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_gold_ore	subwild:tuff_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_iron_ore	subwild:tuff_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_gold_ore	subwild:white_terracotta_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_iron_ore	subwild:white_terracotta_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_gold_ore	subwild:yellow_terracotta_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_iron_ore	subwild:yellow_terracotta_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/the_deep_void/blocks/deep_void_copper_ore	the_deep_void:deep_void_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/the_deep_void/blocks/deep_void_gold_ore	the_deep_void:deep_void_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/the_deep_void/blocks/deep_void_iron_ore	the_deep_void:deep_void_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/beige_limestone_copper_ore	unearthed:beige_limestone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/beige_limestone_gold_ore	unearthed:beige_limestone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/beige_limestone_iron_ore	unearthed:beige_limestone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/conglomerate_copper_ore	unearthed:conglomerate_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/conglomerate_gold_ore	unearthed:conglomerate_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/conglomerate_iron_ore	unearthed:conglomerate_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/dark_slate_copper_ore	unearthed:dark_slate_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/dark_slate_gold_ore	unearthed:dark_slate_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/dark_slate_iron_ore	unearthed:dark_slate_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_beige_limestone_copper_ore	unearthed:deep_beige_limestone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_beige_limestone_gold_ore	unearthed:deep_beige_limestone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_beige_limestone_iron_ore	unearthed:deep_beige_limestone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_conglomerate_copper_ore	unearthed:deep_conglomerate_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_conglomerate_gold_ore	unearthed:deep_conglomerate_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_conglomerate_iron_ore	unearthed:deep_conglomerate_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_gabbro_copper_ore	unearthed:deep_gabbro_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_gabbro_gold_ore	unearthed:deep_gabbro_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_gabbro_iron_ore	unearthed:deep_gabbro_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_granodiorite_copper_ore	unearthed:deep_granodiorite_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_granodiorite_gold_ore	unearthed:deep_granodiorite_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_granodiorite_iron_ore	unearthed:deep_granodiorite_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_grey_limestone_copper_ore	unearthed:deep_grey_limestone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_grey_limestone_gold_ore	unearthed:deep_grey_limestone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_grey_limestone_iron_ore	unearthed:deep_grey_limestone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_limestone_copper_ore	unearthed:deep_limestone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_limestone_gold_ore	unearthed:deep_limestone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_limestone_iron_ore	unearthed:deep_limestone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_mudstone_copper_ore	unearthed:deep_mudstone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_mudstone_gold_ore	unearthed:deep_mudstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_mudstone_iron_ore	unearthed:deep_mudstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_phyllite_copper_ore	unearthed:deep_phyllite_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_phyllite_gold_ore	unearthed:deep_phyllite_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_phyllite_iron_ore	unearthed:deep_phyllite_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_siltstone_copper_ore	unearthed:deep_siltstone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_siltstone_gold_ore	unearthed:deep_siltstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_siltstone_iron_ore	unearthed:deep_siltstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_white_granite_copper_ore	unearthed:deep_white_granite_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_white_granite_gold_ore	unearthed:deep_white_granite_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/deep_white_granite_iron_ore	unearthed:deep_white_granite_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/gabbro_copper_ore	unearthed:gabbro_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/gabbro_gold_ore	unearthed:gabbro_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/gabbro_iron_ore	unearthed:gabbro_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/granodiorite_copper_ore	unearthed:granodiorite_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/granodiorite_gold_ore	unearthed:granodiorite_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/granodiorite_iron_ore	unearthed:granodiorite_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/grey_limestone_copper_ore	unearthed:grey_limestone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/grey_limestone_gold_ore	unearthed:grey_limestone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/grey_limestone_iron_ore	unearthed:grey_limestone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/limestone_copper_ore	unearthed:limestone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/limestone_gold_ore	unearthed:limestone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/limestone_iron_ore	unearthed:limestone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/mudstone_copper_ore	unearthed:mudstone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/mudstone_gold_ore	unearthed:mudstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/mudstone_iron_ore	unearthed:mudstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/phyllite_copper_ore	unearthed:phyllite_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/phyllite_gold_ore	unearthed:phyllite_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/phyllite_iron_ore	unearthed:phyllite_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/rhyolite_copper_ore	unearthed:rhyolite_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/rhyolite_gold_ore	unearthed:rhyolite_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/rhyolite_iron_ore	unearthed:rhyolite_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/sandstone_copper_ore	unearthed:sandstone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/sandstone_gold_ore	unearthed:sandstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/sandstone_iron_ore	unearthed:sandstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/siltstone_copper_ore	unearthed:siltstone_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/siltstone_gold_ore	unearthed:siltstone_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/siltstone_iron_ore	unearthed:siltstone_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/slate_copper_ore	unearthed:slate_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/slate_gold_ore	unearthed:slate_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/slate_iron_ore	unearthed:slate_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/white_granite_copper_ore	unearthed:white_granite_copper_ore -> viewer shows minecraft:raw_copper	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/white_granite_gold_ore	unearthed:white_granite_gold_ore -> viewer shows minecraft:raw_gold	1	1	1
+correct: raw-metal payout	emi_loot:block_drops	emi_loot:/block_drops/unearthed/blocks/white_granite_iron_ore	unearthed:white_granite_iron_ore -> viewer shows minecraft:raw_iron	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_coal_ore	subwild:basalt_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_diamond_ore	subwild:basalt_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_emerald_ore	subwild:basalt_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_gold_ore	subwild:basalt_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_iron_ore	subwild:basalt_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_lapis_ore	subwild:basalt_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/basalt_redstone_ore	subwild:basalt_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_coal_ore	subwild:blackstone_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_diamond_ore	subwild:blackstone_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_emerald_ore	subwild:blackstone_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_gold_ore	subwild:blackstone_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_iron_ore	subwild:blackstone_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_lapis_ore	subwild:blackstone_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/blackstone_redstone_ore	subwild:blackstone_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_coal_ore	subwild:brown_terracotta_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_diamond_ore	subwild:brown_terracotta_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_emerald_ore	subwild:brown_terracotta_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_gold_ore	subwild:brown_terracotta_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_iron_ore	subwild:brown_terracotta_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_lapis_ore	subwild:brown_terracotta_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/brown_terracotta_redstone_ore	subwild:brown_terracotta_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_coal_ore	subwild:dirt_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_diamond_ore	subwild:dirt_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_emerald_ore	subwild:dirt_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_gold_ore	subwild:dirt_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_iron_ore	subwild:dirt_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_lapis_ore	subwild:dirt_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/dirt_redstone_ore	subwild:dirt_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_coal_ore	subwild:ice_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_diamond_ore	subwild:ice_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_emerald_ore	subwild:ice_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_gold_ore	subwild:ice_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_iron_ore	subwild:ice_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_lapis_ore	subwild:ice_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/ice_redstone_ore	subwild:ice_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_coal_ore	subwild:light_gray_terracotta_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_diamond_ore	subwild:light_gray_terracotta_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_emerald_ore	subwild:light_gray_terracotta_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_gold_ore	subwild:light_gray_terracotta_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_iron_ore	subwild:light_gray_terracotta_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_lapis_ore	subwild:light_gray_terracotta_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/light_gray_terracotta_redstone_ore	subwild:light_gray_terracotta_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_coal_ore	subwild:orange_terracotta_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_diamond_ore	subwild:orange_terracotta_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_emerald_ore	subwild:orange_terracotta_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_gold_ore	subwild:orange_terracotta_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_iron_ore	subwild:orange_terracotta_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_lapis_ore	subwild:orange_terracotta_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/orange_terracotta_redstone_ore	subwild:orange_terracotta_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_coal_ore	subwild:red_sandstone_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_diamond_ore	subwild:red_sandstone_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_emerald_ore	subwild:red_sandstone_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_gold_ore	subwild:red_sandstone_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_iron_ore	subwild:red_sandstone_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_lapis_ore	subwild:red_sandstone_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_sandstone_redstone_ore	subwild:red_sandstone_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_coal_ore	subwild:red_terracotta_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_diamond_ore	subwild:red_terracotta_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_emerald_ore	subwild:red_terracotta_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_gold_ore	subwild:red_terracotta_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_iron_ore	subwild:red_terracotta_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_lapis_ore	subwild:red_terracotta_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/red_terracotta_redstone_ore	subwild:red_terracotta_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_coal_ore	subwild:sandstone_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_diamond_ore	subwild:sandstone_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_emerald_ore	subwild:sandstone_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_gold_ore	subwild:sandstone_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_iron_ore	subwild:sandstone_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_lapis_ore	subwild:sandstone_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/sandstone_redstone_ore	subwild:sandstone_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_coal_ore	subwild:smooth_red_sandstone_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_diamond_ore	subwild:smooth_red_sandstone_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_emerald_ore	subwild:smooth_red_sandstone_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_gold_ore	subwild:smooth_red_sandstone_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_iron_ore	subwild:smooth_red_sandstone_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_lapis_ore	subwild:smooth_red_sandstone_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_red_sandstone_redstone_ore	subwild:smooth_red_sandstone_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_coal_ore	subwild:smooth_sandstone_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_diamond_ore	subwild:smooth_sandstone_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_emerald_ore	subwild:smooth_sandstone_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_gold_ore	subwild:smooth_sandstone_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_iron_ore	subwild:smooth_sandstone_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_lapis_ore	subwild:smooth_sandstone_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/smooth_sandstone_redstone_ore	subwild:smooth_sandstone_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_coal_ore	subwild:snow_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_diamond_ore	subwild:snow_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_emerald_ore	subwild:snow_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_gold_ore	subwild:snow_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_iron_ore	subwild:snow_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_lapis_ore	subwild:snow_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/snow_redstone_ore	subwild:snow_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_coal_ore	subwild:terracotta_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_diamond_ore	subwild:terracotta_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_emerald_ore	subwild:terracotta_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_gold_ore	subwild:terracotta_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_iron_ore	subwild:terracotta_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_lapis_ore	subwild:terracotta_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/terracotta_redstone_ore	subwild:terracotta_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_coal_ore	subwild:tuff_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_diamond_ore	subwild:tuff_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_emerald_ore	subwild:tuff_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_gold_ore	subwild:tuff_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_iron_ore	subwild:tuff_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_lapis_ore	subwild:tuff_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/tuff_redstone_ore	subwild:tuff_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_coal_ore	subwild:white_terracotta_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_diamond_ore	subwild:white_terracotta_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_emerald_ore	subwild:white_terracotta_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_gold_ore	subwild:white_terracotta_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_iron_ore	subwild:white_terracotta_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_lapis_ore	subwild:white_terracotta_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/white_terracotta_redstone_ore	subwild:white_terracotta_redstone_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_coal_ore	subwild:yellow_terracotta_coal_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_diamond_ore	subwild:yellow_terracotta_diamond_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_emerald_ore	subwild:yellow_terracotta_emerald_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_gold_ore	subwild:yellow_terracotta_gold_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_iron_ore	subwild:yellow_terracotta_iron_ore; old stack lookup still meaningful	1	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_lapis_ore	subwild:yellow_terracotta_lapis_ore; old stack lookup still meaningful	2	1	1
+fold/review: SubWild block drops	emi_loot:block_drops	emi_loot:/block_drops/subwild/blocks/yellow_terracotta_redstone_ore	subwild:yellow_terracotta_redstone_ore; old stack lookup still meaningful	2	1	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/ae2//all_quartz	retain emi:/tag/item/ae2/all_quartz	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/ae2//metal_ingots	retain emi:/tag/item/ae2/metal_ingots	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/ae2//p2p_attunements/light_p2p_tunnel	retain emi:/tag/item/ae2/p2p_attunements/light_p2p_tunnel	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/ae2//p2p_attunements/redstone_p2p_tunnel	retain emi:/tag/item/ae2/p2p_attunements/redstone_p2p_tunnel	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/aether//book_of_lore_materials	retain emi:/tag/item/aether/book_of_lore_materials	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/aether//no_skyroot_double_drops	retain emi:/tag/item/aether/no_skyroot_double_drops	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/alexscaves//ferromagnetic_items	retain emi:/tag/item/alexscaves/ferromagnetic_items	0	27	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/alexscaves//galena_gauntlet_crystallization_items	retain emi:/tag/item/alexscaves/galena_gauntlet_crystallization_items	0	30	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/alexscaves//rock_candies	retain emi:/tag/item/alexscaves/rock_candies	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/alexscaves//sea_pig_digests	retain emi:/tag/item/alexscaves/sea_pig_digests	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/ars_nouveau//golem/shard	retain emi:/tag/item/ars_nouveau/golem/shard	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/better_ore_geology//crushed_feeds	retain emi:/tag/item/better_ore_geology/crushed_feeds	0	8	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/better_ore_geology//deposit_chunks	retain emi:/tag/item/better_ore_geology/deposit_chunks	0	8	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/better_ore_geology//metal_concentrates	retain emi:/tag/item/better_ore_geology/metal_concentrates	0	15	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/better_ore_geology//rinsed_feeds	retain emi:/tag/item/better_ore_geology/rinsed_feeds	0	8	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/better_ore_geology//small_ore_chunks	retain emi:/tag/item/better_ore_geology/small_ore_chunks	0	8	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//cobblestone	retain emi:/tag/item/c/cobblestone	0	5	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//dusts	retain emi:/tag/item/c/dusts	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//gems	retain emi:/tag/item/c/gems	0	4	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//ingots	retain emi:/tag/item/c/ingots	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//nuggets	retain emi:/tag/item/c/nuggets	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//ores	retain emi:/tag/item/c/ores	0	415	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//red_sandstone_blocks	retain emi:/tag/item/c/red_sandstone_blocks	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//sandstone_blocks	retain emi:/tag/item/c/sandstone_blocks	0	4	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//stone	retain emi:/tag/item/c/stone	0	57	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/c//uncolored_sandstone_blocks	retain emi:/tag/item/c/uncolored_sandstone_blocks	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/cataclysm//bone_item	retain emi:/tag/item/cataclysm/bone_item	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/cold_sweat//boiler_craftable_deepslate	retain emi:/tag/item/cold_sweat/boiler_craftable_deepslate	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/cold_sweat//icebox_valid	retain emi:/tag/item/cold_sweat/icebox_valid	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/andesite	retain emi:/tag/item/create/stone_types/andesite	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/asurine	retain emi:/tag/item/create/stone_types/asurine	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/calcite	retain emi:/tag/item/create/stone_types/calcite	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/crimsite	retain emi:/tag/item/create/stone_types/crimsite	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/deepslate	retain emi:/tag/item/create/stone_types/deepslate	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/diorite	retain emi:/tag/item/create/stone_types/diorite	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/dripstone	retain emi:/tag/item/create/stone_types/dripstone	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/granite	retain emi:/tag/item/create/stone_types/granite	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/limestone	retain emi:/tag/item/create/stone_types/limestone	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/ochrum	retain emi:/tag/item/create/stone_types/ochrum	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/scorchia	retain emi:/tag/item/create/stone_types/scorchia	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/scoria	retain emi:/tag/item/create/stone_types/scoria	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/create//stone_types/veridium	retain emi:/tag/item/create/stone_types/veridium	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/createaddition//plants	retain emi:/tag/item/createaddition/plants	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/diet//carbs	retain emi:/tag/item/diet/carbs	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/diet//ingredients	retain emi:/tag/item/diet/ingredients	0	652	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/diet//proteins	retain emi:/tag/item/diet/proteins	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/diet//sugars	retain emi:/tag/item/diet/sugars	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/excavated_variants//better_ore_geology_subwild_lining_ores	retain emi:/tag/item/excavated_variants/better_ore_geology_subwild_lining_ores	0	994	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/excavated_variants//better_ore_geology_subwild_lining_stones	retain emi:/tag/item/excavated_variants/better_ore_geology_subwild_lining_stones	0	57	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/excavated_variants//geological_wasteland_ores	retain emi:/tag/item/excavated_variants/geological_wasteland_ores	0	496	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/excavated_variants//gravel_ores	retain emi:/tag/item/excavated_variants/gravel_ores	0	8	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/excavated_variants//nether_ores	retain emi:/tag/item/excavated_variants/nether_ores	0	89	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/excavated_variants//nether_stones	retain emi:/tag/item/excavated_variants/nether_stones	0	5	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/excavated_variants//stone_ores	retain emi:/tag/item/excavated_variants/stone_ores	0	1482	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/excavated_variants//stone_stones	retain emi:/tag/item/excavated_variants/stone_stones	0	34	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//bones	retain emi:/tag/item/forge/bones	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//budding	retain emi:/tag/item/forge/budding	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//buds	retain emi:/tag/item/forge/buds	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//cobblestone	retain emi:/tag/item/forge/cobblestone	0	8	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//cobblestone/mossy	retain emi:/tag/item/forge/cobblestone/mossy	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//cobblestone/normal	retain emi:/tag/item/forge/cobblestone/normal	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//deepslate	retain emi:/tag/item/forge/deepslate	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//dusts	retain emi:/tag/item/forge/dusts	0	5	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//dusts/sulfur	retain emi:/tag/item/forge/dusts/sulfur	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//food	retain emi:/tag/item/forge/food	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//gems	retain emi:/tag/item/forge/gems	0	11	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//gems/certus_quartz	retain emi:/tag/item/forge/gems/certus_quartz	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//gems/emerald	retain emi:/tag/item/forge/gems/emerald	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//gems/quartz	retain emi:/tag/item/forge/gems/quartz	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//gravel	retain emi:/tag/item/forge/gravel	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ingots	retain emi:/tag/item/forge/ingots	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//normal_stone	retain emi:/tag/item/forge/normal_stone	0	64	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//nuggets	retain emi:/tag/item/forge/nuggets	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//obsidian	retain emi:/tag/item/forge/obsidian	0	4	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores	retain emi:/tag/item/forge/ores	0	537	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/blazing_quartz	retain emi:/tag/item/forge/ores/blazing_quartz	0	5	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/coal	retain emi:/tag/item/forge/ores/coal	0	20	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/cthonic_gold	retain emi:/tag/item/forge/ores/cthonic_gold	0	40	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/diamond	retain emi:/tag/item/forge/ores/diamond	0	46	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/emerald	retain emi:/tag/item/forge/ores/emerald	0	46	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/gold	retain emi:/tag/item/forge/ores/gold	0	21	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/iceandfire_sapphire	retain emi:/tag/item/forge/ores/iceandfire_sapphire	0	40	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/iesnium	retain emi:/tag/item/forge/ores/iesnium	0	6	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/iron	retain emi:/tag/item/forge/ores/iron	0	21	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/jade	retain emi:/tag/item/forge/ores/jade	0	41	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/lapis	retain emi:/tag/item/forge/ores/lapis	0	46	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/natural_quartz	retain emi:/tag/item/forge/ores/natural_quartz	0	39	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/quartz	retain emi:/tag/item/forge/ores/quartz	0	8	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/redstone	retain emi:/tag/item/forge/ores/redstone	0	20	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/silver	retain emi:/tag/item/forge/ores/silver	0	4	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/soulstone	retain emi:/tag/item/forge/ores/soulstone	0	39	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/wanderlite	retain emi:/tag/item/forge/ores/wanderlite	0	3	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores/zinc	retain emi:/tag/item/forge/ores/zinc	0	41	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores_in_ground/deepslate	retain emi:/tag/item/forge/ores_in_ground/deepslate	0	9	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores_in_ground/netherrack	retain emi:/tag/item/forge/ores_in_ground/netherrack	0	3	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//ores_in_ground/stone	retain emi:/tag/item/forge/ores_in_ground/stone	0	10	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//raw_materials	retain emi:/tag/item/forge/raw_materials	0	6	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//raw_materials/silver	retain emi:/tag/item/forge/raw_materials/silver	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//raw_nuggets/knightmetal	retain emi:/tag/item/forge/raw_nuggets/knightmetal	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//sandstone	retain emi:/tag/item/forge/sandstone	0	12	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//stone	retain emi:/tag/item/forge/stone	0	71	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/forge//storage_blocks	retain emi:/tag/item/forge/storage_blocks	0	9	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/goety//black_book_craft	retain emi:/tag/item/goety/black_book_craft	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/goety//cursed_ingot_craft	retain emi:/tag/item/goety/cursed_ingot_craft	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/goety//full_blackstone_craft	retain emi:/tag/item/goety/full_blackstone_craft	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/goety//full_stone_craft	retain emi:/tag/item/goety/full_stone_craft	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/kubejs//furnace_materials	retain emi:/tag/item/kubejs/furnace_materials	0	79	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/kubejs//geology_payment/black_shale	retain emi:/tag/item/kubejs/geology_payment/black_shale	0	123	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/kubejs//geology_payment/ironstone	retain emi:/tag/item/kubejs/geology_payment/ironstone	0	124	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/kubejs//grout_linings	retain emi:/tag/item/kubejs/grout_linings	0	109	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/kubejs//primitive_tcon_bones	retain emi:/tag/item/kubejs/primitive_tcon_bones	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/kubejs//primitive_tcon_tool_materials	retain emi:/tag/item/kubejs/primitive_tcon_tool_materials	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/malum//prospectors_treasure	retain emi:/tag/item/malum/prospectors_treasure	0	568	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//beacon_payment_items	retain emi:/tag/item/minecraft/beacon_payment_items	0	8	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//coal_ores	retain emi:/tag/item/minecraft/coal_ores	0	3	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//coals	retain emi:/tag/item/minecraft/coals	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//copper_ores	retain emi:/tag/item/minecraft/copper_ores	0	3	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//diamond_ores	retain emi:/tag/item/minecraft/diamond_ores	0	29	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//dirt	retain emi:/tag/item/minecraft/dirt	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//emerald_ores	retain emi:/tag/item/minecraft/emerald_ores	0	29	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//gold_ores	retain emi:/tag/item/minecraft/gold_ores	0	4	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//iron_ores	retain emi:/tag/item/minecraft/iron_ores	0	4	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//lapis_ores	retain emi:/tag/item/minecraft/lapis_ores	0	29	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//piglin_loved	retain emi:/tag/item/minecraft/piglin_loved	0	7	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//quartz_ores	retain emi:/tag/item/minecraft/quartz_ores	0	5	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//redstone_ores	retain emi:/tag/item/minecraft/redstone_ores	0	3	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//stone_crafting_materials	retain emi:/tag/item/minecraft/stone_crafting_materials	0	64	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//stone_tool_materials	retain emi:/tag/item/minecraft/stone_tool_materials	0	64	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//terracotta	retain emi:/tag/item/minecraft/terracotta	0	7	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/minecraft//trim_materials	retain emi:/tag/item/minecraft/trim_materials	0	22	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/morered//red_alloyable_ingots	retain emi:/tag/item/morered/red_alloyable_ingots	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/natures_spirit//chalk	retain emi:/tag/item/natures_spirit/chalk	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/natures_spirit//kaolin	retain emi:/tag/item/natures_spirit/kaolin	0	5	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/oc2r//tool_materials	retain emi:/tag/item/oc2r/tool_materials	0	67	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/occultism//miners/ores	retain emi:/tag/item/occultism/miners/ores	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/pneumaticcraft//upgrade_components	retain emi:/tag/item/pneumaticcraft/upgrade_components	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/pneumaticcraft//wiring	retain emi:/tag/item/pneumaticcraft/wiring	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/quark//corundum	retain emi:/tag/item/quark/corundum	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/quark//stone_tool_materials	retain emi:/tag/item/quark/stone_tool_materials	0	80	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/subwild//coal_ores	retain emi:/tag/item/subwild/coal_ores	0	17	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/subwild//diamond_ores	retain emi:/tag/item/subwild/diamond_ores	0	17	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/subwild//emerald_ores	retain emi:/tag/item/subwild/emerald_ores	0	17	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/subwild//gold_ores	retain emi:/tag/item/subwild/gold_ores	0	17	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/subwild//iron_ores	retain emi:/tag/item/subwild/iron_ores	0	17	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/subwild//lapis_ores	retain emi:/tag/item/subwild/lapis_ores	0	17	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/subwild//molten_blocks	retain emi:/tag/item/subwild/molten_blocks	0	11	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/subwild//redstone_ores	retain emi:/tag/item/subwild/redstone_ores	0	17	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/supplementaries//blackboard_black	retain emi:/tag/item/supplementaries/blackboard_black	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/supplementaries//blackboard_white	retain emi:/tag/item/supplementaries/blackboard_white	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/supplementaries//hourglass_dusts	retain emi:/tag/item/supplementaries/hourglass_dusts	0	5	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/tconstruct//chrysophilite_ores	retain emi:/tag/item/tconstruct/chrysophilite_ores	0	21	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/tconstruct//non_singular_ore_rates	retain emi:/tag/item/tconstruct/non_singular_ore_rates	0	7	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/tconstruct//stoneshields	retain emi:/tag/item/tconstruct/stoneshields	0	91	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/tconstruct//workstation_rock	retain emi:/tag/item/tconstruct/workstation_rock	0	76	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/the_bumblezone//bee_queen/disallowed_random_bonus_trade_items	retain emi:/tag/item/the_bumblezone/bee_queen/disallowed_random_bonus_trade_items	0	9	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/the_bumblezone//crystalline_flower/xp_2_when_consumed	retain emi:/tag/item/the_bumblezone/crystalline_flower/xp_2_when_consumed	0	6	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/the_bumblezone//crystalline_flower/xp_5_when_consumed	retain emi:/tag/item/the_bumblezone/crystalline_flower/xp_5_when_consumed	0	3	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/the_bumblezone//essence/calming_arena/drowned_bonus_held_item	retain emi:/tag/item/the_bumblezone/essence/calming_arena/drowned_bonus_held_item	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/the_bumblezone//repair_items/crystal_cannon	retain emi:/tag/item/the_bumblezone/repair_items/crystal_cannon	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/the_bumblezone//repair_items/stinger_spear	retain emi:/tag/item/the_bumblezone/repair_items/stinger_spear	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/the_deep_void//glutton_tier1	retain emi:/tag/item/the_deep_void/glutton_tier1	0	1	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/the_deep_void//glutton_tier3	retain emi:/tag/item/the_deep_void/glutton_tier3	0	2	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//coal_ores	retain emi:/tag/item/unearthed/coal_ores	0	24	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//copper_ores	retain emi:/tag/item/unearthed/copper_ores	0	24	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//diamond_ores	retain emi:/tag/item/unearthed/diamond_ores	0	25	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//emerald_ores	retain emi:/tag/item/unearthed/emerald_ores	0	24	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//gold_ores	retain emi:/tag/item/unearthed/gold_ores	0	24	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//igneous	retain emi:/tag/item/unearthed/igneous	0	19	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//iron_ores	retain emi:/tag/item/unearthed/iron_ores	0	24	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//lapis_ores	retain emi:/tag/item/unearthed/lapis_ores	0	24	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//metamorphic	retain emi:/tag/item/unearthed/metamorphic	0	11	0
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//redstone_ores	retain emi:/tag/item/unearthed/redstone_ores	0	24	1
+hide: duplicate item-tag listing	minecraft:tag_recipes/item	jei:/unearthed//sedimentary	retain emi:/tag/item/unearthed/sedimentary	0	19	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/ae2/blasting/sky_stone_block	keep backing ae2:blasting/sky_stone_block	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/ae2/smelting/silicon_from_certus_quartz_dust	keep backing ae2:smelting/silicon_from_certus_quartz_dust	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/ae2/smelting/smooth_sky_stone_block	keep backing ae2:smelting/smooth_sky_stone_block	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/aether/ambrosium_shard_from_smelting	keep backing aether:ambrosium_shard_from_smelting	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/aether/zanite_gemstone_from_smelting	keep backing aether:zanite_gemstone_from_smelting	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/alexscaves/furnace/coal_from_coprolith_ore_smelting	keep backing alexscaves:furnace/coal_from_coprolith_ore_smelting	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/alexscaves/furnace/redstone_from_guanostone_ore_smelting	keep backing alexscaves:furnace/redstone_from_guanostone_ore_smelting	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/alexscaves/furnace/scrap_metal_smelting	keep backing alexscaves:furnace/scrap_metal_smelting	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/alexscaves/furnace/smooth_bone_smelting	keep backing alexscaves:furnace/smooth_bone_smelting	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/create/smelting/scoria	keep backing create:smelting/scoria	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/create/smelting/veridium	keep backing create:smelting/veridium	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/goety/jade_from_smelting_jade_ore.json	keep backing goety:jade_from_smelting_jade_ore.json	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/iceandfire/furnace/frozen_cobblestone	keep backing iceandfire:furnace/frozen_cobblestone	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/iceandfire/furnace/frozen_gravel	keep backing iceandfire:furnace/frozen_gravel	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/iceandfire/furnace/frozen_stone	keep backing iceandfire:furnace/frozen_stone	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/iceandfire/furnace/sapphire	keep backing iceandfire:furnace/sapphire	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/blazing_quartz_from_smelting	keep backing malum:blazing_quartz_from_smelting	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/brilliance_from_deepslate_smelting	keep backing malum:brilliance_from_deepslate_smelting	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/brilliance_from_raw_smelting	keep backing malum:brilliance_from_raw_smelting	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/brilliance_from_smelting	keep backing malum:brilliance_from_smelting	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/natural_quartz_from_deepslate_smelting	keep backing malum:natural_quartz_from_deepslate_smelting	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/natural_quartz_from_smelting	keep backing malum:natural_quartz_from_smelting	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/soulstone_from_deepslate_smelting	keep backing malum:soulstone_from_deepslate_smelting	0	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/soulstone_from_raw_smelting	keep backing malum:soulstone_from_raw_smelting	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/malum/soulstone_from_smelting	keep backing malum:soulstone_from_smelting	0	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/brick	keep backing minecraft:brick	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/brown_glazed_terracotta	keep backing minecraft:brown_glazed_terracotta	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/coal_from_smelting_coal_ore	keep backing minecraft:coal_from_smelting_coal_ore	1	24	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/coal_from_smelting_deepslate_coal_ore	keep backing minecraft:coal_from_smelting_deepslate_coal_ore	1	20	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/deepslate	keep backing minecraft:deepslate	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/diamond_from_smelting_deepslate_diamond_ore	keep backing minecraft:diamond_from_smelting_deepslate_diamond_ore	1	46	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/diamond_from_smelting_diamond_ore	keep backing minecraft:diamond_from_smelting_diamond_ore	1	25	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/emerald_from_smelting_deepslate_emerald_ore	keep backing minecraft:emerald_from_smelting_deepslate_emerald_ore	1	46	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/emerald_from_smelting_emerald_ore	keep backing minecraft:emerald_from_smelting_emerald_ore	1	24	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/lapis_lazuli_from_smelting_deepslate_lapis_ore	keep backing minecraft:lapis_lazuli_from_smelting_deepslate_lapis_ore	1	46	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/lapis_lazuli_from_smelting_lapis_ore	keep backing minecraft:lapis_lazuli_from_smelting_lapis_ore	1	24	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/light_gray_glazed_terracotta	keep backing minecraft:light_gray_glazed_terracotta	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/nether_brick	keep backing minecraft:nether_brick	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/netherite_scrap	keep backing minecraft:netherite_scrap	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/orange_glazed_terracotta	keep backing minecraft:orange_glazed_terracotta	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/quartz	keep backing minecraft:quartz	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/red_glazed_terracotta	keep backing minecraft:red_glazed_terracotta	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/redstone_from_smelting_deepslate_redstone_ore	keep backing minecraft:redstone_from_smelting_deepslate_redstone_ore	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/redstone_from_smelting_redstone_ore	keep backing minecraft:redstone_from_smelting_redstone_ore	1	24	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/smooth_basalt	keep backing minecraft:smooth_basalt	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/smooth_red_sandstone	keep backing minecraft:smooth_red_sandstone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/smooth_sandstone	keep backing minecraft:smooth_sandstone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/smooth_stone	keep backing minecraft:smooth_stone	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/stone	keep backing minecraft:stone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/terracotta	keep backing minecraft:terracotta	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/white_glazed_terracotta	keep backing minecraft:white_glazed_terracotta	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/minecraft/yellow_glazed_terracotta	keep backing minecraft:yellow_glazed_terracotta	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/natures_spirit/smooth_pink_sandstone	keep backing natures_spirit:smooth_pink_sandstone	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/natures_spirit/travertine	keep backing natures_spirit:travertine	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/occultism/smelting/burnt_otherstone	keep backing occultism:smelting/burnt_otherstone	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/projectvibrantjourneys/glowcap_to_glowstone_dust	keep backing projectvibrantjourneys:glowcap_to_glowstone_dust	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/quark/tweaks/smelting/bone_meal_utility	keep backing quark:tweaks/smelting/bone_meal_utility	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/subwild/coal_from_expedition_ores	keep backing subwild:coal_from_expedition_ores	1	17	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/subwild/diamond_from_expedition_ores	keep backing subwild:diamond_from_expedition_ores	1	17	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/subwild/emerald_from_expedition_ores	keep backing subwild:emerald_from_expedition_ores	1	17	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/subwild/lapis_from_expedition_ores	keep backing subwild:lapis_from_expedition_ores	1	17	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/subwild/redstone_from_expedition_ores	keep backing subwild:redstone_from_expedition_ores	1	17	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/supplementaries/ash_brick	keep backing supplementaries:ash_brick	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_bumblezone/cobblestone_smelting_sugar_infused_cobblestone	keep backing the_bumblezone:cobblestone_smelting_sugar_infused_cobblestone	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_bumblezone/sticky_honey_residue/from_smelting_honey_crystal_shards	keep backing the_bumblezone:sticky_honey_residue/from_smelting_honey_crystal_shards	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_bumblezone/stone_smelting_sugar_infused_stone	keep backing the_bumblezone:stone_smelting_sugar_infused_stone	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/bismuth_ore_furnace	keep backing the_deep_void:bismuth_ore_furnace	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/bloodstone_ore_smelting	keep backing the_deep_void:bloodstone_ore_smelting	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/cinnabar_ore_furnace	keep backing the_deep_void:cinnabar_ore_furnace	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/deep_void_diamond_ore_furnace	keep backing the_deep_void:deep_void_diamond_ore_furnace	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/deep_void_lapis_ore_furnace	keep backing the_deep_void:deep_void_lapis_ore_furnace	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/deep_void_redstone_ore_furnace	keep backing the_deep_void:deep_void_redstone_ore_furnace	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/fossilized_flesh_furnace	keep backing the_deep_void:fossilized_flesh_furnace	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/lavendite_ore_furnace	keep backing the_deep_void:lavendite_ore_furnace	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/the_deep_void/onyx_ore_furnace	keep backing the_deep_void:onyx_ore_furnace	1	1	1
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/beige_limestone_from_cobbled_beige_limestone	keep backing unearthed:beige_limestone_from_cobbled_beige_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/beige_limestone_from_dead_horn_coral_block	keep backing unearthed:beige_limestone_from_dead_horn_coral_block	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/dark_slate_from_cobbled_dark_slate	keep backing unearthed:dark_slate_from_cobbled_dark_slate	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/deep_beige_limestone_from_cobbled_deep_beige_limestone	keep backing unearthed:deep_beige_limestone_from_cobbled_deep_beige_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/deep_grey_limestone_from_cobbled_deep_grey_limestone	keep backing unearthed:deep_grey_limestone_from_cobbled_deep_grey_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/deep_limestone_from_cobbled_deep_limestone	keep backing unearthed:deep_limestone_from_cobbled_deep_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/deep_phyllite_from_cobbled_deep_phyllite	keep backing unearthed:deep_phyllite_from_cobbled_deep_phyllite	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/deepslate_from_cobbled_deepslate	keep backing unearthed:deepslate_from_cobbled_deepslate	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/dolomite_from_dead_brain_coral	keep backing unearthed:dolomite_from_dead_brain_coral	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/grey_limestone_from_cobbled_grey_limestone	keep backing unearthed:grey_limestone_from_cobbled_grey_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/grey_limestone_from_dead_tube_coral	keep backing unearthed:grey_limestone_from_dead_tube_coral	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/limestone_from_cobbled_limestone	keep backing unearthed:limestone_from_cobbled_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/limestone_from_dead_bubble_coral	keep backing unearthed:limestone_from_dead_bubble_coral	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/limestone_from_dead_fire_coral	keep backing unearthed:limestone_from_dead_fire_coral	1	0	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/marble_from_beige_limestone	keep backing unearthed:marble_from_beige_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/marble_from_grey_limestone	keep backing unearthed:marble_from_grey_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/marble_from_limestone	keep backing unearthed:marble_from_limestone	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/phyllite_from_cobbled_phyllite	keep backing unearthed:phyllite_from_cobbled_phyllite	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/slate_from_cobbled_slate	keep backing unearthed:slate_from_cobbled_slate	1	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/unearthed/smooth_siltstone_from_siltstone	keep backing unearthed:smooth_siltstone_from_siltstone	0	1	0
+hide: retired station display	jumbofurnace:jumbo_smelting	jei:/upgrade_aquatic/nautilus_shell_from_smelting_embedded_ammonite	keep backing upgrade_aquatic:nautilus_shell_from_smelting_embedded_ammonite	0	1	0
+hide: unattached placement	emi_ores:geode	emi_ores:/geode/hexerei/selenite_geode_placed	hexerei:selenite_geode_placed	2	0	0
+hide: unattached placement	emi_ores:geode	emi_ores:/geode/malum/deepslate_quartz_geode	malum:deepslate_quartz_geode	3	0	1
+hide: unattached placement	emi_ores:geode	emi_ores:/geode/malum/quartz_geode	malum:quartz_geode	1	0	0
+hide: unattached placement	emi_ores:geode	emi_ores:/geode/tconstruct/earth_geode	tconstruct:earth_geode	4	0	0
+hide: unattached placement	emi_ores:geode	emi_ores:/geode/tconstruct/ichor_geode	tconstruct:ichor_geode	4	0	0
+hide: unattached placement	emi_ores:geode	emi_ores:/geode/tconstruct/sky_geode	tconstruct:sky_geode	4	0	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/born_in_chaos_v1/infected_deepslate_diamond_ore_feature	born_in_chaos_v1:infected_deepslate_diamond_ore_feature	1	1	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/born_in_chaos_v1/infected_diamond_ore_feature	born_in_chaos_v1:infected_diamond_ore_feature	1	1	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/create/zinc_ore	create:zinc_ore	1	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/fallout_wastelands_/tin_ore	fallout_wastelands_:tin_ore	1	0	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/iceandfire/silver_ore	iceandfire:silver_ore	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/kubejs/better_dimension_fonts_blazing_quartz_ore	kubejs:better_dimension_fonts_blazing_quartz_ore	0	3	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/kubejs/better_dimension_fonts_brilliant_ore	kubejs:better_dimension_fonts_brilliant_ore	0	1	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/kubejs/better_dimension_fonts_jade_ore	kubejs:better_dimension_fonts_jade_ore	0	1	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/kubejs/better_dimension_fonts_natural_quartz_ore	kubejs:better_dimension_fonts_natural_quartz_ore	0	1	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/malum/cthonic_gold_ore	malum:cthonic_gold_ore	1	14	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/malum/ore_soulstone	malum:ore_soulstone	1	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_ancient_debris_large	minecraft:ore_ancient_debris_large	1	3	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_coal_lower	minecraft:ore_coal_lower	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_coal_upper	minecraft:ore_coal_upper	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_copper	minecraft:ore_copper	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_copper_large	minecraft:ore_copper_large	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_debris_small	minecraft:ore_debris_small	1	3	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_gold	minecraft:ore_gold	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_gold_deltas	minecraft:ore_gold_deltas	1	1	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_gold_extra	minecraft:ore_gold_extra	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_gold_lower	minecraft:ore_gold_lower	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_gold_nether	minecraft:ore_gold_nether	1	1	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_iron_middle	minecraft:ore_iron_middle	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_iron_small	minecraft:ore_iron_small	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_iron_upper	minecraft:ore_iron_upper	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_redstone	minecraft:ore_redstone	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/minecraft/ore_redstone_lower	minecraft:ore_redstone_lower	2	19	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_coal_lower	natures_spirit:ores/ore_coal_lower	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_coal_upper	natures_spirit:ores/ore_coal_upper	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_copper	natures_spirit:ores/ore_copper	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_copper_large	natures_spirit:ores/ore_copper_large	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_gold	natures_spirit:ores/ore_gold	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_gold_extra	natures_spirit:ores/ore_gold_extra	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_gold_lower	natures_spirit:ores/ore_gold_lower	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_iron_middle	natures_spirit:ores/ore_iron_middle	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_iron_small	natures_spirit:ores/ore_iron_small	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_iron_upper	natures_spirit:ores/ore_iron_upper	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_redstone	natures_spirit:ores/ore_redstone	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_redstone_extra	natures_spirit:ores/ore_redstone_extra	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/natures_spirit/ores/ore_redstone_lower	natures_spirit:ores/ore_redstone_lower	3	22	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/occultism/ore_iesnium	occultism:ore_iesnium	0	3	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/occultism/ore_silver	occultism:ore_silver	1	5	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/occultism/ore_silver_deepslate	occultism:ore_silver_deepslate	1	14	0
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/tconstruct/cobalt_ore_large	tconstruct:cobalt_ore_large	1	1	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/tconstruct/cobalt_ore_small	tconstruct:cobalt_ore_small	1	1	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/twilightforest/legacy_coal_ore	twilightforest:legacy_coal_ore	1	5	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/twilightforest/legacy_copper_ore	twilightforest:legacy_copper_ore	1	5	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/twilightforest/legacy_gold_ore	twilightforest:legacy_gold_ore	1	5	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/twilightforest/legacy_iron_ore	twilightforest:legacy_iron_ore	1	5	1
+hide: unattached placement	emi_ores:oregen	emi_ores:/ore/twilightforest/legacy_redstone_ore	twilightforest:legacy_redstone_ore	1	5	1
+optional: hide technical listing	minecraft:tag_recipes/block	jei:/better_compat_fixes//death_worm_burrowable	predicate, not an item transformation; retain backing tag	0	1924	1
+optional: hide technical listing	minecraft:tag_recipes/block	jei:/goety//redstone_cube_detect	predicate, not an item transformation; retain backing tag	0	1918	1
+optional: hide technical listing	minecraft:tag_recipes/block	jei:/incontrol//cave_block	predicate, not an item transformation; retain backing tag	0	1812	1
+optional: hide technical listing	minecraft:tag_recipes/block	jei:/projectvibrantjourneys//groundcover_cannot_generate_on	predicate, not an item transformation; retain backing tag	0	1751	1
+optional: hide technical listing	minecraft:tag_recipes/block	jei:/twilightforest//druid_projectile_replaceable	predicate, not an item transformation; retain backing tag	0	1788	1

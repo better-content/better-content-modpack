@@ -3,7 +3,7 @@ package com.bettercontent.tests
 import java.time.Duration
 
 enum class SessionTier(val selector: String) {
-    SMOKE("smoke"), OVERWORLD_TELE_SOAK("overworld-tele-soak"), TELE_SOAK("tele-soak"), DIMENSION_FONTS("dimension-fonts");
+    SMOKE("smoke"), OVERWORLD_TELE_SOAK("overworld-tele-soak"), TELE_SOAK("tele-soak"), DIMENSION_FONTS("dimension-fonts"), EMI_PAGES("emi-pages");
 
     val isTeleSoak: Boolean get() = this == OVERWORLD_TELE_SOAK || this == TELE_SOAK
 }
@@ -47,6 +47,7 @@ internal fun runLifecycle(request: SessionRequest, driver: SessionDriver, clock:
     driver.awaitClientJoined()
     driver.heartbeat()
     when (request.tier) {
+        SessionTier.EMI_PAGES -> (driver as? EmiPagesDriver ?: error("EMI sweep requires a real client")).testEmiPages()
         SessionTier.DIMENSION_FONTS -> (driver as? DimensionFontDriver ?: error("Font suite requires a real-client Font driver")).testDimensionFonts()
         SessionTier.TELE_SOAK, SessionTier.OVERWORLD_TELE_SOAK -> runTeleSoak(
             driver as? TeleSoakDriver ?: error("Tele Soak requires an instrumented real-client driver"),

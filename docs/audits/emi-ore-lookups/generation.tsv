@@ -1,0 +1,196 @@
+placed_feature	reported_biomes	display_id_seen_in_sweep	action_for_this_display
+aether:aether_dirt_ore	4	—	not a stale-placement candidate
+aether:ambrosium_ore	4	emi_ores:/ore/aether/ambrosium_ore	not a stale-placement candidate
+aether:gravitite_ore	4	emi_ores:/ore/aether/gravitite_ore	not a stale-placement candidate
+aether:gravitite_ore_buried	4	emi_ores:/ore/aether/gravitite_ore_buried	not a stale-placement candidate
+aether:icestone_ore	4	emi_ores:/ore/aether/icestone_ore	not a stale-placement candidate
+aether:zanite_ore	4	emi_ores:/ore/aether/zanite_ore	not a stale-placement candidate
+alexscaves:coprolith_coal_ore	1	emi_ores:/ore/alexscaves/coprolith_coal_ore	not a stale-placement candidate
+alexscaves:dirt_replace_packed_mud	1	—	not a stale-placement candidate
+alexscaves:galena_iron_ore	1	emi_ores:/ore/alexscaves/galena_iron_ore	not a stale-placement candidate
+alexscaves:guanostone_redstone_ore	1	emi_ores:/ore/alexscaves/guanostone_redstone_ore	not a stale-placement candidate
+alexscaves:metal_swarf	1	emi_ores:/ore/alexscaves/metal_swarf	not a stale-placement candidate
+alexscaves:metal_swarf_replace_mud	1	emi_ores:/ore/alexscaves/metal_swarf_replace_mud	not a stale-placement candidate
+alexscaves:moss_replace_grass	1	—	not a stale-placement candidate
+alexscaves:packed_mud_replace_dirt	1	—	not a stale-placement candidate
+alexscaves:radrock_uranium_ore	1	emi_ores:/ore/alexscaves/radrock_uranium_ore	not a stale-placement candidate
+alexscaves:unrefined_waste_replace_mud	1	emi_ores:/ore/alexscaves/unrefined_waste_replace_mud	not a stale-placement candidate
+born_in_chaos_v1:black_argillite	110	emi_ores:/ore/born_in_chaos_v1/black_argillite	not a stale-placement candidate
+born_in_chaos_v1:infected_deepslate_diamond_ore_feature	0	emi_ores:/ore/born_in_chaos_v1/infected_deepslate_diamond_ore_feature	hide unattached placement
+born_in_chaos_v1:infected_diamond_ore_feature	0	emi_ores:/ore/born_in_chaos_v1/infected_diamond_ore_feature	hide unattached placement
+create:zinc_ore	0	emi_ores:/ore/create/zinc_ore	hide unattached placement
+fallout_wastelands_:lead_ore	2	emi_ores:/ore/fallout_wastelands_/lead_ore	not a stale-placement candidate
+fallout_wastelands_:rockydirt	188	—	not a stale-placement candidate
+fallout_wastelands_:tin_ore	0	emi_ores:/ore/fallout_wastelands_/tin_ore	hide unattached placement
+fallout_wastelands_:uranium_ore	2	emi_ores:/ore/fallout_wastelands_/uranium_ore	not a stale-placement candidate
+fallout_wastelands_:waste_sand	1	—	not a stale-placement candidate
+fallout_wastelands_:wasteland_aluminum_ore	2	emi_ores:/ore/fallout_wastelands_/wasteland_aluminum_ore	not a stale-placement candidate
+fallout_wastelands_:wasteland_cobblestone	2	—	not a stale-placement candidate
+fallout_wastelands_:wasteland_dirt	3	emi_ores:/ore/fallout_wastelands_/wasteland_dirt	not a stale-placement candidate
+fallout_wastelands_:wasteland_goldore	0	—	review outside matched lookups
+fallout_wastelands_:wasteland_road_block	1	—	not a stale-placement candidate
+fallout_wastelands_:wasteland_stone	1	emi_ores:/ore/fallout_wastelands_/wasteland_stone	not a stale-placement candidate
+fallout_wastelands_:wastelandcoalore	0	—	review outside matched lookups
+fallout_wastelands_:wastelandcopperore	0	—	review outside matched lookups
+fallout_wastelands_:wastelanddiamondore	2	emi_ores:/ore/fallout_wastelands_/wastelanddiamondore	not a stale-placement candidate
+fallout_wastelands_:wastelanddrydirt	1	—	not a stale-placement candidate
+fallout_wastelands_:wastelandemeraldore	2	emi_ores:/ore/fallout_wastelands_/wastelandemeraldore	not a stale-placement candidate
+fallout_wastelands_:wastelandgrassblock	1	—	not a stale-placement candidate
+fallout_wastelands_:wastelandgravel	1	—	not a stale-placement candidate
+fallout_wastelands_:wastelandhardstone	1	emi_ores:/ore/fallout_wastelands_/wastelandhardstone	not a stale-placement candidate
+fallout_wastelands_:wastelandironore	0	—	review outside matched lookups
+fallout_wastelands_:wastelandlapisore	2	emi_ores:/ore/fallout_wastelands_/wastelandlapisore	not a stale-placement candidate
+goety:jade_ore	18	emi_ores:/ore/goety/jade_ore	not a stale-placement candidate
+hexerei:selenite_geode_placed	0	emi_ores:/geode/hexerei/selenite_geode_placed	hide unattached placement
+iceandfire:sapphire_ore	14	emi_ores:/ore/iceandfire/sapphire_ore	not a stale-placement candidate
+iceandfire:silver_ore	0	emi_ores:/ore/iceandfire/silver_ore	hide unattached placement
+immersive_weathering:dry_lakebed	4	—	not a stale-placement candidate
+immersive_weathering:dry_lakebed_large	4	—	not a stale-placement candidate
+immersive_weathering:earthen_clay	7	—	not a stale-placement candidate
+immersive_weathering:loam	6	—	not a stale-placement candidate
+immersive_weathering:permafrost	9	emi_ores:/ore/immersive_weathering/permafrost	not a stale-placement candidate
+immersive_weathering:sandy_dirt	8	—	not a stale-placement candidate
+immersive_weathering:silt	4	emi_ores:/ore/immersive_weathering/silt	not a stale-placement candidate
+kubejs:better_dimension_fonts_blazing_quartz_ore	0	emi_ores:/ore/kubejs/better_dimension_fonts_blazing_quartz_ore	hide unattached placement
+kubejs:better_dimension_fonts_brilliant_ore	0	emi_ores:/ore/kubejs/better_dimension_fonts_brilliant_ore	hide unattached placement
+kubejs:better_dimension_fonts_cthonic_gold_ore	15	emi_ores:/ore/kubejs/better_dimension_fonts_cthonic_gold_ore	not a stale-placement candidate
+kubejs:better_dimension_fonts_hexerei_selenite_geode	4	emi_ores:/geode/kubejs/better_dimension_fonts_hexerei_selenite_geode	not a stale-placement candidate
+kubejs:better_dimension_fonts_iesnium_ore	5	emi_ores:/ore/kubejs/better_dimension_fonts_iesnium_ore	not a stale-placement candidate
+kubejs:better_dimension_fonts_jade_ore	0	emi_ores:/ore/kubejs/better_dimension_fonts_jade_ore	hide unattached placement
+kubejs:better_dimension_fonts_malum_deepslate_quartz_geode	15	emi_ores:/geode/kubejs/better_dimension_fonts_malum_deepslate_quartz_geode	not a stale-placement candidate
+kubejs:better_dimension_fonts_malum_quartz_geode	4	emi_ores:/geode/kubejs/better_dimension_fonts_malum_quartz_geode	not a stale-placement candidate
+kubejs:better_dimension_fonts_natural_quartz_ore	0	emi_ores:/ore/kubejs/better_dimension_fonts_natural_quartz_ore	hide unattached placement
+kubejs:better_dimension_fonts_soulstone_ore	15	emi_ores:/ore/kubejs/better_dimension_fonts_soulstone_ore	not a stale-placement candidate
+kubejs:better_dimension_fonts_tconstruct_earth_geode	15	emi_ores:/geode/kubejs/better_dimension_fonts_tconstruct_earth_geode	not a stale-placement candidate
+kubejs:better_dimension_fonts_tconstruct_ichor_geode	5	emi_ores:/geode/kubejs/better_dimension_fonts_tconstruct_ichor_geode	not a stale-placement candidate
+kubejs:better_dimension_fonts_tconstruct_sky_geode	4	emi_ores:/geode/kubejs/better_dimension_fonts_tconstruct_sky_geode	not a stale-placement candidate
+malum:blazing_quartz_ore	5	emi_ores:/ore/malum/blazing_quartz_ore	not a stale-placement candidate
+malum:cthonic_gold_ore	0	emi_ores:/ore/malum/cthonic_gold_ore	hide unattached placement
+malum:deepslate_quartz_geode	0	emi_ores:/geode/malum/deepslate_quartz_geode	hide unattached placement
+malum:ore_brilliant	110	emi_ores:/ore/malum/ore_brilliant	not a stale-placement candidate
+malum:ore_natural_quartz	110	emi_ores:/ore/malum/ore_natural_quartz	not a stale-placement candidate
+malum:ore_soulstone	0	emi_ores:/ore/malum/ore_soulstone	hide unattached placement
+malum:quartz_geode	0	emi_ores:/geode/malum/quartz_geode	hide unattached placement
+minecraft:amethyst_geode	113	emi_ores:/geode/minecraft/amethyst_geode	not a stale-placement candidate
+minecraft:ore_ancient_debris_large	0	emi_ores:/ore/minecraft/ore_ancient_debris_large	hide unattached placement
+minecraft:ore_andesite_lower	7	emi_ores:/ore/minecraft/ore_andesite_lower	not a stale-placement candidate
+minecraft:ore_andesite_upper	7	emi_ores:/ore/minecraft/ore_andesite_upper	not a stale-placement candidate
+minecraft:ore_blackstone	4	emi_ores:/ore/minecraft/ore_blackstone	not a stale-placement candidate
+minecraft:ore_clay	1	emi_ores:/ore/minecraft/ore_clay	not a stale-placement candidate
+minecraft:ore_coal_lower	0	emi_ores:/ore/minecraft/ore_coal_lower	hide unattached placement
+minecraft:ore_coal_upper	0	emi_ores:/ore/minecraft/ore_coal_upper	hide unattached placement
+minecraft:ore_copper	0	emi_ores:/ore/minecraft/ore_copper	hide unattached placement
+minecraft:ore_copper_large	0	emi_ores:/ore/minecraft/ore_copper_large	hide unattached placement
+minecraft:ore_debris_small	0	emi_ores:/ore/minecraft/ore_debris_small	hide unattached placement
+minecraft:ore_diamond	108	emi_ores:/ore/minecraft/ore_diamond	not a stale-placement candidate
+minecraft:ore_diamond_buried	108	emi_ores:/ore/minecraft/ore_diamond_buried	not a stale-placement candidate
+minecraft:ore_diamond_large	108	emi_ores:/ore/minecraft/ore_diamond_large	not a stale-placement candidate
+minecraft:ore_diorite_lower	7	emi_ores:/ore/minecraft/ore_diorite_lower	not a stale-placement candidate
+minecraft:ore_diorite_upper	7	emi_ores:/ore/minecraft/ore_diorite_upper	not a stale-placement candidate
+minecraft:ore_dirt	115	emi_ores:/ore/minecraft/ore_dirt	not a stale-placement candidate
+minecraft:ore_emerald	10	emi_ores:/ore/minecraft/ore_emerald	not a stale-placement candidate
+minecraft:ore_gold	0	emi_ores:/ore/minecraft/ore_gold	hide unattached placement
+minecraft:ore_gold_deltas	0	emi_ores:/ore/minecraft/ore_gold_deltas	hide unattached placement
+minecraft:ore_gold_extra	0	emi_ores:/ore/minecraft/ore_gold_extra	hide unattached placement
+minecraft:ore_gold_lower	0	emi_ores:/ore/minecraft/ore_gold_lower	hide unattached placement
+minecraft:ore_gold_nether	0	emi_ores:/ore/minecraft/ore_gold_nether	hide unattached placement
+minecraft:ore_granite_lower	7	emi_ores:/ore/minecraft/ore_granite_lower	not a stale-placement candidate
+minecraft:ore_granite_upper	7	emi_ores:/ore/minecraft/ore_granite_upper	not a stale-placement candidate
+minecraft:ore_gravel	115	emi_ores:/ore/minecraft/ore_gravel	not a stale-placement candidate
+minecraft:ore_gravel_nether	4	emi_ores:/ore/minecraft/ore_gravel_nether	not a stale-placement candidate
+minecraft:ore_infested	10	emi_ores:/ore/minecraft/ore_infested	not a stale-placement candidate
+minecraft:ore_iron_middle	0	emi_ores:/ore/minecraft/ore_iron_middle	hide unattached placement
+minecraft:ore_iron_small	0	emi_ores:/ore/minecraft/ore_iron_small	hide unattached placement
+minecraft:ore_iron_upper	0	emi_ores:/ore/minecraft/ore_iron_upper	hide unattached placement
+minecraft:ore_lapis	108	emi_ores:/ore/minecraft/ore_lapis	not a stale-placement candidate
+minecraft:ore_lapis_buried	108	emi_ores:/ore/minecraft/ore_lapis_buried	not a stale-placement candidate
+minecraft:ore_magma	5	emi_ores:/ore/minecraft/ore_magma	not a stale-placement candidate
+minecraft:ore_quartz_deltas	1	emi_ores:/ore/minecraft/ore_quartz_deltas	not a stale-placement candidate
+minecraft:ore_quartz_nether	4	emi_ores:/ore/minecraft/ore_quartz_nether	not a stale-placement candidate
+minecraft:ore_redstone	0	emi_ores:/ore/minecraft/ore_redstone	hide unattached placement
+minecraft:ore_redstone_lower	0	emi_ores:/ore/minecraft/ore_redstone_lower	hide unattached placement
+minecraft:ore_soul_sand	1	emi_ores:/ore/minecraft/ore_soul_sand	not a stale-placement candidate
+minecraft:ore_tuff	7	emi_ores:/ore/minecraft/ore_tuff	not a stale-placement candidate
+natures_spirit:ores/ore_coal_lower	0	emi_ores:/ore/natures_spirit/ores/ore_coal_lower	hide unattached placement
+natures_spirit:ores/ore_coal_upper	0	emi_ores:/ore/natures_spirit/ores/ore_coal_upper	hide unattached placement
+natures_spirit:ores/ore_copper	0	emi_ores:/ore/natures_spirit/ores/ore_copper	hide unattached placement
+natures_spirit:ores/ore_copper_large	0	emi_ores:/ore/natures_spirit/ores/ore_copper_large	hide unattached placement
+natures_spirit:ores/ore_diamond	14	emi_ores:/ore/natures_spirit/ores/ore_diamond	not a stale-placement candidate
+natures_spirit:ores/ore_diamond_buried	14	emi_ores:/ore/natures_spirit/ores/ore_diamond_buried	not a stale-placement candidate
+natures_spirit:ores/ore_diamond_large	14	emi_ores:/ore/natures_spirit/ores/ore_diamond_large	not a stale-placement candidate
+natures_spirit:ores/ore_emerald	4	emi_ores:/ore/natures_spirit/ores/ore_emerald	not a stale-placement candidate
+natures_spirit:ores/ore_gold	0	emi_ores:/ore/natures_spirit/ores/ore_gold	hide unattached placement
+natures_spirit:ores/ore_gold_extra	0	emi_ores:/ore/natures_spirit/ores/ore_gold_extra	hide unattached placement
+natures_spirit:ores/ore_gold_lower	0	emi_ores:/ore/natures_spirit/ores/ore_gold_lower	hide unattached placement
+natures_spirit:ores/ore_iron_middle	0	emi_ores:/ore/natures_spirit/ores/ore_iron_middle	hide unattached placement
+natures_spirit:ores/ore_iron_small	0	emi_ores:/ore/natures_spirit/ores/ore_iron_small	hide unattached placement
+natures_spirit:ores/ore_iron_upper	0	emi_ores:/ore/natures_spirit/ores/ore_iron_upper	hide unattached placement
+natures_spirit:ores/ore_lapis	14	emi_ores:/ore/natures_spirit/ores/ore_lapis	not a stale-placement candidate
+natures_spirit:ores/ore_lapis_buried	14	emi_ores:/ore/natures_spirit/ores/ore_lapis_buried	not a stale-placement candidate
+natures_spirit:ores/ore_redstone	0	emi_ores:/ore/natures_spirit/ores/ore_redstone	hide unattached placement
+natures_spirit:ores/ore_redstone_extra	0	emi_ores:/ore/natures_spirit/ores/ore_redstone_extra	hide unattached placement
+natures_spirit:ores/ore_redstone_lower	0	emi_ores:/ore/natures_spirit/ores/ore_redstone_lower	hide unattached placement
+natures_spirit:pumpkin_patch_feature_placed	4	—	not a stale-placement candidate
+occultism:ore_iesnium	0	emi_ores:/ore/occultism/ore_iesnium	hide unattached placement
+occultism:ore_silver	0	emi_ores:/ore/occultism/ore_silver	hide unattached placement
+occultism:ore_silver_deepslate	0	emi_ores:/ore/occultism/ore_silver_deepslate	hide unattached placement
+quark:ore_lapis_extra	1	emi_ores:/ore/quark/ore_lapis_extra	not a stale-placement candidate
+tconstruct:cobalt_ore_large	0	emi_ores:/ore/tconstruct/cobalt_ore_large	hide unattached placement
+tconstruct:cobalt_ore_small	0	emi_ores:/ore/tconstruct/cobalt_ore_small	hide unattached placement
+tconstruct:earth_geode	0	emi_ores:/geode/tconstruct/earth_geode	hide unattached placement
+tconstruct:ender_geode	4	emi_ores:/geode/tconstruct/ender_geode	not a stale-placement candidate
+tconstruct:ichor_geode	0	emi_ores:/geode/tconstruct/ichor_geode	hide unattached placement
+tconstruct:sky_geode	0	emi_ores:/geode/tconstruct/sky_geode	hide unattached placement
+the_bumblezone:buzzier_bees/chiseled_honeycomb_bricks_blob	0	—	review outside matched lookups
+the_bumblezone:buzzier_bees/crystalline_honey_surface_blob	0	—	review outside matched lookups
+the_bumblezone:buzzier_bees/honeycomb_bricks_blob	0	—	review outside matched lookups
+the_bumblezone:buzzier_bees/honeycomb_tiles_blob	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/diamond_comb_vein	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/diamond_comb_vein_high	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/dragon_comb_vein	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/ender_comb_vein	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/ender_comb_vein_high	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/gold_comb_vein	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/iron_comb_vein	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/lapis_comb_vein	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/redstone_comb_vein	0	—	review outside matched lookups
+the_bumblezone:resourcefulbees/skeleton_comb_vein	0	—	review outside matched lookups
+the_deep_void:ancient_deepslate	1	emi_ores:/ore/the_deep_void/ancient_deepslate	not a stale-placement candidate
+the_deep_void:bismuth_ore	4	emi_ores:/ore/the_deep_void/bismuth_ore	not a stale-placement candidate
+the_deep_void:block_of_skull_pile	3	—	not a stale-placement candidate
+the_deep_void:bloodstone_ore	2	emi_ores:/ore/the_deep_void/bloodstone_ore	not a stale-placement candidate
+the_deep_void:cinnabar_ore_generate	1	emi_ores:/ore/the_deep_void/cinnabar_ore_generate	not a stale-placement candidate
+the_deep_void:covered_bone_pile	1	—	not a stale-placement candidate
+the_deep_void:covered_skull_pile	1	—	not a stale-placement candidate
+the_deep_void:crumbling_bedrock_generate	110	—	not a stale-placement candidate
+the_deep_void:deep_void_copper_ore	10	emi_ores:/ore/the_deep_void/deep_void_copper_ore	not a stale-placement candidate
+the_deep_void:deep_void_diamond_ore	5	emi_ores:/ore/the_deep_void/deep_void_diamond_ore	not a stale-placement candidate
+the_deep_void:deep_void_gold_ore	4	emi_ores:/ore/the_deep_void/deep_void_gold_ore	not a stale-placement candidate
+the_deep_void:deep_void_iron_ore	4	emi_ores:/ore/the_deep_void/deep_void_iron_ore	not a stale-placement candidate
+the_deep_void:deep_void_lapis_lazuli_ore	8	emi_ores:/ore/the_deep_void/deep_void_lapis_lazuli_ore	not a stale-placement candidate
+the_deep_void:deep_void_redstone_ore	5	emi_ores:/ore/the_deep_void/deep_void_redstone_ore	not a stale-placement candidate
+the_deep_void:eye_flesh_block	1	—	not a stale-placement candidate
+the_deep_void:flesh_bloodstone_ore	2	emi_ores:/ore/the_deep_void/flesh_bloodstone_ore	not a stale-placement candidate
+the_deep_void:gaping_porous_flesh	1	—	not a stale-placement candidate
+the_deep_void:grim_soil	1	emi_ores:/ore/the_deep_void/grim_soil	not a stale-placement candidate
+the_deep_void:inactive_infested_rotten_roots	1	—	not a stale-placement candidate
+the_deep_void:lavendite_ore	15	emi_ores:/ore/the_deep_void/lavendite_ore	not a stale-placement candidate
+the_deep_void:misted_remains	1	emi_ores:/ore/the_deep_void/misted_remains	not a stale-placement candidate
+the_deep_void:mossy_bone_pile	2	—	not a stale-placement candidate
+the_deep_void:onyx_ore	15	emi_ores:/ore/the_deep_void/onyx_ore	not a stale-placement candidate
+the_deep_void:rotten_fossil	5	emi_ores:/ore/the_deep_void/rotten_fossil	not a stale-placement candidate
+the_deep_void:seer	1	emi_ores:/ore/the_deep_void/seer	not a stale-placement candidate
+the_deep_void:sulfur_ore	3	emi_ores:/ore/the_deep_void/sulfur_ore	not a stale-placement candidate
+the_deep_void:voidrium_ore	7	emi_ores:/ore/the_deep_void/voidrium_ore	not a stale-placement candidate
+twilightforest:legacy_coal_ore	0	emi_ores:/ore/twilightforest/legacy_coal_ore	hide unattached placement
+twilightforest:legacy_copper_ore	0	emi_ores:/ore/twilightforest/legacy_copper_ore	hide unattached placement
+twilightforest:legacy_diamond_ore	19	emi_ores:/ore/twilightforest/legacy_diamond_ore	not a stale-placement candidate
+twilightforest:legacy_gold_ore	0	emi_ores:/ore/twilightforest/legacy_gold_ore	hide unattached placement
+twilightforest:legacy_iron_ore	0	emi_ores:/ore/twilightforest/legacy_iron_ore	hide unattached placement
+twilightforest:legacy_lapis_ore	19	emi_ores:/ore/twilightforest/legacy_lapis_ore	not a stale-placement candidate
+twilightforest:legacy_redstone_ore	0	emi_ores:/ore/twilightforest/legacy_redstone_ore	hide unattached placement
+twilightforest:small_andesite	15	emi_ores:/ore/twilightforest/small_andesite	not a stale-placement candidate
+twilightforest:small_diorite	15	emi_ores:/ore/twilightforest/small_diorite	not a stale-placement candidate
+twilightforest:small_granite	15	emi_ores:/ore/twilightforest/small_granite	not a stale-placement candidate
+upgrade_aquatic:ore_ammonite	1	emi_ores:/ore/upgrade_aquatic/ore_ammonite	not a stale-placement candidate
+vs_clockwork:wanderlite_ore	183	emi_ores:/ore/vs_clockwork/wanderlite_ore	not a stale-placement candidate

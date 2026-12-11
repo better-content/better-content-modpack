@@ -14,7 +14,7 @@ Existing runtime tiers, standing permissions and release markers below retain th
 
 ## Existing runtime tiers and releases
 
-There are three release-selectable pack-level runtime tiers; the focused Dimension Fonts suite below is standalone. Ordinary configurable-duration Soak is retired; historical Soak receipts remain unchanged, but new commands reject it. They share one lifecycle and consume existing packaged inputs; they do not build mods, deploy JARs, refresh Packwiz, package a release, or run repository-local verification. Current authorization comes from workspace `AGENTS.md` and the user's requested operation, not historical consolidation instructions. A disposable fixture requires the selected command and exact candidate pair, and the run receipt must still prove its lifecycle.
+There are three release-selectable pack-level runtime tiers; the focused Dimension Fonts and EMI index suites below are standalone. Ordinary configurable-duration Soak is retired; historical Soak receipts remain unchanged, but new commands reject it. They share one lifecycle and consume existing packaged inputs; they do not build mods, deploy JARs, refresh Packwiz, package a release, or run repository-local verification. Current authorization comes from workspace `AGENTS.md` and the user's requested operation, not historical consolidation instructions. A disposable fixture requires the selected command and exact candidate pair, and the run receipt must still prove its lifecycle.
 
 | Tier | Acceptance |
 | --- | --- |
@@ -39,6 +39,14 @@ Use Java 17 and the repository's Gradle wrapper. The command requires Kotlin, Py
 ./test.main.kts overworld-tele-soak --client /path/client.zip --server /path/server.zip
 ./test.main.kts tele-soak --client /path/client.zip --server /path/server.zip
 ```
+
+**EMI index pages (standalone client suite).** With authorization to run:
+
+```sh
+./test.main.kts emi-pages --client /path/client.zip --server /path/server.zip
+```
+
+The runner adds a test-only KubeJS probe to the disposable client, opens the inventory and scrolls the visible, unfiltered EMI item index one notch per rendered page. It reads the entry count and cells per page from the live sidebar. Success requires page 1 through the calculated last page in order (including any partial page), then a rendered wrap to page 1. An ignored scroll, skipped or repeated page, changed grid size, missing frame or lost client fails the run. Per-page counts and the total visited are in `generated/test-evidence/<run-id>/emi-pages/events.jsonl`; `run.json` records the terminal result after the normal lifecycle checks. This exercises EMI's wheel handler, not physical mouse delivery, pixel correctness or every recipe detail screen. It does not run with Smoke or gate releases.
 
 **Dimension Fonts (standalone gameplay suite).** For example, with authorization to run:
 

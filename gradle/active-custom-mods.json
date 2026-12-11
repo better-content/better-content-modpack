@@ -43,6 +43,15 @@
       ]
     },
     {
+      "repository": "better-bee-swarms",
+      "modId": "better_bee_swarms",
+      "artifact": "better-bee-swarms-0.1.0.jar",
+      "tasks": [
+        "verifyFull",
+        "stageRuntimeJar"
+      ]
+    },
+    {
       "repository": "better-compat-fixes",
       "modId": "better_compat_fixes",
       "artifact": "better-compat-fixes-0.1.9.jar",
@@ -499,15 +508,6 @@
       "artifact": "better-abyssal-city-0.1.0.jar",
       "tasks": [
         "verifyGeneration"
-      ]
-    },
-    {
-      "repository": "better-spaceflight",
-      "modId": "better_spaceflight",
-      "artifact": "better-spaceflight-0.1.0.jar",
-      "tasks": [
-        "test",
-        "stageRuntimeJar"
       ]
     },
     {

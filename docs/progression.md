@@ -23,8 +23,7 @@ and electricity become available. This framing does **not** move recipes earlier
 or mean that most machines already unlock in Hand Workshop. Machine Blocks prove
 capability at explicitly named roots, rather than serving as mandatory ingredients
 in every machine. The retained Andesite, Copper, Brass, Airtight, and Electrical
-block recipes produce batches of four, four, four, two, and two. Creating Space
-and its Space Machine Block are retired from this candidate.
+block recipes produce batches of four, four, four, two, and two. Creating Space uses existing electrical components rather than a sixth Machine Block.
 
 Progression is communicated by executable recipes, apparatus, native guides,
 item-hover annotations, loading lessons, contextual Threads, and event or world
@@ -395,9 +394,19 @@ and petroleum authority. Iron-and-coal steel composite smelts into canonical
 TCon steel for that machinery and later transition parts. PowerGrid parts, sensors, motors,
 and circuits carry later recipes.
 
-### Deferred destinations and spaceflight
+### Electrical workshop → Creating Space expeditions (source candidate)
 
-Creating Space is retired from this candidate. Better Spaceflight is included from the available feasibility-only source at `e3591959d2c614b71ca96d478ada43f8ac597f81`; the unrecovered survival-preview flight, oxygen and destination implementation is explicitly retired. It adds no new rocket route, Font portal or space production graph. Rocket-only Fallout Wastelands and Twilight Forest access, Ruined Citadel and Ender Guardian are deferred.
+First flight uses the native 1.7.13 engineer table, personalized engine designs, controls and propellant. Make the controls at 4.5 bar from electrical control and instrumentation modules, a precision mechanism, link, Create controls and an aerospace casing. Mechanically craft the casing from aluminum sheet, cobalt and Inconel; both propellant plants use it as well. Pressure-fit each cryogenic tank from a Create tank, insulation, nickel jacket, seal and reinforced copper sheet. No space machine block or fixed total ship bill. Retain lunar crashed-rocket blueprints, native material-level assembly and engine NBT.
+
+Preflight feedstock: Copper Bloom → dry Zinc Mesh → Fallout aluminum; Hotstone → wet Andesite Mesh → TCon cobalt; rinsed Ironstone/Hotstone → 2-bar pressure assay → nickel concentrate → molten nickel. TCon casts stock at 90 mB/ingot or 10 mB/nugget. Alloy in the smeltery: copper + steel → reinforced copper; copper + nickel → native constantan (cast as copronickel); constantan + nickel → Monel; nickel + steel → Inconel; Inconel + cobalt → Hastelloy. Create forms flight hardware; its five stock aerospace mixer recipes are retired. The intended starter route uses terrestrial inputs; a complete survival build still needs verification.
+
+**What the individual parts cost:** four aluminum sheets on a casing take 36 dry Zinc Mesh Copper Bloom feeds, and four cobalt ingots take 36 wet Andesite Mesh Hotstone feeds, before its Inconel center. The four nickel sheets on a cryogenic tank take 360 mB: nine 40 mB concentrate melts, or 36 rinsed pressure-assay feeds, alongside the seal and insulation. These are recipe inputs, not ore-block counts. The enabled ADLODS home-body size settings are 60,000–120,000 for Copper Bloom and Ironstone, but 25,000–60,000 for the deeper Hotstone. Those settings are not guaranteed recoverable yields. Casings draw on both a large mine and a rarer deep supply; tank jackets can instead use the Ironstone line and retain its iron coproduct. Actual first-build session count is unmeasured.
+
+Moon, Mars and Venus retain their native routes. From Earth orbit the three peer routes are Twilight Forest, Fallout Wastelands and Abyssal City: 3,000 Δv outbound, 2,000 to return to orbit (4,500 outbound from the Overworld). Fuel, thrust and mass gate the trip; no named engine, previous planet visit, new orbit or Font. Arrival Y is 208/240/264 respectively, not a guaranteed safe landing site. Keep a return fuel reserve. Ruined Citadel and Ender Guardian are not restored by these routes.
+
+**Disposable validation (not a crew flight):** Build 117 Smoke `20261210T111101Z-811186` passed on the packaged ZIP pair. A separate server from the same server ZIP loaded all three route registry entries, 37 `kubejs:aerospace/` recipes, the starter open-cycle assembly and zero native aerospace mixer recipes. Its live gold-cast results were Creating Space nickel and copronickel ingots. Snapshot `2bba08b21b6edbb19308919b` had eight partial recipe rows pack-wide, not a complete closure proof. At seed 424242, in chunk (0,0), highest non-air blocks were Y24, Y105 and Y191 respectively, below the three insertion heights. That spot check does not exercise descent, other X/Z, safe relaunch, passenger transfer or persistence. Before moving a shared save, demonstrate a terrestrial starter build and two seated players returning with identifiable cargo across a server restart on a disposable candidate.
+
+**Save boundary:** the retired `better_spaceflight:space` registry is not mapped to a new orbit. Preserve the prior distribution and a full backup. Move players and recover any valued contents from the old dimension on the old build; test an independent copy before switching. Never resolve missing-registry warnings by resetting a shared world. New molten alloy IDs must be retained for saved tanks.
 
 ### Optional transport
 
@@ -535,7 +544,7 @@ visual acceptance require separately authorized, candidate-matched evidence.
 
 | Domain | Upstream behavior | Pack behavior | Owner | Rationale | Channels | Verification |
 |---|---|---|---|---|---|---|
-| Technology eras | Parallel roots | Hand Workshop → Powered Workshop → Steam Power → Compressed-Air Power → Electrical Power; cumulative supply options for enduring machinery, with fitted parts and distinct capability gates; spaceflight deferred | pack progression | Explain power infrastructure without implying replacement machines or changed acquisition | recipes, guides | recipe/config source inspection; Manufacturing acceptance remains separate |
+| Technology eras | Parallel roots | Hand Workshop → Powered Workshop → Steam Power → Compressed-Air Power → Electrical Power; cumulative supply options for enduring machinery, with fitted parts and distinct capability gates; Electrical-era aerospace | pack progression | Explain power infrastructure without implying replacement machines or changed acquisition | recipes, guides | recipe/config source inspection; Manufacturing acceptance remains separate |
 | Primitive workshop | Generic rustic utilities inherit crop and machine-mod defaults | Straw, rope, canvas, fired goods, and simple metal fittings supply pre-Font local handling, homesteading, clothing, lighting, construction, and transport; plates, redstone, alloys, casings, and scalable automation remain later | pack progression | Useful handmade play before dimensional industry | recipes, guides | recipe source inspection |
 | Ore separation | Create Bulk Washing and source-specific output ladders | String-mesh hand Sifting → powered dry/waterlogged Sifting → Spout-prepared pressure assay; Blood, Hexerei, Ars, and Occultism converge on the same canonical resources with distinct costs | Realistic Ores / Create Sifting | One resource economy with early access and meaningful recovery depth | recipes, items, guides | generated processing-contract tests and recipe inspection |
 | Create steam | Native low-cost engine | Precision Mechanism root; Manufacturing recipe consumes a Tough Handle piston rod, not a Brass Machine Block | Create / Better Manufacturing | Precision access and fitted conversion hardware | recipe, native capacity hook | `30_precision_factory.js`; Manufacturing source inspection, not full-pack acceptance |

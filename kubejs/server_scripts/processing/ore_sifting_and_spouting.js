@@ -24,7 +24,8 @@
         'malum:iron_node': true,
         'malum:zinc_node': true,
         'malum:crushed_brilliance': true,
-        'malum:crushed_soulstone': true
+        'malum:crushed_soulstone': true,
+        'creatingspace:moon_regolith': true
     }
     var CANONICAL_FEEDS = {
         'create:crushed_raw_copper': { nugget: 'create:copper_nugget', concentrate: 'better_ore_geology:copper_concentrate', base: 2, chance: 0.25 },
@@ -70,6 +71,13 @@
 
     function canonicalizeLegacyResults(input, results) {
         var spec = CANONICAL_FEEDS[input]
+        if (input === 'creatingspace:moon_regolith') {
+            // Preserve lunar recovery odds on the wet mesh, not a second Al/Co inventory.
+            results.forEach(function (r) {
+                if (r.item === 'creatingspace:aluminum_nugget') r.item = 'fallout_wastelands_:aluminiumnugget'
+                if (r.item === 'creatingspace:cobalt_nugget') r.item = 'tconstruct:cobalt_nugget'
+            })
+        }
         if (!spec) return results
         var converted = [{ item: spec.concentrate, count: spec.base }, { item: spec.concentrate, chance: spec.chance }]
         results.forEach(function (result) {
