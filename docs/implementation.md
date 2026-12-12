@@ -66,7 +66,7 @@ checkout is unchanged, changed, or based on a legacy JAR without an identity. Pr
 
 ### Canonical Active Inventory
 
-The next-source candidate manifest has **48 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City. Better Spaceflight is retired; the old local JAR is kept outside the export under `disabled/better-spaceflight/` and the merged source archive is private. Creating Space 1.7.13 is a pinned third-party download, not an active custom build. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water and Undergarden remain excluded. No gameplay qualification, world migration or source-test result follows from manifest membership.
+The next-source candidate manifest has **47 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City. Better Spaceflight is retired; the old local JAR is kept outside the export under `disabled/better-spaceflight/` and the merged source archive is private. Creating Space 1.7.13 is a pinned third-party download, not an active custom build. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water and Undergarden remain excluded. No gameplay qualification, world migration or source-test result follows from manifest membership.
 
 | Repository | Mod ID | Runtime artifact | Local validation and staging |
 |---|---|---|---|
@@ -106,7 +106,6 @@ The next-source candidate manifest has **48 custom mods** in `gradle/active-cust
 | [better-rehooked-grappling](https://github.com/better-content/better-rehooked-grappling) | `better_rehooked_grappling` | `better-rehooked-grappling-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-rpg-progression](https://github.com/better-content/better-rpg-progression) | `better_rpg_progression` | `better-rpg-progression-1.0.1.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-runtime-diagnostics](https://github.com/better-content/better-runtime-diagnostics) | `better_runtime_diagnostics` | `better-runtime-diagnostics-0.1.0.jar` | `./gradlew build stageRuntimeJar` |
-| [better-settlement-roads](https://github.com/better-content/better-settlement-roads) | `better_settlement_roads` | `better-settlement-roads-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-spicy-farmers](https://github.com/better-content/better-spicy-farmers) | `better_spicy_farmers` | `better-spicy-farmers-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-survival-physiology](https://github.com/better-content/better-survival-physiology) | `better_survival_physiology` | `better-survival-physiology-0.1.1.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-tinkers-loot-affixes](https://github.com/better-content/better-tinkers-loot-affixes) | `better_tinkers_loot_affixes` | `better-tinkers-loot-affixes-1.0.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
@@ -555,7 +554,6 @@ a staging area inside an active root.
 | Pollution and radiation environment | Pollution of the Realms / AdPother and other retained native systems | ChemLib Hazards simulation is retired; independent emission, detection, and protection remain native to their owners |
 | Industrial heat | Heat Sync | Era placement and integrations; Heat Sync owns storage, transfer, ambient mapping, and Create boiler heat |
 | Dimension Fonts | Dimension Drink | Recipes and learning references only; Dimension Drink owns obelisks, charge, sessions, tickets, and arrival sites |
-| Settlement paths | Settlement Roads | No pack placement script; Settlement Roads owns dry-route planning, persistence, road palette, and placement; bridge scaffolding is dormant and unsupported |
 | Vanilla vessel durability and recipes | Better Content Fixes | No boat mutation or hiding script |
 | Credited-kill spirit release, five core shard markets, vanilla village jobs and matching wandering offers | Better Spirit Commerce | No parallel KubeJS spirit source, trade catalogue, profession conversion, or kill-drop script; pack policy only retires old coin/equipment surfaces |
 | TConstruct affixes and Epic Fight mapping | Tinkers' Construct Affixes | Pack supplies no parallel material-affix catalogue |
@@ -587,15 +585,9 @@ backend accepts the transition; exhausted charge returns participants and closes
 the run. The origin chunk is ticketed for the active run. Arrival sites have no
 resource-fluid storage, input slot, compatibility item, or resource scatter.
 
-### Settlement road contract
+### Settlement Roads retirement
 
-Settlement Roads is an active bundled custom mod. Ground routes place a complete
-three-block-wide surface: dirt path in grassy biomes and gravel in non-grassy
-biomes. A deterministic 20% of eligible road-edge cells uses coarse dirt.
-Ground routes do not add cobblestone guide marks or roadside walls. Water bridges
-are disabled and unsupported: the planner uses a dry detour when one is available
-and otherwise omits the connection. Bridge code and isolated bridge tests remain
-dormant scaffolding and do not establish supported pack behavior.
+New chunks no longer receive Settlement Roads routes. Gorgon temples, graveyards and mausoleums use Ice and Fire's own structure placement. Existing terrain is not regenerated. Back up and test a copy before upgrading an existing save.
 
 ### Validation and deployment
 
@@ -801,7 +793,7 @@ falling trees remain item-drop only. Dimension Font layout version 3 is new-worl
 deserialize old pieces.
 
 `better_pillager_campaigns` bounds its loaded-column sampling, route search, and spawn production; it must
-never load terrain to seek a route. `better_settlement_roads` and `better_village_fortifications` likewise keep tick work
+never load terrain to seek a route. Village fortifications likewise keep tick work
 bounded and clean transient state. `better-spawns` owns first-join spectator scouting and permanent spawn locking. The
 active pack includes World Management and launches the dedicated server through its
 supervisor for succession. Generation zero uses normal Minecraft/Forge spawn selection;

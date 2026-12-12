@@ -2,7 +2,7 @@ type = fancymenu_layout
 
 layout-meta {
   identifier = %fancymenu:universal_layout%
-  universal_layout_blacklist = pause_screen;
+  universal_layout_blacklist = pause_screen;connect_screen;receiving_level_screen;level_loading_screen;com.bettercontent.betterdiscoveryguides.LearningLevelLoadingScreen;
   render_custom_elements_behind_vanilla = true
   last_edited_time = 1783059864493
   is_enabled = true
@@ -14,7 +14,7 @@ layout-meta {
 }
 
 menu_background {
-  color = #EDE0C1
+  color = #0D1513
   instance_identifier = f622fa7e-bd0b-4301-be85-d8461e1a8356-1783059639397
   background_type = color_fancymenu
 }

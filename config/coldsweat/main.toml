@@ -86,7 +86,7 @@
 	"Grace Period Length" = 2400
 	#─────────────────────────────────────────────────────────────────────────
 	# Enables the grace period
-	"Grace Period Enabled" = true
+	"Grace Period Enabled" = false
 
 [Misc]
 	#─────────────────────────────────────────────────────────────────────────//v

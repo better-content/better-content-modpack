@@ -62,11 +62,11 @@
 	    ["natures_spirit:sleeted_slopes,natures_spirit:snowcapped_red_peaks,natures_spirit:snowy_fir_forest,natures_spirit:snowy_redwood_forest", 0.22, 0.32, "mc"],
 	    ["natures_spirit:tundra,natures_spirit:boreal_taiga", 0.22, 0.32, "mc"],
 
-	    # Cold
-	    ["minecraft:taiga,minecraft:old_growth_pine_taiga,minecraft:old_growth_spruce_taiga,minecraft:windswept_forest,minecraft:windswept_hills", 0.48, 0.57, "mc"],
-	    ["minecraft:windswept_gravelly_hills,minecraft:snowy_beach,minecraft:stony_shore,minecraft:cold_ocean,minecraft:deep_cold_ocean", 0.48, 0.57, "mc"],
-	    ["natures_spirit:alpine_clearings,natures_spirit:alpine_highlands,natures_spirit:coniferous_covert", 0.48, 0.57, "mc"],
-	    ["natures_spirit:fir_forest,natures_spirit:redwood_forest", 0.48, 0.57, "mc"],
+	    # Cold: normally habitable; 15.5 C midnight low crosses 10 C only near peak winter.
+	    ["minecraft:taiga,minecraft:old_growth_pine_taiga,minecraft:old_growth_spruce_taiga,minecraft:windswept_forest,minecraft:windswept_hills", 0.62, 0.71, "mc"],
+	    ["minecraft:windswept_gravelly_hills,minecraft:snowy_beach,minecraft:stony_shore,minecraft:cold_ocean,minecraft:deep_cold_ocean", 0.62, 0.71, "mc"],
+	    ["natures_spirit:alpine_clearings,natures_spirit:alpine_highlands,natures_spirit:coniferous_covert", 0.62, 0.71, "mc"],
+	    ["natures_spirit:fir_forest,natures_spirit:redwood_forest", 0.62, 0.71, "mc"],
 
 	    # Temperate
 	    ["minecraft:plains,minecraft:sunflower_plains,minecraft:forest,minecraft:birch_forest,minecraft:old_growth_birch_forest", 0.94, 1.12, "mc"],
@@ -79,13 +79,13 @@
 	    ["ars_nouveau:archwood_forest", 0.94, 1.12, "mc"],
 	    ["hexerei:willow_swamp", 0.94, 1.12, "mc"],
 
-	    # Hot
-	    ["minecraft:desert,minecraft:savanna,minecraft:savanna_plateau,minecraft:windswept_savanna,minecraft:jungle,minecraft:bamboo_jungle", 1.38, 1.48, "mc"],
-	    ["minecraft:sparse_jungle,minecraft:mangrove_swamp", 1.38, 1.48, "mc"],
-	    ["natures_spirit:bamboo_wetlands,natures_spirit:blooming_dunes,natures_spirit:blooming_highlands,natures_spirit:cedar_thicket", 1.38, 1.48, "mc"],
-	    ["natures_spirit:dusty_slopes,natures_spirit:flowering_shrubland,natures_spirit:lively_dunes,natures_spirit:oak_savanna", 1.38, 1.48, "mc"],
-	    ["natures_spirit:red_peaks,natures_spirit:shrubland,natures_spirit:sparse_tropical_woods,natures_spirit:tropical_basin", 1.38, 1.48, "mc"],
-	    ["natures_spirit:tropical_woods,natures_spirit:xeric_plains", 1.38, 1.48, "mc"],
+	    # Hot: normally habitable; 34.1 C noon high crosses the heat limit near peak summer.
+	    ["minecraft:desert,minecraft:savanna,minecraft:savanna_plateau,minecraft:windswept_savanna,minecraft:jungle,minecraft:bamboo_jungle", 1.264, 1.364, "mc"],
+	    ["minecraft:sparse_jungle,minecraft:mangrove_swamp", 1.264, 1.364, "mc"],
+	    ["natures_spirit:bamboo_wetlands,natures_spirit:blooming_dunes,natures_spirit:blooming_highlands,natures_spirit:cedar_thicket", 1.264, 1.364, "mc"],
+	    ["natures_spirit:dusty_slopes,natures_spirit:flowering_shrubland,natures_spirit:lively_dunes,natures_spirit:oak_savanna", 1.264, 1.364, "mc"],
+	    ["natures_spirit:red_peaks,natures_spirit:shrubland,natures_spirit:sparse_tropical_woods,natures_spirit:tropical_basin", 1.264, 1.364, "mc"],
+	    ["natures_spirit:tropical_woods,natures_spirit:xeric_plains", 1.264, 1.364, "mc"],
 
 	    # Scorching
 	    ["minecraft:badlands,minecraft:eroded_badlands,minecraft:wooded_badlands", 1.70, 1.78, "mc"],

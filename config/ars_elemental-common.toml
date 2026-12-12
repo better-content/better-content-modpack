@@ -70,7 +70,7 @@
 	flarecannon_owner_kill = true
 	#Set over 0 to enable archwood forests with specific trees
 	#Range: 0 ~ 100
-	extra_biomes = 0
+	extra_biomes = 1
 	#Set to false to disable the lightning crashing often on flashing archwood biome(s).
 	always_thunder = true
 	#If enabled, homing will be able to target mobs only if they're glowing

@@ -270,14 +270,21 @@ package_dist() {
 import json, pathlib, sys, tomllib, zipfile
 root, output = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 artifacts = []
+with zipfile.ZipFile(output) as archive:
+    members = set(archive.namelist())
+    manifest = {(row['projectID'], row['fileID']) for row in json.loads(archive.read('manifest.json'))['files']}
 for folder in ('mods', 'resourcepacks', 'shaderpacks', 'tacz'):
     for path in sorted((root / folder).glob('*.pw.toml')):
         item = tomllib.loads(path.read_text())
-        if item.get('side', 'both') not in ('both', 'client'):
-            continue
         download = item['download']
         cf = item.get('update', {}).get('curseforge', {})
-        url = download.get('url') or f"https://www.curseforge.com/api/v1/mods/{cf['project-id']}/files/{cf['file-id']}/download"
+        if not (cf.get('project-id') and cf.get('file-id') and download.get('mode') == 'metadata:curseforge' and 'url' not in download):
+            sys.exit(f'{path}: expected a pinned CurseForge download')
+        if item.get('side', 'both') not in ('both', 'client'):
+            continue
+        if (cf['project-id'], cf['file-id']) not in manifest or f"overrides/{folder}/{item['filename']}" in members:
+            sys.exit(f'{path}: expected a client manifest reference, not a bundled override')
+        url = f"https://www.curseforge.com/api/v1/mods/{cf['project-id']}/files/{cf['file-id']}/download"
         record = {'path': f"{folder}/{item['filename']}", 'url': url,
                   'hash_format': download['hash-format'], 'hash': download['hash']}
         if cf:

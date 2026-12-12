@@ -110,10 +110,16 @@ specialist Malum items, not ordinary commerce currencies.
 The current source uses the vanilla armorer (blast furnace) for Power,
 cartographer (cartography table) for Motion, fisherman (barrel) for Endurance,
 cleric (brewing stand) for Renewal, and weaponsmith (grindstone) for Control.
-Better Spirit Commerce replaces those five trade tables, not the professions,
-workstation blocks or village layouts. Dynamic Villager Trades is removed so
-it cannot reroll the authored stock on restock. A vanilla villager with only
-retired emerald offers generates spirit stock for its unlocked levels. A save
+These five keep their full market tables and existing Font-map rules. The other
+eight vanilla jobs (butcher, farmer, fletcher, leatherworker, librarian, mason,
+shepherd and toolsmith) select job-specific goods from those tables. For example,
+a librarian can sell books and a mason bricks. Each good keeps its original level,
+shard type, price, quantity and stock limit; these jobs do not gain Font maps.
+Workstations and village layouts are unchanged. Nitwits and unemployed villagers
+gain no offers, and modded professions gain no new tables. Dynamic Villager
+Trades is removed so it cannot reroll authored stock on restock. Employed
+vanilla villagers with missing, explicitly empty or emerald-only stock generate
+spirit stock for unlocked levels. Valid saved offers keep their remaining uses. A save
 that uses the removed custom stations or professions has no migration path.
 
 The foundation mechanically projects the existing eight authored stock templates

@@ -101,7 +101,6 @@
         "better-rail-beetle",
         "better-ore-geology",
         "better-rpg-progression",
-        "better-settlement-roads",
         "better-survival-physiology",
         "better-tinkers-loot-affixes",
         "better-drinking-water",
@@ -408,15 +407,6 @@
       "artifact": "better-runtime-diagnostics-0.1.0.jar",
       "tasks": [
         "build",
-        "stageRuntimeJar"
-      ]
-    },
-    {
-      "repository": "better-settlement-roads",
-      "modId": "better_settlement_roads",
-      "artifact": "better-settlement-roads-0.1.0.jar",
-      "tasks": [
-        "verifyFull",
         "stageRuntimeJar"
       ]
     },

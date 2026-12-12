@@ -3,10 +3,10 @@ filename = "chunksfadein-forge-3.0.20-1.20.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/JaNmzvA8/versions/c5haB3Bk/chunksfadein-forge-3.0.20-1.20.jar"
-hash-format = "sha512"
-hash = "119350077fb9ba6b0cb41b03f3d7097e194df3b41f8b9e93eb3e6299cbe08454d3a8d1a468ccf04acfcd25cb6e1785e55b5741783ee32336cf006653e5331f85"
+hash-format = "sha1"
+hash = "1cfb09c35457f59002668c6e2c3529d2a9b31380"
+mode = "metadata:curseforge"
 
-[update.modrinth]
-mod-id = "JaNmzvA8"
-version = "c5haB3Bk"
+[update.curseforge]
+file-id = 7442738
+project-id = 720811

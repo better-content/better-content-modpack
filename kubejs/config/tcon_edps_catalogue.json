@@ -39,6 +39,7 @@
     "alternate_modes": "validated separately from the primary melee baseline"
   },
   "tools": [
+    {"item":"tconstruct:cleaver","preset":"claymore","tier":105,"speed":1.0,"head_scale":1.0,"model":"ordinary","multiplier":1.512,"description":"Classic two-handed cleaver with broad, committed claymore swings."},
     {"item":"tconstruct:hand_axe","preset":"axe","tier":110,"speed":0.9,"head_scale":1.0,"model":"ordinary","multiplier":1.76,"description":"Compact chopping tool with a deliberate, high-damage axe cadence."},
     {"item":"additionalweaponry:sniffer_claws","preset":"claw","tier":110,"speed":1.5,"head_scale":0.65,"model":"ordinary","multiplier":1.624615,"description":"Very short-range paired claws; the high tier pays for having to stay on top of the target."},
     {"item":"tconstruct:sledge_hammer","preset":"hammer","tier":110,"speed":0.75,"head_scale":1.0,"model":"ordinary","multiplier":2.112,"description":"The slowest blunt mining weapon, built around large committed hits."},
@@ -63,7 +64,6 @@
     {"item":"construct_arsenal:buckler","preset":"fist","tier":110,"speed":1.2,"head_scale":1.0,"model":"ordinary","multiplier":1.32,"alternate":{"mode":"returning throw","tier":100,"reference":"throwing axe"},"description":"Point-blank shield puncher with blocking and a separately tracked throw."},
     {"item":"tinkers_things:blowpipe","preset":"crossbow_two_handed_light","tier":110,"model":"ranged","projectile_multiplier":0.99,"description":"Low-impact rapid ranged chassis; its projectile baseline gets the short-range/high-friction tier."},
     {"item":"additionalweaponry:butcher_knife","preset":"axe","tier":105,"speed":1.15,"head_scale":1.0,"model":"ordinary","multiplier":1.314783,"description":"Heavy kitchen blade with axe timing and strong single-target cuts."},
-    {"item":"tconstruct:cleaver","preset":"claymore","tier":105,"speed":1.0,"head_scale":1.0,"model":"ordinary","multiplier":1.512,"description":"Classic two-handed cleaver with broad, committed claymore swings."},
     {"item":"tinkersweaponry:greatsword","preset":"claymore","tier":105,"speed":1.1,"head_scale":1.0,"model":"ordinary","multiplier":1.374545,"description":"Slow great blade rewarded with high per-hit damage; ordinary AOE is not penalized."},
     {"item":"construct_arsenal:helix_blade","preset":"claymore","tier":105,"speed":0.5,"head_scale":1.0,"model":"ordinary","multiplier":3.024,"description":"Extremely slow exotic blade with the catalogue's largest ordinary hit commitment."},
     {"item":"tconstruct:minotaur_axe","preset":"double_axe","tier":105,"speed":0.9,"head_scale":2.0,"model":"ordinary","multiplier":0.84,"exception":"Native +7 sprint charge remains intentionally unnerfed as an epic signature.","description":"Two-headed double axe with a preserved sprint-charge burst."},
