@@ -1,8 +1,6 @@
-"""Guard the approved 1.20.1 Overworld climate-only worldgen override.
+"""Guard the two climate scales and the separate large ore vein override.
 
-The complete noise_settings JSON is required by Minecraft's registry format. It was
-copied from the Minecraft 1.20.1 server data, with exactly two horizontal scales
-changed; the reversed byte hash ensures terrain, caves and ore settings stay vanilla.
+Reverse all three edits before checking the original 1.20.1 server data hash.
 """
 
 import hashlib
@@ -16,9 +14,12 @@ VANILLA_1201_SHA256 = "6a6e1ddfbbbd85c3d8cb0a06a1b6f348185bb3717d3404d0089f7b424
 
 
 class OverworldClimateScaleTest(unittest.TestCase):
-    def test_only_temperature_and_humidity_horizontal_scales_differ_from_vanilla(self):
+    def test_only_climate_scales_and_ore_vein_switch_differ_from_vanilla(self):
         text = OVERRIDE.read_text()
         settings = json.loads(text)
+        self.assertIs(settings["ore_veins_enabled"], False)
+        self.assertEqual(text.count('"ore_veins_enabled": false'), 1)
+        text = text.replace('"ore_veins_enabled": false', '"ore_veins_enabled": true')
         for channel, noise in (("temperature", "minecraft:temperature"), ("vegetation", "minecraft:vegetation")):
             router = settings["noise_router"][channel]
             self.assertEqual(router["type"], "minecraft:shifted_noise")

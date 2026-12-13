@@ -13,7 +13,8 @@
     ForgeEvents.onEvent('net.minecraftforge.event.TickEvent$ClientTickEvent', event => {
         if (stopped || event.phase.name() != 'END') return
         try {
-            const mc = Minecraft.getInstance()
+            // Rhino can redeclare block constants when these event callbacks repeat.
+            var mc = Minecraft.getInstance()
             if (screen == null) {
                 if (mc.player == null || mc.screen != null || mc.getOverlay() != null) return
                 if (!reload) reload = Java.loadClass('dev.emi.emi.runtime.EmiReloadManager')
@@ -38,18 +39,19 @@
     ForgeEvents.onEvent('net.minecraftforge.client.event.ScreenEvent$Render$Post', event => {
         if (stopped || screen == null || wheel != null || event.getScreen() != screen) return
         try {
-            const panel = manager.getPanelFor(indexType)
-            if (panel == null || !panel.isVisible() || manager.isDisabled()) return fail('no visible index sidebar')
+            // The pack searches its index sidebar. Avoid Rhino's ambiguous SidebarSide/SidebarType overload.
+            var panel = manager.getSearchPanel()
+            if (panel == null || !panel.getType().equals(indexType) || !panel.isVisible() || manager.isDisabled()) return fail('no visible index sidebar')
             if (String(api.getSearchText()) != '') return fail('filtered index')
-            const space = panel.space
+            var space = panel.space
             if (space == null || space.pageSize <= 0) return fail('no index cells')
-            const entries = space.getStacks().size()
+            var entries = space.getStacks().size()
             if (!reload.isLoaded() || entries == 0 || entries != sidebars.getStacks(indexType).size()) {
                 if (!scrolled) return // asynchronous first search; runner bounds readiness
                 return fail('live sidebar no longer shows the complete index')
             }
-            const page = panel.page
-            const wrap = page == 0 && scrolled
+            var page = panel.page
+            var wrap = page == 0 && scrolled
             console.info((wrap ? 'BC_EMI_WRAP ' : 'BC_EMI_PAGE ') + page + ' ' + entries + ' ' + space.pageSize + ' ' + space.getPage(page).size())
             if (wrap) {
                 stopped = true // host accepts wrap only after the complete contiguous roster

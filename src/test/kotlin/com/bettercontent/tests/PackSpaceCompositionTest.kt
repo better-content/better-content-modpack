@@ -16,13 +16,13 @@ class PackSpaceCompositionTest {
     @Test fun activeSourcesAndPinnedCreatingSpaceAreExplicit() {
         val manifest = jacksonObjectMapper().readTree(root.resolve("gradle/active-custom-mods.json").toFile())
         val mods = manifest.path("mods")
-        // World Management replaces Buried Encounters in the current candidate.
+        // Settlement Roads retired after World Management replaced Buried Encounters.
         // ChemLib Hazards is a compile-only fixture and must not ship.
-        assertEquals(48, mods.size())
+        assertEquals(47, mods.size())
         val rows = mods.associateBy { it.path("repository").asText() }
         assertEquals(mods.size(), rows.size, "active repository identities must be unique")
         val indexed = Files.readString(root.resolve("index.toml"))
-        for (repository in listOf("better-electrochemistry", "better-arena-trials", "better-buried-encounters", "better-chemlib-hazards", "better-spaceflight")) {
+        for (repository in listOf("better-electrochemistry", "better-arena-trials", "better-buried-encounters", "better-chemlib-hazards", "better-settlement-roads", "better-spaceflight")) {
             assertFalse(rows.containsKey(repository), "$repository must remain inactive")
             assertFalse(indexed.contains("mods/$repository-"), "$repository must not be exported")
             Files.list(root.resolve("mods")).use { files ->
