@@ -103,7 +103,7 @@ ServerEvents.recipes(function (event) {
         'kubejs:transition/geology/tungsten_carbide_insert',
         'kubejs:tungsten_carbide_insert', 1, [
             '#forge:ingots/steel',
-            'better_ore_geology:crushed_ironstone',
+            'kubejs:tungsten_nugget',
             'minecraft:coal',
             'minecraft:coal'
         ], 'heated')
@@ -111,11 +111,10 @@ ServerEvents.recipes(function (event) {
     event.custom({
         type: 'create:mixing',
         heatRequirement: 'heated',
-        ingredients: [
-            { item: 'better_ore_geology:gold_concentrate' },
-            { item: 'better_ore_geology:gold_concentrate' },
-            { fluid: 'minecraft:water', amount: 250 }
-        ],
+        // Two legacy portions represented 80 mB. Basin item inputs are slots.
+        ingredients: Array(8).fill({item: 'minecraft:gold_nugget'}).concat([
+            {fluid: 'minecraft:water', amount: 250}
+        ]),
         results: [{ item: 'kubejs:platinum_group_residue', count: 2 }],
         processingTime: 260
     }).id('kubejs:transition/geology/platinum_group_residue')

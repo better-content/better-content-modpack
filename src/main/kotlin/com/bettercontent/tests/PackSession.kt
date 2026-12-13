@@ -27,7 +27,7 @@ import kotlin.io.path.readText
 import kotlin.io.path.writeText
 
 fun main(args: Array<String>) {
-    require(args.size == 6) { "usage: PackSession ROOT smoke|overworld-tele-soak|tele-soak|dimension-fonts|emi-pages MINUTES CLIENT_ZIP SERVER_ZIP DIAGNOSTIC_SOURCE_OR_EMPTY" }
+    require(args.size == 6) { "usage: PackSession ROOT smoke|overworld-tele-soak|tele-soak|dimension-fonts|emi-pages|industrial-heat MINUTES CLIENT_ZIP SERVER_ZIP DIAGNOSTIC_SOURCE_OR_EMPTY" }
     require(!System.getenv("BC_PACK_TEST_LOCK_TOKEN").isNullOrBlank()) { "invoke ./test.main.kts so the session mutex is held" }
     val root = Path.of(args[0]).toAbsolutePath().normalize()
     val tier = SessionTier.entries.singleOrNull { it.selector == args[1] } ?: error("unknown session tier ${args[1]}")
@@ -98,7 +98,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
     private val replay: DiagnosticReplay? = null,
     private val instrumentation: SuiteInstrumentation? = null,
     private val epochRuntime: SuiteEpochRuntime? = null,
-    private val clientInstrumentation: SuiteInstrumentation? = null) : TeleSoakDriver, DimensionFontDriver, EmiPagesDriver, AutoCloseable {
+    private val clientInstrumentation: SuiteInstrumentation? = null) : TeleSoakDriver, DimensionFontDriver, EmiPagesDriver, HeatDriver, AutoCloseable {
     init {
         require(epochRuntime == null || instrumentation != null) { "epoch runtime requires explicit suite instrumentation" }
         require(clientInstrumentation == null || epochRuntime != null) { "client observer is explicitly epoch-owned" }
@@ -110,6 +110,8 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         ?: System.getenv("JAVA_HOME")?.let { Path.of(it, "bin/java") }
         ?: Path.of(System.getProperty("java.home"), "bin/java")).toAbsolutePath()
     private val username = "SmokeClient"
+    private val heat = if (request.tier == SessionTier.INDUSTRIAL_HEAT) HeatSession(evidence) else null
+    private var peer: ManagedProcess? = null
     private val serverLog = evidence.directory.resolve("server.log")
     private val clientLog = evidence.directory.resolve("client.log")
     private val clientRoot = epochRuntime?.restoredRoots?.getValue("client") ?: epochRuntime?.directory?.resolve("client") ?: fixture.resolve("client")
@@ -172,7 +174,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         val distance = if (request.tier.isTeleSoak) "2" else "4"
         values.setProperty("view-distance", if (instrumentation != null) "10" else distance)
         values.setProperty("simulation-distance", if (instrumentation != null) "10" else distance)
-        if (instrumentation != null) values.setProperty("level-seed", "424242")
+        if (instrumentation != null || heat != null) values.setProperty("level-seed", "424242")
         Files.newOutputStream(props).use { values.store(it, "Disposable session profile; packaged inputs remain unchanged") }
         val serverHeap = if (request.tier.isTeleSoak) "-Xms4G\n-Xmx10G\n"
             else "-Xms1G\n-Xmx6G\n"
@@ -180,6 +182,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
             when {
                 request.tier.isTeleSoak -> "-Dbc.pack_test.debug=true\n-Xlog:gc*:file=tele-soak-gc.log:time,uptime,level,tags:filecount=3,filesize=10m\n"
                 request.tier == SessionTier.DIMENSION_FONTS -> "-Dbc.pack_test.debug=true\n"
+                heat != null -> "-Dbc.heat.fixture=true\n"
                 else -> ""
             })
         instrumentation?.let {
@@ -212,6 +215,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
             }
             clientInstrumentation?.install(clientRoot, restored)
             if (!restored || epochRuntime != null) configureClientProfile()
+            heat?.install(serverRoot,clientRoot)
             Commands.run(listOf("xauth", "-f", authority.toString(), "add", displayAddress, "MIT-MAGIC-COOKIE-1", UUID.randomUUID().toString().replace("-", "")),
                 fixture, evidence.directory.resolve("xauth.log"))
         }
@@ -219,6 +223,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
             "visual_profile" to epochRuntime?.visualProfile, "sandbox_sha256" to epochRuntime?.sandboxSha256,
             "profile" to if (request.tier == SessionTier.DIMENSION_FONTS) "disposable real-client Font round trips; charged fixture origins, native interactions, server distance 4"
                 else if (request.tier == SessionTier.EMI_PAGES) "real client; fixture-only EMI index scroll observer"
+                else if (heat != null) "instrumented heat chains; two loopback clients, chunk reload and saved-world restart"
                 else if (instrumentation == null) "loopback offline authentication, server distances 4 (both Tele Soaks 2), client render 4/simulation 5, software-rendered client; Tele Soak server heap 4-10 GiB and all client heaps 2-8 GiB; no feature scenarios"
                 else "instrumented test-support session; seed 424242; server distances 10, heap 4-16 GiB; client heap 2-8 GiB if required; not uninstrumented lifecycle evidence",
             "requested_connected_seconds" to request.connectedDuration.seconds,
@@ -277,6 +282,11 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         if (epochRuntime != null) evidence.event("display_started", launchIdentity(display!!))
         Thread.sleep(1000)
         check(display!!.alive) { "Xvfb failed; see display.log" }
+        client = launchClient(clientRoot, username, clientLog, resolution)
+        evidence.event("client_started", launchIdentity(client!!) + mapOf("username" to username))
+    }
+
+    private fun launchClient(clientRoot: Path, username: String, clientLog: Path, resolution: String): ManagedProcess {
         val main = if (epochRuntime != null) clientRoot.resolve(".launcher").toString()
             else System.getenv("BC_TEST_CLIENT_MAIN") ?: Path.of(System.getProperty("user.home"), ".cache/bc/client-launcher").toString()
         val manifest = jacksonObjectMapper().readTree((if (epochRuntime != null) clientRoot.resolve(".bc-client-manifest.json")
@@ -289,6 +299,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         // and stalled the first login until Minecraft's 30-second network read timeout fired.
         // Use the existing Tele Soak heap for every tier; no continuity or TPS gate changes.
         val jvm = "-Xms2G -Xmx8G -XX:+UseG1GC -Dfile.encoding=UTF-8 -Djava.net.preferIPv6Addresses=false" +
+            (if (heat != null) " -Dbc.heat.fixture=true" else "") +
             (if (epochRuntime != null) " \"-Duser.home=${clientRoot.resolve(".suite-home")}\" \"-Djava.io.tmpdir=${clientRoot.resolve(".suite-tmp")}\"" else "") +
             clientInstrumentation?.javaArguments.orEmpty().joinToString("", transform = { argument ->
                 " \"${argument.replace("-Dbc.playtest.", "-Dbc.playtest.client.").replace("\\", "\\\\").replace("\"", "\\\"")}\""
@@ -296,13 +307,12 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         val launcher = if (epochRuntime != null) listOf("python3", "-I", "-c",
             "import sys; sys.path.insert(0, sys.argv.pop(1)); from portablemc.cli import main; main()", clientRoot.resolve(".suite-launcher.whl").toString())
             else listOf("pipx", "run", "--spec", "portablemc==4.4.1", "portablemc")
-        client = ManagedProcess("client", suiteCommand(launcher + listOf(
+        return ManagedProcess(if (username == "HeatPeer") "heat-peer" else "client", suiteCommand(launcher + listOf(
             "--main-dir", main, "--work-dir", clientRoot.toString(), "--timeout", "120", "start", "--jvm", java.toString(),
             "--jvm-args=$jvm", "--resolution", resolution, "-u", username, "-i", offlineId,
             "-s", "127.0.0.1", "-p", port.toString(), "forge:$mc-${loader.removePrefix("forge-")}"), clientRoot), clientRoot, clientLog,
             mapOf("DISPLAY" to displayAddress, "XAUTHORITY" to authority.toString(), "LIBGL_ALWAYS_SOFTWARE" to "1",
                 "MESA_GL_VERSION_OVERRIDE" to "4.6", "MESA_GLSL_VERSION_OVERRIDE" to "460", "ALSOFT_DRIVERS" to "null") + ownedEnvironment(clientRoot))
-        evidence.event("client_started", launchIdentity(client!!) + mapOf("username" to username))
     }
 
     override fun awaitClientJoined() {
@@ -373,6 +383,59 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
             "verified_dimension" to dimension,
             "server_process_tree_rss_bytes" to processTreeMemory(server!!), "client_process_tree_rss_bytes" to processTreeMemory(client!!)))
     }
+
+    override fun testHeat(phase: String) {
+        val suite = requireNotNull(heat)
+        val host = requireNotNull(server)
+        val second = launchClient(suite.peerRoot, "HeatPeer", suite.peerLog, "1280x720")
+        peer = second
+        evidence.event("heat_peer_started", launchIdentity(second) + mapOf("phase" to phase))
+        var offset = 0L
+        var tail = ""
+        var joins = 0
+        fun connected() {
+            ensureConnected()
+            check(second.alive) { "HeatPeer exited" }
+            val slice = readLogFrom(serverLog, offset)
+            offset = slice.nextOffset
+            val lines = tail + slice.text
+            tail = lines.substringAfterLast('\n', lines)
+            val complete = lines.substringBeforeLast('\n', "")
+            joins += Regex("HeatPeer joined the game").findAll(complete).count()
+            check(joins <= 1 && !Regex("HeatPeer (?:lost connection:|left the game)").containsMatchIn(complete)) {
+                "HeatPeer reconnected or disconnected"
+            }
+        }
+        host.waitUntil(startupTimeout, "HeatPeer join") { connected(); joins == 1 }
+        val marker = "BC_HEAT_${UUID.randomUUID()}"
+        val from = Files.size(suite.peerLog)
+        host.send("execute as HeatPeer run tellraw @s {\"text\":\"$marker\"}")
+        second.waitUntil(startupTimeout, "HeatPeer heartbeat") { connected(); readLogFrom(suite.peerLog, from).text.contains(marker) }
+        heartbeat()
+        suite.observe(phase,host,serverRoot,clientRoot,::connected)
+        heartbeat()
+        connected()
+        host.send("kick HeatPeer Heat phase complete")
+        host.waitForLog(Regex("HeatPeer left the game"), responseTimeout, "HeatPeer disconnect")
+        second.close()
+        peer = null
+    }
+
+    override fun reopenSavedHeatFixture() {
+        val suite = requireNotNull(heat)
+        check(stopped && disconnected && peer == null && server?.alive == false)
+        suite.requireRestartFixture()
+        server!!.close()
+        for (log in listOf(serverLog, clientLog, suite.peerLog, evidence.directory.resolve("display.log"))) {
+            Files.move(log,log.resolveSibling("qualify-${log.fileName}"))
+        }
+        server = null; client = null; display = null
+        disconnected = false; stopped = false; joined = false; connectedSince = -1L
+        connectionLogOffset = 0L; connectionRemainder = ""
+        evidence.event("heat_saved_world_reopened", mapOf("level_sha256" to Hashes.sha256(serverRoot.resolve("world/level.dat"))))
+    }
+
+    override fun requireHeatPassed() = requireNotNull(heat).requirePassed()
 
     override fun testEmiPages() {
         awaitEmiPageSweep(clientRoot.resolve("logs/latest.log"), client!!, evidence, ::ensureConnected)
@@ -827,6 +890,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
 
     override fun close() {
         val resources = mutableListOf<AutoCloseable>()
+        peer?.let(resources::add)
         client?.let(resources::add)
         display?.let(resources::add)
         if (!stopped && server?.alive == true) {

@@ -85,6 +85,16 @@ def derive(path):
                 if (i,fluids[m]) in melts or i in stock or items.get(i,{}).get('max_damage',0)>0: continue
                 key=(i,fluids[m]); amount=size*out.get('count',1)
                 cooking[key]=min(cooking.get(key,amount),amount)
+    # Registering the new nugget activates this conditional Tinkers recipe.
+    temps['tconstruct:smeltery/melting/metal/cadmium/nugget'] = 950
+    # The pack also normalizes the *amount* on each full-chunk rewrite,
+    # including those whose provider temperatures are already correct.
+    geology = 'better_ore_geology:compat/tconstruct/melting/'
+    for key in list(temps):
+        if key.startswith(geology): del temps[key]
+    for family in ('brassroot','copper_bloom','embercrown','ghostpitch','ironstone','tin_quartz'):
+        removed.add(geology + family + '_small_chunk')
+        temps[geology + family + '_chunk'] = {'copper_bloom':500, 'ironstone':800}.get(family,950)
     # Cast uranium is 90 mB stock. Retire the ore-multiplied, byproduct-bearing
     # raw melt *before* scheduling heat rewrites, including any queued override.
     uranium_raw = 'tconstruct:smeltery/melting/metal/uranium/raw'

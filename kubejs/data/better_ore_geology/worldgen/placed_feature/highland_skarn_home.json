@@ -1,9 +1,9 @@
 {
-  "feature": "better_ore_geology:evaporite_beds",
+  "feature": "better_ore_geology:highland_skarn",
   "placement": [
     {
-      "type": "minecraft:count",
-      "count": 14
+      "type": "minecraft:rarity_filter",
+      "chance": 8
     },
     {
       "type": "minecraft:in_square"
@@ -13,12 +13,12 @@
       "height": {
         "type": "minecraft:trapezoid",
         "min_inclusive": {
-          "absolute": 72
+          "absolute": 121
         },
         "max_inclusive": {
-          "absolute": 176
+          "absolute": 192
         },
-        "plateau": 34
+        "plateau": 23
       }
     },
     {

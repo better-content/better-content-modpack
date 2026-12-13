@@ -36,15 +36,104 @@ REMOVAL = (
 
 # Calibrated against saved blocks, not a quota of successful writes per chunk.
 HOME_ATTEMPTS = {'black_shale': 9, 'brassroot': 14, 'coal_measures': 29, 'copper_bloom': 25,
-                 'evaporite_beds': 14, 'hotstone': 6, 'ironstone': 25, 'tin_quartz': 14}
+                 'ironstone': 25, 'tin_quartz': 14}
 PLACED = Path('kubejs/data/better_ore_geology/worldgen/placed_feature')
+SKARN_HOME = 'highland_skarn_home.json'
+DEPOSITS = Path('config/adlods/Deposits')
+GHOSTPITCH_CFG = DEPOSITS / 'ghostpitch.cfg'
+EMBERCROWN_HOME = 'embercrown_home.json'
 
 
 class OreWorldgenContractTests(unittest.TestCase):
+    def test_ghostpitch_is_the_only_split_adlods_deposit(self):
+        cfg = (ROOT / GHOSTPITCH_CFG).read_text()
+        fields = {
+            'enabled': 'true', 'rarity': '2690',
+            'strictBounds': 'false', 'strictStart': 'false', 'exposed': 'true',
+            'continuity': '75.0', 'distortion': '2', 'threshold': '20.0',
+        }
+        for name, value in fields.items():
+            self.assertRegex(cfg, rf'(?m)^\s*[BIS]:{name}={re.escape(value)}\s*$')
+        for section, low, high in [('Altitude', -120, -72), ('Size', 25000, 60000)]:
+            self.assertRegex(cfg, rf'{section}\s*\{{\s*I:max={high}\s+I:min={low}\s*\}}')
+        self.assertRegex(cfg, r'Dimensions\s*\{\s*S:blackList\s*<\s*>\s*'
+                              r'S:whiteList\s*<\s*minecraft:overworld\s*>\s*\}')
+        self.assertRegex(cfg, r'S:ores\s*<\s*better_ore_geology:ghostpitch\s*>')
+        self.assertRegex(cfg, r'S:circles\s*<\s*better_ore_geology:surface_sample_ghostpitch, 6\s*>')
+        for host, variant in [('stone', 'ghostpitch'), ('deepslate', 'deepslate_ghostpitch')]:
+            self.assertIn(f'#minecraft:{host}_ore_replaceables -> better_ore_geology:{variant}', cfg)
+        for path in (ROOT / DEPOSITS).rglob('*.cfg'):
+            if path != ROOT / GHOSTPITCH_CFG:
+                self.assertNotRegex(path.read_text(), r'ghostpitch|embercrown|hotstone', path)
+                self.assertNotRegex(path.name, r'ghostpitch|embercrown|hotstone')
+
+    def test_pack_does_not_override_split_family_placements(self):
+        for root in ('kubejs/data', 'datapacks', 'defaultresources', 'globalresources'):
+            for path in (ROOT / root).rglob('*.json'):
+                if not any(part in ('worldgen', 'biome_modifier') for part in path.parts):
+                    continue
+                self.assertNotRegex(path.name, r'ghostpitch|embercrown|hotstone')
+                # A generically named override must not reintroduce a route.
+                if path.parent.name in ('configured_feature', 'placed_feature', 'biome_modifier'):
+                    self.assertNotRegex(path.read_text(), r'ghostpitch|embercrown|hotstone', path)
+
+    def assert_split_family_worldgen(self, names, read):
+        base = 'data/better_ore_geology/'
+        configured = base + 'worldgen/configured_feature/embercrown.json'
+        placed = base + 'worldgen/placed_feature/' + EMBERCROWN_HOME
+        modifier = base + 'forge/biome_modifier/add_embercrown_home.json'
+        features = {name for name in names if '/worldgen/' in name
+                    and name.endswith('.json') and '/tags/' not in name}
+        self.assertEqual({configured, placed},
+                         {name for name in features if re.search(r'ghostpitch|embercrown|hotstone', name)})
+        for name in features - {configured, placed}:
+            self.assertNotRegex(read(name).decode(), r'ghostpitch|embercrown|hotstone', name)
+        self.assertEqual(json.loads(read(placed)), {
+            'feature': 'better_ore_geology:embercrown',
+            'placement': [
+                {'type': 'minecraft:rarity_filter', 'chance': 2},
+                {'type': 'minecraft:in_square'},
+                {'type': 'minecraft:height_range', 'height': {
+                    'type': 'minecraft:trapezoid', 'min_inclusive': {'absolute': 52},
+                    'max_inclusive': {'absolute': 64}, 'plateau': 4}},
+                {'type': 'minecraft:biome'},
+            ],
+        })
+        feature = json.loads(read(configured))
+        self.assertEqual(feature['type'], 'better_ore_geology:geological_deposit')
+        body = feature['config']
+        self.assertEqual((body['deposit_class'], body['block_budget'], body['budget_spread']), ('home', 16, 4))
+        self.assertEqual(body['morphology'], 'shoreline_strand_lenses')
+        self.assertEqual(body['discard_chance_on_air_exposure'], 0)
+        self.assertEqual([(target['target']['tag'], target['state']['Name']) for target in body['targets']], [
+            ('minecraft:stone_ore_replaceables', 'better_ore_geology:embercrown'),
+            ('minecraft:deepslate_ore_replaceables', 'better_ore_geology:deepslate_embercrown'),
+            ('better_ore_geology:embercrown_sediments', 'better_ore_geology:embercrown'),
+        ])
+        sediments = json.loads(read(base + 'tags/blocks/embercrown_sediments.json'))
+        self.assertEqual(sediments['values'], ['minecraft:' + host for host in
+                         ('sand', 'red_sand', 'gravel', 'sandstone', 'red_sandstone')])
+        related_modifiers = {name for name in names if '/forge/biome_modifier/' in name
+                             and name.endswith('.json')
+                             and re.search(rb'ghostpitch|embercrown|hotstone', read(name))}
+        self.assertEqual({modifier}, related_modifiers)
+        self.assertEqual(json.loads(read(modifier)), {
+            'type': 'forge:add_features', 'biomes': '#better_ore_geology:embercrown_shores',
+            'features': 'better_ore_geology:embercrown_home', 'step': 'underground_ores',
+        })
+        shores = json.loads(read(base + 'tags/worldgen/biome/embercrown_shores.json'))
+        self.assertEqual(shores['values'], ['#minecraft:is_beach', {'id': '#forge:is_beach', 'required': False},
+                                            'minecraft:stony_shore'])
+
+    def test_shipping_split_family_worldgen_is_exclusive(self):
+        jar, = (ROOT / 'mods').glob('better-ore-geology-*.jar')
+        with zipfile.ZipFile(jar) as geology:
+            self.assert_split_family_worldgen(geology.namelist(), geology.read)
+
     def test_overworld_frequency_only(self):
         """Fail on stale pack overrides when the ore mod changes a shape, band or rate."""
         names = {f'{family}_{profile}.json' for family in HOME_ATTEMPTS for profile in ('home', 'echo')}
-        self.assertEqual(names, {p.name for p in (ROOT / PLACED).glob('*.json')})
+        self.assertEqual(names | {SKARN_HOME}, {p.name for p in (ROOT / PLACED).glob('*.json')})
         jar, = (ROOT / 'mods').glob('better-ore-geology-*.jar')
         with zipfile.ZipFile(jar) as geology:
             for name in sorted(names):
@@ -61,6 +150,44 @@ class OreWorldgenContractTests(unittest.TestCase):
                         # Roll rarity independently three times, not one roll for a cluster of three.
                         placement.insert(0, {'type': 'minecraft:count', 'count': 3})
                     self.assertEqual(expected, json.loads((ROOT / PLACED / name).read_text()))
+
+    def test_skarn_pack_placement_is_rare_high_and_home_only(self):
+        skarn = json.loads((ROOT / PLACED / SKARN_HOME).read_text())
+        self.assertEqual(skarn, {
+            'feature': 'better_ore_geology:highland_skarn',
+            'placement': [
+                {'type': 'minecraft:rarity_filter', 'chance': 8},
+                {'type': 'minecraft:in_square'},
+                {'type': 'minecraft:height_range', 'height': {
+                    'type': 'minecraft:trapezoid', 'min_inclusive': {'absolute': 121},
+                    'max_inclusive': {'absolute': 192}, 'plateau': 23}},
+                {'type': 'minecraft:biome'},
+            ],
+        })
+        for root in ('kubejs/data', 'datapacks', 'globalresources', 'config/adlods/Deposits'):
+            self.assertEqual([], sorted((ROOT / root).rglob('*evaporite*')))
+            self.assertEqual([], sorted((ROOT / root).rglob('*highland_skarn*echo*')))
+        self.assertEqual([], sorted((ROOT / 'config/adlods/Deposits').glob('*highland_skarn*')))
+
+    def test_shipping_skarn_has_one_mountain_biome_modifier_and_no_echo(self):
+        jar, = (ROOT / 'mods').glob('better-ore-geology-*.jar')
+        with zipfile.ZipFile(jar) as geology:
+            base = 'data/better_ore_geology/'
+            features = [name for name in geology.namelist() if name.startswith(base + 'worldgen/placed_feature/')]
+            self.assertEqual([base + 'worldgen/placed_feature/' + SKARN_HOME],
+                             [name for name in features if 'highland_skarn' in name])
+            self.assertFalse(any('evaporite' in name for name in features))
+            self.assertEqual(json.loads((ROOT / PLACED / SKARN_HOME).read_text()),
+                             json.loads(geology.read(base + 'worldgen/placed_feature/' + SKARN_HOME)))
+            body = json.loads(geology.read(base + 'worldgen/configured_feature/highland_skarn.json'))['config']
+            self.assertEqual((body['deposit_class'], body['block_budget'], body['budget_spread']),
+                             ('home', 32, 8))
+            adders = [json.loads(geology.read(name)) for name in geology.namelist()
+                      if name.startswith(base + 'forge/biome_modifier/') and name.endswith('.json')
+                      and b'highland_skarn' in geology.read(name)]
+            self.assertEqual([{'type': 'forge:add_features', 'biomes': '#minecraft:is_mountain',
+                               'features': 'better_ore_geology:highland_skarn_home',
+                               'step': 'underground_ores'}], adders)
 
     def test_biome_ore_removal_remains_active(self):
         modifier = json.loads((ROOT / REMOVAL).read_text())
@@ -169,7 +296,9 @@ class OreWorldgenContractTests(unittest.TestCase):
         self.assertEqual(pack["index"]["hash-format"], "sha256")
         self.assertEqual(pack["index"]["hash"], hashlib.sha256(index_bytes).hexdigest())
         records = tomllib.loads(index_bytes.decode())["files"]
+        self.assertFalse(any(re.search(r'evaporite_beds|hotstone', record['file']) for record in records))
         for path in [SUBWILD, VEIN_TOGGLE, REMOVAL, str(OVERWORLD_SETTINGS), ADLODS, str(COAL_FOSSIL),
+                     str(GHOSTPITCH_CFG),
                      *(f'config/adlods/VanillaOres/{ore}.cfg' for ore in NETHER_ORES.values()),
                      *(f'config/adlods/Deposits/{gem}.cfg' for gem in GEMS),
                      *(f'config/adlods/VanillaOres/{gem}_ore.cfg' for gem in ('diamond', 'emerald', 'lapis', 'nether_quartz')),

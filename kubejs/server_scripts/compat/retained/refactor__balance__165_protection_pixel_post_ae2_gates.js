@@ -121,10 +121,9 @@ ServerEvents.recipes(function (event) {
         ingredients: [
             { item: 'minecraft:white_terracotta' },
             { item: 'minecraft:netherite_scrap' },
-            { item: 'better_industrial_heat:heat_pipe' },
-            { item: 'better_ore_geology:thorium_concentrate' },
-            { item: 'better_ore_geology:uranium_concentrate' }
-        ],
+            { item: 'better_industrial_heat:heat_pipe' }
+        ].concat(Array(4).fill({item: 'kubejs:thorium_nugget'}),
+            Array(4).fill({item: 'fallout_wastelands_:uranium_nugget'})),
         results: [{ item: 'protection_pixel:heatresistantceramicsheet', count: 2 }]
     }).id('kubejs:protection_pixel/heat_resistant_ceramic_sheet')
 
@@ -316,16 +315,16 @@ ServerEvents.recipes(function (event) {
     }, 'kubejs:create/mechanical_crafting/protection_pixel/maneuvering_wing')
 
      bcPpMechanical(event, 'protection_pixel:tosaki_helmet', [
-        'HOH',
-        'QLQ',
-        'STS'
+        'THOHT',
+        ' QLQ ',
+        'TS ST'
     ], {
         H: { item: 'protection_pixel:heatresistantceramicsheet' },
-        O: { item: 'better_ore_geology:crushed_hotstone' },
+        O: { item: 'better_ore_geology:crushed_embercrown' },
         Q: { item: 'kubejs:ae_logic_package' },
         L: { item: 'protection_pixel:linkplate_helmet' },
         S: { item: 'protection_pixel:smallnetheritesheet' },
-        T: { item: 'better_ore_geology:thorium_concentrate' }
+        T: { item: 'kubejs:thorium_nugget' }
     }, 'kubejs:create/mechanical_crafting/protection_pixel/tosaki_helmet_lava_diving')
 
      bcPpMechanical(event, 'protection_pixel:tosaki_chestplate', [
@@ -335,7 +334,7 @@ ServerEvents.recipes(function (event) {
         'SOS'
     ], {
         H: { item: 'protection_pixel:heatresistantceramicsheet' },
-        O: { item: 'better_ore_geology:crushed_hotstone' },
+        O: { item: 'better_ore_geology:crushed_embercrown' },
         Q: { item: 'kubejs:ae_logic_package' },
         L: { item: 'protection_pixel:linkplate_chestplate' },
         A: { item: 'protection_pixel:heatoverlockingmechanism' },
@@ -351,7 +350,7 @@ ServerEvents.recipes(function (event) {
     ], {
         H: { item: 'protection_pixel:heatresistantceramicsheet' },
         Q: { item: 'kubejs:ae_logic_package' },
-        O: { item: 'better_ore_geology:crushed_hotstone' },
+        O: { item: 'better_ore_geology:crushed_embercrown' },
         L: { item: 'protection_pixel:linkplate_leggings' },
         S: { item: 'protection_pixel:smallnetheritesheet' },
         I: { item: 'kubejs:titanium_thermal_plate' }

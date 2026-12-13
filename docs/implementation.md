@@ -698,14 +698,16 @@ Oculus starts with [Mellow v3.5](https://modrinth.com/shader/mellow/version/DmXr
 `shaderpacks/Mellow-v3.5.zip.txt` supplies its settings; the basename must match the bundled archive.
 The archive has a local Overworld `gbuffers_particles` pass: it reuses `gbuffers_textured_lit`
 without the Distant Horizons terrain-distance discard, since DH does not replace Weather2 cloud
-particles with LODs. Terrain still uses the upstream transition. On shader updates, check a known
-Weather2 storm from ground level with DH enabled.
+particles with LODs. The bundled terrain shaders fade only where both Minecraft and DH have opaque
+depth coverage. Where Minecraft has none, DH stays solid beyond the near cutoff; closer LODs are
+still suppressed. On shader updates, check for a see-through ring at the terrain handoff, coarse
+terrain appearing too close, and a known Weather2 storm seen from ground level with DH enabled.
 Keep rigid host blocks and assemblies out of plant-motion mappings. Ordinary ores, including
 SubWild-hosted deposits, should not glow; Mellow maps only lit redstone ore states to a light class
 (`scripts/test_shader_ore_glow_disabled.py`).
 
 Better Ore Geology's optional EV substrate data covers SubWild's full terrain lining blocks and
-its vanilla surface palettes. The private lining type matches only the eight geological deposits.
+its vanilla surface palettes. The private lining type matches only the nine geological deposits.
 Gravel, blackstone and basalt reuse their existing EV IDs and retain their other type. No ore
 placement frequencies or height bands change. See the owning mod's `tools/check_subwild_chunks.py`
 for the distinction between block registration and naturally exposed matching ore in saved chunks.

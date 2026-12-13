@@ -1,11 +1,19 @@
 ---
-title: Proposed family processing — crushing then splitting (not live recipes)
+title: Family processing — pack recipe flow
 ---
 flowchart LR
-    Core[Hosted ore core block] -->|Kaleidoscope Millstone or later Crushing Wheels| Chunk[Full family ore chunk]
-    Chunk -->|Kaleidoscope Millstone early| Feed[Crushed family ore]
-    Chunk -->|Create Millstone or Crushing Wheels later| Feed
-    Feed -->|Early Create Sifting mesh or basic Sifter| Products[Separated products: concentrates, minerals or chips]
-    Feed -->|Later wet graded mesh| Products
-    Feed -->|Create Spout with water| Rinsed[Rinsed family feed]
-    Rinsed -->|Pressure Chamber batch split| Products
+    Core[Hosted ore] -->|Recover the host| Chunk[Full family chunk]
+    Samples[Nine small chunks] --> Chunk
+    Chunk -->|Tier I crushing: one| Feed[Crushed feed]
+    Chunk -->|Tier II crushing: two| Feed
+    Feed -->|Hand or mechanical separation| Choice{Mesh and water}
+    Choice --> Primary[One guaranteed primary]
+    Choice --> Secondary[One guaranteed secondary]
+    Choice -.->|Independent 10%| A[One supplementary A]
+    Choice -.->|Independent 5%| B[One supplementary B]
+    Primary -->|Metal family| Nugget[Nugget]
+    Chunk -->|Direct melting: 5 mB, no coproducts| Metal[Molten metal]
+    Nugget -->|Melting: 10 mB| Metal
+    Metal -->|Alloying| Alloy[Molten alloy]
+    Metal -->|Forming| Stock[Cast stock]
+    Alloy -->|Forming| Stock

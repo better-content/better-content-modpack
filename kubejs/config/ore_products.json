@@ -1,0 +1,98 @@
+{
+  "nuggets": {
+    "iron": "minecraft:iron_nugget",
+    "nickel": "creatingspace:nickel_nugget",
+    "copper": "tconstruct:copper_nugget",
+    "gold": "minecraft:gold_nugget",
+    "tin": "fallout_wastelands_:tinnugget",
+    "zinc": "create:zinc_nugget",
+    "lead": "fallout_wastelands_:lead_nugget",
+    "cadmium": "kubejs:cadmium_nugget",
+    "silver": "iceandfire:silver_nugget",
+    "aluminum": "fallout_wastelands_:aluminiumnugget",
+    "titanium": "kubejs:titanium_nugget",
+    "cobalt": "tconstruct:cobalt_nugget",
+    "osmium": "kubejs:osmium_nugget",
+    "uranium": "fallout_wastelands_:uranium_nugget",
+    "thorium": "kubejs:thorium_nugget",
+    "tungsten": "kubejs:tungsten_nugget",
+    "molybdenum": "kubejs:molybdenum_nugget"
+  },
+  "tints": {
+    "cadmium": "#D8D4A6", "titanium": "#B4C5D6", "osmium": "#627DA1",
+    "thorium": "#779F96", "tungsten": "#525663", "molybdenum": "#8295AC"
+  },
+  "minerals": {
+    "coal": "minecraft:coal", "flint": "minecraft:flint", "clay": "minecraft:clay_ball",
+    "sand": "subwild:sand_pile", "gravel": "subwild:gravel_pile", "calcite": "natures_spirit:calcite_shard",
+    "sulfur": "bloodmagic:sulfur", "redstone": "minecraft:redstone", "quartz": "minecraft:quartz",
+    "lapis": "minecraft:lapis_lazuli", "amethyst": "better_ore_geology:amethyst_chip",
+    "emerald": "better_ore_geology:emerald_chip", "diamond": "better_ore_geology:diamond_chip",
+    "silver_dust": "occultism:silver_dust"
+  },
+  "families": {
+    "coal_measures": {
+      "primary": "coal",
+      "string":   {"dry": ["gravel", "flint", "iron"],     "wet": ["clay", "gravel", "sulfur"]},
+      "andesite": {"dry": ["flint", "gravel", "redstone"], "wet": ["sulfur", "clay", "iron"]},
+      "zinc":     {"dry": ["iron", "flint", "quartz"],     "wet": ["redstone", "sulfur", "gold"]},
+      "brass":    {"dry": ["quartz", "iron", "sulfur"],    "wet": ["gold", "redstone", "iron"]}
+    },
+    "ironstone": {
+      "primary": "iron",
+      "string":   {"dry": ["gravel", "flint", "copper"],   "wet": ["flint", "clay", "quartz"]},
+      "andesite": {"dry": ["redstone", "flint", "copper"], "wet": ["clay", "gravel", "nickel"]},
+      "zinc":     {"dry": ["copper", "redstone", "nickel"],"wet": ["quartz", "clay", "gold"]},
+      "brass":    {"dry": ["nickel", "copper", "quartz"],  "wet": ["gold", "quartz", "nickel"]}
+    },
+    "copper_bloom": {
+      "primary": "copper",
+      "string":   {"dry": ["gravel", "iron", "sulfur"],    "wet": ["clay", "aluminum", "sulfur"]},
+      "andesite": {"dry": ["iron", "gravel", "quartz"],    "wet": ["gold", "sulfur", "silver"]},
+      "zinc":     {"dry": ["aluminum", "iron", "sulfur"],  "wet": ["sulfur", "aluminum", "gold"]},
+      "brass":    {"dry": ["quartz", "aluminum", "gold"],  "wet": ["silver", "sulfur", "gold"]}
+    },
+    "tin_quartz": {
+      "primary": "tin",
+      "string":   {"dry": ["flint", "quartz", "lapis"],     "wet": ["clay", "quartz", "amethyst"]},
+      "andesite": {"dry": ["lapis", "flint", "amethyst"],   "wet": ["quartz", "lapis", "emerald"]},
+      "zinc":     {"dry": ["aluminum", "quartz", "calcite"],"wet": ["amethyst", "lapis", "emerald"]},
+      "brass":    {"dry": ["emerald", "quartz", "amethyst"],"wet": ["calcite", "aluminum", "diamond"]}
+    },
+    "brassroot": {
+      "primary": "zinc",
+      "string":   {"dry": ["gravel", "copper", "iron"],    "wet": ["clay", "lead", "copper"]},
+      "andesite": {"dry": ["copper", "gravel", "lead"],    "wet": ["silver", "clay", "lead"]},
+      "zinc":     {"dry": ["lead", "copper", "cadmium"],   "wet": ["iron", "lead", "silver"]},
+      "brass":    {"dry": ["silver_dust", "lead", "cadmium"], "wet": ["cadmium", "iron", "silver_dust"]}
+    },
+    "highland_skarn": {
+      "primary": "tungsten",
+      "string":   {"dry": ["gravel", "calcite", "iron"],     "wet": ["calcite", "gravel", "quartz"]},
+      "andesite": {"dry": ["iron", "calcite", "copper"],     "wet": ["molybdenum", "calcite", "quartz"]},
+      "zinc":     {"dry": ["copper", "iron", "flint"],       "wet": ["quartz", "calcite", "molybdenum"]},
+      "brass":    {"dry": ["flint", "copper", "molybdenum"], "wet": ["sulfur", "quartz", "molybdenum"]}
+    },
+    "ghostpitch": {
+      "primary": "uranium",
+      "string":   {"dry": ["gravel", "flint", "iron"],    "wet": ["clay", "gravel", "quartz"]},
+      "andesite": {"dry": ["flint", "iron", "redstone"],  "wet": ["quartz", "clay", "lead"]},
+      "zinc":     {"dry": ["iron", "flint", "copper"],    "wet": ["redstone", "quartz", "lead"]},
+      "brass":    {"dry": ["copper", "iron", "redstone"], "wet": ["lead", "copper", "quartz"]}
+    },
+    "embercrown": {
+      "primary": "thorium",
+      "string":   {"dry": ["sand", "iron", "sulfur"],        "wet": ["lead", "sulfur", "cobalt"]},
+      "andesite": {"dry": ["iron", "sand", "titanium"],      "wet": ["cobalt", "lead", "nickel"]},
+      "zinc":     {"dry": ["titanium", "iron", "osmium"],    "wet": ["sulfur", "lead", "nickel"]},
+      "brass":    {"dry": ["nickel", "titanium", "cobalt"],  "wet": ["osmium", "nickel", "titanium"]}
+    },
+    "black_shale": {
+      "primary": "redstone",
+      "string":   {"dry": ["flint", "gravel", "coal"],   "wet": ["clay", "gravel", "sulfur"]},
+      "andesite": {"dry": ["coal", "flint", "iron"],     "wet": ["sand", "clay", "copper"]},
+      "zinc":     {"dry": ["copper", "coal", "iron"],    "wet": ["sulfur", "clay", "gold"]},
+      "brass":    {"dry": ["iron", "copper", "gold"],    "wet": ["gold", "sulfur", "iron"]}
+    }
+  }
+}

@@ -6,10 +6,11 @@
       "recipe": {
         "type": "better_manufacturing:part_variant",
         "category": "misc",
-        "pattern": ["HPP", "  P", "IEI"],
+        "pattern": ["HPP", " WP", "IEI"],
         "key": {
           "H": {"item": "tconstruct:pick_head"},
           "P": {"item": "pneumaticcraft:pneumatic_cylinder"},
+          "W": {"item": "kubejs:tungsten_carbide_insert"},
           "I": {"tag": "forge:ingots/compressed_iron"},
           "E": {"item": "kubejs:electrical_instrumentation_module"}
         },
@@ -28,10 +29,11 @@
       "recipe": {
         "type": "minecraft:crafting_shaped",
         "category": "misc",
-        "pattern": ["DPP", "  P", "IEI"],
+        "pattern": ["DPP", " WP", "IEI"],
         "key": {
           "D": {"tag": "forge:gems/diamond"},
           "P": {"item": "pneumaticcraft:pneumatic_cylinder"},
+          "W": {"item": "kubejs:tungsten_carbide_insert"},
           "I": {"tag": "forge:ingots/compressed_iron"},
           "E": {"item": "kubejs:electrical_instrumentation_module"}
         },

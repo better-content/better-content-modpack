@@ -59,9 +59,10 @@ ServerEvents.recipes(function (event) {
     event.custom({
         type: 'create:mixing', heatRequirement: 'heated',
         ingredients: [
-            { item: 'better_ore_geology:rinsed_hotstone' },
-            { item: 'better_ore_geology:rinsed_black_shale' },
-            { item: 'minecraft:basalt' }
+            { item: 'better_ore_geology:crushed_embercrown' },
+            { item: 'better_ore_geology:crushed_black_shale' },
+            { item: 'minecraft:basalt' },
+            { fluid: 'minecraft:water', amount: 500 }
         ],
         results: [{ item: 'tconstruct:scorched_brick', count: 2 }]
     }).id('kubejs:thermal_pressure/foundry/scorched_brick')

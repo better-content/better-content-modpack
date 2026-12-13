@@ -4,7 +4,11 @@
 #	Namespaces:   '<minecraft>'
 #	Tags:         '#forge:stone'
 #	IDs:          'minecraft:stone'
+# Dark and nature covens use these Hexerei slabs across their walkways.
 Blocks = [
+	"hexerei:mahogany_slab",
+	"hexerei:willow_slab",
+	"hexerei:witch_hazel_slab",
 	"goety:chorus_slab",
 	"goety:chorus_wood_slab",
 	"goety:compacted_pine_slab",

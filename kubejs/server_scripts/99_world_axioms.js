@@ -71,7 +71,7 @@ ServerEvents.recipes(function (event) {
     }
     if (has('iron_law')) {
         event.shapeless('4x kubejs:lineage_refractory_mix', [
-            'better_ore_geology:hotstone', 'better_ore_geology:black_shale',
+            '#kubejs:geology_payment/embercrown', 'better_ore_geology:black_shale',
             '#kubejs:ordinary_sand', '#kubejs:ordinary_sand', 'minecraft:gravel', 'minecraft:gravel'
         ]).id('kubejs:world_axioms/iron_law/refractory_mix')
         event.smelting('tconstruct:seared_brick', 'kubejs:lineage_refractory_mix')

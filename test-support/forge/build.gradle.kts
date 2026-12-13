@@ -17,6 +17,29 @@ val nativeFixture by sourceSets.creating {
     compileClasspath += sourceSets.main.get().output + sourceSets.main.get().compileClasspath
     runtimeClasspath += sourceSets.main.get().output + sourceSets.main.get().runtimeClasspath
 }
+// Standalone heat tier only. Compile against the selected server's public mod APIs;
+// never package those dependencies, the general support mixins, or any native GameTests.
+val heatFixture by sourceSets.creating {
+    compileClasspath += sourceSets.main.get().compileClasspath
+    providers.gradleProperty("heatApiDir").orNull?.let { directory ->
+        compileClasspath += fileTree(directory) {
+            include("better-industrial-heat-*.jar", "better-manufacturing-*.jar", "create-1.20*.jar",
+                "powergrid-*.jar", "pneumaticcraft-repressurized-*.jar", "ColdSweat-*.jar",
+                "appliedenergistics2-*.jar", "TConstruct-*.jar", "Mantle-*.jar", "hexerei-*.jar",
+                "better-drinking-water-*.jar", "better-spicy-farmers-*.jar", "kaleidoscopecookery-*.jar",
+                "curios-forge-*.jar", "FarmersDelight-*.jar", "ubesdelight-*.jar")
+        }
+    }
+}
+val heatFixtureJar by tasks.registering(Jar::class) {
+    archiveFileName.set("heat-fixture.jar")
+    destinationDirectory.set(layout.buildDirectory.dir("heat-fixture"))
+    from(heatFixture.output)
+    // MixinGradle otherwise adds the unrelated main support configuration to every Jar.
+    exclude("better_playtest_native_support.refmap.json")
+    doFirst { manifest.attributes.remove("MixinConfigs") }
+}
+reobf { create("heatFixtureJar") }
 val nativeRunId = "native-${UUID.randomUUID()}"
 val nativeFixtureBase = layout.buildDirectory.dir("native-gametest").get().asFile.canonicalFile
 val nativeRunDirectory = nativeFixtureBase.resolve(nativeRunId)

@@ -40,6 +40,19 @@ Use Java 17 and the repository's Gradle wrapper. The command requires Kotlin, Py
 ./test.main.kts tele-soak --client /path/client.zip --server /path/server.zip
 ```
 
+**Industrial heat (standalone, instrumented; not Smoke or a release gate).** With authorization to run:
+
+```sh
+./test.main.kts industrial-heat --client /path/client.zip --server /path/server.zip
+```
+
+Requires a warm offline ForgeGradle cache for `test-support/forge`, two simultaneous clients (8 GiB heap each) and a 6 GiB server. The runner compiles only test instrumentation against APIs from the extracted server, installs the reobfuscated fixture on all three disposable instances and classifies only `bc_heat_fixture` as infrastructure in their crafting policies. Never install it into a real pack. Seed 424242, fixed noon/clear weather, paired plains platforms 16 blocks apart. The harness changes players, chunks, inventories, fuel and initial temperatures **only in its own fresh world**. It starts two clients, saves, stops and boots that same world once more with both clients. This tier needs its own explicit run request.
+
+- **23 first-boot cases + 1 restart case.** Power Grid → HeatSync → PneumaticCraft in both directions against broken paths, isolated HU balance, saturation and stale handles, rated TCon/Manufacturing surfaces, branching, firebox → Create demand and disconnection, reserved face, coolant and Create tank backpressure, AE2, Cold Sweat/Weather2, player exposure and body episodes, food storage, drying, cooking gates, cups, placed bites and Curios. Recovery requires observed chunk absence, new transfers from saved endpoints, and both clients independently reading retained heat, ratings, water and coal on both boots.
+- **Limits:** live server ticks drive networks. Capability edge cases deliberately call the interfaces. Recipe grids use supplied ingredients, not survival acquisition. The firebox is fixture-placed when `captive_hearth` is off. Fluid collection uses Forge transfer into real Create tanks, not a powered pump. AE2 uses a finite test source and a competing injection, not a production source. Pot/mat gates use deliberately broad fixture recipes. The drink test enters at the Water receipt boundary. Cold Sweat WORLD response and seeded BODY transitions are separate tests, not proof of thermal damage. No physical GUI actions or scale qualification.
+- **Evidence:** `generated/test-evidence/<run-id>/industrial-heat/` contains `run.json`, `events.jsonl`, `heat-results.json`, `heat-{qualify,restore}.json`, client snapshots and process logs. Missing mods, cases, controls, fresh receipts, saves or unchanged ZIP hashes cannot pass. Per-case status is not the terminal lifecycle result. The Power Grid surplus and stale-handle checks are mandatory.
+- **Build 130, local disposable run:** `heat-130-b-1797120789/industrial-heat` passed all 24 cases and four client receipts on the same ZIP hashes as `20261212T235233Z-1295449/smoke`. At 1300 °C, extracting one heat unit left 1296.0734 °C (Build 129: 1196.0734 °C). The connected Create boiler reached heat level 2 while the cut rig stayed at 0, then returned to 0 after disconnection. This run did not test migration from an older save.
+
 **EMI index pages (standalone client suite).** With authorization to run:
 
 ```sh

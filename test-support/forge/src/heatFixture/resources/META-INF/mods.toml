@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="bc_heat_fixture"
+version="1.0"
+displayName="Better Content disposable heat test (not for distribution)"

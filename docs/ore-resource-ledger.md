@@ -1,5 +1,9 @@
 # Ore resource ledger — Build 115
 
+**Current pack override:** For all nine families, use the [72 actual sift rows](ore-sifting.md), [machine boundaries](ore-processing-surfaces.md) and [payment quantities](progression.md#machines-and-payments), not Build 115's concentrate, pressure or direct-melting figures below. Each meltable nugget is 10 mB. Old concentrates and rinsed feeds have one-way crafting recovery. Native diamond generation is enabled in `config/adlods/VanillaOres/diamond_ore.cfg`; the replacement deposit is disabled. Wet Brass Tin Quartz is a bonus chip route, not the base diamond supply. These are source decisions, not evidence of survival acquisition.
+
+**Subsequent source change:** The Hotstone and Evaporite rows below are historical Build 115 evidence. New terrain separates uranium (Ghostpitch, large inland pipes) from thorium (Embercrown, shoreline scatter). Cobalt and foundry access use Embercrown. For tungsten tooling, molybdenum alloying and the separate saltpeter route, see [current ore processing](progression.md#realistic-ore-processing).
+
 For underground sources and current owner decisions, start with the [mod and vanilla placement matrix](underground-resource-matrix.md). This page tracks consumers. Start with **what the player needs**, then read across to what they can mine. A rock appearing in a chunk, a registered item, a recipe accepting it, and a player obtaining enough of it at the right stage are four different findings. **No row below is signed off end-to-end in Build 115 survival.**
 
 **First decisions:** Diamond is **wrong**, not merely untested. Wanderlite has both a consumer and a [code-attached ore source](audits/build-115-mining/README.md); first-use timing is untested. Redstone has a packaged dust route and a separate, recipe-specific ore-block substitution; it is **not** a general source of vanilla redstone ore. The [109 crushed linings](crushed-lining-split-plan.md) are not the ore coverage list.

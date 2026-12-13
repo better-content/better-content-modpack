@@ -52,10 +52,8 @@ ServerEvents.recipes(function (event) {
     }).id('kubejs:tech/pneumatic/armor_upgrade_sensors')
 
 
-    // Assembly tooling is a pressure-era capability, with electrical
-    // instrumentation replacing the native raw PCB-only shortcut.
-    // The settings-bearing native-ID datapack root retains this instrumentation gate;
-    // remove only the upstream route, never the configured KubeJS recipe by output.
+    // Both branches of the pack drill recipe pay for instrumentation and a
+    // carbide insert. Remove the upstream recipe by ID to keep those branches.
     event.remove({ id: 'pneumaticcraft:assembly_drill' })
 
     // Universal sensing remains pneumatic, but enters through the authored

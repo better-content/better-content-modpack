@@ -29,7 +29,15 @@ ServerEvents.recipes(event => {
     alloy('reinforced_copper',950,'copper',2,'steel',1)
     alloy('monel',975,'constantan',2,'nickel',1)
     alloy('inconel',1000,'nickel',2,'steel',1)
-    alloy('hastelloy',1000,'inconel',2,'cobalt',1)
+    const hastelloyInputs = [
+        stock('inconel',2),
+        stock('cobalt',1),
+        {fluid:'better_ore_geology:molten_molybdenum',amount:40}
+    ]
+    // Four 10 mB molybdenum nuggets per batch. Keep the Inconel and cobalt charges.
+    event.custom({type:'tconstruct:alloy', temperature:1000, inputs:hastelloyInputs,
+        result:{fluid:molten('hastelloy'),amount:hastelloyInputs.reduce((sum,input) => sum + input.amount,0)}})
+        .id(root+'alloy/hastelloy')
     ;['reinforced_copper','monel','inconel','hastelloy'].forEach(m => {
         ;[['ingot',90],['nugget',10],['sheet',90]].forEach(pair => {
             const form = pair[0], amount = pair[1], item = cs+m+'_'+form

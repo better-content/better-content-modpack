@@ -1,8 +1,29 @@
-# Ore processing surfaces (pre-change audit)
+# Ore processing surfaces
 
-This inventory describes the reference build before the processing change. For the authored workspace recipes, use [processing depth](progression.md#processing-depth) and the [pack split definitions](../kubejs/server_scripts/processing/family_splits.js). Those changes have not yet been qualified in multiplayer.
+## Current pack: nine families
 
-[Surface map (Mermaid)](ore-processing-surfaces.mmd) · [Chunk-to-product flow](ore-processing.mmd) · [Pressure coproducts by family](ore-family-assays.mmd)
+See [processing depth](progression.md#processing-depth) and the [72 mesh choices](ore-sifting.md). The pack overrides the standalone geology recipes; presence in the geology JAR alone is not evidence of a pack route.
+
+| Process | Compatible inputs and machines | Boundary |
+|---|---|---|
+| Crushing I | One chunk → one feed in either Millstone, an AE2 Inscriber, Hexerei Pestle and Mortar or Foliot. Goety Pulverize leaves stone/deepslate and one feed from a matching placed native ore. | Host liberation alone is not crushing. Twilight’s Crumble Horn swaps blocks and cannot return both a loose feed and the host. |
+| Crushing II | One chunk → two feeds with Crushing Wheels, Ars Crush or an advanced Occultism crusher. | No third tier. Keep Ars magic rolls, not extra ore. |
+| Separation | One crushed feed, four mesh choices × two water states; hand, Sifter and Brass Sifter use the same recipe. | Centrifuge and Gyrofuge do not select a constituent. No Spout, pressure, magnetic, ARC, alchemy or cauldron family split. |
+| Melting | Tinkers’ Melter, Smeltery and Foundry consume standard melting recipes. Seven direct full-chunk routes pay 5 mB, versus 10 mB per meltable nugget. | No small-chunk melt, new tungsten fluid, furnace substitute, separate pan rate or modifier-specific ore bonus. Pan and tool behavior still need an in-game check. |
+| Alloying | Smeltery / Scorched Alloyer; heated Create Mixer and PneumaticCraft Fluid Mixer mirror enabled two-metal charges, including ingotless alloys. | No solid inputs, three-fluid mixer recipe or new alloy. |
+| Forming | Casting table and basin size stock. Create Press and Diesel Generators hammer/molds form supported sheets and parts from existing stock. AE2 and PneumaticCraft retain their die, PCB and assembly recipes. | A sheet, printed circuit or assembled part is not a cast ingot. No cold nugget packing or invented molds. |
+
+### Local validation, not a friends’ playtest
+
+`node scripts/test_family_splits.js` checks the pack overrides against the shipped geology recipes and the generated table. `node scripts/test_metal_stock.js` checks the direct-melt ladder and metal payments alongside the progression checks in `test_highland_skarn.js`, `test_embercrown_payments.js` and `test_chemlib_retirement.js`.
+
+An instrumented disposable Build 130 fixture with the changed inputs (`20261213T004755Z-1825961/smoke/server.log`) reported all 72 four-stack rows, 17 unique nugget melts of 10 mB, seven direct melts of 5 mB and 26 legacy recovery recipes. Its server probe called the native hand and recipe roll paths 2,304 times each: every roll contained both guarantees and 23 returned all four items. This checks recipe execution, not a powered inventory or real player interaction. It does not verify an older save, every EMI view or a survival progression run.
+
+## Historical reference (pre-change audit)
+
+The rest of this page and the old surface/flow graphs describe the earlier build, not instructions for the current pack.
+
+[Surface map (Mermaid)](ore-processing-surfaces.mmd) · [Chunk-to-product flow](ore-processing.mmd) · [Current secondary choices by family](ore-family-assays.mmd)
 
 **Which input does the player actually have?** A hosted block, a family chunk, a crushed family feed, a conventional raw metal and a finished concentrate are different inputs. For example, the PowerGrid Electromagnet separates `create:crushed_raw_iron`, **not** `better_ore_geology:crushed_ironstone`. Machines that sound interchangeable often sit on opposite sides of this distinction.
 

@@ -20,6 +20,12 @@
     "alexscaves:uranium_from_block",
     "alexscaves:uranium_from_shard",
     "alexscaves:uranium_shard_from_uranium",
+    "better_ore_geology:compat/tconstruct/melting/brassroot_small_chunk",
+    "better_ore_geology:compat/tconstruct/melting/copper_bloom_small_chunk",
+    "better_ore_geology:compat/tconstruct/melting/embercrown_small_chunk",
+    "better_ore_geology:compat/tconstruct/melting/ghostpitch_small_chunk",
+    "better_ore_geology:compat/tconstruct/melting/ironstone_small_chunk",
+    "better_ore_geology:compat/tconstruct/melting/tin_quartz_small_chunk",
     "better_ore_geology:thermal/blasting/brassroot_chunk",
     "better_ore_geology:thermal/blasting/concentrate_cobalt",
     "better_ore_geology:thermal/blasting/concentrate_copper",
@@ -30,7 +36,7 @@
     "better_ore_geology:thermal/blasting/concentrate_uranium",
     "better_ore_geology:thermal/blasting/concentrate_zinc",
     "better_ore_geology:thermal/blasting/copper_bloom_chunk",
-    "better_ore_geology:thermal/blasting/hotstone_chunk",
+    "better_ore_geology:thermal/blasting/ghostpitch_chunk",
     "better_ore_geology:thermal/blasting/ironstone_chunk",
     "better_ore_geology:thermal/furnace/brassroot_chunk",
     "better_ore_geology:thermal/furnace/concentrate_cobalt",
@@ -42,7 +48,7 @@
     "better_ore_geology:thermal/furnace/concentrate_uranium",
     "better_ore_geology:thermal/furnace/concentrate_zinc",
     "better_ore_geology:thermal/furnace/copper_bloom_chunk",
-    "better_ore_geology:thermal/furnace/hotstone_chunk",
+    "better_ore_geology:thermal/furnace/ghostpitch_chunk",
     "better_ore_geology:thermal/furnace/ironstone_chunk",
     "bloodmagic:hellforged_block",
     "bloodmagic:hellforged_block_to_ingot",
@@ -379,19 +385,15 @@
       950
     ],
     [
-      "better_ore_geology:compat/tconstruct/melting/brassroot_small_chunk",
+      "better_ore_geology:compat/tconstruct/melting/copper_bloom_chunk",
+      500
+    ],
+    [
+      "better_ore_geology:compat/tconstruct/melting/embercrown_chunk",
       950
     ],
     [
-      "better_ore_geology:compat/tconstruct/melting/concentrate_iron",
-      800
-    ],
-    [
-      "better_ore_geology:compat/tconstruct/melting/concentrate_tin",
-      950
-    ],
-    [
-      "better_ore_geology:compat/tconstruct/melting/concentrate_zinc",
+      "better_ore_geology:compat/tconstruct/melting/ghostpitch_chunk",
       950
     ],
     [
@@ -399,15 +401,7 @@
       800
     ],
     [
-      "better_ore_geology:compat/tconstruct/melting/ironstone_small_chunk",
-      800
-    ],
-    [
       "better_ore_geology:compat/tconstruct/melting/tin_quartz_chunk",
-      950
-    ],
-    [
-      "better_ore_geology:compat/tconstruct/melting/tin_quartz_small_chunk",
       950
     ],
     [
@@ -492,6 +486,10 @@
     ],
     [
       "tconstruct:smeltery/melting/metal/brass/raw_block",
+      950
+    ],
+    [
+      "tconstruct:smeltery/melting/metal/cadmium/nugget",
       950
     ],
     [

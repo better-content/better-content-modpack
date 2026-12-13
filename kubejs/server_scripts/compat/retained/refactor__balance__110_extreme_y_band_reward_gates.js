@@ -18,9 +18,9 @@ var BC_EXTREME = {
     lava: {
         osmium: 'kubejs:soulstone_carbon_matrix',
         iridium: 'kubejs:titanium_thermal_plate',
-        hotstone: 'better_ore_geology:crushed_hotstone',
         debris: 'minecraft:netherite_scrap'
     },
+    embercrown: 'better_ore_geology:crushed_embercrown',
     gate: {
         brass: 'create:brass_casing',
         power: 'powergrid:conductive_casing',
@@ -154,7 +154,7 @@ ServerEvents.recipes(function (event) {
         'PBP',
         'OIO'
     ], {
-        O: BC_EXTREME.lava.hotstone,
+        O: BC_EXTREME.embercrown,
         I: BC_EXTREME.lava.iridium,
         P: BC_EXTREME.deepslate.palladium,
         B: BC_EXTREME.gate.ae2

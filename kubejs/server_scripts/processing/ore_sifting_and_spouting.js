@@ -27,17 +27,7 @@
         'malum:crushed_soulstone': true,
         'creatingspace:moon_regolith': true
     }
-    var CANONICAL_FEEDS = {
-        'create:crushed_raw_copper': { nugget: 'create:copper_nugget', concentrate: 'better_ore_geology:copper_concentrate', base: 2, chance: 0.25 },
-        'create:crushed_raw_gold': { nugget: 'minecraft:gold_nugget', concentrate: 'better_ore_geology:gold_concentrate', base: 2, chance: 0.25 },
-        'create:crushed_raw_iron': { nugget: 'minecraft:iron_nugget', concentrate: 'better_ore_geology:iron_concentrate', base: 2, chance: 0.25 },
-        'create:crushed_raw_zinc': { nugget: 'create:zinc_nugget', concentrate: 'better_ore_geology:zinc_concentrate', base: 2, chance: 0.25 },
-        'create:crushed_raw_silver': { nugget: 'iceandfire:silver_nugget', concentrate: 'better_ore_geology:silver_concentrate', base: 2, chance: 0.25 },
-        'malum:copper_node': { nugget: 'create:copper_nugget', concentrate: 'better_ore_geology:copper_concentrate', base: 1, chance: 0.5 },
-        'malum:gold_node': { nugget: 'minecraft:gold_nugget', concentrate: 'better_ore_geology:gold_concentrate', base: 1, chance: 0.5 },
-        'malum:iron_node': { nugget: 'minecraft:iron_nugget', concentrate: 'better_ore_geology:iron_concentrate', base: 1, chance: 0.5 },
-        'malum:zinc_node': { nugget: 'create:zinc_nugget', concentrate: 'better_ore_geology:zinc_concentrate', base: 1, chance: 0.5 }
-    }
+    var NUGGETS = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json'))).nuggets
     var SHARED_METALS = ['iron', 'nickel', 'copper', 'gold', 'tin', 'zinc', 'lead',
         'cadmium', 'silver', 'aluminum', 'titanium', 'cobalt', 'osmium', 'uranium', 'thorium']
 
@@ -70,7 +60,8 @@
     }
 
     function canonicalizeLegacyResults(input, results) {
-        var spec = CANONICAL_FEEDS[input]
+        var crushed = /^create:crushed_raw_(copper|gold|iron|zinc|silver)$/.exec(input)
+        var node = /^malum:(copper|gold|iron|zinc)_node$/.exec(input)
         if (input === 'creatingspace:moon_regolith') {
             // Preserve lunar recovery odds on the wet mesh, not a second Al/Co inventory.
             results.forEach(function (r) {
@@ -78,10 +69,13 @@
                 if (r.item === 'creatingspace:cobalt_nugget') r.item = 'tconstruct:cobalt_nugget'
             })
         }
-        if (!spec) return results
-        var converted = [{ item: spec.concentrate, count: spec.base }, { item: spec.concentrate, chance: spec.chance }]
+        if (!crushed && !node) return results
+        // Keep the old 90/60 mB expected returns on these non-family inputs.
+        var metal = (crushed || node)[1]
+        var converted = [{item: NUGGETS[metal], count: crushed ? 8 : 4},
+            {item: NUGGETS[metal], count: 4, chance: crushed ? 0.25 : 0.5}]
         results.forEach(function (result) {
-            if (result.item !== spec.nugget) converted.push(result)
+            if (String(result.item).split(':')[1] !== metal + '_nugget') converted.push(result)
         })
         return converted
     }
@@ -99,6 +93,11 @@
             event.remove({ output: item })
         })
 
+        // Do not retire unrelated magnetic components or non-ore alchemy.
+        event.remove({id: 'powergrid:magnetization/crushed_raw_iron'})
+        ;['iron', 'gold', 'coal'].forEach(function (metal) {
+            event.remove({id: 'bloodmagic:alchemytable/sand_' + metal})
+        })
         ;['bloodmagic:arc', 'ars_nouveau:crush', 'occultism:crushing'].forEach(function (type) {
             event.forEachRecipe({ type: type }, function (recipe) {
                 var encoded = '' + recipe.json
@@ -170,52 +169,19 @@
                 return
             }
             var raw = { tag: rawTag }
-            var concentrate = { item: 'better_ore_geology:' + material + '_concentrate' }
+            var portion = { item: NUGGETS[material], count: 4 }
             ;[false, true].forEach(function (wet) {
                 var recipe = {
                     type: 'createsifter:sifting',
                     ingredients: [raw, { item: 'createsifter:string_mesh' }],
                     processingTime: 500,
-                    results: [concentrate]
+                    results: [portion]
                 }
                 if (wet) recipe.waterlogged = true
                 event.custom(recipe).id('kubejs:sifting/raw_' + material + '_string_' + (wet ? 'wet' : 'dry'))
             })
-
-            event.custom({
-                type: 'bloodmagic:arc', input: raw, inputsize: 1,
-                tool: { tag: 'bloodmagic:arc/cuttingfluid' }, consumeingredient: false,
-                mainoutputchance: 0.0, output: { item: concentrate.item, count: 2 },
-                addedoutput: [{ type: { item: 'bloodmagic:corrupted_tinydust' }, chance: 0.25, mainchance: 0.0 }]
-            }).id('kubejs:ore_magic/blood_raw_' + material)
-            event.custom({
-                type: 'hexerei:mixingcauldron', liquid: { fluid: 'minecraft:water' },
-                ingredients: [raw, raw, raw, raw, { item: 'hexerei:selenite_shard' },
-                    { item: 'hexerei:selenite_shard' }, { item: 'hexerei:selenite_shard' },
-                    { item: 'hexerei:selenite_shard' }],
-                output: { item: concentrate.item, count: 8 },
-                liquidOutput: { fluid: 'minecraft:water' }, fluidLevelsConsumed: 250,
-                heatRequirement: 'heated'
-            }).id('kubejs:ore_magic/hexerei_raw_' + material)
-            event.custom({
-                type: 'ars_nouveau:crush', input: raw,
-                output: [{ chance: 1.0, count: 2, item: concentrate.item, maxRange: 1 }],
-                skip_block_place: false
-            }).id('kubejs:ore_magic/ars_raw_' + material)
-            event.custom({
-                type: 'occultism:crushing', crushing_time: 200,
-                ignore_crushing_multiplier: false, ingredient: raw,
-                result: { item: concentrate.item, count: 2 }
-            }).id('kubejs:ore_magic/occultism_raw_' + material)
-
-            var rawBlockTag = 'forge:storage_blocks/raw_' + material
-            if (tagHasItems(rawBlockTag)) {
-                event.custom({
-                    type: 'occultism:crushing', crushing_time: 200,
-                    ignore_crushing_multiplier: false, ingredient: { tag: rawBlockTag },
-                    result: { item: concentrate.item, count: 18 }
-                }).id('kubejs:ore_magic/occultism_raw_block_' + material)
-            }
+            // No direct raw-to-metal crusher shortcuts. Ars and Occultism crush
+            // geological chunks into feed, preserving the separate mesh choice.
         })
 
         event.remove({ type: 'create:splashing' })

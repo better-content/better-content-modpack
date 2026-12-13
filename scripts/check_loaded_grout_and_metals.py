@@ -70,6 +70,31 @@ def verify(folder):
     for m,names in [('tin',['tinnugget','tiningot','tin_block']),('lead',['lead_nugget','lead_ingot','lead_block']),('aluminum',['aluminiumnugget','aluminum_ingot','aluminum_block'])]:
         for name,size in zip(names,[10,90,810]): cast('fallout_wastelands_:'+name,'tconstruct:molten_'+m,size)
     melt('alexscaves:uranium','tconstruct:molten_uranium',90,950); cast('alexscaves:uranium','tconstruct:molten_uranium',90)
+    products = read(ROOT/'kubejs/config/ore_products.json')
+    geo = 'better_ore_geology:'
+    assert set(products['nuggets'].values()) <= regs['items'].keys()
+    for metal, nugget in products['nuggets'].items():
+        provider = 'better_ore_geology' if metal in ('molybdenum','titanium','thorium') else 'tconstruct'
+        fluid = f'{provider}:molten_{metal}'
+        if provider == 'better_ore_geology':
+            melt(nugget,fluid,10,950)
+            cast(nugget,fluid,10)
+        legacy = geo+metal+'_concentrate'
+        assert legacy in regs['items'] and geo+'compat/tconstruct/melting/concentrate_'+metal not in rows
+        recovery = rows['kubejs:geology/recover/'+metal]
+        assert members(recovery['input_groups'][0]) == {legacy}
+        assert outputs(recovery) == [(nugget, 1 if metal=='tungsten' else 4)]
+        if metal in ('uranium','thorium'):
+            assert nugget in tags['item_tags'][geo+'radioactive_forms/'+metal+'/final_forms']
+    for family, split in products['families'].items():
+        assert outputs(rows['kubejs:geology/recover/'+family]) == [(geo+'crushed_'+family,1)]
+        if split['primary'] not in products['nuggets']: continue
+        path = 'kubejs:geology/melting/' if family=='highland_skarn' else geo+'compat/tconstruct/melting/'
+        direct = rows[path+family+'_chunk']
+        assert direct['serializer']=='tconstruct:melting' and members(direct['input_groups'][0])=={geo+'ore_chunk_'+family}
+        assert [f['count'] for f in direct['fluids_out']]==[5],family
+    for r in rows.values():
+        assert not any(i.startswith(geo) and (i.endswith('_concentrate') or i.startswith(geo+'rinsed_')) for i,_ in outputs(r)), r['id']
     print('Loaded grout and metal contracts passed:',regs['snapshot_id'])
 
 

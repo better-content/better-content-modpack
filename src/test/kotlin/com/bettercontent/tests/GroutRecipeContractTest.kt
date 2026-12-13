@@ -91,7 +91,7 @@ class GroutRecipeContractTest {
             for (const [index,source] of palette.entries()) {
                 const id='crushed_lining_'+source.replace(':','_'), attrs=registered.get(id);
                 const mill=recipes.get('kubejs:grout_milling/'+source.replace(':','/'));
-                if(!attrs || attrs.sprite!=='better_ore_geology:item/crushed_evaporite_beds' || !/^#[0-9a-f]{6}$/.test(attrs.tint) ||
+                if(!attrs || attrs.sprite!=='kubejs:item/crushed_lining_base' || !/^#[0-9a-f]{6}$/.test(attrs.tint) ||
                     mill?.type!=='kaleidoscope_cookery:millstone' || mill.ingredient.item!==source || mill.result.item!=='kubejs:'+id)
                     throw Error('bad milling or item definition: '+source);
                 byItem.set('kubejs:'+id,index);

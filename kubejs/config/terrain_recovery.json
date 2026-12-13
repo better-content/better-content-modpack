@@ -736,7 +736,7 @@
           "item": "bloodmagic:saltpeter",
           "count": 1,
           "chance": 0.015625,
-          "consumer": "kubejs/server_scripts/progression/45_acid_chemistry.js#nitric_acid_saltpeter",
+          "consumer": "bloodmagic:alchemytable/advance_cutting_fluid",
           "basis": "Nitrate-bearing cave guano; no precious or metallic recovery"
         }
       ]
@@ -763,7 +763,7 @@
           "item": "bloodmagic:saltpeter",
           "count": 1,
           "chance": 0.015625,
-          "consumer": "kubejs/server_scripts/progression/45_acid_chemistry.js#nitric_acid_saltpeter",
+          "consumer": "bloodmagic:alchemytable/advance_cutting_fluid",
           "basis": "Nitrate-bearing cave guano; no precious or metallic recovery"
         }
       ]

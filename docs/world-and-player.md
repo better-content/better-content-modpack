@@ -10,7 +10,7 @@ runtime logic.
 | System | Owner | Pack boundary |
 | --- | --- | --- |
 | Deposits, chunks, samples, Sifting/Spouting/pressure processing, canonical outputs | Realistic Ores | Physical and magical routes converge on shared products; no duplicate ore registration |
-| Radioactive profiles, disturbance persistence, emissions | Latent ChemLib | Provides progression recipes; the mod owns physical behavior and its gameplay events |
+| Radiation and pollution | Retained native mods, including AdPother for its pollutants | Emission, detection and protection stay with their respective systems; the pack does not supply a shared radiation simulation |
 | Heat storage/transport and Create Boiler Heater | Heat Sync | Provides era placement; native UI and hover own operating facts |
 | Dimension Font obelisks, travel sessions, charge, and arrival sites | Dimension Drink | Pack recipes and learning surfaces may point to Fonts; the mod owns neutral charge generation/drain, session lifecycle, chunk tickets, and destination placement |
 | Blood Altar bootstrap and tier reference | Blood Magic | Ordinary materials open the altar; a Heart Block made with one final-death fragment supplies 1 LP/t per installed fragment beside it. Blood Magic's in-game guide remains the authoritative Tier 1-5 multiblock reference. |
@@ -297,12 +297,12 @@ five actual native groups, Life has five lean choices, and commerce/crafting sha
 five ordinary spirit types. Food names lead in nutrition UI; aspects are secondary
 teaching cues. No shared gameplay-state service is introduced.
 
-| Aspect / Life / core spirit ID | Actual Diet group / ID | Glyph | Teaching palette (sRGB) | Unchanged ore representatives |
+| Aspect / Life / core spirit ID | Actual Diet group / ID | Glyph | Teaching palette (sRGB) | Ore representatives |
 | --- | --- | --- | --- | --- |
-| Power / `power` | Protein / `proteins` | ✦ | `#FF4055` | Hotstone, Tin Quartz |
+| Power / `power` | Protein / `proteins` | ✦ | `#FF4055` | Ghostpitch, Embercrown, Tin Quartz |
 | Motion / `motion` | Carbs / `carbs` | ➜ | `#E0B01F` | Copper Bloom, Brassroot |
-| Endurance / `endurance` | Spice / `spice` | ∞ | `#52606A` | Coal Measures, Ironstone |
-| Renewal / `renewal` | Vegetables / `vegetables` | ✚ | `#6CCAF0` | Evaporite Beds |
+| Endurance / `endurance` | Spice / `spice` | ∞ | `#52606A` | Coal Measures, Ironstone, Highland Skarn |
+| Renewal / `renewal` | Vegetables / `vegetables` | ✚ | `#6CCAF0` | No current deposit |
 | Control / `control` | Alcohol / `alcohol` | ⊕ | `#8E5BB7` | Black Shale |
 
 Sprite-sheet indices are owner-local: Life and Physiology use different existing
@@ -310,7 +310,7 @@ atlases, and nutrition retains a distinct paid-Spice food badge. Matching identi
 and teaching colors do not mean that copying one mod's numeric atlas slot selects
 the correct art in another.
 
-All eight deposits, their morphology and processing outputs remain distinct.
+All nine deposits, their morphology and processing outputs remain distinct.
 Eldritch and Umbral remain specialist spirits outside the five ordinary types
 (seven spirit types total). Stamina, mana, souls, Life allocations and nutrition
 remain independent native pools. See the [exact lean Life packages](progression.md#life-attributes--five-choice-source-candidate-not-gameplay-accepted).
@@ -333,10 +333,10 @@ Every identity has one recurring motion and sound phrase. These cues play only a
 
 | Aspect | Motion | Sound motif | Geological expression |
 | --- | --- | --- | --- |
-| Power | radial burst | retained impact-family thud/transient | radiating Hotstone; Tin Quartz ribbons |
+| Power | radial burst | retained impact-family thud/transient | fractured Ghostpitch; amber Embercrown bands; Tin Quartz ribbons |
 | Motion | directional sweep | retained mobility-family whoosh | clustered Copper Bloom; branching Brassroot |
 | Endurance | expanding ring | retained endurance-family low tone | Coal Measures seams; dense Ironstone bands |
-| Renewal | rising bloom | ascending chimes | Evaporite crystal bloom |
+| Renewal | rising bloom | ascending chimes | No current ore exemplar |
 | Control | converging points | ticks resolving to a ping | Black Shale convergence |
 
 Physiology and geology select five slots from the existing 18×18 badge atlas; unselected legacy art/audio may remain inert resources. Separate old Work, Tempo and Robustness cue identities are retired from these consumers. Context-specific sound mixes need not share one file. RPG allocation art/audio remains independently owned. Geology remains morphology-first, not an aspect-color wash.
@@ -423,15 +423,16 @@ still require later authorized runtime acceptance.
 
 ### Ores
 
-The complete player-facing roster is eight deposits plus the unrelated Oil Seep surface feature. Each deposit uses its aspect palette as an accent, a unique geological morphology, an immediate promise, and deeper assay routes:
+The complete player-facing roster is nine deposits plus the unrelated Oil Seep surface feature. Each deposit uses its aspect palette as an accent, a unique geological morphology, an immediate promise, and deeper assay routes:
 
-- Hotstone: dangerous heat and heavy power.
+- Ghostpitch: follow surface samples inland to deep uranium pipes. Only large deposits generate.
+- Embercrown: follow shallow, amber-rich thorium bands along the coast. Scattered deposits have no large-deposit indicator circles.
 - Copper Bloom: responsive copper mechanisms.
 - Tin Quartz: productive toolmaking, quartz, and later gem-bearing assays.
 - Brassroot: zinc/brass for moving machinery.
 - Coal Measures: stored fuel for sustained work.
 - Ironstone: durable iron and nickel-bearing depth.
-- Evaporite Beds: salt, preservation, and fertile chemistry.
+- Highland Skarn: tungsten carbide cutting tips and molybdenum-bearing Hastelloy; a rare Overworld mountain resource rather than a salt deposit.
 - Black Shale: redstone control, soul contamination, and precious traces.
 
 Complex constituent recovery remains processing depth. Removed worldgen identities have no compatibility aliases or migrations.
@@ -522,7 +523,7 @@ completed respawn are different lifecycle moments.
 | Vanilla gamerule | `keep_inventory=false`; Global Game Rules reapplies it on world load. The pack relies on Configurable Death for ordinary item retention rather than the vanilla rule | [Global Game Rules](../config/globalgamerules-common.toml) |
 | Curios slots | Curios has `keepCurios="DEFAULT"`, which follows the false vanilla gamerule. KeepCuriosInventory's bundled mixin forces the Curios drop decision to keep unless an item is blacklisted; the pack blacklist is empty. The combined runtime outcome still needs an observed final death before promising every slot survives | [Curios](../defaultconfigs/curios-server.toml), [KeepCuriosInventory](../config/keepcuriosinventory-common.toml) |
 | Food and hunger | Configurable Death does not retain food level or saturation. Diet's installed `2.1.1` JAR defaults to a 100-percentage-point loss of each nutrient group on death, floored at zero (`deathPenaltyMethod=AMOUNT`); the pack does not pin a Diet server override | [Configurable Death](../defaultconfigs/configurabledeath-server.toml), [Diet manifest](../mods/diet.pw.toml) |
-| Health progression | Spice of Life: Carrot Edition starts at four hearts, adds one heart per configured milestone, and retains its eaten-food list through death (`resetOnDeath=false`) | [Sol Carrot server defaults](../defaultconfigs/solcarrot-server.toml) |
+| Health progression | Spice of Life: Carrot Edition starts at four hearts. Each distinct food item Carrot recognizes counts once, with no allowlist or minimum hunger requirement. Milestones add one heart every seven or eight new foods, reaching 25 hearts at 150 foods before other modifiers. The eaten-food list survives death (`resetOnDeath=false`). | [Sol Carrot server defaults](../defaultconfigs/solcarrot-server.toml) |
 | Per-life development | RPG Stats allocations clear on death; its separately stored Auto plan persists so later earned points can follow the plan | [RPG Stats source](https://github.com/better-content/better-rpg-progression) |
 | Bodily injury | Current-life injuries and treatment history clear on confirmed final death; a recap remains while dead and clears on respawn | [Revival source](https://github.com/better-content/better-deaths-door) |
 | Lineage and discoveries | Ordinary death does not reset Threads discovery generations or the World Lifecycle Manager lineage | [Threads](world-and-player.md#threads), [World Lifecycle Manager source](https://github.com/better-content/better-world-management) |
@@ -549,7 +550,7 @@ state. Each name links to its owning source repository.
 | [Learning Surfaces](https://github.com/better-content/better-discovery-guides) | Injury discoveries, final-cause death tips, and a lineage memory that survives ordinary death |
 | [Dynamic Survival HUD](https://github.com/better-content/better-survival-hud) | Shows semantic-zero danger and changed injury risk without owning the health or injury calculation |
 | [Systemic Salience](https://github.com/better-content/better-survival-physiology) | Diet, temperature, thirst, and stamina interactions that change survival margins; resets its temporary metabolic state on death clone |
-| [Realistic Ores](https://github.com/better-content/better-ore-geology) | Geographically distinct finite deposits and dangerous Hotstone; makes travel and return matter |
+| [Realistic Ores](https://github.com/better-content/better-ore-geology) | Geographically distinct finite deposits, including deep Ghostpitch and coastal Embercrown; makes travel and return matter |
 | [Water Survival](https://github.com/better-content/better-drinking-water) | Water collection and portable drinking choices supporting survival away from base |
 | [Better Content Fixes](https://github.com/better-content/better-compat-fixes) | Survival and compatibility rules, including interrupting sleep when danger commits; it is not the owner of final death |
 | [World Lifecycle Manager](https://github.com/better-content/better-world-management) | Persists lineage across ordinary player lives; world succession is a distinct, larger lifecycle |

@@ -31,7 +31,7 @@
     {
       "type": "spotlight",
       "item": "pneumaticcraft:assembly_drill",
-      "text": "The $(item)Assembly Drill/$ is one of the $(thing)Assembly Machines/$ which do the actual work. Its diamond drillhead is able to drill through the toughest materials.$(p)The $(item)Assembly Drill/$ can $(italic)not/$ reach diagonally, so it must be located directly adjacent to an $(thing)Assembly Platform/$."
+      "text": "The $(item)Assembly Drill/$ is one of the $(thing)Assembly Machines/$ which do the actual work. Its Tinkers’ pick head is tipped with a tungsten carbide insert. Sift crushed Highland Skarn with a dry String Mesh for the tungsten concentrate, then compact it with steel and coal over heat.$(p)The $(item)Assembly Drill/$ can $(italic)not/$ reach diagonally, so it must be located directly adjacent to an $(thing)Assembly Platform/$."
     },
     {
       "type": "spotlight",

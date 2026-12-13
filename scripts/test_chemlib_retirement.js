@@ -80,7 +80,7 @@ for (const relative of [
 ]) absent(relative)
 
 const components = text('kubejs/server_scripts/progression/70_transition_components.js')
-assert.match(components, /item: 'better_ore_geology:gold_concentrate'[^]*?item: 'better_ore_geology:gold_concentrate'[^]*?fluid: 'minecraft:water', amount: 250[^]*?item: 'kubejs:platinum_group_residue', count: 2/)
+assert.match(components, /Array\(8\)\.fill\(\{item: 'minecraft:gold_nugget'\}\)[^]*?fluid: 'minecraft:water', amount: 250[^]*?item: 'kubejs:platinum_group_residue', count: 2/)
 assert.match(components, /item: 'tconstruct:steel_ingot'[^]*?item: 'tconstruct:scorched_brick'[^]*?item: 'kubejs:titanium_thermal_plate'/)
 const terrain = json('kubejs/config/terrain_recovery.json')
 assert.ok(!Object.hasOwn(terrain, 'chemistry_audit'))

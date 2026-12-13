@@ -13,6 +13,7 @@ layout-meta {
 }
 
 menu_background {
+  instance_identifier = good_content_journal_cover
   image_path = [source:local]/config/fancymenu/assets/journal-title.png
   slide = false
   repeat_texture = false

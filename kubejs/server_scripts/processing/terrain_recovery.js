@@ -46,11 +46,11 @@
             profile.chemical.forEach(function (output) {
                 keys(output, ['item', 'count', 'chance', 'consumer', 'basis'], 'chemical output')
                 item(output.item)
-                // Chemlib's chemistry audit was retired. Only the still-installed
-                // Blood Magic saltpeter route from guano retains a chemical output.
+                // Guano can yield a bonus for Blood Magic's advanced cutting fluid.
+                // Its predictable supply comes from Blood Magic's own plant oil recipes.
                 if (outputs[output.item] || output.count !== 1 || !number(output.chance, 0.000001, 1 / 64) || !output.basis
                     || output.item !== 'bloodmagic:saltpeter' || (name !== 'guano' && name !== 'guanostone')
-                    || output.consumer !== 'kubejs/server_scripts/progression/45_acid_chemistry.js#nitric_acid_saltpeter') fail('invalid chemical output ' + name)
+                    || output.consumer !== 'bloodmagic:alchemytable/advance_cutting_fluid') fail('invalid chemical output ' + name)
                 outputs[output.item] = true
             })
         })

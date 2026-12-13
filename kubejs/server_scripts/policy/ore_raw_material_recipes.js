@@ -16,14 +16,14 @@ var BC_RAW_METAL_RECIPE_ROUTES = [
     },
     {
         source: 'quark:building/crafting/raw_gold_bricks_revert',
-        id: 'kubejs:ore_policy/raw_gold_bricks_to_gold_concentrate',
-        output: '9x better_ore_geology:gold_concentrate',
+        id: 'kubejs:ore_policy/raw_gold_bricks_to_gold_nuggets',
+        output: '36x minecraft:gold_nugget',
         ingredients: ['quark:raw_gold_bricks']
     },
     {
         source: 'goety:psgold',
-        id: 'kubejs:ore_policy/philosophers_stone_gold_concentrate',
-        output: '2x better_ore_geology:gold_concentrate',
+        id: 'kubejs:ore_policy/philosophers_stone_gold_nuggets',
+        output: '8x minecraft:gold_nugget',
         ingredients: ['#forge:raw_materials/gold', 'goety:philosophers_stone']
     }
 ]

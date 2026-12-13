@@ -1,56 +1,60 @@
 // priority: -100
-// Pack products only: standalone geology keeps provider-independent recipes. Each
-// feed/mesh/water combination has one recipe for both hand and powered sifting.
-// Local item selectors only: keep alternate host blocks usable without adding
-// any family host to a global ore item tag.
+// Override the standalone geology recipes only in the pack. Keep the item IDs
+// for saved stacks, and never retag whole deposits as conventional metal ores.
 ServerEvents.tags('item', event => {
-    ;['ironstone','black_shale'].forEach(family => {
+    ;['ironstone','black_shale','embercrown'].forEach(family => {
         const tag = 'kubejs:geology_payment/' + family
         event.add(tag, ['better_ore_geology:' + family, 'better_ore_geology:deepslate_' + family])
         event.add(tag, new RegExp('^excavated_variants:.+_' + family + '$'))
     })
+    event.add('better_ore_geology:radioactive_forms/uranium/final_forms', 'fallout_wastelands_:uranium_nugget')
+    event.add('better_ore_geology:radioactive_forms/thorium/final_forms', 'kubejs:thorium_nugget')
 })
 ServerEvents.recipes(event => {
     const geo = 'better_ore_geology:'
-    // family: [basic portion, wet fraction, selective washed fraction, fine fraction]
-    const splits = {
-        coal_measures: ['minecraft:coal', 'bloodmagic:sulfur', 'bloodmagic:sulfur', 'bloodmagic:sulfur'],
-        ironstone: ['minecraft:iron_nugget', 'minecraft:clay_ball', 'minecraft:clay_ball', 'minecraft:clay_ball'],
-        copper_bloom: ['tconstruct:copper_nugget', 'fallout_wastelands_:aluminiumnugget', geo + 'gold_concentrate', 'fallout_wastelands_:aluminiumnugget'],
-        tin_quartz: ['fallout_wastelands_:tinnugget', 'minecraft:quartz', 'minecraft:quartz', geo + 'emerald_chip'],
-        brassroot: ['create:zinc_nugget', 'fallout_wastelands_:lead_nugget', geo + 'silver_concentrate', 'occultism:silver_dust'],
-        evaporite_beds: ['minecraft:calcite', geo + 'rock_salt', 'bloodmagic:saltpeter', 'bloodmagic:saltpeter'],
-        hotstone: ['alexscaves:uranium_shard', 'fallout_wastelands_:lead_nugget', 'tconstruct:cobalt_nugget', 'fallout_wastelands_:lead_nugget'],
-        black_shale: ['minecraft:redstone', 'minecraft:soul_sand', 'minecraft:soul_sand', 'minecraft:soul_sand']
+    const products = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json')))
+    const nugget = products.nuggets
+    function product(key) {
+        const id = nugget[key] || products.minerals[key]
+        if (!id || !Item.exists(id)) throw new Error('Missing ore product: ' + key + ' (' + id + ')')
+        return id
     }
-    Object.keys(splits).forEach(family => {
-        const p = splits[family]
+    // Only old saves supply these inputs. Preserve the previous 40 mB of
+    // recoverable metal; tungsten was a single non-melting carbide payment.
+    Object.keys(nugget).forEach(metal => {
+        event.shapeless((metal === 'tungsten' ? '1x ' : '4x ') + product(metal), [geo + metal + '_concentrate'])
+            .id('kubejs:geology/recover/' + metal)
+    })
+    Object.keys(products.families).forEach(family => {
+        const split = products.families[family]
+        const primary = product(split.primary)
+        const feed = geo + 'crushed_' + family
+        const secondaries = new Set()
         ;['string', 'andesite', 'zinc', 'brass'].forEach(mesh => {
-            ;[false, true].forEach(wet => {
-                const id = geo + 'compat/createsifter/sifting/' + family + '/' + mesh + (wet ? '_wet' : '_dry')
-                let results = [{ item: p[0] }]
-                if (!wet && family === 'brassroot' && mesh === 'brass') results = [{ item: 'occultism:silver_dust' }]
-                else if (!wet && mesh === 'zinc' && (family === 'copper_bloom' || family === 'brassroot')) results = [{ item: p[1] }]
-                else if (wet && mesh === 'andesite') results = [{ item: p[2] }]
-                else if (wet) {
-                    results.push({ item: mesh === 'brass' ? p[3] : p[1], chance: mesh === 'string' ? 0.125 : 0.25 })
-                    if (mesh === 'brass' && family === 'tin_quartz') results.push({ item: geo + 'amethyst_chip', chance: 0.125 })
+            ;['dry', 'wet'].forEach(state => {
+                const id = geo + 'compat/createsifter/sifting/' + family + '/' + mesh + '_' + state
+                // Each row lists the guaranteed secondary and two independent bonuses.
+                const row = split[mesh][state].map(product)
+                if (row.length !== 3 || new Set([primary].concat(row)).size !== 4 || secondaries.has(row[0])) {
+                    throw new Error('Invalid or duplicate sift output: ' + id)
                 }
-                const recipe = { type: 'createsifter:sifting', ingredients: [{ item: geo + 'crushed_' + family }, { item: 'createsifter:' + mesh + '_mesh' }], processingTime: 500, results: results }
-                if (wet) recipe.waterlogged = true
-                event.remove({ id: id })
+                secondaries.add(row[0])
+                const recipe = {
+                    type: 'createsifter:sifting', processingTime: 500,
+                    ingredients: [{item: feed}, {item: 'createsifter:' + mesh + '_mesh'}],
+                    results: [{item: primary}, {item: row[0]}, {item: row[1], chance: 0.10}, {item: row[2], chance: 0.05}]
+                }
+                if (state === 'wet') recipe.waterlogged = true
+                event.remove({id: id})
                 event.custom(recipe).id(id)
             })
         })
+        ;['create/rinsing', 'pneumaticcraft/separation', 'bloodmagic/separation',
+            family === 'tin_quartz' ? 'hexerei/diamond_assay' : 'hexerei/separation'].forEach(route => {
+            event.remove({id: geo + 'compat/' + route + '/' + family})
+        })
+        event.shapeless(feed, [geo + 'rinsed_' + family]).id('kubejs:geology/recover/' + family)
     })
-    // Four selected fractions buy one unrefined ritual payment. No crusher,
-    // smelter, rich random roll, or conversion from a finished silver ingot.
-    event.shapeless('occultism:raw_silver', Array(4).fill(geo + 'silver_concentrate')).id('kubejs:geology/raw_silver_assay')
-    // Four feeds pay one magnet-compatible unit (9.2 expected nuggets), in
-    // lieu of the standard pressure assay. A different feed prevents ambiguity.
-    event.custom({type: 'pneumaticcraft:pressure_chamber', pressure: 2,
-        inputs: [{type: 'pneumaticcraft:stacked_item', item: geo + 'crushed_ironstone', count: 4}],
-        results: [{item: 'create:crushed_raw_iron'}]}).id('kubejs:geology/magnetic_iron_fraction')
 
     // Adapt only the named slot. Clone the loaded recipe so pack-edited costs,
     // ritual fields, quantities and all pre-existing payment choices survive.
@@ -67,12 +71,23 @@ ServerEvents.recipes(event => {
         return [].concat(original).concat(items.map(item => item.charAt(0) === '#' ? {tag: item.slice(1)} : {item: item}))
     }
     const iron = geo + 'ore_chunk_ironstone'
+    // Keep the old 160 mB raw-silver payment within the crafting grid: 90 +
+    // 7 x 10. The raw melt returns at most 120 mB, not a stock multiplier.
+    event.shapeless('occultism:raw_silver', ['#forge:ingots/silver'].concat(Array(7).fill(nugget.silver)))
+        .id('kubejs:geology/raw_silver_assay')
     adapt('occultism:ritual/summon_foliot_crusher', d => {
-        const payment = { iron: iron, gold: geo + 'gold_concentrate', copper: geo + 'ore_chunk_copper_bloom' }
+        const payment = {iron: iron, copper: geo + 'ore_chunk_copper_bloom'}
         d.ingredients = d.ingredients.map(i => {
             const alt = payment[String(i.tag).replace('forge:raw_materials/', '')]
             return alt ? plus(i, [alt]) : i
         })
+        // Occultism charges one item per bowl. Keep the original raw-gold
+        // choice intact and use a separate 4-nugget (40 mB) variant.
+        const alternate = JSON.parse(JSON.stringify(d))
+        const index = alternate.ingredients.findIndex(i => i.tag === 'forge:raw_materials/gold')
+        if (index < 0) throw new Error('Missing Foliot gold payment')
+        alternate.ingredients.splice(index, 1, {item:nugget.gold}, {item:nugget.gold}, {item:nugget.gold}, {item:nugget.gold})
+        event.custom(alternate).id('kubejs:geology/foliot_crusher_nuggets')
     })
     function adaptKey(id, selectors, items) {
         adapt(id, d => {

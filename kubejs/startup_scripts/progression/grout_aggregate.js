@@ -6,7 +6,7 @@ StartupEvents.registry('item', event => {
         const name = id.split(':')[1].split('_').map(s => s.charAt(0).toUpperCase()+s.slice(1)).join(' ')
         if (!tint) throw new Error('Missing grout aggregate tint: '+id)
         event.create('crushed_lining_'+id.replace(':','_')).displayName('Crushed '+name)
-            .texture('better_ore_geology:item/crushed_evaporite_beds').color(0,String(tint))
+            .texture('kubejs:item/crushed_lining_base').color(0,String(tint))
     }
     palette.forEach(source => register(String(source), colors[String(source)]))
     // Keep Build 114 inventory stacks readable; neither moss is milled or accepted in grout.
