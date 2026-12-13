@@ -114,6 +114,11 @@ ServerEvents.recipes(function (event) {
         results: [{ item: 'protection_pixel:reinforcedfiber', count: 2 }]
     }).id('kubejs:protection_pixel/reinforced_fiber')
 
+    // Keep old stacks valid without broadening payments to every mod's nugget tag.
+    function radioactivePayment(metal, legacy) {
+        if (!Platform.isLoaded('better_nuclear_engineering')) return {item: legacy}
+        return [{item: legacy}, {item: 'better_nuclear_engineering:' + metal + '_nugget'}]
+    }
     event.remove({ output: 'protection_pixel:heatresistantceramicsheet' })
     event.custom({
         type: 'create:mixing',
@@ -122,8 +127,8 @@ ServerEvents.recipes(function (event) {
             { item: 'minecraft:white_terracotta' },
             { item: 'minecraft:netherite_scrap' },
             { item: 'better_industrial_heat:heat_pipe' }
-        ].concat(Array(4).fill({item: 'kubejs:thorium_nugget'}),
-            Array(4).fill({item: 'fallout_wastelands_:uranium_nugget'})),
+        ].concat(Array(4).fill(radioactivePayment('thorium', 'kubejs:thorium_nugget')),
+            Array(4).fill(radioactivePayment('uranium', 'fallout_wastelands_:uranium_nugget'))),
         results: [{ item: 'protection_pixel:heatresistantceramicsheet', count: 2 }]
     }).id('kubejs:protection_pixel/heat_resistant_ceramic_sheet')
 
@@ -324,7 +329,7 @@ ServerEvents.recipes(function (event) {
         Q: { item: 'kubejs:ae_logic_package' },
         L: { item: 'protection_pixel:linkplate_helmet' },
         S: { item: 'protection_pixel:smallnetheritesheet' },
-        T: { item: 'kubejs:thorium_nugget' }
+        T: radioactivePayment('thorium', 'kubejs:thorium_nugget')
     }, 'kubejs:create/mechanical_crafting/protection_pixel/tosaki_helmet_lava_diving')
 
      bcPpMechanical(event, 'protection_pixel:tosaki_chestplate', [

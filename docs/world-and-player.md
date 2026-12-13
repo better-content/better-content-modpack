@@ -425,8 +425,8 @@ still require later authorized runtime acceptance.
 
 The complete player-facing roster is nine deposits plus the unrelated Oil Seep surface feature. Each deposit uses its aspect palette as an accent, a unique geological morphology, an immediate promise, and deeper assay routes:
 
-- Ghostpitch: follow surface samples inland to deep uranium pipes. Only large deposits generate.
-- Embercrown: follow shallow, amber-rich thorium bands along the coast. Scattered deposits have no large-deposit indicator circles.
+- Ghostpitch: follow surface samples down to deep uranium pipes at Y −64 or below. Only large deposits generate, in any Overworld biome.
+- Embercrown: look for amber-rich thorium bands at Y 48–68 in any Overworld biome. Scattered deposits have no large-deposit indicator circles.
 - Copper Bloom: responsive copper mechanisms.
 - Tin Quartz: productive toolmaking, quartz, and later gem-bearing assays.
 - Brassroot: zinc/brass for moving machinery.
@@ -550,7 +550,7 @@ state. Each name links to its owning source repository.
 | [Learning Surfaces](https://github.com/better-content/better-discovery-guides) | Injury discoveries, final-cause death tips, and a lineage memory that survives ordinary death |
 | [Dynamic Survival HUD](https://github.com/better-content/better-survival-hud) | Shows semantic-zero danger and changed injury risk without owning the health or injury calculation |
 | [Systemic Salience](https://github.com/better-content/better-survival-physiology) | Diet, temperature, thirst, and stamina interactions that change survival margins; resets its temporary metabolic state on death clone |
-| [Realistic Ores](https://github.com/better-content/better-ore-geology) | Geographically distinct finite deposits, including deep Ghostpitch and coastal Embercrown; makes travel and return matter |
+| [Realistic Ores](https://github.com/better-content/better-ore-geology) | Geographically distinct finite deposits, including deep Ghostpitch and shallow Embercrown; makes travel and return matter |
 | [Water Survival](https://github.com/better-content/better-drinking-water) | Water collection and portable drinking choices supporting survival away from base |
 | [Better Content Fixes](https://github.com/better-content/better-compat-fixes) | Survival and compatibility rules, including interrupting sleep when danger commits; it is not the owner of final death |
 | [World Lifecycle Manager](https://github.com/better-content/better-world-management) | Persists lineage across ordinary player lives; world succession is a distinct, larger lifecycle |

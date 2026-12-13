@@ -27,7 +27,11 @@
         'malum:crushed_soulstone': true,
         'creatingspace:moon_regolith': true
     }
-    var NUGGETS = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json'))).nuggets
+    var PRODUCTS = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json')))
+    var NUGGETS = PRODUCTS.nuggets
+    if (Platform.isLoaded('better_nuclear_engineering')) Object.keys(PRODUCTS.nuclear_nuggets).forEach(function (m) {
+        NUGGETS[m] = PRODUCTS.nuclear_nuggets[m]
+    })
     var SHARED_METALS = ['iron', 'nickel', 'copper', 'gold', 'tin', 'zinc', 'lead',
         'cadmium', 'silver', 'aluminum', 'titanium', 'cobalt', 'osmium', 'uranium', 'thorium']
 

@@ -33,6 +33,7 @@ const rawUranium = 'tconstruct:smeltery/melting/metal/uranium/raw'
 const queuedOre = {getId:()=>rawUranium}
 const queuedAlloy = {getId:()=>'tconstruct:smeltery/melting/metal/electrum/raw', serialize(){}, json:JSON.stringify({...original.get('tconstruct:smeltery/melting/metal/electrum/raw'), kept:true})}
 const products = require('../kubejs/config/ore_products.json')
+global.Platform = {isLoaded: () => false}
 global.JsonIO = {read:()=> policy, readString:()=>JSON.stringify(products)}
 global.ServerEvents = {recipes(fn) { fn({addedRecipes:[queued,queuedOre,queuedAlloy], remove:({id})=>deleted.add(id), forEachRecipe({id},cb) {if(original.has(id)) cb({serialize(){},json:JSON.stringify(original.get(id))})}, custom(data) {return {id(id){assert(!added.has(id),id); added.set(id,data)}}}, replaceInput(){} }) }}
 require('../kubejs/server_scripts/processing/metal_stock.js')

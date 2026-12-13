@@ -314,7 +314,7 @@ hash = "612aef409d4a357ac79c2c92ab348959ca32433fa847660d281105fa721dba05"
 
 [[files]]
 file = "config/adlods/Deposits/ghostpitch.cfg"
-hash = "29151e958718c0af55e0dcec8b424137a4949d5688115ab2a45c8916a606b1f5"
+hash = "4104722f6a93217af22173a388f9414181d0b08b0175150efc02354c664b8ded"
 
 [[files]]
 file = "config/adlods/Deposits/iron.cfg"
@@ -14520,7 +14520,7 @@ hash = "39e1520b86c75061b88c1a63e040f8d1007630d97ad02982655c3d0fff49d8de"
 
 [[files]]
 file = "mods/better-ore-geology-0.3.0.jar"
-hash = "5c3888e369a4da992000beefa10c910ee462b70dc8678b65f1d48f1b8aa2ffde"
+hash = "aa1716a0a23faf580c038b5426d709b438605852e57f2babd0f9dadebeeef3fd"
 
 [[files]]
 file = "mods/better-party.pw.toml"

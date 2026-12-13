@@ -58,6 +58,7 @@ class OreWorldgenContractTests(unittest.TestCase):
             self.assertRegex(cfg, rf'{section}\s*\{{\s*I:max={high}\s+I:min={low}\s*\}}')
         self.assertRegex(cfg, r'Dimensions\s*\{\s*S:blackList\s*<\s*>\s*'
                               r'S:whiteList\s*<\s*minecraft:overworld\s*>\s*\}')
+        self.assertRegex(cfg, r'Biomes\s*\{\s*S:blackList\s*<\s*>\s*S:whiteList\s*<\s*>\s*\}')
         self.assertRegex(cfg, r'S:ores\s*<\s*better_ore_geology:ghostpitch\s*>')
         self.assertRegex(cfg, r'S:circles\s*<\s*better_ore_geology:surface_sample_ghostpitch, 6\s*>')
         for host, variant in [('stone', 'ghostpitch'), ('deepslate', 'deepslate_ghostpitch')]:
@@ -118,12 +119,10 @@ class OreWorldgenContractTests(unittest.TestCase):
                              and re.search(rb'ghostpitch|embercrown|hotstone', read(name))}
         self.assertEqual({modifier}, related_modifiers)
         self.assertEqual(json.loads(read(modifier)), {
-            'type': 'forge:add_features', 'biomes': '#better_ore_geology:embercrown_shores',
+            'type': 'forge:add_features', 'biomes': '#minecraft:is_overworld',
             'features': 'better_ore_geology:embercrown_home', 'step': 'underground_ores',
         })
-        shores = json.loads(read(base + 'tags/worldgen/biome/embercrown_shores.json'))
-        self.assertEqual(shores['values'], ['#minecraft:is_beach', {'id': '#forge:is_beach', 'required': False},
-                                            'minecraft:stony_shore'])
+        self.assertNotIn(base + 'tags/worldgen/biome/embercrown_shores.json', names)
 
     def test_shipping_split_family_worldgen_is_exclusive(self):
         jar, = (ROOT / 'mods').glob('better-ore-geology-*.jar')

@@ -27,6 +27,7 @@ with zipfile.ZipFile(jar) as z:
 const recipes = new Map(), removedIds = new Set()
 const put = data => ({id(id) {assert(!recipes.has(id), id); recipes.set(id,data)}})
 const localTags = new Map()
+global.Platform = {isLoaded: () => false}
 global.Item = {exists:id => typeof id === 'string' && id.includes(':')}
 global.JsonIO = {readString:path => fs.readFileSync(__dirname+'/../'+path,'utf8')}
 global.ServerEvents = {tags(type, fn) {

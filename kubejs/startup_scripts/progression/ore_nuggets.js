@@ -1,4 +1,5 @@
-// Reuse native nuggets everywhere else. All six use the same grayscale base.
+// Keep the original thorium ID registered even with Nuclear Engineering: saved
+// stacks can still be melted, paid or converted. New sift outputs are selected at recipe load.
 StartupEvents.registry('item', event => {
     const products = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json')))
     Object.keys(products.tints).forEach(metal => {

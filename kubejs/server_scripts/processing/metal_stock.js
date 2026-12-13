@@ -84,10 +84,27 @@ ServerEvents.recipes(event => {
         result:{tag:'forge:molten_tungsten',amount:5}, temperature:950, time:120})
         .id('kubejs:geology/melting/highland_skarn_chunk')
     // Cadmium and osmium also use native tag-based nugget casts and melts;
-    // the three geology fluids have no upstream stock recipes. No new ingots.
+    // the three geology fluids have no upstream stock recipes.
+    const nuclear = Platform.isLoaded('better_nuclear_engineering') ? products.nuclear_nuggets : {}
+    // Keep legacy melts. Tinkers melts the uranium tag; pin only the two casting
+    // outputs so registry ordering cannot select a different nugget after a reload.
+    if (nuclear.uranium) {
+        ;['gold', 'sand'].forEach(c => rewrite('tconstruct:smeltery/casting/metal/uranium/nugget_' + c + '_cast', d => {
+            d.result = nuclear.uranium
+        }))
+        const thorium = 'better_ore_geology:molten_thorium'
+        const target = 'better_nuclear_engineering:thorium_ingot'
+        // The irradiation target is ingot-sized. Never cold-pack stock in a Basin.
+        event.remove({id:'better_nuclear_engineering:compacting/thorium_ingot'})
+        event.remove({id:'better_nuclear_engineering:compacting/thorium_dust'})
+        melt(nuclear.thorium, thorium, 10)
+        melt('better_nuclear_engineering:thorium_dust', thorium, 90)
+        melt(target, thorium, 90)
+        cast(thorium, target, 90)
+    }
     ;['titanium','thorium','molybdenum'].forEach(metal => {
         const fluid = 'better_ore_geology:molten_' + metal
         melt(products.nuggets[metal], fluid, 10)
-        cast(fluid, products.nuggets[metal], 10)
+        cast(fluid, nuclear[metal] || products.nuggets[metal], 10)
     })
 })

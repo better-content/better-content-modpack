@@ -9,11 +9,18 @@ ServerEvents.tags('item', event => {
     })
     event.add('better_ore_geology:radioactive_forms/uranium/final_forms', 'fallout_wastelands_:uranium_nugget')
     event.add('better_ore_geology:radioactive_forms/thorium/final_forms', 'kubejs:thorium_nugget')
+    if (Platform.isLoaded('better_nuclear_engineering')) {
+        const nuclear = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json'))).nuclear_nuggets
+        Object.keys(nuclear).forEach(m => event.add('better_ore_geology:radioactive_forms/' + m + '/final_forms', nuclear[m]))
+    }
 })
 ServerEvents.recipes(event => {
     const geo = 'better_ore_geology:'
     const products = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json')))
     const nugget = products.nuggets
+    if (Platform.isLoaded('better_nuclear_engineering')) Object.keys(products.nuclear_nuggets).forEach(m => {
+        nugget[m] = products.nuclear_nuggets[m]
+    })
     function product(key) {
         const id = nugget[key] || products.minerals[key]
         if (!id || !Item.exists(id)) throw new Error('Missing ore product: ' + key + ' (' + id + ')')

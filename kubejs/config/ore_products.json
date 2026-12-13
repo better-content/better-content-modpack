@@ -18,6 +18,10 @@
     "tungsten": "kubejs:tungsten_nugget",
     "molybdenum": "kubejs:molybdenum_nugget"
   },
+  "nuclear_nuggets": {
+    "uranium": "better_nuclear_engineering:uranium_nugget",
+    "thorium": "better_nuclear_engineering:thorium_nugget"
+  },
   "tints": {
     "cadmium": "#D8D4A6", "titanium": "#B4C5D6", "osmium": "#627DA1",
     "thorium": "#779F96", "tungsten": "#525663", "molybdenum": "#8295AC"

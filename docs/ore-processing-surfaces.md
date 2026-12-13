@@ -13,6 +13,8 @@ See [processing depth](progression.md#processing-depth) and the [72 mesh choices
 | Alloying | Smeltery / Scorched Alloyer; heated Create Mixer and PneumaticCraft Fluid Mixer mirror enabled two-metal charges, including ingotless alloys. | No solid inputs, three-fluid mixer recipe or new alloy. |
 | Forming | Casting table and basin size stock. Create Press and Diesel Generators hammer/molds form supported sheets and parts from existing stock. AE2 and PneumaticCraft retain their die, PCB and assembly recipes. | A sheet, printed circuit or assembled part is not a cast ingot. No cold nugget packing or invented molds. |
 
+When Better Nuclear Engineering is installed, Ghostpitch and Embercrown switch to its 10 mB nuggets. Legacy Fallout uranium and KubeJS thorium remain valid. The 90 mB thorium irradiation target is cast, not cold-packed. `node scripts/test_nuclear_integration.js` compares both provider states, including mesh outputs, legacy payments and casting. This conditional integration is not a deployment.
+
 ### Local validation, not a friends’ playtest
 
 `node scripts/test_family_splits.js` checks the pack overrides against the shipped geology recipes and the generated table. `node scripts/test_metal_stock.js` checks the direct-melt ladder and metal payments alongside the progression checks in `test_highland_skarn.js`, `test_embercrown_payments.js` and `test_chemlib_retirement.js`.
