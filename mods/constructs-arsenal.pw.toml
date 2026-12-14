@@ -1,13 +1,13 @@
 name = "Construct's Arsenal"
-filename = "ConstructsArsenal-1.20.1-1.0.2.jar"
+filename = "ConstructsArsenal-1.20.1-1.2.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "242c0a9a9074968e283360a3926bfe8af5bb9a32"
+hash = "5b879c9382f7cdeb53cc507dac81af067e95f2f7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8354776
+file-id = 9625147
 project-id = 1533381

@@ -1,13 +1,13 @@
 name = "OpenComputers II: Reimagined"
-filename = "oc2r-1.20.1-forge-2.2.12-all.jar"
+filename = "oc2r-1.20.1-forge-2.2.13-all.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3cde0b43962718e0d7fbff9d1d78db8dd6f4f51e"
+hash = "de51cc8f6dde406aadfa45b6c341e98fe87f98fc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7516220
+file-id = 8005156
 project-id = 1037738

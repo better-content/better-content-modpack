@@ -21,6 +21,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Install pinned Kotlin SDK
         run: bash .github/scripts/install-kotlin.sh
+      - name: Check exploration loot sources and generated runtime files
+        run: python3 scripts/loot/test_loot.py
       - name: Verify provider bootstrap
         run: python3 .github/scripts/test_prepare_provider_jars.py
       - name: Compile and run Minecraft-free harness tests

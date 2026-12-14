@@ -1,13 +1,13 @@
 name = "Pollution of the Realms"
-filename = "AdPother-1.20.1-8.1.49.0-build.2294.jar"
+filename = "AdPother-1.20.1-8.1.54.0-build.2396.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "fa630492fadb60027176fd73a3a1a95c295f295d"
+hash = "7b846a19a7edd5de7168c4d5b6b16cde6dc7f37b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8554528
+file-id = 9919400
 project-id = 269973

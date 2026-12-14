@@ -1,13 +1,13 @@
 name = "TACZ Turrets"
-filename = "tacz_turrets-forge-4.2.0-1.20.1.jar"
+filename = "tacz_turrets-forge-4.6.0-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "eae20cbdd1135036dd155a4d2795f5a4ddcfbe71"
+hash = "59f5b2d5cdfbd05a19479eb8ee59f9191b05aad1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9426426
+file-id = 10023253
 project-id = 1376660

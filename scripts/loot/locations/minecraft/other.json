@@ -1,0 +1,1144 @@
+{
+  "minecraft:chests/buried_treasure": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "BuriedTreasurePieces",
+    "calls": ["immersive_weathering:injects/buried_treasure"],
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {"bonus_rolls": 0.0, "entries": [{"type": "minecraft:item", "name": "minecraft:heart_of_the_sea"}], "rolls": 1.0},
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:tnt",
+              "weight": 5
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 8.0, "min": 5.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:prismarine_crystals",
+              "weight": 5
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:leather_chestplate"},
+            {"type": "minecraft:item", "name": "minecraft:iron_sword"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 0.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cooked_cod"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cooked_salmon"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:item", "name": "minecraft:potion"}],
+          "functions": [{"function": "minecraft:set_potion", "id": "minecraft:water_breathing"}],
+          "rolls": {"type": "minecraft:uniform", "max": 2.0, "min": 0.0}
+        }
+      ],
+      "random_sequence": "minecraft:chests/buried_treasure"
+    }
+  },
+  "minecraft:chests/desert_pyramid": {
+    "kind": "container",
+    "native": "vanilla",
+    "calls": [
+      "goety:inject/chests/desert_pyramid",
+      "pneumaticcraft:custom/common_dungeon_loot",
+      "pneumaticcraft:custom/uncommon_dungeon_loot",
+      "pneumaticcraft:custom/rare_dungeon_loot"
+    ],
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bone",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:spider_eye",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh",
+              "weight": 25
+            },
+            {"type": "minecraft:item", "name": "minecraft:saddle", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:iron_horse_armor", "weight": 15},
+            {"type": "minecraft:item", "name": "minecraft:golden_horse_armor", "weight": 10},
+            {"type": "minecraft:item", "name": "minecraft:diamond_horse_armor", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book",
+              "weight": 20
+            },
+            {"type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:enchanted_golden_apple", "weight": 2},
+            {"type": "minecraft:empty", "weight": 15}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bone",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:string",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:sand",
+              "weight": 10
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 6},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 2.0, "function": "minecraft:set_count"}],
+              "name": "minecraft:dune_armor_trim_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/desert_pyramid"
+    }
+  },
+  "minecraft:chests/end_city_treasure": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "EndCityPieces Chest marker + template references",
+    "calls": [
+      "supplementaries:inject/end_city_stasis",
+      "pneumaticcraft:custom/common_dungeon_loot",
+      "pneumaticcraft:custom/uncommon_dungeon_loot",
+      "pneumaticcraft:custom/rare_dungeon_loot"
+    ],
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:beetroot_seeds",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:saddle", "weight": 3},
+            {"type": "minecraft:item", "name": "minecraft:iron_horse_armor"},
+            {"type": "minecraft:item", "name": "minecraft:golden_horse_armor"},
+            {"type": "minecraft:item", "name": "minecraft:diamond_horse_armor"},
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_sword",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_boots",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_chestplate",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_leggings",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_helmet",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_pickaxe",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_shovel",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:iron_sword",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:iron_boots",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:iron_chestplate",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:iron_leggings",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:iron_helmet",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:iron_pickaxe",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:iron_shovel",
+              "weight": 3
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 14},
+            {"type": "minecraft:item", "name": "minecraft:spire_armor_trim_smithing_template"}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/end_city_treasure"
+    }
+  },
+  "minecraft:chests/igloo_chest": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "IglooPieces chest marker",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:apple",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:coal",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 10
+            },
+            {"type": "minecraft:item", "name": "minecraft:stone_axe", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:rotten_flesh", "weight": 10},
+            {"type": "minecraft:item", "name": "minecraft:emerald"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "weight": 10
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 8.0, "min": 2.0}
+        },
+        {"bonus_rolls": 0.0, "entries": [{"type": "minecraft:item", "name": "minecraft:golden_apple"}], "rolls": 1.0}
+      ],
+      "random_sequence": "minecraft:chests/igloo_chest"
+    }
+  },
+  "minecraft:chests/jungle_temple": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "JungleTemplePiece",
+    "calls": [
+      "goety:inject/chests/jungle_temple",
+      "supplementaries:inject/temple_blue_bomb",
+      "supplementaries:inject/temple_bomb",
+      "supplementaries:inject/temple_spikes",
+      "pneumaticcraft:custom/common_dungeon_loot",
+      "pneumaticcraft:custom/uncommon_dungeon_loot",
+      "pneumaticcraft:custom/rare_dungeon_loot"
+    ],
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bamboo",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bone",
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh",
+              "weight": 16
+            },
+            {"type": "minecraft:item", "name": "minecraft:saddle", "weight": 3},
+            {"type": "minecraft:item", "name": "minecraft:iron_horse_armor"},
+            {"type": "minecraft:item", "name": "minecraft:golden_horse_armor"},
+            {"type": "minecraft:item", "name": "minecraft:diamond_horse_armor"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}],
+              "name": "minecraft:book"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 2.0, "function": "minecraft:set_count"}],
+              "name": "minecraft:wild_armor_trim_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/jungle_temple"
+    }
+  },
+  "minecraft:chests/nether_bridge": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "NetherFortressPieces",
+    "calls": [
+      "goety:inject/chests/nether_bridge",
+      "supplementaries:inject/fortress_blue_bomb",
+      "supplementaries:inject/fortress_bomb",
+      "pneumaticcraft:custom/common_dungeon_loot",
+      "pneumaticcraft:custom/uncommon_dungeon_loot",
+      "pneumaticcraft:custom/rare_dungeon_loot"
+    ],
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 15
+            },
+            {"type": "minecraft:item", "name": "minecraft:golden_sword", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:golden_chestplate", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:flint_and_steel", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:nether_wart",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:saddle", "weight": 10},
+            {"type": "minecraft:item", "name": "minecraft:golden_horse_armor", "weight": 8},
+            {"type": "minecraft:item", "name": "minecraft:iron_horse_armor", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:diamond_horse_armor", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:obsidian",
+              "weight": 2
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 14},
+            {"type": "minecraft:item", "name": "minecraft:rib_armor_trim_smithing_template"}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/nether_bridge"
+    }
+  },
+  "minecraft:chests/pillager_outpost": {
+    "kind": "container",
+    "native": "vanilla",
+    "calls": [
+      "goety:inject/chests/pillager_outpost",
+      "supplementaries:inject/pillager_flax",
+      "pneumaticcraft:custom/common_dungeon_loot",
+      "pneumaticcraft:custom/uncommon_dungeon_loot",
+      "pneumaticcraft:custom/rare_dungeon_loot"
+    ],
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:item", "name": "minecraft:crossbow"}],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 0.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "weight": 7
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:potato",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:carrot",
+              "weight": 5
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:dark_oak_log"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:experience_bottle", "weight": 7},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:string",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:tripwire_hook",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 3
+            },
+            {"type": "minecraft:item", "functions": [{"function": "minecraft:enchant_randomly"}], "name": "minecraft:book"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:item", "name": "minecraft:goat_horn"}],
+          "functions": [{"function": "minecraft:set_instrument", "options": "#minecraft:regular_goat_horns"}],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 0.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 2.0, "function": "minecraft:set_count"}],
+              "name": "minecraft:sentry_armor_trim_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/pillager_outpost"
+    }
+  },
+  "minecraft:chests/ruined_portal": {
+    "kind": "container",
+    "native": "vanilla",
+    "calls": [
+      "pneumaticcraft:custom/common_dungeon_loot",
+      "pneumaticcraft:custom/uncommon_dungeon_loot",
+      "pneumaticcraft:custom/rare_dungeon_loot"
+    ],
+    "hooks": {"order": 3, "chance": 0.05, "items": ["soap_on_a_rope", "climbing_vine", "ratchet_reel"]},
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:obsidian",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:flint",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 18.0, "min": 9.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_nugget",
+              "weight": 40
+            },
+            {"type": "minecraft:item", "name": "minecraft:flint_and_steel", "weight": 40},
+            {"type": "minecraft:item", "name": "minecraft:fire_charge", "weight": 40},
+            {"type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 15},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 24.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_sword",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_axe",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_hoe",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_shovel",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_pickaxe",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_boots",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_chestplate",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_helmet",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:golden_leggings",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glistering_melon_slice",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:golden_horse_armor", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:light_weighted_pressure_plate", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:golden_carrot",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:clock", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:bell"},
+            {"type": "minecraft:item", "name": "minecraft:enchanted_golden_apple"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_block"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}
+        }
+      ],
+      "random_sequence": "minecraft:chests/ruined_portal"
+    }
+  },
+  "minecraft:chests/spawn_bonus_chest": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "BonusChestFeature + template references",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:stone_axe"},
+            {"type": "minecraft:item", "name": "minecraft:wooden_axe", "weight": 3}
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:stone_pickaxe"},
+            {"type": "minecraft:item", "name": "minecraft:wooden_pickaxe", "weight": 3}
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:apple",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bread",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:salmon",
+              "weight": 3
+            }
+          ],
+          "rolls": 3.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:oak_planks",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:oak_log",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:spruce_log",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:birch_log",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:jungle_log",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:acacia_log",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:dark_oak_log",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:mangrove_log",
+              "weight": 3
+            }
+          ],
+          "rolls": 4.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/spawn_bonus_chest"
+    }
+  },
+  "minecraft:chests/woodland_mansion": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "WoodlandMansionPieces directional chest markers",
+    "calls": [
+      "goety:inject/chests/woodland_mansion",
+      "supplementaries:inject/mansion_quiver",
+      "pneumaticcraft:custom/common_dungeon_loot",
+      "pneumaticcraft:custom/uncommon_dungeon_loot",
+      "pneumaticcraft:custom/rare_dungeon_loot"
+    ],
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:lead", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 15},
+            {"type": "minecraft:item", "name": "minecraft:enchanted_golden_apple", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:music_disc_13", "weight": 15},
+            {"type": "minecraft:item", "name": "minecraft:music_disc_cat", "weight": 15},
+            {"type": "minecraft:item", "name": "minecraft:name_tag", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:chainmail_chestplate", "weight": 10},
+            {"type": "minecraft:item", "name": "minecraft:diamond_hoe", "weight": 15},
+            {"type": "minecraft:item", "name": "minecraft:diamond_chestplate", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book",
+              "weight": 10
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:bread", "weight": 20},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "weight": 20
+            },
+            {"type": "minecraft:item", "name": "minecraft:bucket", "weight": 10},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:redstone",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:coal",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_seeds",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:pumpkin_seeds",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:beetroot_seeds",
+              "weight": 10
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bone",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:string",
+              "weight": 10
+            }
+          ],
+          "rolls": 3.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:empty"}, {"type": "minecraft:item", "name": "minecraft:vex_armor_trim_smithing_template"}],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/woodland_mansion"
+    }
+  }
+}

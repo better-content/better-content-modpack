@@ -1,0 +1,276 @@
+{
+  "artifacts:inject/chests/abandoned_mineshaft": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/abandoned_mineshaft",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/ancient_city": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/ancient_city",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/ancient_city_ice_box": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/ancient_city_ice_box",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/bastion_hoglin_stable": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/bastion_hoglin_stable",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/bastion_treasure": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/bastion_treasure",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/buried_treasure": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/buried_treasure",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/desert_pyramid": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/desert_pyramid",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/end_city_treasure": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [{"condition": "artifacts:artifact_rarity_adjusted_chance", "default_probability": 0.3}],
+          "entries": [
+            {"type": "minecraft:item", "name": "artifacts:chorus_totem", "weight": 6},
+            {"type": "minecraft:item", "name": "artifacts:helium_flamingo", "weight": 4},
+            {"type": "minecraft:item", "name": "artifacts:crystal_heart"},
+            {"type": "minecraft:item", "name": "artifacts:cloud_in_a_bottle"}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "artifacts:inject/chests/end_city_treasure"
+    }
+  },
+  "artifacts:inject/chests/igloo_chest": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/igloo_chest",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/jungle_temple": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/jungle_temple",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/nether_bridge": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/nether_bridge",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/pillager_outpost": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/pillager_outpost",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/ruined_portal": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/ruined_portal",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/shipwreck_treasure": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/shipwreck_treasure",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/spawn_bonus_chest": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/spawn_bonus_chest",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/stronghold_corridor": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/stronghold_corridor",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/underwater_ruin_big": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/underwater_ruin_big",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_armorer": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_armorer",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_butcher": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_butcher",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_desert_house": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_desert_house",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_plains_house": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_plains_house",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_savanna_house": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_savanna_house",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_snowy_house": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_snowy_house",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_taiga_house": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_taiga_house",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_tannery": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_tannery",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_temple": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_temple",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_toolsmith": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_toolsmith",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/village/village_weaponsmith": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/village/village_weaponsmith",
+      "type": "minecraft:chest"
+    }
+  },
+  "artifacts:inject/chests/woodland_mansion": {
+    "kind": "injection",
+    "native": "artifacts.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "artifacts:inject/chests/woodland_mansion",
+      "type": "minecraft:chest"
+    }
+  }
+}

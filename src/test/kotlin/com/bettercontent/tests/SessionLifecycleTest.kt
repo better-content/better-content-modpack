@@ -10,6 +10,17 @@ import java.util.zip.ZipEntry
 import java.util.zip.ZipOutputStream
 
 class SessionLifecycleTest {
+    @Test fun disposableClientLimitsBothDhSchemasWithoutChangingRenderingOrRequestLimits() {
+        val keep = "\ttransparency = \"DISABLED\"\n\tmaxGenerationRequestDistance = 16\n# generatorPlan = \"CHUNKS_ONLY\""
+        for (mode in listOf("SURFACE_THEN_CHUNKS", "SURFACE_ONLY", "CHUNKS_ONLY", "DISABLED")) {
+            val input = "\t\tgeneratorPlan = \"$mode\"\n\tnumberOfThreads = 6\n$keep"
+            val expected = "\t\tgeneratorPlan = \"DISABLED\"\n\tnumberOfThreads = 1\n$keep"
+            assertEquals(expected, sessionClientDhOptions(input))
+            assertEquals(expected, sessionClientDhOptions(expected))
+        }
+        assertEquals("enableDistantGeneration = false", sessionClientDhOptions("enableDistantGeneration = true"))
+    }
+
     private class Clock : SessionClock {
         var now = 0L
         override fun nanos() = now

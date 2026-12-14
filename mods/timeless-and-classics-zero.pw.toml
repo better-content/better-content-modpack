@@ -1,13 +1,13 @@
 name = "[TaCZ] Timeless and Classics Zero Guns"
-filename = "tacz-1.20.1-1.1.8-hotfix2.jar"
+filename = "tacz-forge-1.20.1-1.2.0-hotfix2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5c2f72dfe8125ffa863e3b5feafa27d86d7e56ea"
+hash = "8a92d49ebb38c53eb463a1662997e33e886c7d01"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9037989
+file-id = 10115732
 project-id = 1028108

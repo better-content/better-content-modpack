@@ -1,0 +1,101 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "better_content:expeditions/garrison",
+  "pools": [
+    {
+      "name": "better_content:f_surplus_0",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:stimpack",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:military_hull",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:cloth",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "better_content:f_clinic_1",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:stimpack",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:cloth",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "better_content:f_field_2",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:canned_beef",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:potato_crisps",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:iguana_on_stick",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "name": "better_content:f_battery_3",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:fission_battery",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.18
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1249 @@
+{
+  "kaisyn:outpost/common/armory": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:iron_axe"},
+            {
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10, "treasure": true}],
+              "name": "minecraft:iron_axe"
+            },
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:iron_sword"},
+            {
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20, "treasure": true}],
+              "name": "minecraft:iron_sword"
+            },
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:leather_helmet"},
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:leather_chestplate"},
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:leather_leggings"},
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:leather_boots"},
+            {"type": "minecraft:item", "weight": 3, "name": "minecraft:chainmail_helmet"},
+            {"type": "minecraft:item", "weight": 3, "name": "minecraft:chainmail_chestplate"},
+            {"type": "minecraft:item", "weight": 3, "name": "minecraft:chainmail_leggings"},
+            {"type": "minecraft:item", "weight": 3, "name": "minecraft:chainmail_boots"},
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:iron_helmet"},
+            {
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20, "treasure": true}],
+              "name": "minecraft:iron_helmet"
+            },
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:iron_chestplate"},
+            {
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20, "treasure": true}],
+              "name": "minecraft:iron_chestplate"
+            },
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:iron_leggings"},
+            {
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20, "treasure": true}],
+              "name": "minecraft:iron_leggings"
+            },
+            {"type": "minecraft:item", "weight": 5, "name": "minecraft:iron_boots"},
+            {
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20, "treasure": true}],
+              "name": "minecraft:iron_boots"
+            },
+            {"type": "minecraft:item", "weight": 6, "name": "minecraft:shield"},
+            {
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:raw_iron"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:charcoal"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:outpost/common/food": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 2.0, "max": 10.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:bread"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:apple"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:baked_potato"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:mushroom_stew"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:cookie"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:beetroot"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 5.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:pumpkin_pie"
+            },
+            {"type": "minecraft:item", "weight": 2, "name": "minecraft:golden_apple"}
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:outpost/exclusives/outpost_beach_barrel": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:cocoa_beans"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:dried_kelp"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:salmon"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:cod"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:outpost/exclusives/outpost_mediterranean_barrel": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:sweet_berries"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:sugar"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:glass_bottle"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:glow_berries"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:outpost/exclusives/outpost_rustic_barrel": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:poppy",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:sugar",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:glass_bottle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/exclusives/village_classic_blacksmith": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": {"min": 3, "max": 8},
+          "entries": [
+            {
+              "type": "item",
+              "name": "minecraft:diamond",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}],
+              "weight": 3
+            },
+            {
+              "type": "item",
+              "name": "minecraft:iron_ingot",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}],
+              "weight": 10
+            },
+            {
+              "type": "item",
+              "name": "minecraft:gold_ingot",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}],
+              "weight": 5
+            },
+            {
+              "type": "item",
+              "name": "minecraft:bread",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}],
+              "weight": 15
+            },
+            {
+              "type": "item",
+              "name": "minecraft:apple",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}],
+              "weight": 15
+            },
+            {"type": "item", "name": "minecraft:iron_pickaxe", "weight": 5},
+            {"type": "item", "name": "minecraft:iron_sword", "weight": 5},
+            {"type": "item", "name": "minecraft:iron_chestplate", "weight": 5},
+            {"type": "item", "name": "minecraft:iron_helmet", "weight": 5},
+            {"type": "item", "name": "minecraft:iron_leggings", "weight": 5},
+            {"type": "item", "name": "minecraft:iron_boots", "weight": 5},
+            {
+              "type": "item",
+              "name": "minecraft:obsidian",
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 7}}],
+              "weight": 5
+            },
+            {
+              "type": "item",
+              "name": "minecraft:oak_sapling",
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 7}}],
+              "weight": 5
+            },
+            {"type": "item", "name": "minecraft:saddle", "weight": 3},
+            {"type": "item", "name": "minecraft:iron_horse_armor", "weight": 1},
+            {"type": "item", "name": "minecraft:golden_horse_armor", "weight": 1},
+            {"type": "item", "name": "minecraft:diamond_horse_armor", "weight": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/exclusives/village_mediterranean_house": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {"weight": 2, "type": "minecraft:item", "name": "minecraft:clay"},
+            {"type": "minecraft:item", "weight": 2, "name": "minecraft:cod_bucket"},
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:flower_pot"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:bread"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:baked_potato"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:emerald"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:tropical_fish_bucket"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:painting"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/exclusives/village_piglin_barrel": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": 0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "weight": 12,
+              "name": "minecraft:saddle",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 16,
+              "name": "minecraft:gold_block",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 4}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "name": "minecraft:golden_carrot",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 8, "max": 17}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "name": "minecraft:golden_apple",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            }
+          ]
+        },
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 3, "max": 4},
+          "bonus_rolls": 0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_axe",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}, {"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gold_nugget",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 8}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:arrow",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 5, "max": 17}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:string",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 3, "max": 8}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:porkchop",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 5}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:cooked_porkchop",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 5}, "add": false}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/bastion_hoglin_stable"
+    }
+  },
+  "kaisyn:village/exclusives/village_piglin_house": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": 0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "weight": 6,
+              "name": "minecraft:crossbow",
+              "functions": [
+                {"function": "minecraft:set_damage", "damage": {"type": "minecraft:uniform", "min": 0.1, "max": 0.9}, "add": false},
+                {"function": "minecraft:enchant_randomly"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 9,
+              "name": "minecraft:piglin_banner_pattern",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 12,
+              "name": "minecraft:golden_carrot",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 6, "max": 17}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 9,
+              "name": "minecraft:golden_apple",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "name": "minecraft:book",
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            }
+          ]
+        },
+        {
+          "rolls": 2,
+          "bonus_rolls": 0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "weight": 2,
+              "name": "minecraft:iron_sword",
+              "functions": [
+                {"function": "minecraft:set_damage", "damage": {"type": "minecraft:uniform", "min": 0.1, "max": 0.9}, "add": false},
+                {"function": "minecraft:set_count", "count": 1, "add": false},
+                {"function": "minecraft:enchant_randomly"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 2,
+              "name": "minecraft:iron_block",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_axe",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}, {"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 2,
+              "name": "minecraft:gold_block",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:crossbow",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 2,
+              "name": "minecraft:gold_ingot",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 6}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 2,
+              "name": "minecraft:iron_ingot",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 6}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_sword",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_chestplate",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_helmet",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_leggings",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_boots",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            }
+          ]
+        },
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 3, "max": 4},
+          "bonus_rolls": 0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 10}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bone_block",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 3, "max": 6}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_nugget",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 8}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gold_nugget",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 2, "max": 8}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:string",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 4, "max": 6}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 2,
+              "name": "minecraft:arrow",
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 5, "max": 17}, "add": false}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:cooked_porkchop",
+              "functions": [{"function": "minecraft:set_count", "count": 1, "add": false}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/bastion_other"
+    }
+  },
+  "kaisyn:village/exclusives/village_wandering_trader_hut": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {"weight": 2, "type": "minecraft:item", "name": "minecraft:amethyst_shard"},
+            {"type": "minecraft:item", "weight": 2, "name": "minecraft:sweet_berries"},
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:glow_berries"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:raw_gold"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:golden_carrot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:emerald"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:golden_apple"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:painting"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/village_badlands_house": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {"name": "minecraft:clay_ball", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:green_dye", "type": "minecraft:item", "weight": 2},
+            {
+              "name": "minecraft:cactus",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:red_terracotta",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:wheat",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:potato",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:book", "type": "minecraft:item"},
+            {
+              "name": "minecraft:stick",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:dead_bush",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:gold_nugget",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:gold_ingot",
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 4},
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": 3}]
+            },
+            {
+              "name": "minecraft:iron_hoe",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_damage", "damage": {"min": 0.0, "max": 0.6}},
+                {"function": "minecraft:enchant_with_levels", "levels": {"min": -10.0, "max": 15.0, "type": "minecraft:uniform"}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/village_birch_forest_house": {
+    "kind": "container",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 2,
+            "max": 3
+          },
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bread",
+              "weight": 4,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 2
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:apple",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:potato",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 2,
+                    "max": 4
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:string",
+              "weight": 2,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 2
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:feather",
+              "weight": 2,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/village_forest_ruins/forest_ruins_butcher": {
+    "kind": "container",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 1,
+            "max": 2
+          },
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bone",
+              "weight": 4,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 2
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:beef",
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/village_forest_ruins/forest_ruins_library": {
+    "kind": "container",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 1,
+            "max": 3
+          },
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:paper",
+              "weight": 5,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:book",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ink_sac",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:feather",
+              "weight": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/village_forest_ruins/forest_ruins_temple": {
+    "kind": "container",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 1,
+            "max": 2
+          },
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:candle",
+              "weight": 4,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 2
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:charcoal",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 2
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gold_nugget",
+              "weight": 1,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/village_jungle_house": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:gold_nugget",
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:grass", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:tall_grass", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:fern", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:large_fern", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:bamboo", "type": "minecraft:item", "weight": 3},
+            {
+              "name": "minecraft:bread",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:melon_slice",
+              "type": "minecraft:item",
+              "weight": 12,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:wheat_seeds",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:melon_seeds",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:cocoa_beans",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:jungle_sapling",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:saddle", "type": "minecraft:item"},
+            {
+              "name": "minecraft:torch",
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:bucket", "type": "minecraft:item"},
+            {"name": "minecraft:scaffolding", "type": "minecraft:item"}
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {
+              "name": "minecraft:iron_hoe",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_damage", "damage": {"min": 0.0, "max": 0.6}},
+                {"function": "minecraft:enchant_with_levels", "levels": {"min": -10.0, "max": 15.0, "type": "minecraft:uniform"}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/village_mushroom_house": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {"name": "minecraft:brown_mushroom", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:mushroom_stew", "type": "minecraft:item", "weight": 2},
+            {
+              "name": "minecraft:red_mushroom",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:red_mushroom_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:mushroom_stem",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:brown_mushroom_block",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:book", "type": "minecraft:item"},
+            {
+              "name": "minecraft:stick",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:bowl",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 4},
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": 3}]
+            },
+            {
+              "name": "minecraft:iron_hoe",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_damage", "damage": {"min": 0.0, "max": 0.6}},
+                {"function": "minecraft:enchant_with_levels", "levels": {"min": -10.0, "max": 15.0, "type": "minecraft:uniform"}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "kaisyn:village/village_swamp_house": {
+    "kind": "container",
+    "native": "towns-and-towers.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 8.0, "type": "minecraft:uniform"},
+          "entries": [
+            {"weight": 2, "type": "minecraft:item", "name": "minecraft:clay"},
+            {"type": "minecraft:item", "weight": 2, "name": "minecraft:water_bucket"},
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:wheat"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:bread"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:beetroot_seeds"
+            },
+            {"type": "minecraft:item", "name": "minecraft:beetroot_soup"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:emerald"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 7.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:slime_ball"
+            },
+            {
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}],
+              "name": "minecraft:lily_pad"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

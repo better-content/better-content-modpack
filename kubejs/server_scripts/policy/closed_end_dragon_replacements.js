@@ -64,12 +64,6 @@ ServerEvents.recipes(function (event) {
         })
     })
 
-    event.remove({ output: 'moreartifacts:hero_shield' })
-    event.shaped('moreartifacts:hero_shield', ['SES', 'DHD', ' S '], {
-        S: '#forge:ingots/steel', E: '#forge:eggs/dragon',
-        D: '#forge:gems/diamond', H: 'minecraft:shield'
-    }).id('kubejs:dragon_ecology/moreartifacts_hero_shield')
-
     event.remove({ output: 'minecraft:elytra' })
     // Quark drops one scale when the Ender Dragon's death animation completes.
     // Keep that finite boss reward as TConstruct's scale source while its

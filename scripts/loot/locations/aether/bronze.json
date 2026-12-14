@@ -1,0 +1,341 @@
+{
+  "aether:chests/dungeon/bronze/bronze_dungeon": {
+    "kind": "container",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/bronze/bronze_dungeon_loot", "weight": 8},
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/bronze/bronze_dungeon_disc"},
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/bronze/bronze_dungeon_trash"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/bronze/bronze_dungeon"
+    }
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon_disc": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:music_disc_aether_tune", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:music_disc_cat"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_shard",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 16.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_torch",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:flint",
+              "weight": 3
+            },
+            {"type": "minecraft:item", "name": "aether:zanite_gemstone", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:skyroot_pickaxe", "weight": 2}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 10.0, "min": 3.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/bronze/bronze_dungeon_disc"
+    }
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon_gummies": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:blue_gummy_swet", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:golden_gummy_swet", "weight": 2}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/bronze/bronze_dungeon_gummies"
+    }
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon_loot": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:zanite_pickaxe", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:zanite_axe", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:zanite_sword", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:blue_gummy_swet", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:swet_cape", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:ice_pendant"},
+            {"type": "minecraft:item", "name": "aether:zanite_shovel"},
+            {"type": "minecraft:item", "name": "aether:zanite_hoe"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "aether:golden_dart",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:enchanted_dart",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:poison_dart",
+              "weight": 3
+            },
+            {"type": "minecraft:item", "name": "aether:skyroot_pickaxe", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:skyroot_poison_bucket", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:iron_ring", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:golden_amber", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_gemstone", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:holystone_pickaxe"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:icestone"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_shard"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_torch"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_shard",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_torch",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:flint", "weight": 3},
+            {"type": "minecraft:item", "name": "minecraft:feather", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:string", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "aether:golden_ring", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:skyroot_planks",
+              "weight": 2
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/bronze/bronze_dungeon_loot"
+    }
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon_neptune": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:neptune_helmet"},
+            {"type": "minecraft:item", "name": "aether:neptune_chestplate"},
+            {"type": "minecraft:item", "name": "aether:neptune_leggings"},
+            {"type": "minecraft:item", "name": "aether:neptune_boots"},
+            {"type": "minecraft:item", "name": "aether:neptune_gloves"}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/bronze/bronze_dungeon_neptune"
+    }
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon_reward": {
+    "kind": "container",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "aether:chests/dungeon/bronze/bronze_dungeon_neptune"}],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "aether:chests/dungeon/bronze/bronze_dungeon_treasure"}],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "aether:chests/dungeon/bronze/bronze_dungeon_gummies"}],
+          "rolls": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:zanite_helmet", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_chestplate", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_leggings", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_boots", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_gloves", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_ring"},
+            {"type": "minecraft:item", "name": "aether:zanite_pendant"},
+            {"type": "minecraft:item", "name": "minecraft:saddle"},
+            {"type": "minecraft:item", "name": "aether:shield_of_repulsion", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:cloud_staff", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:phoenix_bow", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:flaming_sword", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:agility_cape", "weight": 4},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:zanite_gemstone",
+              "weight": 3
+            },
+            {"type": "minecraft:item", "name": "aether:golden_amber", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:valkyrie_lance"},
+            {"type": "minecraft:item", "name": "aether:hammer_of_kingbdogz"},
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/bronze/bronze_dungeon_neptune", "weight": 8},
+            {"type": "minecraft:item", "name": "aether:sentry_boots"},
+            {"type": "minecraft:item", "name": "aether:sentry_stone"},
+            {"type": "minecraft:item", "name": "aether:carved_stone"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 5.0, "min": 3.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:lightning_knife", "weight": 5},
+            {"type": "minecraft:item", "name": "aether:golden_dart", "weight": 3},
+            {"type": "minecraft:item", "name": "minecraft:arrow", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:sentry_stone"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 15.0, "min": 4.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/bronze/bronze_dungeon_reward"
+    }
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon_trash": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_shard",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_torch",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:flint", "weight": 3},
+            {"type": "minecraft:item", "name": "minecraft:feather", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:string", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_gemstone", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:skyroot_planks",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "aether:skyroot_pickaxe"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/bronze/bronze_dungeon_trash"
+    }
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon_treasure": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:valkyrie_lance"},
+            {"type": "minecraft:item", "name": "aether:hammer_of_kingbdogz"},
+            {"type": "minecraft:item", "name": "aether:sentry_boots"},
+            {"type": "minecraft:item", "name": "aether:music_disc_sliders_wrath", "weight": 3}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/bronze/bronze_dungeon_treasure"
+    }
+  }
+}

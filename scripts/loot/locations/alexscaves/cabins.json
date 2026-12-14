@@ -1,0 +1,372 @@
+{
+  "alexscaves:chests/underground_cabin": {
+    "kind": "helper",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "underground_cabin",
+          "rolls": {"min": 0, "max": 1},
+          "entries": [
+            {
+              "type": "item",
+              "name": "minecraft:paper",
+              "weight": 180,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 9}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:book",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:torch",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 5, "max": 12}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:copper_ingot",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:raw_iron",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:iron_ingot",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:glow_berries",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:cobblestone",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 8}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:coal",
+              "weight": 45,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:iron_pickaxe",
+              "weight": 2,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10, "treasure": true}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:stone_pickaxe",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 8, "treasure": true}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:iron_helmet",
+              "weight": 2,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10, "treasure": true}]
+            },
+            {"type": "item", "name": "minecraft:diamond", "weight": 2}
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/underground_cabin_abyssal_chasm": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "table": {
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_book"
+            }
+          ],
+          "rolls": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "name": "underground_cabin_abyssal_chasm",
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 6,
+            "max": 10
+          },
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "weight": 15,
+              "name": "alexscaves:chests/underground_cabin"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CaveBiome:\"alexscaves:abyssal_chasm\"}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/underground_cabin_candy_cavity": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "table": {
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_book"
+            }
+          ],
+          "rolls": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "name": "underground_cabin_candy_cavity",
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 6,
+            "max": 10
+          },
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "weight": 15,
+              "name": "alexscaves:chests/underground_cabin"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CaveBiome:\"alexscaves:candy_cavity\"}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/underground_cabin_forlorn_hollows": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "table": {
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_book"
+            }
+          ],
+          "rolls": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "name": "underground_cabin_forlorn_hollows",
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 6,
+            "max": 10
+          },
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "weight": 15,
+              "name": "alexscaves:chests/underground_cabin"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CaveBiome:\"alexscaves:forlorn_hollows\"}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/underground_cabin_magnetic_caves": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "table": {
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_book"
+            }
+          ],
+          "rolls": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "name": "underground_cabin_magnetic_caves",
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 6,
+            "max": 10
+          },
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "weight": 15,
+              "name": "alexscaves:chests/underground_cabin"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CaveBiome:\"alexscaves:magnetic_caves\"}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/underground_cabin_primordial_caves": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "table": {
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_book"
+            }
+          ],
+          "rolls": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "name": "underground_cabin_primordial_caves",
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 6,
+            "max": 10
+          },
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "weight": 15,
+              "name": "alexscaves:chests/underground_cabin"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CaveBiome:\"alexscaves:primordial_caves\"}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/underground_cabin_toxic_caves": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "table": {
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_book"
+            }
+          ],
+          "rolls": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        {
+          "name": "underground_cabin_toxic_caves",
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 6,
+            "max": 10
+          },
+          "entries": [
+            {
+              "type": "minecraft:loot_table",
+              "weight": 15,
+              "name": "alexscaves:chests/underground_cabin"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CaveBiome:\"alexscaves:toxic_caves\"}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

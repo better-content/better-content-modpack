@@ -1,13 +1,13 @@
 name = "FancyMenu"
-filename = "fancymenu_forge_3.9.14_MC_1.20.1.jar"
+filename = "fancymenu_forge_3.11.2_MC_1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8916c8f2f12a986365148661fb59650950913b32"
+hash = "ab8bbfc5bb7a00284984af02c0c6bb67320de737"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9002946
+file-id = 10203511
 project-id = 367706

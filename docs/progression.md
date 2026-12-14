@@ -543,7 +543,7 @@ visual acceptance require separately authorized, candidate-matched evidence.
 | Electrical generation | Dynamo, bee, weather, AE2, and Ars conversion peers | PowerGrid alone owns stationary electrical generation; OC2R remains a consumer/peer and Clockwork's steam generator is gas-network machinery | PowerGrid | One electrical authority | recipes, loot, guides | recipe/config source inspection |
 | Conventional tools | Many fixed tools | Ordinary fixed tools close; unique weapons and gear remain | Tinkers' Construct | Material-system coherence | recipes, loot, trades | crafting-policy selectors and source inspection |
 | Mahogany | Hexerei and Nature's Spirit plus Dynamic Trees | Nature's Spirit owns the canonical mahogany wood set and progression; Dynamic Trees Hexerei supplies dynamic Hexerei tree structures | Nature's Spirit | One material authority | recipes, worldgen, loot | crafting-policy selectors and source inspection |
-| Hand fishing | Vanilla/TCon rods | Only Starcatcher rods remain | Starcatcher | One fishing system | recipes, loot | crafting-policy selectors and source inspection |
+| Hand fishing | Vanilla/TCon rods | Retain native routes alongside Starcatcher 5 | Respective providers | Trial without rod substitutions | recipes, loot, TCon station | `StarcatcherRewardsTest` checks removal of pack restrictions |
 | Petroleum | Create Diesel extraction/distillation | PneumaticCraft splitting supplies retained fuel consumers; Create Diesel extraction, scanning, pumping, and crude-oil distillation close | PneumaticCraft | Finite process ownership | recipes, machines | recipe/config source inspection |
 | Ratlantis | Token/portal/Font alternatives | Player travel retired; ordinary Rats remain, while unavailable recipe inputs are replaced with obtainable materials | Rats / pack worldgen | Preserve Rats gameplay without dimension access | loot, recipes, world | recipe/registry + native-worldgen tests |
 | Logistics | Ratlantis component ladder | Chutes, hoppers and ordinary rat work stay local; one meteor certus crystal makes eight Pretty Pipes pipes, five craft a blank module, and one adds to each high module, request network, Sophisticated automation and Rapid Hopper; native Little Logistics watercraft return | meteor Certus / pack recipes | Visible finite smart inputs without an ME bootstrap loop | recipes, guides | recipe registry + meteor acquisition tests |
@@ -638,10 +638,10 @@ the matching Realistic Ores deposits provide their ordinary material routes in
 new chunks. Better Ore Geology also authors `add_twilight_gold_home` and `add_twilight_gold_echo`; their placement is not by itself evidence that all native gold features are disabled. Create zinc and Occultism silver add modifiers are already scoped to
 the deliberately empty `#kubejs:no_biomes` tag; their processing outputs remain.
 
-Each family exposes authored stone and deepslate blocks, a surface sample whose
+Each family has a host-independent `core_<family>` and separate margins in stone,
+deepslate and supported Excavated Variants substrates, a surface sample whose
 item identity is `small_ore_chunk_<family>`, a full `ore_chunk_<family>`, and a
-`crushed_<family>` processing feed. Native and Excavated Variants hosts separate
-and reassemble losslessly. All families except Ghostpitch have scattered generation. Only Ironstone, Coal Measures and Copper Bloom also have ADLODS bodies in their home and echo bands. Neither Ghostpitch nor Embercrown has an echo.
+`crushed_<family>` processing feed. Only margins separate and reassemble with a host. All families except Ghostpitch have scattered generation. Only Ironstone, Coal Measures and Copper Bloom also have ADLODS bodies in their home and echo bands. Neither Ghostpitch nor Embercrown has an echo.
 In newly generated terrain these bodies target one tenth the former frequency and
 100 times the former block count, with surface indicator continuity raised from
 25% to 75%. These are generation settings, not measured yields or sample counts.
@@ -653,8 +653,8 @@ from that particular body. The sample can also be collected for a small chunk.
 
 ### Processing depth
 
-1. Mining a margin normally yields a family chunk; player harvest can also return the host rock. A core drops intact ore even without Silk Touch. Silk Touch can preserve the margin block instead of separating it. Nine small chunks combine into one full chunk.
-2. **Crushing.** Free the chunk and host first, using Kaleidoscope’s mill or the matching grid recipe. This is not a yield bonus. Mill the chunk for one feed or use a Tier II crusher for two. [Machine list](#machines-and-payments).
+1. **Mining.** A player mining a margin gets one full family chunk and its actual host. A core gives 2, 3 or 4 full chunks with equal odds and no host. Fortune changes neither drop. Silk Touch keeps either block intact. Nine small chunks combine into one full chunk.
+2. **Crushing.** An intact core gives exactly three chunks in Kaleidoscope Cookery’s Millstone or Create Crushing Wheels. An intact native margin gives one chunk and its host in either machine; separate an Excavated Variants margin in the crafting grid. One chunk plus the matching host rebuilds only a margin. Mill the chunk for one feed or use a Tier II crusher for two. [Machine list](#machines-and-payments).
 3. **Separation.** Each crushed feed gives one primary and one guaranteed secondary, plus independent chances at two other items (10% and 5%). Choose from [eight secondaries per family](ore-sifting.md) with String, Andesite, Zinc or Brass, dry or wet. The same recipes work by hand, in the Sifter and in the Brass Sifter. A better mesh is a different selection, not a better roll.
 4. **Melting.** Each meltable nugget gives 10 mB. For Ironstone, Copper Bloom, Tin Quartz, Brassroot, Highland Skarn, Ghostpitch and Embercrown you can skip crushing and separation: a full chunk gives only **5 mB** and no coproducts, versus **10 or 20 mB** of primary after separation. Assemble small chunks first. Tungsten can go straight to carbide or use Tinkers’ existing molten tungsten.
 5. **Alloying.** Combine molten metals, not loose nuggets. Smeltery and Scorched Alloyer handle the full recipes. Supported two-metal charges also work in the heated Mixer and Fluid Mixer; use EMI for exact amounts. This does not reinstate solid-ingot shortcuts.
@@ -680,7 +680,7 @@ Four full Embercrown chunks make a magma block. For soul sand, take sand piles f
 | Crushing | Machine | Crushed feed per full chunk |
 |---|---|---|
 | I | Kaleidoscope Millstone, Create Millstone, Foliot, Hexerei Pestle and Mortar, AE2 Inscriber | 1 |
-| I | Goety Pulverize on a placed native stone or deepslate ore | 1, leaving the host |
+| I | Goety Pulverize on a placed native stone or deepslate margin | 1, leaving the host |
 | II | Create Crushing Wheels, Ars Crush, higher-tier Occultism crushers | 2 |
 
 Ars essence and Source Gem rolls are independent of ore recovery. Rinsing, pressure, magnetic and reagent separation no longer return family products.

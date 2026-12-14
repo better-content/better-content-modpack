@@ -8,55 +8,44 @@ import java.io.File
 
 @Tag("fast")
 class StarcatcherRewardsTest {
-    private val data = File("kubejs/data")
+    private val root = File("kubejs")
     private val mapper = jacksonObjectMapper()
-    private val finds = data.resolve("kubejs/starcatcher/fish/flotsam").walkTopDown()
-        .filter { it.extension == "json" }.map { it to mapper.readTree(it) }.toList()
-    private val gaff = "better_rehooked_grappling:anglers_gaff"
 
-    @Test fun regionalFindsDoNotPolluteOtherDimensionsOrRequireTackle() {
-        assertTrue(finds.isNotEmpty())
-        for ((file, find) in finds) {
-            val wr = find.required("world_restrictions")
-            assertEquals(listOf("minecraft:overworld"), wr.required("dimensions").map { it.asText() }, file.path)
-            assertEquals(listOf("minecraft:water"), wr.required("fluids").map { it.asText() }, file.path)
-            assertTrue(wr.required("biomes").size() + wr.required("biomes_tags").size() > 0 || wr.required("below_y").asInt() < 50, file.path)
-            assertTrue(find.required("base_chance").asInt() > 0, file.path)
-            assertFalse(find.required("has_guide_entry").asBoolean(), file.path)
-            assertTrue(find.required("skips_minigame").asBoolean(), file.path)
-            assertTrue(find.required("bait_restrictions").required("correct_baits").isEmpty, file.path)
+    @Test fun upstreamFishTreasureAndSatchelsAreNotOverridden() {
+        for (path in listOf("assets/starcatcher", "data/starcatcher", "data/kubejs/starcatcher/fish/flotsam",
+                "data/kubejs/recipes/fish", "data/kubejs/recipes/starcatcher")) {
+            assertFalse(root.resolve(path).walkTopDown().any { it.extension == "json" }, path)
         }
-        val jackpot = finds.single { it.second.at("/catch_info/item").textValue() == gaff }.second
-        assertEquals(listOf("starcatcher:is_ocean"), jackpot.at("/world_restrictions/biomes_tags").map { it.asText() })
-        assertEquals(1, jackpot.required("base_chance").asInt())
+        val hints = mapper.readTree(root.resolve("config/hover_annotations.json")).toString()
+        assertFalse(hints.contains("survival.fishing."))
+        assertFalse(hints.contains("waterlogged_satchel"))
     }
 
-    @Test fun namedFishKeepTheirCatchAndReplaceOnlyTheTreasureSlot() {
-        val bonuses = mapOf("downfall_bream" to "sereneseasons:calendar", "sludge_catfish" to "hexerei:herb_jar",
-            "icetooth_sturgeon" to "cold_sweat:thermometer")
-        for ((fish, item) in bonuses) {
-            val def = mapper.readTree(data.resolve("starcatcher/starcatcher/fish/$fish.json"))
-            assertEquals("starcatcher:$fish", def.at("/catch_info/item").textValue())
-            assertEquals(item, def.at("/catch_info/treasure").textValue())
-            assertFalse(def.required("skips_minigame").asBoolean())
+    @Test fun packDoesNotRemoveVanillaRodsOrSubstituteHooks() {
+        for (file in root.walkTopDown().filter { it.extension == "js" }) {
+            val source = file.readText()
+            for (id in listOf("minecraft:fishing_rod", "tconstruct:fishing_rod", "starcatcher:humble_rod",
+                    "starcatcher:rod_from_vanilla", "starcatcher:hook", "starcatcher/primitive_hook_flint")) {
+                assertFalse(source.contains(id), "$id in $file")
+            }
+        }
+        val policy = mapper.readTree(root.resolve("config/crafting_policy.json")).toString()
+        assertFalse(policy.contains("non_starcatcher_rods"))
+        assertFalse(root.resolve("data/forge/tags/items/tools/fishing_rods.json").exists())
+        assertFalse(root.resolve("data/tconstruct/tinkering/station_layouts/fishing_rod.json").exists())
+        val index = File("index.toml").readText()
+        for (path in listOf("assets/starcatcher/", "data/kubejs/recipes/starcatcher/",
+                "data/tconstruct/tinkering/station_layouts/fishing_rod.json")) {
+            assertFalse(index.contains("kubejs/$path"), path)
         }
     }
 
-    @Test fun everyNonCosmeticSatchelRollPaysOneNonemptyItem() {
-        val dir = data.resolve("starcatcher/loot_tables/waterlogged_satchel")
-        assertFalse(dir.resolve("cosmetics.json").exists())
-        assertFalse(dir.resolve("waterlogged_satchel.json").exists()) // native 1:6 split
-        val pool = mapper.readTree(dir.resolve("extra_loot.json")).required("pools").single()
-        assertEquals(1, pool.required("rolls").asInt())
-        assertFalse(pool.has("conditions"))
-        val ids = pool.required("entries").map { entry ->
-            assertEquals("minecraft:item", entry.required("type").asText())
-            assertTrue(entry.required("weight").asInt() > 0)
-            assertFalse(entry.has("conditions")) // the opener cannot handle an empty result list
-            entry.required("name").asText()
+    @Test fun nativeFishingAndSellingProvidersArePinnedTogether() {
+        for ((slug, id) in mapOf("starcatcher" to 10265816, "wds-selling-bin" to 10143079,
+                "fancy-tab-sections" to 9621974, "libtooltips" to 10232894)) {
+            val lines = File("mods/$slug.pw.toml").readLines()
+            assertTrue("file-id = $id" in lines, slug)
+            assertTrue("side = \"both\"" in lines, slug)
         }
-        assertEquals(ids.size, ids.distinct().size)
-        assertTrue("starcatcher:fish_radar" in ids)
-        assertFalse(gaff in ids || ids.any { it.startsWith("minecraft:") })
     }
 }

@@ -1,0 +1,4564 @@
+{
+  "the_bumblezone:structures/ancient_hoops": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:glow_berries",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:rabbit_foot",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:luminescent_wax_node",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:luminescent_wax_channel",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:gunpowder",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:raw_gold",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:echo_shard",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:amethyst_shard",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:ender_pearl",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 20},
+            {
+              "name": "minecraft:potion",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_leaping\"}"}]
+            },
+            {
+              "name": "minecraft:potion",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:slow_falling\"}"}]
+            },
+            {"name": "minecraft:shears", "type": "minecraft:item", "weight": 16},
+            {"name": "minecraft:flint_and_steel", "type": "minecraft:item", "weight": 16},
+            {"name": "minecraft:saddle", "type": "minecraft:item", "weight": 16},
+            {"name": "minecraft:name_tag", "type": "minecraft:item", "weight": 16},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:firework_star",
+              "weight": 16,
+              "functions": [
+                {"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{Explosion:{Colors:[I;16028160], FadeColors:[I;9664512], Trail:1b, Flicker:1b, Type:4b}}"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:firework_star",
+              "weight": 16,
+              "functions": [
+                {"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{Explosion:{Colors:[I;9664512], FadeColors:[I;16028160], Trail:1b, Flicker:1b, Type:4b}}"
+                }
+              ]
+            },
+            {"name": "minecraft:brush", "type": "minecraft:item", "weight": 12},
+            {"name": "minecraft:music_disc_11", "type": "minecraft:item", "weight": 12},
+            {"name": "the_bumblezone:bumble_bee_chestplate_1", "type": "minecraft:item", "weight": 12},
+            {"name": "the_bumblezone:bumble_bee_chestplate_2", "type": "minecraft:item", "weight": 12},
+            {"name": "the_bumblezone:banner_patterns", "type": "minecraft:tag", "expand": true, "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/battle_cubes": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 16,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:gold_nugget",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:name_tag", "type": "minecraft:item", "weight": 8},
+            {"name": "the_bumblezone:crystal_cannon", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:music_disc_strad", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:music_disc_mellohi", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:diamond", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 2,
+          "entries": [
+            {
+              "name": "minecraft:spider_eye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:cobweb",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:fermented_spider_eye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 2,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_throne_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_throne_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/throne_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 40
+                }
+              ]
+            },
+            {"type": "minecraft:empty", "weight": 16}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/bee_dungeon": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_web",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:filled_porous_honeycomb_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 5,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:orange_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:pink_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:honey_crystal", "type": "minecraft:item", "weight": 6},
+            {"name": "the_bumblezone:honey_crystal_shards", "type": "minecraft:item", "weight": 10},
+            {"type": "minecraft:empty", "weight": 20}
+          ]
+        },
+        {
+          "rolls": 1,
+          "bonus_rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"name": "the_bumblezone:honey_compass", "type": "minecraft:item", "weight": 3},
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {"rolls": 1, "entries": [{"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 1}]},
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/bee_house": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 18,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 12,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:buzzing_briefcase", "type": "minecraft:item", "quality": 2, "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 4},
+            {"name": "the_bumblezone:honey_compass", "type": "minecraft:item", "weight": 1},
+            {"type": "minecraft:item", "name": "minecraft:map", "weight": 1},
+            {
+              "weight": 1,
+              "quality": 3,
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/bumbling_beepartments/housing": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 2,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "bonus_rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"name": "the_bumblezone:honey_compass", "type": "minecraft:item", "weight": 10},
+            {"type": "minecraft:empty", "weight": 30}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/bumbling_beepartments/shop_cash_drawer": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/candle_parkour": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:carvable_wax",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:rabbit_foot",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:red_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:orange_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:lime_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:cyan_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:blue_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:purple_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {"name": "minecraft:shears", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:flint_and_steel", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:fire_charge", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:name_tag", "type": "minecraft:item", "weight": 1},
+            {
+              "name": "minecraft:potion",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_leaping\"}"}]
+            },
+            {
+              "name": "minecraft:potion",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:slow_falling\"}"}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/candle_parkour_top": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 4.0, "max": 6.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:carvable_wax",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:rabbit_foot",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:red_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:orange_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:lime_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:cyan_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:blue_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:purple_dye",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "weight": 1,
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:bumble_bee_chestplate_1", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:bumble_bee_chestplate_2", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/cannon_range": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:cookie",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:carrot",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:bread",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 2,
+          "entries": [
+            {
+              "name": "the_bumblezone:sugar_infused_cobblestone",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sugar_infused_stone",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 8.0, "max": 17.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "minecraft:bow",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_damage", "damage": {"min": 0.4, "max": 0.6}}, {"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "name": "minecraft:crossbow",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_damage", "damage": {"min": 0.4, "max": 0.6}}, {"function": "minecraft:enchant_randomly"}]
+            },
+            {"type": "minecraft:empty", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/cell_maze/common": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_web",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:filled_porous_honeycomb_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 5,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 18,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 12,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:candle",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_candle",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:orange_candle",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:pink_candle",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 6},
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:honey_crystal", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:honey_crystal_shards", "type": "minecraft:item", "weight": 5},
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {"rolls": 1, "entries": [{"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 1}]},
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_throne_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_throne_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/throne_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 40
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 2,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 2,
+              "quality": 1,
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"type": "minecraft:empty", "weight": 60}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/cell_maze/rare": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_web",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:filled_porous_honeycomb_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 5,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 4},
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 4},
+            {
+              "name": "minecraft:orange_candle",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_candle",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:pink_candle",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:honey_crystal", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:honey_crystal_shards", "type": "minecraft:item", "weight": 5},
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 6},
+            {"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 2},
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 2},
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            }
+          ]
+        },
+        {"rolls": 2, "entries": [{"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 1}]},
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"type": "minecraft:empty", "weight": 14}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/cell_maze/throne": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_web",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:filled_porous_honeycomb_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 5,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 4},
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 4},
+            {
+              "name": "minecraft:orange_candle",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_candle",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:pink_candle",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:honey_crystal", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:honey_crystal_shards", "type": "minecraft:item", "weight": 5},
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 6},
+            {"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 2},
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 2},
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            }
+          ]
+        },
+        {"rolls": 2, "entries": [{"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 1}]},
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_throne_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_throne_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/throne_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/floaters": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:bee_stinger", "type": "minecraft:item", "weight": 3},
+            {"name": "minecraft:stick", "type": "minecraft:item", "weight": 3},
+            {"name": "minecraft:clay_ball", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:sweet_berries", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:bread", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:honey_bottle", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:bee_bread", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1.0,
+          "entries": [
+            {"name": "the_bumblezone:honey_crystal", "type": "minecraft:item", "weight": 4},
+            {"name": "the_bumblezone:honey_web", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:sticky_honey_residue", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:empty_honeycomb_brood_block", "type": "minecraft:item", "weight": 2},
+            {"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 2},
+            {"name": "the_bumblezone:ancient_wax_bricks", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:ancient_wax_diamond", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:ancient_wax_compound_eyes", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:luminescent_wax_channel", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:luminescent_wax_corner", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:luminescent_wax_node", "type": "minecraft:item", "weight": 1},
+            {"name": "the_bumblezone:luminescent_wax_node", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1.0,
+          "entries": [
+            {"name": "minecraft:emerald", "type": "minecraft:item", "weight": 8},
+            {"name": "minecraft:echo_shard", "type": "minecraft:item", "weight": 8},
+            {"name": "minecraft:amethyst_shard", "type": "minecraft:item", "weight": 8},
+            {"name": "minecraft:flower_pot", "type": "minecraft:item", "weight": 6},
+            {"name": "minecraft:decorated_pot", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:howl_pottery_sherd", "type": "minecraft:item", "weight": 1},
+            {"type": "minecraft:empty", "weight": 24}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/flowers": {
+    "kind": "helper",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [{"rolls": 1, "entries": [{"name": "minecraft:flowers", "type": "minecraft:tag", "expand": true, "weight": 1}]}]
+    }
+  },
+  "the_bumblezone:structures/gazebuzz_cluster/gold_plates_reward": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [{"rolls": 1, "entries": [{"name": "minecraft:diamond", "type": "minecraft:item", "weight": 1}]}]
+    }
+  },
+  "the_bumblezone:structures/gazebuzz_cluster/potions_reward": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [{"rolls": 1, "entries": [{"name": "minecraft:diamond", "type": "minecraft:item", "weight": 1}]}]
+    }
+  },
+  "the_bumblezone:structures/gazebuzz_cluster/targets_reward": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {"name": "minecraft:diamond", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:emerald", "type": "minecraft:item", "weight": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/hive_temple": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 18,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:carvable_wax",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_soup",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 9,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {"rolls": 1, "entries": [{"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 1}]},
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 3,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"type": "minecraft:item", "name": "minecraft:map", "weight": 1},
+            {"type": "minecraft:empty", "weight": 3}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/hive_voyager": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {"rolls": 1, "entries": [{"weight": 1, "name": "the_bumblezone:honey_compass", "type": "minecraft:item"}]},
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "weight": 1,
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "weight": 1,
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:structures/sempiternal_sanctum/guarantee_compasses",
+              "type": "minecraft:loot_table",
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/honey_cave_room": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_web",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 15,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                },
+                {"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}
+              ]
+            },
+            {
+              "name": "the_bumblezone:filled_porous_honeycomb_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:orange_candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:pink_candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:honey_crystal", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:honey_crystal_shards", "type": "minecraft:item", "weight": 5},
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:honey_compass", "type": "minecraft:item", "weight": 1},
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {"rolls": 1, "entries": [{"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 1}]},
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/honitel": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 260,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 260,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:cookie",
+              "type": "minecraft:item",
+              "weight": 230,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 200,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 60,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sugar_water_bottle",
+              "type": "minecraft:item",
+              "weight": 60,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:beetroot_soup",
+              "type": "minecraft:item",
+              "weight": 60,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:pumpkin_pie",
+              "type": "minecraft:item",
+              "weight": 60,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 60,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {"name": "the_bumblezone:buzzing_briefcase", "type": "minecraft:item", "quality": 20, "weight": 50},
+            {"name": "minecraft:cake", "type": "minecraft:item", "weight": 45},
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 30},
+            {
+              "name": "minecraft:bowl",
+              "type": "minecraft:item",
+              "weight": 17,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {"type": "minecraft:item", "name": "minecraft:map", "weight": 24},
+            {"name": "minecraft:saddle", "type": "minecraft:item", "weight": 24},
+            {"name": "minecraft:spyglass", "type": "minecraft:item", "weight": 17},
+            {"name": "minecraft:compass", "type": "minecraft:item", "weight": 17},
+            {"name": "minecraft:clock", "type": "minecraft:item", "weight": 17},
+            {"name": "minecraft:recovery_compass", "type": "minecraft:item", "weight": 17},
+            {"name": "minecraft:writable_book", "type": "minecraft:item", "weight": 17},
+            {
+              "name": "minecraft:name_tag",
+              "type": "minecraft:item",
+              "weight": 17,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:map",
+              "type": "minecraft:item",
+              "weight": 17,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:shears", "type": "minecraft:item", "weight": 17},
+            {"name": "minecraft:music_disc_13", "type": "minecraft:item", "weight": 17},
+            {"name": "minecraft:music_disc_blocks", "type": "minecraft:item", "weight": 17},
+            {
+              "name": "minecraft:daylight_detector",
+              "type": "minecraft:item",
+              "weight": 17,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:note_block",
+              "type": "minecraft:item",
+              "weight": 17,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:bell", "type": "minecraft:item", "weight": 17},
+            {
+              "name": "minecraft:bookshelf",
+              "type": "minecraft:item",
+              "weight": 17,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:brewing_stand", "type": "minecraft:item", "weight": 17},
+            {"name": "minecraft:flower_banner_pattern", "type": "minecraft:item", "weight": 2},
+            {"name": "the_bumblezone:banner_patterns", "type": "minecraft:tag", "expand": true, "weight": 2},
+            {
+              "type": "minecraft:tag",
+              "expand": true,
+              "name": "minecraft:candles",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:tag",
+              "expand": true,
+              "name": "the_bumblezone:super_candles",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_throne_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_throne_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/throne_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 40
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 2,
+              "quality": 1,
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"type": "minecraft:empty", "weight": 9}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/mite_fortress_barrel": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:bread",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:cookie",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:sweet_berries",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:pumpkin_pie", "type": "minecraft:item", "weight": 1},
+            {"type": "minecraft:empty", "weight": 3}
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/phantasm_aviary/tips": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 5.0, "max": 7.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:glow_berries",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:rabbit_foot",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:carvable_wax",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:beehive_beeswax",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:gunpowder",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:raw_gold",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:echo_shard",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:amethyst_shard",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:ender_pearl",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 20},
+            {
+              "name": "minecraft:potion",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_leaping\"}"}]
+            },
+            {
+              "name": "minecraft:potion",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:slow_falling\"}"}]
+            },
+            {"name": "minecraft:shears", "type": "minecraft:item", "weight": 16},
+            {"name": "minecraft:flint_and_steel", "type": "minecraft:item", "weight": 16},
+            {"name": "minecraft:saddle", "type": "minecraft:item", "weight": 16},
+            {"name": "minecraft:name_tag", "type": "minecraft:item", "weight": 16},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:firework_star",
+              "weight": 16,
+              "functions": [
+                {"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{Explosion:{Colors:[I;16028160], FadeColors:[I;9664512], Trail:1b, Flicker:1b, Type:4b}}"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:firework_star",
+              "weight": 16,
+              "functions": [
+                {"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{Explosion:{Colors:[I;9664512], FadeColors:[I;16028160], Trail:1b, Flicker:1b, Type:4b}}"
+                }
+              ]
+            },
+            {"name": "minecraft:brush", "type": "minecraft:item", "weight": 12},
+            {"name": "minecraft:music_disc_11", "type": "minecraft:item", "weight": 12},
+            {"name": "the_bumblezone:bumble_bee_chestplate_1", "type": "minecraft:item", "weight": 12},
+            {"name": "the_bumblezone:bumble_bee_chestplate_2", "type": "minecraft:item", "weight": 12},
+            {"name": "the_bumblezone:banner_patterns", "type": "minecraft:tag", "expand": true, "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/pirate_ship/captain": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:raw_gold",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:raw_gold_block",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:spyglass", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:golden_sword", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_damage", "damage": {"min": 0.3, "max": 0.7}}, {"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_leggings",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_damage", "damage": {"min": 0.3, "max": 0.7}}, {"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_chestplate",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_damage", "damage": {"min": 0.3, "max": 0.7}}, {"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_helmet",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_damage", "damage": {"min": 0.3, "max": 0.7}}, {"function": "minecraft:enchant_randomly"}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/pirate_ship/storage": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 7.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:raw_gold",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:raw_gold_block",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 18,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:stone_sword", "type": "minecraft:item", "weight": 8},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {"name": "minecraft:iron_sword", "type": "minecraft:item", "weight": 6},
+            {
+              "name": "the_bumblezone:bee_soup",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_compass", "type": "minecraft:item", "weight": 2},
+            {"name": "the_bumblezone:banner_patterns", "type": "minecraft:tag", "expand": true, "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/pirate_ship/storage_compass": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 7.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:raw_gold",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:raw_gold_block",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 18,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:stone_sword", "type": "minecraft:item", "weight": 9},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 9,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 9,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 9,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 9,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {"name": "minecraft:iron_sword", "type": "minecraft:item", "weight": 7},
+            {"name": "the_bumblezone:honey_compass", "type": "minecraft:item", "weight": 3},
+            {"name": "minecraft:spyglass", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 2,
+          "entries": [
+            {
+              "weight": 1,
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "weight": 1,
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 2,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:map", "weight": 1},
+            {
+              "name": "minecraft:map",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [
+                {
+                  "function": "minecraft:exploration_map",
+                  "destination": "the_bumblezone:explorer_map/pirate_locating",
+                  "decoration": "target_x",
+                  "zoom": 2,
+                  "skip_existing_chunks": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/spider_infested_bee_dungeon": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_web",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:porous_honeycomb_block",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:empty_honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:spider_eye",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:fermented_spider_eye",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:red_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:brown_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:purple_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:black_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:honey_crystal", "type": "minecraft:item", "weight": 6},
+            {"name": "the_bumblezone:honey_crystal_shards", "type": "minecraft:item", "weight": 10},
+            {"type": "minecraft:empty", "weight": 20}
+          ]
+        },
+        {
+          "rolls": 1,
+          "bonus_rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"name": "the_bumblezone:honey_compass", "type": "minecraft:item", "weight": 3},
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {"rolls": 1, "entries": [{"name": "the_bumblezone:empty_honeycomb_brood_block", "type": "minecraft:item", "weight": 1}]},
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/subway_end": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:bread",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:cookie",
+              "type": "minecraft:item",
+              "weight": 8,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 6,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 3},
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 8},
+            {
+              "weight": 1,
+              "quality": 1,
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "weight": 1,
+              "quality": 2,
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 39,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:buzzing_briefcase", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/subway_tunnel": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:bread",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:cookie",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 6,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 3},
+            {
+              "name": "the_bumblezone:sugar_water_bottle",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:beetroot_soup", "type": "minecraft:item", "weight": 3},
+            {
+              "name": "minecraft:pumpkin_pie",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:baked_potato",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:arrow",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:glass_bottle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:gold_nugget",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:iron_nugget",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 4.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {"name": "minecraft:brush", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:chest", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:oak_chest_boat", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:lead", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:spyglass", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:saddle", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:compass", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:clock", "type": "minecraft:item", "weight": 2},
+            {
+              "name": "minecraft:rabbit_foot",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "minecraft:shears", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:name_tag", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:writable_book", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:disc_fragment_5", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:painting", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:bowl", "type": "minecraft:item", "weight": 1},
+            {
+              "name": "minecraft:potato",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:poisonous_potato",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "minecraft:music_disc_13", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:music_disc_blocks", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 14},
+            {"type": "minecraft:item", "name": "minecraft:map", "weight": 7},
+            {
+              "weight": 2,
+              "quality": 1,
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "weight": 1,
+              "quality": 2,
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_mystery_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 69,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:buzzing_briefcase", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/throne_pillar": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 3.0, "max": 5.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_web",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:filled_porous_honeycomb_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 2.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "minecraft:honey_bottle",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 3},
+            {"name": "the_bumblezone:bee_soup", "type": "minecraft:item", "weight": 3},
+            {
+              "name": "minecraft:orange_candle",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:pink_candle",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 32},
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 32},
+            {"type": "minecraft:empty", "weight": 24},
+            {"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 20},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 12,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 12,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 12,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 12,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 12,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 12,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 12,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 12,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_1",
+              "weight": 8,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_2",
+              "weight": 8,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_1",
+              "weight": 8,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_2",
+              "weight": 8,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_1",
+              "weight": 8,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_2",
+              "weight": 8,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_1",
+              "weight": 4,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_2",
+              "weight": 4,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_1",
+              "weight": 4,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_2",
+              "weight": 4,
+              "functions": [{"function": "minecraft:enchant_randomly"}]
+            },
+            {"name": "the_bumblezone:banner_patterns", "type": "minecraft:tag", "expand": true, "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 8.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/tree_dungeon": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 4.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:pollen_puff",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:dirt_pellet",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shards",
+              "type": "minecraft:item",
+              "weight": 15,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 5.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "type": "minecraft:loot_table",
+              "name": "the_bumblezone:structures/flowers",
+              "weight": 10,
+              "functions": [
+                {
+                  "function": "the_bumblezone:tag_item_removals",
+                  "tag": "the_bumblezone:structures/disallowed_flowers_in_cocoon_loot"
+                }
+              ]
+            },
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_bread",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:sticky_honey_residue",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honey_web",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 2.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:filled_porous_honeycomb_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:honeycomb_brood_block",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "name": "the_bumblezone:honey_crystal",
+              "type": "minecraft:item",
+              "weight": 10,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 6.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:honey_block",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:yellow_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:green_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {
+              "name": "minecraft:lime_candle",
+              "type": "minecraft:item",
+              "weight": 7,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 2.0, "type": "minecraft:uniform"}}]
+            },
+            {"name": "the_bumblezone:honey_crystal_shield", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 0,
+          "bonus_rolls": 1,
+          "entries": [
+            {"name": "the_bumblezone:stinger_spear", "type": "minecraft:item", "weight": 1},
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_leggings",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_chestplate",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_helmet",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:enchant_randomly"},
+                {"function": "minecraft:set_nbt", "tag": "{\"display\": {\"color\":16701501}}"}
+              ]
+            },
+            {"name": "the_bumblezone:honey_crystal", "type": "minecraft:item", "weight": 6},
+            {"name": "the_bumblezone:honey_crystal_shards", "type": "minecraft:item", "weight": 10},
+            {"type": "minecraft:empty", "weight": 20}
+          ]
+        },
+        {
+          "rolls": 1,
+          "bonus_rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_compass",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure\"}"
+                },
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_lesser_mystery_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/lesser_misc_locating",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"name": "the_bumblezone:honey_compass", "type": "minecraft:item", "weight": 3},
+            {"type": "minecraft:empty", "weight": 10}
+          ]
+        },
+        {"rolls": 1, "entries": [{"name": "the_bumblezone:honeycomb_brood_block", "type": "minecraft:item", "weight": 1}]},
+        {
+          "rolls": 1,
+          "entries": [{"name": "the_bumblezone:structures/sempiternal_sanctum/compasses", "type": "minecraft:loot_table", "weight": 1}]
+        }
+      ]
+    }
+  }
+}

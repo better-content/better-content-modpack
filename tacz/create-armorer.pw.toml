@@ -1,13 +1,13 @@
 name = "[TaCZ] Create Armorer"
-filename = "Create Armorer-v1.2.0.1-for117.zip"
+filename = "Create-Armorer-v1.2.0.2-for120.zip"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2f718e169a6bd42fe90fa9d28ffa56add0c74b79"
+hash = "5b385c47a130dbebae480e7b3845b4e50842f50c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7598625
+file-id = 9931517
 project-id = 1092101

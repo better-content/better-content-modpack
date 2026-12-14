@@ -59,10 +59,6 @@
       "primary_role": "presentation",
       "support_state": "not_applicable"
     },
-    "chunksfadein": {
-      "primary_role": "presentation",
-      "support_state": "not_applicable"
-    },
     "configured": {
       "primary_role": "presentation",
       "support_state": "not_applicable"
@@ -102,10 +98,6 @@
     "epictaczcompat": {
       "primary_role": "integration",
       "support_state": "not_applicable"
-    },
-    "epicparcool": {
-      "primary_role": "content",
-      "support_state": "full"
     },
     "parcool": {
       "primary_role": "content",
@@ -1079,10 +1071,6 @@
       "primary_role": "infrastructure",
       "support_state": "not_applicable"
     },
-    "moreartifacts": {
-      "primary_role": "content",
-      "support_state": "not_applicable"
-    },
     "morejs": {
       "primary_role": "infrastructure",
       "support_state": "not_applicable"
@@ -1307,11 +1295,15 @@
       "primary_role": "infrastructure",
       "support_state": "not_applicable"
     },
-    "sodiumdynamiclights": {
+    "sodium_dynamic_lights": {
       "primary_role": "presentation",
       "support_state": "not_applicable"
     },
-    "sodiumoptionsapi": {
+    "txnilib": {
+      "primary_role": "infrastructure",
+      "support_state": "not_applicable"
+    },
+    "sodium_options_api": {
       "primary_role": "infrastructure",
       "support_state": "not_applicable"
     },
@@ -1342,6 +1334,26 @@
     "staaaaaaaaaaaack": {
       "primary_role": "gameplay_system",
       "support_state": "not_applicable"
+    },
+    "fancytabsections": {
+      "primary_role": "infrastructure",
+      "support_state": "not_applicable"
+    },
+    "libtooltips": {
+      "primary_role": "infrastructure",
+      "support_state": "not_applicable"
+    },
+    "neobackports": {
+      "primary_role": "infrastructure",
+      "support_state": "not_applicable"
+    },
+    "wdutils": {
+      "primary_role": "infrastructure",
+      "support_state": "not_applicable"
+    },
+    "selling_bin": {
+      "primary_role": "content",
+      "support_state": "full"
     },
     "starcatcher": {
       "primary_role": "content",
@@ -1569,7 +1581,6 @@
     "technology.stationary_electrical_generation": "powergrid",
     "technology.petroleum_splitting": "pneumaticcraft",
     "materials.mahogany": "natures_spirit",
-    "survival.hand_fishing": "starcatcher",
     "world.dragon_ecology": "iceandfire"
   },
   "families": [
@@ -2187,19 +2198,6 @@
       "authority": "natures_spirit"
     },
     {
-      "id": "non_starcatcher_rods",
-      "selectors": [
-        {
-          "exact_id": "minecraft:fishing_rod"
-        },
-        {
-          "exact_id": "tconstruct:fishing_rod"
-        }
-      ],
-      "disposition": "cut",
-      "authority": "starcatcher"
-    },
-    {
       "id": "creatediesel_petroleum_extraction",
       "selectors": [
         {
@@ -2237,9 +2235,6 @@
         },
         {
           "exact_id": "goety:end_walk_focus"
-        },
-        {
-          "exact_id": "moreartifacts:recall_potion"
         },
         {
           "exact_id": "relics:spatial_sign"

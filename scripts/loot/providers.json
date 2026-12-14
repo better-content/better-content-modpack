@@ -1,0 +1,2064 @@
+{
+  "alexscaves/loot_modifiers/cabin_map.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "type": "alexscaves:cabin_map",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}]
+    }
+  },
+  "alexscaves/loot_modifiers/cave_tablet_abyssal_chasm.json": {
+    "targets": ["minecraft:chests/buried_treasure", "minecraft:chests/underwater_ruin_big", "minecraft:chests/underwater_ruin_small"],
+    "delivery": "matched",
+    "definition": {
+      "type": "alexscaves:cave_tablet",
+      "biome": "alexscaves:abyssal_chasm",
+      "replace": false,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/underwater_ruin_big"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/underwater_ruin_small"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/buried_treasure"}
+      ]
+    }
+  },
+  "alexscaves/loot_modifiers/cave_tablet_forlorn_hollows.json": {
+    "targets": ["minecraft:chests/woodland_mansion"],
+    "delivery": "matched",
+    "definition": {
+      "type": "alexscaves:cave_tablet",
+      "biome": "alexscaves:forlorn_hollows",
+      "replace": false,
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/woodland_mansion"}]
+    }
+  },
+  "alexscaves/loot_modifiers/cave_tablet_magnetic_caves.json": {
+    "targets": ["minecraft:chests/bastion_bridge", "minecraft:chests/bastion_other", "minecraft:chests/bastion_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "alexscaves:cave_tablet",
+      "biome": "alexscaves:magnetic_caves",
+      "replace": false,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_treasure"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_other"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_bridge"}
+      ]
+    }
+  },
+  "alexscaves/loot_modifiers/cave_tablet_toxic_caves.json": {
+    "targets": ["minecraft:chests/jungle_temple"],
+    "delivery": "matched",
+    "definition": {
+      "type": "alexscaves:cave_tablet",
+      "biome": "alexscaves:toxic_caves",
+      "replace": false,
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/jungle_temple"}]
+    }
+  },
+  "armoroftheages/loot_modifiers/bamboo_hat_in_mineshaft.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "bamboo_hat",
+      "armor_state": 1.0,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"},
+        {"chance": 0.35, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/bamboo_hat_in_shipwreck_supply.json": {
+    "targets": ["minecraft:chests/shipwreck_supply"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "bamboo_hat",
+      "armor_state": 1.0,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_supply"},
+        {"chance": 0.35, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/bamboo_hat_in_village_taiga_house.json": {
+    "targets": ["minecraft:chests/village/village_taiga_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "bamboo_hat",
+      "armor_state": 1.0,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_taiga_house"},
+        {"chance": 0.35, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/centurion_in_ruined_portal.json": {
+    "targets": ["minecraft:chests/ruined_portal"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "centurion_armor",
+      "armor_state": 0.15,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/ruined_portal"},
+        {"chance": 1.0, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/exalted_aurum_in_ancient_city.json": {
+    "targets": ["minecraft:chests/ancient_city"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "exalted_aurum_armor",
+      "armor_state": 0.7,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/ancient_city"},
+        {"chance": 0.35, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/holy_in_village_temple.json": {
+    "targets": ["minecraft:chests/village/village_temple"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "holy_armor",
+      "armor_state": 0.15,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_temple"},
+        {"chance": 0.5, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/iron_plate_in_simple_dungeon.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "iron_plate_armor",
+      "armor_state": 0.25,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"},
+        {"chance": 0.35, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/iron_plate_in_village_armorer.json": {
+    "targets": ["minecraft:chests/village/village_armorer"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "iron_plate_armor",
+      "armor_state": 0.15,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_armorer"},
+        {"chance": 0.5, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/japanese_light_in_simple_dungeon.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "japanese_light_armor",
+      "armor_state": 0.5,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"},
+        {"chance": 0.5, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/japanese_light_in_village_weapnsmith.json": {
+    "targets": ["minecraft:chests/village/village_weaponsmith"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "japanese_light_armor",
+      "armor_state": 0.7,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"},
+        {"chance": 1.0, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/o_yoroi_in_shipwreck_treasure.json": {
+    "targets": ["minecraft:chests/shipwreck_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "o_yoroi_armor",
+      "armor_state": 0.15,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_treasure"},
+        {"chance": 1.0, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/pharaoh_in_desert_pyramid.json": {
+    "targets": ["minecraft:chests/desert_pyramid"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "pharaoh_armor",
+      "armor_state": 0.15,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/desert_pyramid"},
+        {"chance": 0.7, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/quetzalcoatl_in_jungle_temple.json": {
+    "targets": ["minecraft:chests/jungle_temple"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "quetzalcoatl_armor",
+      "armor_state": 0.15,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/jungle_temple"},
+        {"chance": 1.0, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "armoroftheages/loot_modifiers/raijin_in_bastion_treasure.json": {
+    "targets": ["minecraft:chests/bastion_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "armoroftheages:add_item",
+      "armor_name": "raijin_armor",
+      "armor_state": 0.7,
+      "conditions": [
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_treasure"},
+        {"chance": 1.0, "condition": "minecraft:random_chance"}
+      ]
+    }
+  },
+  "ars_nouveau/loot_modifiers/dungeon_loot.json": {
+    "targets": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/bastion_treasure",
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/end_city_treasure",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/pillager_outpost",
+      "minecraft:chests/ruined_portal",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/stronghold_library",
+      "minecraft:chests/underwater_ruin_big",
+      "minecraft:chests/underwater_ruin_small",
+      "minecraft:chests/woodland_mansion"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "type": "ars_nouveau:dungeon_loot",
+      "common_chance": 0.3,
+      "common_rolls": 3,
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/jungle_temple"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_treasure"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/desert_pyramid"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/end_city_treasure"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/ruined_portal"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/pillager_outpost"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/nether_bridge"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_crossing"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_library"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/woodland_mansion"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/underwater_ruin_big"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/underwater_ruin_small"}
+          ]
+        }
+      ],
+      "rare_chance": 0.1,
+      "rare_rolls": 1,
+      "uncommon_chance": 0.2,
+      "uncommon_rolls": 2
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/abandoned_mineshaft.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}],
+      "lootTable": "artifacts:inject/chests/abandoned_mineshaft"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/ancient_city.json": {
+    "targets": ["minecraft:chests/ancient_city"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/ancient_city"}],
+      "lootTable": "artifacts:inject/chests/ancient_city"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/ancient_city_ice_box.json": {
+    "targets": ["minecraft:chests/ancient_city_ice_box"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/ancient_city_ice_box"}],
+      "lootTable": "artifacts:inject/chests/ancient_city_ice_box"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/bastion_hoglin_stable.json": {
+    "targets": ["minecraft:chests/bastion_hoglin_stable"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_hoglin_stable"}],
+      "lootTable": "artifacts:inject/chests/bastion_hoglin_stable"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/bastion_treasure.json": {
+    "targets": ["minecraft:chests/bastion_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_treasure"}],
+      "lootTable": "artifacts:inject/chests/bastion_treasure"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/buried_treasure.json": {
+    "targets": ["minecraft:chests/buried_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/buried_treasure"}],
+      "lootTable": "artifacts:inject/chests/buried_treasure"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/desert_pyramid.json": {
+    "targets": ["minecraft:chests/desert_pyramid"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/desert_pyramid"}],
+      "lootTable": "artifacts:inject/chests/desert_pyramid"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/igloo_chest.json": {
+    "targets": ["minecraft:chests/igloo_chest"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/igloo_chest"}],
+      "lootTable": "artifacts:inject/chests/igloo_chest"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/jungle_temple.json": {
+    "targets": ["minecraft:chests/jungle_temple"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/jungle_temple"}],
+      "lootTable": "artifacts:inject/chests/jungle_temple"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/nether_bridge.json": {
+    "targets": ["minecraft:chests/nether_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/nether_bridge"}],
+      "lootTable": "artifacts:inject/chests/nether_bridge"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/pillager_outpost.json": {
+    "targets": ["minecraft:chests/pillager_outpost"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/pillager_outpost"}],
+      "lootTable": "artifacts:inject/chests/pillager_outpost"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/ruined_portal.json": {
+    "targets": ["minecraft:chests/ruined_portal"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/ruined_portal"}],
+      "lootTable": "artifacts:inject/chests/ruined_portal"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/shipwreck_treasure.json": {
+    "targets": ["minecraft:chests/shipwreck_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_treasure"}],
+      "lootTable": "artifacts:inject/chests/shipwreck_treasure"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/spawn_bonus_chest.json": {
+    "targets": ["minecraft:chests/spawn_bonus_chest"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/spawn_bonus_chest"}],
+      "lootTable": "artifacts:inject/chests/spawn_bonus_chest"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/stronghold_corridor.json": {
+    "targets": ["minecraft:chests/stronghold_corridor"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"}],
+      "lootTable": "artifacts:inject/chests/stronghold_corridor"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/underwater_ruin_big.json": {
+    "targets": ["minecraft:chests/underwater_ruin_big"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/underwater_ruin_big"}],
+      "lootTable": "artifacts:inject/chests/underwater_ruin_big"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_armorer.json": {
+    "targets": ["minecraft:chests/village/village_armorer"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_armorer"}],
+      "lootTable": "artifacts:inject/chests/village/village_armorer"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_butcher.json": {
+    "targets": ["minecraft:chests/village/village_butcher"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_butcher"}],
+      "lootTable": "artifacts:inject/chests/village/village_butcher"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_desert_house.json": {
+    "targets": ["minecraft:chests/village/village_desert_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_desert_house"}],
+      "lootTable": "artifacts:inject/chests/village/village_desert_house"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_plains_house.json": {
+    "targets": ["minecraft:chests/village/village_plains_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_plains_house"}],
+      "lootTable": "artifacts:inject/chests/village/village_plains_house"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_savanna_house.json": {
+    "targets": ["minecraft:chests/village/village_savanna_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_savanna_house"}],
+      "lootTable": "artifacts:inject/chests/village/village_savanna_house"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_snowy_house.json": {
+    "targets": ["minecraft:chests/village/village_snowy_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_snowy_house"}],
+      "lootTable": "artifacts:inject/chests/village/village_snowy_house"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_taiga_house.json": {
+    "targets": ["minecraft:chests/village/village_taiga_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_taiga_house"}],
+      "lootTable": "artifacts:inject/chests/village/village_taiga_house"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_tannery.json": {
+    "targets": ["minecraft:chests/village/village_tannery"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_tannery"}],
+      "lootTable": "artifacts:inject/chests/village/village_tannery"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_temple.json": {
+    "targets": ["minecraft:chests/village/village_temple"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_temple"}],
+      "lootTable": "artifacts:inject/chests/village/village_temple"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_toolsmith.json": {
+    "targets": ["minecraft:chests/village/village_toolsmith"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_toolsmith"}],
+      "lootTable": "artifacts:inject/chests/village/village_toolsmith"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/village/village_weaponsmith.json": {
+    "targets": ["minecraft:chests/village/village_weaponsmith"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"}],
+      "lootTable": "artifacts:inject/chests/village/village_weaponsmith"
+    }
+  },
+  "artifacts/loot_modifiers/inject/chests/woodland_mansion.json": {
+    "targets": ["minecraft:chests/woodland_mansion"],
+    "delivery": "matched",
+    "definition": {
+      "type": "artifacts:roll_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/woodland_mansion"}],
+      "lootTable": "artifacts:inject/chests/woodland_mansion"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_canopy_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:canopy_sapling",
+      "new_item": "dttwilightforest:canopy_seed"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_darkwood_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:darkwood_sapling",
+      "new_item": "dttwilightforest:darkwood_seed"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_hollow_oak_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:hollow_oak_sapling",
+      "new_item": "dttwilightforest:robust_twilight_oak_seed"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_mangrove_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:mangrove_sapling",
+      "new_item": "dttwilightforest:mangrove_seed"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_mining_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:mining_sapling",
+      "new_item": "dttwilightforest:mining_seed"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_sorting_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:sorting_sapling",
+      "new_item": "dttwilightforest:sorting_seed"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_time_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:time_sapling",
+      "new_item": "dttwilightforest:time_seed"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_transformation_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:transformation_sapling",
+      "new_item": "dttwilightforest:transformation_seed"
+    }
+  },
+  "dttwilightforest/loot_modifiers/replace_twilight_oak_sapling.json": {
+    "targets": ["twilightforest:chests/tree_cache"],
+    "delivery": "matched",
+    "definition": {
+      "type": "dttwilightforest:replace_item",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "twilightforest:chests/tree_cache"}]
+        }
+      ],
+      "old_item": "twilightforest:twilight_oak_sapling",
+      "new_item": "dttwilightforest:twilight_oak_seed"
+    }
+  },
+  "everythingcopper/loot_modifiers/copper_boots.json": {
+    "targets": [
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/village/village_armorer",
+      "minecraft:chests/village/village_weaponsmith"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_armorer"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"}
+          ]
+        }
+      ],
+      "type": "everythingcopper:copper_item",
+      "addition": "everythingcopper:copper_boots"
+    }
+  },
+  "everythingcopper/loot_modifiers/copper_chestplate.json": {
+    "targets": [
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/village/village_armorer",
+      "minecraft:chests/village/village_weaponsmith"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_armorer"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"}
+          ]
+        }
+      ],
+      "type": "everythingcopper:copper_item",
+      "addition": "everythingcopper:copper_chestplate"
+    }
+  },
+  "everythingcopper/loot_modifiers/copper_helmet.json": {
+    "targets": [
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/village/village_armorer",
+      "minecraft:chests/village/village_weaponsmith"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_armorer"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"}
+          ]
+        }
+      ],
+      "type": "everythingcopper:copper_item",
+      "addition": "everythingcopper:copper_helmet"
+    }
+  },
+  "everythingcopper/loot_modifiers/copper_horse_armor.json": {
+    "targets": [
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/end_city_treasure",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/village/village_weaponsmith"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/nether_bridge"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/jungle_temple"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/desert_pyramid"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/end_city_treasure"}
+          ]
+        }
+      ],
+      "type": "everythingcopper:copper_item",
+      "addition": "everythingcopper:copper_horse_armor"
+    }
+  },
+  "everythingcopper/loot_modifiers/copper_leggings.json": {
+    "targets": [
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/village/village_armorer",
+      "minecraft:chests/village/village_weaponsmith"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_armorer"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"}
+          ]
+        }
+      ],
+      "type": "everythingcopper:copper_item",
+      "addition": "everythingcopper:copper_leggings"
+    }
+  },
+  "everythingcopper/loot_modifiers/copper_pickaxe.json": {
+    "targets": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/village/village_toolsmith",
+      "minecraft:chests/village/village_weaponsmith"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_toolsmith"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_crossing"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}
+          ]
+        }
+      ],
+      "type": "everythingcopper:copper_item",
+      "addition": "everythingcopper:copper_pickaxe"
+    }
+  },
+  "everythingcopper/loot_modifiers/copper_shovel.json": {
+    "targets": ["minecraft:chests/village/village_toolsmith"],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_toolsmith"}]
+        }
+      ],
+      "type": "everythingcopper:copper_item",
+      "addition": "everythingcopper:copper_shovel"
+    }
+  },
+  "everythingcopper/loot_modifiers/copper_sword.json": {
+    "targets": [
+      "minecraft:chests/bastion_other",
+      "minecraft:chests/buried_treasure",
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/village/village_weaponsmith"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_weaponsmith"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_other"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/buried_treasure"}
+          ]
+        }
+      ],
+      "type": "everythingcopper:copper_item",
+      "addition": "everythingcopper:copper_sword"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_abandoned_mineshaft.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}],
+      "lootTable": "farmersdelight:chests/fd_abandoned_mineshaft"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_bastion_hoglin_stable.json": {
+    "targets": ["minecraft:chests/bastion_hoglin_stable"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_hoglin_stable"}],
+      "lootTable": "farmersdelight:chests/fd_bastion_hoglin_stable"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_bastion_treasure.json": {
+    "targets": ["minecraft:chests/bastion_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_treasure"}],
+      "lootTable": "farmersdelight:chests/fd_bastion_treasure"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_pillager_outpost.json": {
+    "targets": ["minecraft:chests/pillager_outpost"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/pillager_outpost"}],
+      "lootTable": "farmersdelight:chests/fd_pillager_outpost"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_ruined_portal.json": {
+    "targets": ["minecraft:chests/ruined_portal"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/ruined_portal"}],
+      "lootTable": "farmersdelight:chests/fd_ruined_portal"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_shipwreck_supply.json": {
+    "targets": ["minecraft:chests/shipwreck_supply"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_supply"}],
+      "lootTable": "farmersdelight:chests/fd_shipwreck_supply"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_simple_dungeon.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"}],
+      "lootTable": "farmersdelight:chests/fd_simple_dungeon"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_village_butcher.json": {
+    "targets": ["minecraft:chests/village/village_butcher"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_butcher"}],
+      "lootTable": "farmersdelight:chests/fd_village_butcher"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_village_desert_house.json": {
+    "targets": ["minecraft:chests/village/village_desert_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_desert_house"}],
+      "lootTable": "farmersdelight:chests/fd_village_desert_house"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_village_plains_house.json": {
+    "targets": ["minecraft:chests/village/village_plains_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_plains_house"}],
+      "lootTable": "farmersdelight:chests/fd_village_plains_house"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_village_savanna_house.json": {
+    "targets": ["minecraft:chests/village/village_savanna_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_savanna_house"}],
+      "lootTable": "farmersdelight:chests/fd_village_savanna_house"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_village_snowy_house.json": {
+    "targets": ["minecraft:chests/village/village_snowy_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_snowy_house"}],
+      "lootTable": "farmersdelight:chests/fd_village_snowy_house"
+    }
+  },
+  "farmersdelight/loot_modifiers/add_loot_village_taiga_house.json": {
+    "targets": ["minecraft:chests/village/village_taiga_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "farmersdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_taiga_house"}],
+      "lootTable": "farmersdelight:chests/fd_village_taiga_house"
+    }
+  },
+  "pneumaticcraft/loot_modifiers/dungeon_loot.json": {
+    "targets": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/bastion_treasure",
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/end_city_treasure",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/pillager_outpost",
+      "minecraft:chests/ruined_portal",
+      "minecraft:chests/shipwreck_treasure",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/stronghold_library",
+      "minecraft:chests/underwater_ruin_big",
+      "minecraft:chests/underwater_ruin_small",
+      "minecraft:chests/woodland_mansion"
+    ],
+    "delivery": "matched",
+    "definition": {
+      "type": "pneumaticcraft:dungeon_loot",
+      "conditions": [
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/jungle_temple"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_treasure"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/desert_pyramid"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/end_city_treasure"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/ruined_portal"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/pillager_outpost"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/nether_bridge"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_corridor"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_crossing"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/stronghold_library"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/woodland_mansion"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/underwater_ruin_big"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/underwater_ruin_small"},
+            {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_treasure"}
+          ]
+        }
+      ]
+    }
+  },
+  "protection_pixel/loot_modifiers/plateloottablemod.json": {
+    "targets": ["minecraft:chests/village/village_armorer"],
+    "delivery": "matched",
+    "definition": {
+      "type": "protection_pixel:protection_pixel_loot_modifier",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "chests/village/village_armorer"}],
+      "lootTable": "protection_pixel:chests/plateloottable"
+    }
+  },
+  "protection_pixel/loot_modifiers/plateloottablemod_2.json": {
+    "targets": ["minecraft:chests/pillager_outpost"],
+    "delivery": "matched",
+    "definition": {
+      "type": "protection_pixel:protection_pixel_loot_modifier",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "chests/pillager_outpost"}],
+      "lootTable": "protection_pixel:chests/plateloottable"
+    }
+  },
+  "protection_pixel/loot_modifiers/plateloottablemod_3.json": {
+    "targets": ["minecraft:chests/nether_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "type": "protection_pixel:protection_pixel_loot_modifier",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "chests/nether_bridge"}],
+      "lootTable": "protection_pixel:chests/plateloottable"
+    }
+  },
+  "savage_and_ravage/modifiers/loot_tables/chests/pillager_outpost.json": {
+    "targets": ["minecraft:chests/pillager_outpost"],
+    "delivery": "matched",
+    "definition": {
+      "modifiers": [
+        {
+          "type": "pools",
+          "config": {
+            "pools": [
+              {
+                "bonus_rolls": 0.0,
+                "conditions": [{"chance": 0.305, "condition": "minecraft:random_chance"}],
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "add": false,
+                        "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0},
+                        "function": "minecraft:set_count"
+                      }
+                    ],
+                    "name": "minecraft:emerald"
+                  }
+                ],
+                "name": "savage_and_ravage:outpost_emeralds",
+                "rolls": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}
+              }
+            ],
+            "replace": false
+          }
+        }
+      ],
+      "priority": "normal",
+      "selector": "minecraft:chests/pillager_outpost"
+    }
+  },
+  "sophisticatedbackpacks/loot_modifiers/chests/abandoned_mineshaft.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "type": "sophisticatedbackpacks:inject_loot",
+      "conditions": [
+        {"condition": "sophisticatedbackpacks:loot_enabled"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}
+      ],
+      "loot_table": "sophisticatedbackpacks:inject/chests/abandoned_mineshaft",
+      "loot_table_to_inject_into": "minecraft:chests/abandoned_mineshaft"
+    }
+  },
+  "sophisticatedbackpacks/loot_modifiers/chests/bastion_treasure.json": {
+    "targets": ["minecraft:chests/bastion_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "sophisticatedbackpacks:inject_loot",
+      "conditions": [
+        {"condition": "sophisticatedbackpacks:loot_enabled"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_treasure"}
+      ],
+      "loot_table": "sophisticatedbackpacks:inject/chests/bastion_treasure",
+      "loot_table_to_inject_into": "minecraft:chests/bastion_treasure"
+    }
+  },
+  "sophisticatedbackpacks/loot_modifiers/chests/desert_pyramid.json": {
+    "targets": ["minecraft:chests/desert_pyramid"],
+    "delivery": "matched",
+    "definition": {
+      "type": "sophisticatedbackpacks:inject_loot",
+      "conditions": [
+        {"condition": "sophisticatedbackpacks:loot_enabled"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/desert_pyramid"}
+      ],
+      "loot_table": "sophisticatedbackpacks:inject/chests/desert_pyramid",
+      "loot_table_to_inject_into": "minecraft:chests/desert_pyramid"
+    }
+  },
+  "sophisticatedbackpacks/loot_modifiers/chests/nether_bridge.json": {
+    "targets": ["minecraft:chests/nether_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "type": "sophisticatedbackpacks:inject_loot",
+      "conditions": [
+        {"condition": "sophisticatedbackpacks:loot_enabled"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/nether_bridge"}
+      ],
+      "loot_table": "sophisticatedbackpacks:inject/chests/nether_bridge",
+      "loot_table_to_inject_into": "minecraft:chests/nether_bridge"
+    }
+  },
+  "sophisticatedbackpacks/loot_modifiers/chests/shipwreck_treasure.json": {
+    "targets": ["minecraft:chests/shipwreck_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "type": "sophisticatedbackpacks:inject_loot",
+      "conditions": [
+        {"condition": "sophisticatedbackpacks:loot_enabled"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_treasure"}
+      ],
+      "loot_table": "sophisticatedbackpacks:inject/chests/shipwreck_treasure",
+      "loot_table_to_inject_into": "minecraft:chests/shipwreck_treasure"
+    }
+  },
+  "sophisticatedbackpacks/loot_modifiers/chests/simple_dungeon.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "type": "sophisticatedbackpacks:inject_loot",
+      "conditions": [
+        {"condition": "sophisticatedbackpacks:loot_enabled"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"}
+      ],
+      "loot_table": "sophisticatedbackpacks:inject/chests/simple_dungeon",
+      "loot_table_to_inject_into": "minecraft:chests/simple_dungeon"
+    }
+  },
+  "sophisticatedbackpacks/loot_modifiers/chests/spawn_bonus_chest.json": {
+    "targets": ["minecraft:chests/spawn_bonus_chest"],
+    "delivery": "matched",
+    "definition": {
+      "type": "sophisticatedbackpacks:inject_loot",
+      "conditions": [
+        {"condition": "sophisticatedbackpacks:loot_enabled"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/spawn_bonus_chest"}
+      ],
+      "loot_table": "sophisticatedbackpacks:inject/chests/spawn_bonus_chest",
+      "loot_table_to_inject_into": "minecraft:chests/spawn_bonus_chest"
+    }
+  },
+  "sophisticatedbackpacks/loot_modifiers/chests/woodland_mansion.json": {
+    "targets": ["minecraft:chests/woodland_mansion"],
+    "delivery": "matched",
+    "definition": {
+      "type": "sophisticatedbackpacks:inject_loot",
+      "conditions": [
+        {"condition": "sophisticatedbackpacks:loot_enabled"},
+        {"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/woodland_mansion"}
+      ],
+      "loot_table": "sophisticatedbackpacks:inject/chests/woodland_mansion",
+      "loot_table_to_inject_into": "minecraft:chests/woodland_mansion"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_abandoned_mineshaft.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}],
+      "lootTable": "thirst:chests/abandoned_mineshaft"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_abandoned_mineshaft_bc.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}],
+      "lootTable": "thirst:chests/abandoned_mineshaft_bc"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_abandoned_mineshaft_fr.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/abandoned_mineshaft"}],
+      "lootTable": "thirst:chests/abandoned_mineshaft_fr"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_bastion_other.json": {
+    "targets": ["minecraft:chests/bastion_other"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_other"}],
+      "lootTable": "thirst:chests/bastion_other"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_bastion_other_bc.json": {
+    "targets": ["minecraft:chests/bastion_other"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_other"}],
+      "lootTable": "thirst:chests/bastion_other_bc"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_bastion_other_fr.json": {
+    "targets": ["minecraft:chests/bastion_other"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/bastion_other"}],
+      "lootTable": "thirst:chests/bastion_other_fr"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_nether_bridge.json": {
+    "targets": ["minecraft:chests/nether_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/nether_bridge"}],
+      "lootTable": "thirst:chests/nether_bridge"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_nether_bridge_bc.json": {
+    "targets": ["minecraft:chests/nether_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/nether_bridge"}],
+      "lootTable": "thirst:chests/nether_bridge_bc"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_nether_bridge_fr.json": {
+    "targets": ["minecraft:chests/nether_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/nether_bridge"}],
+      "lootTable": "thirst:chests/nether_bridge_fr"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_shipwreck_supply.json": {
+    "targets": ["minecraft:chests/shipwreck_supply"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_supply"}],
+      "lootTable": "thirst:chests/shipwreck_supply"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_shipwreck_supply_bc.json": {
+    "targets": ["minecraft:chests/shipwreck_supply"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_supply"}],
+      "lootTable": "thirst:chests/shipwreck_supply_bc"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_shipwreck_supply_fr.json": {
+    "targets": ["minecraft:chests/shipwreck_supply"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/shipwreck_supply"}],
+      "lootTable": "thirst:chests/shipwreck_supply_fr"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_simple_dungeon.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"}],
+      "lootTable": "thirst:chests/simple_dungeon"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_simple_dungeon_bc.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"}],
+      "lootTable": "thirst:chests/simple_dungeon_bc"
+    }
+  },
+  "thirst/loot_modifiers/add_loot_simple_dungeon_fr.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "type": "thirst:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/simple_dungeon"}],
+      "lootTable": "thirst:chests/simple_dungeon_fr"
+    }
+  },
+  "additionalweaponry/mantle/loot_injectors/end_city_treasure.json": {
+    "targets": ["minecraft:chests/end_city_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/end_city_treasure",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "additionalweaponry:propeller_cap",
+              "weight": 3.0
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "additionalweaponry/mantle/loot_injectors/jungle_temple.json": {
+    "targets": ["minecraft:chests/jungle_temple"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/jungle_temple",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "additionalweaponry:arrow_sling",
+              "weight": 5
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/abandoned_mineshaft.json": {
+    "targets": ["minecraft:chests/abandoned_mineshaft"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/abandoned_mineshaft",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tconstruct:war_pick",
+              "weight": 5
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/bastion_other.json": {
+    "targets": ["minecraft:chests/bastion_other"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/bastion_other",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.1}, "function": "minecraft:set_damage"}
+              ],
+              "name": "tconstruct:battlesign",
+              "weight": 3
+            }
+          ],
+          "name": "pool1"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/bastion_treasure.json": {
+    "targets": ["minecraft:chests/bastion_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/bastion_treasure",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tconstruct:battlesign",
+              "weight": 12
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [
+                    {
+                      "type": "tconstruct:random",
+                      "allow_hidden": true,
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 4, "min": 3}
+                    },
+                    {
+                      "type": "tconstruct:random",
+                      "allow_hidden": true,
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 4, "min": 3}
+                    }
+                  ]
+                }
+              ],
+              "name": "tconstruct:plate_helmet",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [
+                    {
+                      "type": "tconstruct:random",
+                      "allow_hidden": true,
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 4, "min": 3}
+                    },
+                    {
+                      "type": "tconstruct:random",
+                      "allow_hidden": true,
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 4, "min": 3}
+                    }
+                  ]
+                }
+              ],
+              "name": "tconstruct:plate_chestplate",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [
+                    {
+                      "type": "tconstruct:random",
+                      "allow_hidden": true,
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 4, "min": 3}
+                    },
+                    {
+                      "type": "tconstruct:random",
+                      "allow_hidden": true,
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 4, "min": 3}
+                    }
+                  ]
+                }
+              ],
+              "name": "tconstruct:plate_leggings",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [
+                    {
+                      "type": "tconstruct:random",
+                      "allow_hidden": true,
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 4, "min": 3}
+                    },
+                    {
+                      "type": "tconstruct:random",
+                      "allow_hidden": true,
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 4, "min": 3}
+                    }
+                  ]
+                }
+              ],
+              "name": "tconstruct:plate_boots",
+              "weight": 6
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/buried_treasure.json": {
+    "targets": ["minecraft:chests/buried_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/buried_treasure",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                },
+                {"fluid": {"amount": 1000, "fluid": "minecraft:lava"}, "function": "mantle:set_fluid"}
+              ],
+              "name": "tconstruct:swasher",
+              "weight": 2
+            }
+          ],
+          "name": "pool3"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/igloo_chest.json": {
+    "targets": ["minecraft:chests/igloo_chest"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/igloo_chest",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tconstruct:melting_pan",
+              "weight": 2
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/labyrinth_room.json": {
+    "targets": ["twilightforest:chests/labyrinth_room"],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [{"type": "forge:mod_loaded", "modid": "twilightforest"}],
+      "name": "twilightforest:chests/labyrinth_room",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tconstruct:minotaur_axe"
+            }
+          ],
+          "name": "pool1"
+        },
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tconstruct:minotaur_axe"
+            }
+          ],
+          "name": "pool2"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/nether_bridge.json": {
+    "targets": ["minecraft:chests/nether_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/nether_bridge",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "tconstruct:add_tool_data"}],
+              "name": "tconstruct:flint_and_brick",
+              "weight": 5
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/pillager_outpost.json": {
+    "targets": ["minecraft:chests/pillager_outpost"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/pillager_outpost",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tconstruct:war_pick"
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/ruined_portal.json": {
+    "targets": ["minecraft:chests/ruined_portal"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/ruined_portal",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "tconstruct:add_tool_data"}],
+              "name": "tconstruct:flint_and_brick",
+              "weight": 30
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/shipwreck_treasure.json": {
+    "targets": ["minecraft:chests/shipwreck_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/shipwreck_treasure",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                },
+                {"fluid": {"amount": 1000, "fluid": "minecraft:lava"}, "function": "mantle:set_fluid"}
+              ],
+              "name": "tconstruct:swasher",
+              "weight": 10
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/simple_dungeon.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/simple_dungeon",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tconstruct:melting_pan",
+              "weight": 10
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/slimy_foliage_bastion.json": {
+    "targets": ["minecraft:chests/bastion_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [{"type": "tconstruct:config", "prop": "slimy_loot_chests"}],
+      "name": "minecraft:chests/bastion_bridge",
+      "pools": [{"entries": [{"type": "minecraft:item", "name": "tconstruct:blood_slime_sapling"}], "name": "main"}]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/slimy_foliage_dungeon.json": {
+    "targets": ["minecraft:chests/simple_dungeon"],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [{"type": "tconstruct:config", "prop": "slimy_loot_chests"}],
+      "name": "minecraft:chests/simple_dungeon",
+      "pools": [
+        {
+          "entries": [
+            {"type": "minecraft:item", "name": "tconstruct:earth_slime_sapling", "weight": 3},
+            {"type": "minecraft:item", "name": "tconstruct:sky_slime_sapling", "weight": 7}
+          ],
+          "name": "main"
+        },
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "tconstruct:earth_slime_grass_seeds",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "tconstruct:sky_slime_grass_seeds",
+              "weight": 7
+            }
+          ],
+          "name": "pool1"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/slimy_foliage_end_city.json": {
+    "targets": ["minecraft:chests/end_city_treasure"],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [{"type": "tconstruct:config", "prop": "slimy_loot_chests"}],
+      "name": "minecraft:chests/end_city_treasure",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "tconstruct:ender_slime_grass_seeds",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "tconstruct:ender_slime_sapling", "weight": 3}
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/slimy_foliage_nether_fortress.json": {
+    "targets": ["minecraft:chests/nether_bridge"],
+    "delivery": "matched",
+    "definition": {
+      "conditions": [{"type": "tconstruct:config", "prop": "slimy_loot_chests"}],
+      "name": "minecraft:chests/nether_bridge",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "tconstruct:blood_slime_grass_seeds",
+              "weight": 5
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/spawn_bonus_chest.json": {
+    "targets": ["minecraft:chests/spawn_bonus_chest"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/spawn_bonus_chest",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [
+                    {
+                      "type": "tconstruct:random",
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 1}
+                    },
+                    {"type": "tconstruct:first"},
+                    {
+                      "type": "tconstruct:random",
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 1}
+                    }
+                  ]
+                }
+              ],
+              "name": "tconstruct:hand_axe",
+              "weight": 2
+            }
+          ],
+          "name": "main"
+        },
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [
+                    {
+                      "type": "tconstruct:random",
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 1}
+                    },
+                    {"type": "tconstruct:first"},
+                    {
+                      "type": "tconstruct:random",
+                      "material": {"type": "mantle:inverted", "inverted_type": "mantle:tag", "tag": "tconstruct:exclude_from_loot"},
+                      "tier": {"max": 1}
+                    }
+                  ]
+                }
+              ],
+              "name": "tconstruct:pickaxe",
+              "weight": 2
+            }
+          ],
+          "name": "pool1"
+        }
+      ]
+    }
+  },
+  "tconstruct/mantle/loot_injectors/woodland_mansion.json": {
+    "targets": ["minecraft:chests/woodland_mansion"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/woodland_mansion",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tconstruct:war_pick",
+              "weight": 10
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tinkers_things/mantle/loot_injectors/stronghold_corridor.json": {
+    "targets": ["minecraft:chests/stronghold_corridor"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/stronghold_corridor",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tinkers_things:blockram",
+              "weight": 5
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "tinkers_things/mantle/loot_injectors/stronghold_crossing.json": {
+    "targets": ["minecraft:chests/stronghold_crossing"],
+    "delivery": "matched",
+    "definition": {
+      "name": "minecraft:chests/stronghold_crossing",
+      "pools": [
+        {
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "tconstruct:add_tool_data",
+                  "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]
+                }
+              ],
+              "name": "tinkers_things:blockram"
+            }
+          ],
+          "name": "main"
+        }
+      ]
+    }
+  },
+  "ubesdelight/loot_modifiers/add_loot_village_plains_house.json": {
+    "targets": ["minecraft:chests/village/village_plains_house"],
+    "delivery": "matched",
+    "definition": {
+      "type": "ubesdelight:add_loot_table",
+      "conditions": [{"condition": "forge:loot_table_id", "loot_table_id": "minecraft:chests/village/village_plains_house"}],
+      "lootTable": "ubesdelight:chests/ud_village_plains_house"
+    }
+  },
+  "upgrade_aquatic/modifiers/loot_tables/add_thrasher_teeth.json": {
+    "targets": ["minecraft:chests/buried_treasure", "minecraft:chests/underwater_ruin_big"],
+    "delivery": "matched",
+    "definition": {
+      "modifiers": [
+        {
+          "type": "pools",
+          "config": {
+            "pools": [
+              {
+                "bonus_rolls": 0.0,
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "add": false,
+                        "count": {"type": "minecraft:uniform", "max": 2.0, "min": 0.0},
+                        "function": "minecraft:set_count"
+                      }
+                    ],
+                    "name": "upgrade_aquatic:thrasher_tooth"
+                  }
+                ],
+                "name": "upgrade_aquatic:thrasher_teeth",
+                "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 0.0}
+              }
+            ],
+            "replace": false
+          }
+        }
+      ],
+      "priority": "normal",
+      "selector": {"type": "names", "config": ["minecraft:chests/buried_treasure", "minecraft:chests/underwater_ruin_big"]}
+    }
+  },
+  "upgrade_aquatic/modifiers/loot_tables/pickerelweed_structures.json": {
+    "targets": ["minecraft:chests/shipwreck_supply"],
+    "delivery": "matched",
+    "definition": {
+      "modifiers": [
+        {
+          "type": "pools",
+          "config": {
+            "pools": [
+              {
+                "bonus_rolls": 0.0,
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "functions": [
+                      {
+                        "add": false,
+                        "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0},
+                        "function": "minecraft:set_count"
+                      }
+                    ],
+                    "name": "upgrade_aquatic:pickerelweed"
+                  }
+                ],
+                "name": "upgrade_aquatic:pickerelweed",
+                "rolls": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}
+              }
+            ],
+            "replace": false
+          }
+        }
+      ],
+      "priority": "normal",
+      "selector": "minecraft:chests/shipwreck_supply"
+    }
+  },
+  "construct_arsenal/mantle/loot_injectors/jungle_temple.json": {"targets": ["minecraft:chests/jungle_temple"], "delivery": "matched", "definition": {"name": "minecraft:chests/jungle_temple", "pools": [{"entries": [{"type": "minecraft:item", "functions": [{"function": "tconstruct:add_tool_data", "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]}], "name": "construct_arsenal:scissors"}], "name": "main"}]}},
+  "construct_arsenal/mantle/loot_injectors/pillager_outpost.json": {"targets": ["minecraft:chests/pillager_outpost"], "delivery": "matched", "definition": {"name": "minecraft:chests/pillager_outpost", "pools": [{"entries": [{"type": "minecraft:item", "functions": [{"function": "tconstruct:add_tool_data", "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]}], "name": "construct_arsenal:railblade"}], "name": "main"}]}},
+  "tinkers_katanas/mantle/loot_injectors/ancient_city.json": {"targets": ["minecraft:chests/ancient_city"], "delivery": "matched", "definition": {"name": "minecraft:chests/ancient_city", "pools": [{"entries": [{"type": "minecraft:item", "functions": [{"function": "tconstruct:add_tool_data", "materials": [{"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}, {"type": "tconstruct:ancient"}]}], "name": "tinkers_katanas:muramasa"}], "name": "main"}]}}
+}

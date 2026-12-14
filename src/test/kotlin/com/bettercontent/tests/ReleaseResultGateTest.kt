@@ -74,6 +74,31 @@ class ReleaseResultGateTest {
         assertThrows(IllegalArgumentException::class.java) { locateNewRelease(root, previous) }
     }
 
+    @Test fun distantHorizonsResolvesOnBothSides() {
+        val repo = Path.of(System.getProperty("bc.repo.root"))
+        val descriptor = "mods/distant-horizons.pw.toml"
+        val manifest = Files.readString(repo.resolve(descriptor))
+        val fixture = Files.writeString(root.resolve("fixture.jar"), "DH fixture")
+        Files.createDirectories(root.resolve("mods"))
+        // Keep the real filename and side; replace only the download with an offline fixture.
+        Files.writeString(root.resolve(descriptor), manifest.substringBefore("[download]") + """
+            [download]
+            url = "${fixture.toUri()}"
+            hash-format = "sha256"
+            hash = "${Hashes.sha256(fixture)}"
+        """.trimIndent())
+        for (side in listOf("client", "server")) {
+            val target = root.resolve(side)
+            ManagedProcess("dh-$side", listOf("bash", repo.resolve("package.sh").toString(), "resolve",
+                root.toString(), target.toString(), side), root, root.resolve("$side.log"),
+                mapOf("BC_PACKAGE_ARTIFACT_CACHE" to root.resolve("cache").toString())).use {
+                assertEquals(0, it.waitForExit(Duration.ofSeconds(10)))
+            }
+            val jar = Files.list(target.resolve("mods")).use { it.toList().single() }
+            assertArrayEquals(Files.readAllBytes(fixture), Files.readAllBytes(jar), side)
+        }
+    }
+
     @Test fun actualPackagerFailureCannotPrunePreviousArtifactsOrEvidence() {
         val repo = Path.of(System.getProperty("bc.repo.root"))
         Files.copy(repo.resolve("package.sh"), root.resolve("package.sh"))

@@ -1,13 +1,13 @@
 name = "YUNG's Better Caves (Forge/NeoForge)"
-filename = "YungsBetterCaves-1.20.1-Forge-2.0.6.jar"
+filename = "YUNGs-Better-Caves-Forge-1.20.1-2.0.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6bc4347abfc418aa41029ecc455c69caefe23d5f"
+hash = "89fea1b0b6ecfb63ed74106136e54fc4c9914bbd"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8686226
+file-id = 10245873
 project-id = 340583

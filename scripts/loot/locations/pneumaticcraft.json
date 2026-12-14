@@ -1,0 +1,309 @@
+{
+  "pneumaticcraft:chests/mechanic_house": {
+    "kind": "container",
+    "native": "pneumaticcraft-repressurized.pw.toml",
+    "remove": {
+      "pneumaticcraft:amadron_tablet": "",
+      "pneumaticcraft:advanced_pressure_tube": "Advanced tubes are an assembly-laser output behind the authored\nthermopneumatic plant gate, so mechanic-house loot cannot grant them."
+    },
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:ingot_iron_compressed",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:amadron_tablet",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:air_canister",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:pneumatic_cylinder",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:logistics_core",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:capacitor",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:transistor",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:turbine_rotor",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:compressed_iron_block",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:vortex_tube",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:pressure_tube",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:advanced_pressure_tube",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:heat_pipe",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:aphorism_tile",
+              "weight": 5
+            }
+          ],
+          "rolls": 4.0
+        }
+      ],
+      "random_sequence": "pneumaticcraft:chests/mechanic_house"
+    }
+  },
+  "pneumaticcraft:custom/common_dungeon_loot": {
+    "kind": "injection",
+    "native": "pneumaticcraft-repressurized.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:ingot_iron_compressed",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 5.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:compressed_stone",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:logistics_core",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:pressure_tube",
+              "weight": 3
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 3.0
+        }
+      ],
+      "random_sequence": "pneumaticcraft:custom/common_dungeon_loot"
+    }
+  },
+  "pneumaticcraft:custom/rare_dungeon_loot": {
+    "kind": "injection",
+    "native": "pneumaticcraft-repressurized.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:stop_worm"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:nuke_virus"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "pneumaticcraft:gun_ammo_ap"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {"function": "minecraft:enchant_randomly"}
+              ],
+              "name": "pneumaticcraft:gun_ammo_freezing"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {"function": "minecraft:enchant_randomly"}
+              ],
+              "name": "pneumaticcraft:gun_ammo_weighted"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {"function": "minecraft:enchant_randomly"}
+              ],
+              "name": "pneumaticcraft:gun_ammo_incendiary"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {"function": "minecraft:enchant_randomly"}
+              ],
+              "name": "pneumaticcraft:gun_ammo_explosive"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:programming_puzzle"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "pneumaticcraft:micromissiles"
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "pneumaticcraft:custom/rare_dungeon_loot"
+    }
+  },
+  "pneumaticcraft:custom/uncommon_dungeon_loot": {
+    "kind": "injection",
+    "native": "pneumaticcraft-repressurized.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:vortex_cannon"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:spawner_agitator"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "pneumaticcraft:compressed_iron_boots"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "pneumaticcraft:compressed_iron_leggings"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "pneumaticcraft:compressed_iron_chestplate"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{Damage:0}"},
+                {"add": false, "count": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "pneumaticcraft:compressed_iron_helmet"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:transistor"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:capacitor"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "pneumaticcraft:pneumatic_cylinder"
+            },
+            {"type": "minecraft:empty", "weight": 10}
+          ],
+          "rolls": 2.0
+        }
+      ],
+      "random_sequence": "pneumaticcraft:custom/uncommon_dungeon_loot"
+    }
+  }
+}

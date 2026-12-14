@@ -64,8 +64,8 @@ class PackSpaceCompositionTest {
         assertFalse(Files.exists(root.resolve("mods/simpledaylengthextender.pw.toml")))
         val dependency = "mods/create-creating-space.pw.toml"
         val pin = Files.readString(root.resolve(dependency))
-        assertTrue(pin.contains("7b341b9c32fec9fcf020ae6d8429c59917415f7b"))
-        assertTrue(pin.contains("file-id = 7850072"))
+        assertTrue(pin.contains("13b2545ab6bda86d0851a4f8c127966dc1a3befb"))
+        assertTrue(pin.contains("file-id = 8640738"))
         assertTrue(indexed.contains("file = \"$dependency\""))
         for (path in listOf("config/creatingspace-common.toml", "config/creatingspace-client.toml",
             "defaultconfigs/creatingspace-server.toml")) {
@@ -78,6 +78,10 @@ class PackSpaceCompositionTest {
         assertFalse(policy.has("better_electrochemistry"))
         assertFalse(policy.has("better_arena_trials"))
         val parser = jacksonObjectMapper()
+        val plains = parser.readTree(root.resolve(
+            "kubejs/data/creatingspace/worldgen/biome/moon_plains.json").toFile())
+        assertEquals(listOf(listOf("creatingspace:moon/aluminum_ore", "creatingspace:moon/cobalt_ore",
+            "creatingspace:moon/nickel_ore")), plains.path("features").map { step -> step.map { it.asText() } })
         fun route(ns: String, name: String) = parser.readTree(root.resolve(
             "kubejs/data/$ns/creatingspace/rocket_accessible_dimension/$name.json").toFile())
         val orbit = route("creatingspace", "earth_orbit").path("adjacentDimensions")

@@ -1,13 +1,13 @@
 name = "Genetic Animals"
-filename = "GeneticAnimals-0_11_12.jar"
+filename = "GeneticAnimals-0_11_16.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7809ea135dd2abbb18060d832032b590ce0d8294"
+hash = "d408fd3fb7ae224a12f609de6b957460fb926d3f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6134040
+file-id = 9708517
 project-id = 313213

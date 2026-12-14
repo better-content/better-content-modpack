@@ -1,0 +1,13 @@
+name = "Fancy Tab Sections"
+filename = "fancytabsections-6.3-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ba57a228b4dc4b0cb1d52d801dd9092de9bfc96d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9621974
+project-id = 1537163

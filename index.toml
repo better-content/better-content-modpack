@@ -6,7 +6,7 @@ hash = "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
 
 [[files]]
 file = "LICENSE-NOTICE.md"
-hash = "3b8b74e82bc5f88f279a6a623f06b195953619dbe7dc283a3e42060a9a7d6b98"
+hash = "918afe8bafbb07d30112507c15a1294cddb2c2e5c4e503dacd3906ec37f25532"
 
 [[files]]
 file = "README.md"
@@ -22,7 +22,7 @@ hash = "60167f24c9036d0ed2ca1b576ecc9a513a188c9a57bdb305ed71d5506404ad71"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "81e1d4c27280604ebf031d4b8b93f18ad0da3d9bd52b15cb5573a68ac02ee4fb"
+hash = "611166406365d063f0e50d0b3bfa37aa124cb938008ce2c41cb8ff06cae32bb5"
 
 [[files]]
 file = "config/Hexerei-client.toml"
@@ -2178,7 +2178,7 @@ hash = "ba8143c549f98ca6a96210964191c8039dce10ec1b5dd954ee29bd781e48f8db"
 
 [[files]]
 file = "config/better_compat_fixes-common.toml"
-hash = "8744a21270c3350c1eea37317e9501eb3adc4d51d6c25b9f3e320418f8a15794"
+hash = "5b2ec50cc5842a46966e59b5baed42fabde8f25976cf213f998c4938f52b6f78"
 
 [[files]]
 file = "config/better_craftable_bouquets-client.toml"
@@ -2287,10 +2287,6 @@ hash = "cd34bf34ff49c47333b435be7523979037df203f9572bfd0ea5b5f961c86445f"
 [[files]]
 file = "config/c2me.toml"
 hash = "6fcb7aa275704a6217c8121379ad1459ad704974e7f978bbfcd7b4a6aa24753c"
-
-[[files]]
-file = "config/chunksfadein.properties"
-hash = "f04cb4585d8bdeae8dbf083a24b3c2300a92445712ce4d49c62a6d2481085c89"
 
 [[files]]
 file = "config/coldsweat/client.toml"
@@ -2406,7 +2402,7 @@ hash = "ceb5b3624c3269bef037b2914da8ab0d1c368abdd466156292a5d82db8803b0e"
 
 [[files]]
 file = "config/epicfight-client.toml"
-hash = "1596ad785991844102c79d912fbaf1cb63a348c302f6f60d7c2c003c411f31f5"
+hash = "8b944bb10d0bf1c062216425c5a8b4209c6a822d8b350c64f095d0fabcb40a10"
 
 [[files]]
 file = "config/epicfight-common.toml"
@@ -2706,7 +2702,7 @@ hash = "441957dfd29357d90c26f0c963f063337dcf62a2a0ec2e2fe3f1ef278e7003b4"
 
 [[files]]
 file = "config/logbegone.toml"
-hash = "ec67667c5fd02c46bc0f7684bf8715b941918123b011499ada28cd7f3fe08f5f"
+hash = "8e36de01a47e587191909d4398f09d3f369f54ea13b7debbd76a0694dac2d54c"
 
 [[files]]
 file = "config/lootr-client.toml"
@@ -2749,14 +2745,6 @@ file = "config/moonlight-common.toml"
 hash = "5908907a17f4cb15978ab4611ec13fc7c6841483f0c645c2774507c628aad1ab"
 
 [[files]]
-file = "config/moreartifacts-client.toml"
-hash = "7520e65ac036718d1bc9f966eeb8bc59e0699cbbc31bd9d688f684a0eee870b9"
-
-[[files]]
-file = "config/moreartifacts-common.toml"
-hash = "69d7ecc943f7973e11bc82da222e8ebdbb9dfed806974a6eefa184ce278b4180"
-
-[[files]]
 file = "config/morered-client.toml"
 hash = "f0a3faab831c70b6842e831bd9ca6d96d7e23d046c23f6e11a6f27ff3a3e3a8e"
 
@@ -2774,7 +2762,7 @@ hash = "d47de20a87c4c89bfe1caee87a1d81bcadac60142b934bd4af1c5715aba4c0b6"
 
 [[files]]
 file = "config/no-more-popups.json"
-hash = "2d72314fba8914d377ec603a89caafe28504ee5e2f91a8263b3672e110ab08c0"
+hash = "18612e556ac2d69b252d5011b5c14d3e819e082e9930bac4ac79ac8b0beca8af"
 
 [[files]]
 file = "config/oc2r-client.toml"
@@ -3270,7 +3258,7 @@ hash = "6a8ae3b04816750702cea582b5da604a6d0fb32d73c90cc55ff2451eebc25168"
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
-hash = "6bf8584810e5e49dafb155bf12b987ecd2300a95702216f1d2b02669aa901660"
+hash = "ed372c2a34b91deae87dfcc58ac560183c0ef39c17a89f12273a1252470ce3ed"
 
 [[files]]
 file = "config/solcarrot-client.toml"
@@ -3307,10 +3295,6 @@ hash = "bcdfdffce97c597ab7f57e01bf6d3c69e143a51b0eefe844fe3ff54d3ec13e56"
 [[files]]
 file = "config/staaaaaaaaaaaack-common.toml"
 hash = "d9a720cd84b9c6678350d82d9542c135e3b6b843c7cc877596848baf594bb3f5"
-
-[[files]]
-file = "config/starcatcher-client.toml"
-hash = "dd7415a83aef00c385628fe1756a0a97738b8dffd00f30effd08dd5e1da27431"
 
 [[files]]
 file = "config/structure_generation_improver.json"
@@ -4454,11 +4438,11 @@ hash = "d63044c051a3c4dcdf9b91b4ab60360742f6f7f79ab9c62d2262a8fd1abab61f"
 
 [[files]]
 file = "defaultconfigs/better_survival_physiology-server.toml"
-hash = "527d9765d928b29d21aa9936e921365f7cd90a90e168acc722c6a97948f44847"
+hash = "71a4de28c8900d2205c8ea2727895525b786bb189d88eed5327cc3335a7ea0ca"
 
 [[files]]
 file = "defaultconfigs/better_tinkers_loot_affixes-server.toml"
-hash = "d72d4430addbab9a4a7b1411b6d5d55afd0f42f643d6f1a00b55bd3c10f3140b"
+hash = "9807ff9afd5d136823e479337f9e1f8154c5da9c38164530263350947ba8f2c7"
 
 [[files]]
 file = "defaultconfigs/complicated_bees-server.toml"
@@ -4542,7 +4526,7 @@ hash = "99716a716bac9ac059d7684e71bccc14fe35d93d22117881e4c436901189fc20"
 
 [[files]]
 file = "defaultconfigs/powergrid-server.toml"
-hash = "31960af3c5637d0248fd3dffcae443c8774d9f39d3b73bed2387aa28c67a5746"
+hash = "a435073e5e76e93c7e77fb90811f52607afb29ee432620826c64c87c6cd9f5dc"
 
 [[files]]
 file = "defaultconfigs/quickstack-server.toml"
@@ -4563,10 +4547,6 @@ hash = "8ab216fde8284af807e017ebf6a84678b549a9e9b2c72b4813109f8b7b4a5b81"
 [[files]]
 file = "defaultconfigs/sophisticatedstorage-server.toml"
 hash = "f12e466c091e7e08546c3b46a8ef708dfe6ee01b507113288f898d638d4e5edd"
-
-[[files]]
-file = "defaultconfigs/starcatcher-server.toml"
-hash = "f13459ed12f9f5cc5018b4480ccd1641d5a094c20c15e6056e5545d89fd4289a"
 
 [[files]]
 file = "defaultconfigs/tacz-server.toml"
@@ -6165,22 +6145,6 @@ file = "kubejs/assets/kubejs/textures/item/electrical_instrumentation_module.png
 hash = "12b548c35130f9ae311e5c37026e3ea7583c488e47f389b1e5bfd888040e49cd"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/item/fish/cooked_draught_fish.png"
-hash = "cb47910016504cc26ed1d69cfc7a1010d1755e9c8c5c2f62e8d642eef19576b6"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/fish/cooked_grain_fish.png"
-hash = "1395ab98fb18fb668e1d94448dee114987c25c3956fa422bdf8baeb66fee345d"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/fish/cooked_rich_fish.png"
-hash = "b95037a445ffddd9b5cedf602723e3a7c1ece7d2d2687fd5524a9e5b87de53a3"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/fish/cooked_root_fish.png"
-hash = "6e86bfa99c8338a3af9dfdb8b1f4fc0b57a9e399610314aa641ecfde9d0c0c62"
-
-[[files]]
 file = "kubejs/assets/kubejs/textures/item/impossible_support_matrix.png"
 hash = "06b193ba6f1bb75f24a1313a5d8abbc1599f143f1a43e88b1fee755a8049909d"
 
@@ -6989,18 +6953,6 @@ file = "kubejs/assets/minecraft/sounds/ui/better_button_click.ogg"
 hash = "8ef2901b7f9549fbfe0e4b6e8c3a8435518009fa73ed768bb63ef9794a6d645b"
 
 [[files]]
-file = "kubejs/assets/moreartifacts/textures/item/fire_dragon_eye.png"
-hash = "d75316cbdb941a3db65170c98beeb81eb46d9ff15dc67bad6df771b44de74f70"
-
-[[files]]
-file = "kubejs/assets/moreartifacts/textures/item/ice_dragon_eye.png"
-hash = "d75316cbdb941a3db65170c98beeb81eb46d9ff15dc67bad6df771b44de74f70"
-
-[[files]]
-file = "kubejs/assets/moreartifacts/textures/item/lightning_dragon_eye.png"
-hash = "d75316cbdb941a3db65170c98beeb81eb46d9ff15dc67bad6df771b44de74f70"
-
-[[files]]
 file = "kubejs/assets/occultism/models/item/lighted_air.json"
 hash = "d04fdef30d6d12b3d258b9a2f4cf419ba19afacec62aca5c89a20d858e86252b"
 
@@ -7119,70 +7071,6 @@ hash = "da56555af8ac53ed95a7bb6e012a66183ba3b89fe8c9f33a0a73cc3cd7cc94ef"
 [[files]]
 file = "kubejs/assets/presencefootstepsmono/sounds.json"
 hash = "638e733263cd018c5b3d8b52cf0e6fea2633bf9447080ebb11916cb2ad7733cc"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/alpha_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/azure_crystal_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/bamboo_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/boner_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/good_old_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/humble_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/iceborn_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/lush_glowberry_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/magmaforged_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/naturalist_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/obsidian_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/sharktooth_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/sky_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/slimed_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/item_skins/starcatcher_rod.json"
-hash = "b190c08331ad9ed021895d3e629f61943984e54a3bb2717b8f941951361ec3d1"
-
-[[files]]
-file = "kubejs/assets/starcatcher/lang/en_us.json"
-hash = "718c8098202e12e15c11d25f6c3872afe91d948e3bf6c088d49c5608bb226737"
 
 [[files]]
 file = "kubejs/assets/supplementaries/models/block/hanging_flower_pot_rope.json"
@@ -7721,10 +7609,6 @@ file = "kubejs/client_scripts/compat/retained/check__46_hide_hexerei_mahogany_tr
 hash = "eec16eb29b49af4727f031e62f30f3a0112207b0c37046df09c03913c3415178"
 
 [[files]]
-file = "kubejs/client_scripts/compat/retained/check__48_hide_replaced_fishing_rods.js"
-hash = "7e13ba7b4324b11b4667129f85e7fdbd14b7ca52868dc8e59d3ea7b533b61654"
-
-[[files]]
 file = "kubejs/client_scripts/compat/retained/remove__40_hide_quarantined_systems.js"
 hash = "f300a769ef29bcebfb23cf7b909892b248082647ec220006b4221d278a69d502"
 
@@ -7770,11 +7654,11 @@ hash = "46a66b6e003ba7953c9a13428fd9c1967e862a673d7fd849831defab59eb08f1"
 
 [[files]]
 file = "kubejs/config/cooking_recipes.json"
-hash = "0c58804db3c3a14f271156abc147a2445439e7c6b40bde199a0dce282717f744"
+hash = "0a5b8ab4be2ca1fffe563fae8f5dd3e7c2913babe8d275f11cdb7843f776e736"
 
 [[files]]
 file = "kubejs/config/crafting_policy.json"
-hash = "27ea6687f9327c4a60151557143a849a9d81eb0e7b0eff37d1851cdfa72c424b"
+hash = "17bd3febb1eabbd4bc365e93b98d06ff04b510c5b7589d3cf9f44f509bf550ac"
 
 [[files]]
 file = "kubejs/config/cross_mod_boundaries.json"
@@ -7783,10 +7667,6 @@ hash = "e2e54bd11a880d784559d4344cdfe1228251f6503e0ca52bb89d0b6c8ecb6118"
 [[files]]
 file = "kubejs/config/culinary_policy.json"
 hash = "eb019ae43e6f70d2e55f80a74d16ded686349365fb0c115255300c13741a71c0"
-
-[[files]]
-file = "kubejs/config/fish_nutrition.json"
-hash = "ec4ae4457e064b8235054e90e10cbbb770487132534ceec446ede8e35089c580"
 
 [[files]]
 file = "kubejs/config/formal_magic_domains.json"
@@ -7798,7 +7678,7 @@ hash = "9eee3b1ad9086f1e49b92ec405fcca07c399a00da57b82fce3443da59099678a"
 
 [[files]]
 file = "kubejs/config/hover_annotations.json"
-hash = "e8d63bdcacfd6cd3295899ec757b6e26ea0f7ee5cdb27db0fcee6cf284bce509"
+hash = "4005372a26ebf67ac4950650efc7c927a4912fa490052f235358fdb60d1e8998"
 
 [[files]]
 file = "kubejs/config/input_rewrites.json"
@@ -7818,7 +7698,7 @@ hash = "45967f193ed8ce605ab57ed6475219f44423a37c62614a9f7688c010c882a43e"
 
 [[files]]
 file = "kubejs/config/quarantined_items.json"
-hash = "f8637f53185a05bf680709c1f440657be834b4b61ddbccb85ec2bedcf5c1b2bb"
+hash = "b4337c6922dd05223539f72fac45fae89837bd65725b33ad86f89c8985425111"
 
 [[files]]
 file = "kubejs/config/stock_only_metals.json"
@@ -7826,7 +7706,7 @@ hash = "215d2c35fe63dc32abcec384e4db8305e5f4e78ccf83d23d59c1f79ea3d167df"
 
 [[files]]
 file = "kubejs/config/surface_registry.json"
-hash = "72d64e91faaf6fd5595ea5b9b69fd166adcaccf74dc8bdd88aa92b31e5780512"
+hash = "5fca51dab555519cd71ee11146e52380b2cd1b3bd532dab8006ab2a356f87761"
 
 [[files]]
 file = "kubejs/config/tcon_edps_catalogue.json"
@@ -8061,6 +7941,62 @@ file = "kubejs/data/ae2/recipes/network/wireless_access_point.json"
 hash = "9223c34fa902aac71a2e8379924b7cc8d51f6c775b2b98870a3a84de6e6c01e3"
 
 [[files]]
+file = "kubejs/data/aether/loot_tables/chests/dungeon/bronze/bronze_dungeon.json"
+hash = "083c047b2dee3f065d6e144990c554a6c0c84796480d82c49bf92e9d335f17e7"
+
+[[files]]
+file = "kubejs/data/aether/loot_tables/chests/dungeon/bronze/bronze_dungeon_reward.json"
+hash = "3a63f7eeb1d2b3098cfd3e734d3569b277b6675c14c198199ab28ed01de6ebf8"
+
+[[files]]
+file = "kubejs/data/aether/loot_tables/chests/dungeon/gold/gold_dungeon_reward.json"
+hash = "97a1bd6ecca6ff3ea095961746b8549e0f3f2dbe8d89984e1a632296f18911d6"
+
+[[files]]
+file = "kubejs/data/aether/loot_tables/chests/dungeon/silver/silver_dungeon.json"
+hash = "e6eb704d378be054ed56cfc3c911688879f2770447b144a2b0a7ac18a0cce100"
+
+[[files]]
+file = "kubejs/data/aether/loot_tables/chests/dungeon/silver/silver_dungeon_reward.json"
+hash = "a68a56494fcb3e7651683d93004738339011f598efeb500370f59548317c6b5f"
+
+[[files]]
+file = "kubejs/data/aether/loot_tables/chests/ruined_portal.json"
+hash = "fd68a3437b7de0246f7eec1f193eee93cc4a9993782cfa1c64b4fbe1bc0152e8"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/abyssal_ruins.json"
+hash = "74fbf97de233dccfc1c0b6b7e2f14b33e868439ef4a2ff81240858a6b6036437"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/caveman_house.json"
+hash = "00454e1b964c1a0198cf2291964b8867cf321f7b62d566871ae2e766027c72aa"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/forlorn_ruins.json"
+hash = "6756dc22de1d3cade1599e6cff9089e85e2afeb3992aefaff70ffa87388ed5da"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/gingerbread_town.json"
+hash = "d95f756e05215444dea7f623df5e044029c30c5dee7f4fb269ae07319263f18c"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/licowitch_tower.json"
+hash = "3cb0b34bea62d6de13492fa2e2970d2922f54cd00239aeb9594d88f366969e2b"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/licowitch_tower_secret.json"
+hash = "d4071e9f48f8be61efa0cad4121d1541d67b2a15b220521a33124ce622ee8c62"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/magnetic_ruins.json"
+hash = "13fca32367013db1060bb64e4d36384ba270ee371e2715f1d8622d302ed248e9"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/toxic_ruins.json"
+hash = "ed16ff8a5d936832cd2e3a1b1a10fd1a6aa0798c1d13530bade08e9fdadfaecd"
+
+[[files]]
 file = "kubejs/data/alexscaves/loot_tables/chests/underground_cabin_abyssal_chasm.json"
 hash = "18067383e1739cdf55a01b3abedb51c7c17e6155c69ddc4fc08435e88220df4f"
 
@@ -8083,6 +8019,10 @@ hash = "e231be05c61867b6497feddeeb0b2c14c0dcee92976540256d8ba28d7646eef9"
 [[files]]
 file = "kubejs/data/alexscaves/loot_tables/chests/underground_cabin_toxic_caves.json"
 hash = "f3bb7f3a2b0ba9810447257bad22625327b25dcb3fed6433a195062970f5cb2a"
+
+[[files]]
+file = "kubejs/data/alexscaves/loot_tables/chests/witch_hut.json"
+hash = "588c79059fbe6a52ff36394ab553994a542e41629c43ecb649830ec2c4a7b5fc"
 
 [[files]]
 file = "kubejs/data/alexscaves/recipes/quarry_smasher.json"
@@ -8205,12 +8145,24 @@ file = "kubejs/data/ars_nouveau/recipes/ritual_harvest.json"
 hash = "07e0965fbf80f5283f4463d90e5f29471a4d41bd52df255dd5a5edf82ad26955"
 
 [[files]]
+file = "kubejs/data/ars_nouveau/structures/wilden_den_bottom.nbt"
+hash = "f6349103870a10f11aba55ac900269d2a02de4502043dc3ae82f1502fa031267"
+
+[[files]]
 file = "kubejs/data/ars_nouveau/tags/worldgen/biome/archwood_biome.json"
 hash = "d1ae3b4065d1d47d052fe43dfa67a742feb3256cc205af2f05998cb747374933"
 
 [[files]]
 file = "kubejs/data/artifacts/loot_tables/artifact.json"
 hash = "b17cf93e1308a83b71d8e46bf49f6013a591665805910c8773cbfb7f1f963ee0"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_tables/chests/campsite_barrel.json"
+hash = "c12f3d0fc7b1ac4c6b0e309e3f69b4360c03a54bbca678366639aa599743b980"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_tables/chests/campsite_chest.json"
+hash = "c1e6e3be2c505dac6c0655d03afb6cc85758b90e86ed21a750f4edff6a664dc4"
 
 [[files]]
 file = "kubejs/data/artifacts/loot_tables/entity_equipment/drowned.json"
@@ -8517,6 +8469,102 @@ file = "kubejs/data/better_compat_fixes/tags/items/seared_melter_heat_sources.js
 hash = "62424537e90b4490093a8d76cb1a368dee7ff2a67fce1152c260b97f95003fd5"
 
 [[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/beach_command.json"
+hash = "bab224480f87bf22c116ee671d2d493e1ed23410acc4d46bf9afe42b93a54fe2"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/challenge_tower.json"
+hash = "a66b50657291005b1ef0511c22504cd8579afd024846213aecc6b4ea09abc4fc"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/coven_post.json"
+hash = "20f0f6c25bf5c7f8db7ea93a9c3405ac6dda84afff31052d3ba7250543911e1f"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/cursed_pyramid.json"
+hash = "2e774900ba7d5eb0b6198927c44fcbaaa272d64433224ff771a5ad4eb32877bc"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/dungeon_core.json"
+hash = "d86c6c229ae0ee80b3258fd950086d15fc19a9026103ec31e8c8fd078d86e011"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/frosted_prison.json"
+hash = "30619e4fa88fe35a68591eab7182b714614a3a04d3e809b0aef75dd664a99acf"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/garrison.json"
+hash = "4954867bd6936ffe05f1229553c75e664087c4041b0f1ce5fdd3b2bf958b3093"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/lab_reserve.json"
+hash = "3a91e88534e5147dca2a339112b1d5a8a0b4d5f2dc638a3947fef42a216d3a52"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/lookout.json"
+hash = "bb5f3e7462ba8fe332cd618ebfe119d8be231e275703726c5df5c4ca5b9cbc8b"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/monastery_reliquary.json"
+hash = "d050ae1000e630cd6d7430288e92f685d9e720260fd589be0b8d95b9ce87f14e"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/ocean_mothership.json"
+hash = "aa377ae94f121328d6f54a27f002dc26011ea6633d1b85e78d8738a881346809"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/osprey.json"
+hash = "41830a5518624a4b0205bae208e352be3a63229d39bc9686b05ecb8b84783901"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/ossuary.json"
+hash = "051b0c501ae542172bb05f2d73b3cc2b9933a3bbfbf72b32a6b8b469a2097aa6"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/penitentiary.json"
+hash = "69ef51f5a28b6a5467cb209a6cbf198f4ae9665380d23b394682a4227281e896"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/ruined_citadel.json"
+hash = "4a38a550c026a6a5d71f36ca4d5dc8b7ac7463f6201a03128b18c62d12cc4d85"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/sunken_cargo.json"
+hash = "df88d64a33666a51414dd87f2e7648c148190362ec2a4e9ea1dbfbe23965b25a"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/sunken_treasury.json"
+hash = "4ba05c106690be6c8bbab22940118b821df6133e792dc9b1ce00e1f78c221f8a"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/trapped_monolith.json"
+hash = "e0e86082d0bfe7dace9e918b478d944029516349fd12a07ccf815551786aa301"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/village_trade.json"
+hash = "bbf336d7e6d8a23976ca696b3a9a8da1c49f2b51acababf10ccfbff65d766629"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/void_archive.json"
+hash = "8afb67941147318ecd8dfe2fa5c0f1c7e9243937dac70fa97e0b764c6d62f526"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/void_workshop.json"
+hash = "3ffb7cd97de4174da401b5cb7f974c3223ae7fc688b230a81c18f6327f351068"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/watch_library.json"
+hash = "b9beeb45afbcd9a95bdf1532bab4d394e1d8a0eb132ddb7101a5d65e1595cfb0"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/watchtower.json"
+hash = "55d7391c025248d993e05add424edb27f999dad815f3a5761fa8b91a8301b6fa"
+
+[[files]]
+file = "kubejs/data/better_content/loot_tables/expeditions/wilden_den.json"
+hash = "5a8f45330d564c66a96d6ac97ab52b544e18efc6661ded81bbf9fe28c0282535"
+
+[[files]]
 file = "kubejs/data/better_content/recipes/chemistry/household/tallow_soap_batch.json"
 hash = "a86d9a3910677fcb055613296c14aa0914f7a1c76b48e2a24f8a31f56d9fc443"
 
@@ -8566,7 +8614,7 @@ hash = "bef7dc3a08a144421ddea6fc657fb0d2437ad13394da4906b090627d4ebc0d28"
 
 [[files]]
 file = "kubejs/data/better_manufacturing/coverage.json"
-hash = "8cac1e505c3bdf9b726bc80c04414ca5ccaa4ad638ba1271ef0397fb05d08bb7"
+hash = "9de44dfa4b774b86a1fff60ce9fa49b79444076f6042cf8a4768721ef6fbd25f"
 
 [[files]]
 file = "kubejs/data/better_manufacturing/implementation.json"
@@ -8713,8 +8761,92 @@ file = "kubejs/data/better_world_management/worldgen/biome/vexing_forest.json"
 hash = "1ca07e0f883e83afdf42767857d1774e7cf13d3bd243035a0d6a8672a9083aef"
 
 [[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/mines/decent_loot.json"
+hash = "faf663ba432f8e85da83ad67db8f084417b195e2048ba1c9e33488de036037bc"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/mines/food_loot.json"
+hash = "2954fdfe7e4b0adce93201e57ad8685487d5fc766be39f138db4cb1a93bfbed2"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/mines/ore_loot.json"
+hash = "76378498a79b12ee612e14a81d0f57db42138bd0eaa13153ac91ae1c5059d32c"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/bastion.json"
+hash = "0b9c0061a3feeb8f03245c143de59eda9c57164333d40d4875d954c70b4f5da5"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/crypt.json"
+hash = "4301e48c8d6a7d8cabcd52e81151c62e1f2fd7b95ec267fd18b5cf6d44a2b448"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/farm_parts.json"
+hash = "7eee4a07235ea7e55121bb52e93ed473621239cad1db3a5caebc89b955944258"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/farm_tools.json"
+hash = "fbdaf16f2743867fa9ffaf607a8a53c9a33457c03385fa7f594e0ee893be4ef9"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/food.json"
+hash = "a89a85fe38362a14e8b2ec71fae7777b017a3a4e41bdd7d925ebf9b232985631"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/library.json"
+hash = "58818d580d79d55c0519c038f1b2d27ff21c17bb79d57e92d17a8f4d719c1026"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/nether.json"
+hash = "76712d680301627508c4b9b27a24e04e6362944f3a8a9a77e9b040c02cee6e81"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/potion_ingredients.json"
+hash = "259f814e69b121e8d6aa511e21617c7ed84e868c3e3c34d47faab0874545af2f"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/simple_armoury.json"
+hash = "cca26bdffb8f1b03b9655e1121b939bb966f5bcb50cd6759e56a0b830b3d1ba9"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/simple_dungeon/simple_blacksmith.json"
+hash = "4d28eec50186010484ec9a6e1796d89a6c209680bd160ea87ed6ef7e0c67481c"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/standard_dungeon/decent_alchemy.json"
+hash = "fd9b749e7f5e71251f5530a9bf328590fa96b7acfbe8add7df2cba4d6d968662"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/standard_dungeon/decent_loot.json"
+hash = "3f15e70003dbbaf77dd2172c5fdc8de545818da3d5fe164e4913d6ba99680283"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/standard_dungeon/enchanting_loot.json"
+hash = "84ec81abf1213bbd3a4d7328290b0bb0e11b03797bc97bc3ff432ec95d3c6c8f"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/standard_dungeon/great_loot.json"
+hash = "0c95d9102eb4d15ca0e5187ffef8926566c3e80c0690fa430f6a0f5af4620c35"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/standard_dungeon/poor_loot.json"
+hash = "6ab68b636885a07385234dacad614f471c38d7d5b78539d6e7d6ff24943e65d3"
+
+[[files]]
+file = "kubejs/data/bloodmagic/loot_tables/chests/standard_dungeon/strong_alchemy.json"
+hash = "916b15e5466ffbc88be5f0ec2935b54a819cb054148dbef04aa028763bd0058e"
+
+[[files]]
+file = "kubejs/data/bloodmagic/structures/standard/challenge_tower_2.nbt"
+hash = "1db00ffe1e207ac6b091afcbfcda668d9699f7603a1daa17efac53e656d11872"
+
+[[files]]
 file = "kubejs/data/bloodmagic/tags/items/arc/tool.json"
 hash = "0c615d27d6e7932dab70603593b0d4b2098f06e605c17c7e8549a677ec84ef94"
+
+[[files]]
+file = "kubejs/data/born_in_chaos_v1/structures/lookout_tower.nbt"
+hash = "7fb233877b99df217541395dd20e4b7bd536aa1d188d38b5674f6dffc9aace5a"
 
 [[files]]
 file = "kubejs/data/c/tags/blocks/farmland.json"
@@ -8741,12 +8873,116 @@ file = "kubejs/data/c/tags/items/wrenches.json"
 hash = "7392b4249b82885a0c5faf72d7c28722ca7600537e1b5404d3f993bc3c5bfb97"
 
 [[files]]
+file = "kubejs/data/cataclysm/loot_tables/chests/abandoned.json"
+hash = "af3daf7d22ecf7b13e84cbe3d0cd53ac7f6b96065b83f0048ed3fa38088d6f54"
+
+[[files]]
+file = "kubejs/data/cataclysm/loot_tables/chests/abandoned_treasure.json"
+hash = "907e2c4db918040ecfab01a6aab2056b829a7f8d7838072b1e681acdf11cd62b"
+
+[[files]]
+file = "kubejs/data/cataclysm/loot_tables/chests/acropolis_treasure.json"
+hash = "0faab1b86732481b1d4e28d8dd31159fb4cbfc7193d6d4e52acd74d20af0d8d7"
+
+[[files]]
+file = "kubejs/data/cataclysm/loot_tables/chests/amethyst_nest_chest.json"
+hash = "9a4bf9f7c245c4d90a1e0eb4e533f003fbc64c3421fc480e8eb710f95b21f1f2"
+
+[[files]]
+file = "kubejs/data/cataclysm/loot_tables/chests/desert_treasure.json"
+hash = "a1e97105e2b28cec8d053733261f9bdd5f0b311deaa126a75e1a88ce9f4de8b6"
+
+[[files]]
+file = "kubejs/data/cataclysm/loot_tables/chests/frosted_prison_treasure.json"
+hash = "eb168c5b11b104acf76e54ef3cf3a2ccda59fe9b38c4cce38a8a4f5fdd0cf227"
+
+[[files]]
 file = "kubejs/data/cataclysm/recipes/stonecutting/azure_seastone_brick_stair_from_stonecutting.json"
 hash = "3da90b0e636c18ec03a300085088166b74dc4dce22f000975aabb5233936b423"
 
 [[files]]
+file = "kubejs/data/cataclysm/structures/cursed_pyramid_lower1.nbt"
+hash = "34749bcbab03ef7e8104f7460cb4b70a9b9521749e45e9e64349a498d6c6a1e3"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/cursed_pyramid_lower2.nbt"
+hash = "c71d8317f26591182f02e065002cfbb4dc07aa24a6b04725a1168e680fcec06f"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/cursed_pyramid_lower3.nbt"
+hash = "3afce37de47883e278332d5fa455a01985babe0533e0cd076ddb35f70282cec2"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/cursed_pyramid_lower4.nbt"
+hash = "8346e97fc675d4185d51b34ccf9c22e108610710db5e230d888cb0588b0c492b"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/cursed_pyramid_upper1.nbt"
+hash = "bf70fd7a011947795b1624ccb493f8646a945152df2c53c617c5105d7745cc5c"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/cursed_pyramid_upper2.nbt"
+hash = "63487a81e78a09bdf1e3da5f7388618c729e3a21985d303ea42bd2cb33fa8eb9"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/cursed_pyramid_upper3.nbt"
+hash = "2a2377dab8e8fc88f2a09ba023b8f9d97261965d7988e27d6673bd7efdbb75ae"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/cursed_pyramid_upper4.nbt"
+hash = "c43d6254be9c70a1a42a5e16ab65fdf9e34243239f2c4f537563f9ac8e482487"
+
+[[files]]
 file = "kubejs/data/cataclysm/structures/desert_occupied_village.nbt"
 hash = "470f1279a2f0095fac16bed416ce89df7623e27c9572c84243bcc2fe16ac5292"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/frosted_prison_bottom_5.nbt"
+hash = "5b573a6a9eeec6ea906ed1f82a6ed146a136eb2fa763a40a57e97e29c009e2c1"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/frosted_prison_bottom_7.nbt"
+hash = "60951f3edd541af76b7390f55627aae993c6f7621424f366562e95a20ea062cf"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/frosted_prison_mid_6.nbt"
+hash = "f9693cee5d3fb6db4ef408b7ae4b488aba8430b19bd40e06fc900db97689b6a1"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/frosted_prison_mid_7.nbt"
+hash = "ee4692bbd21873592f84f014fc945f5649b9b74dfac7a97d5230870dd5d96296"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/ruined_citadel12.nbt"
+hash = "d0f26c2f91cf8348bb79004218a238d06c567a2d6467c54982b7df3397198124"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/ruined_citadel14.nbt"
+hash = "ebe371561ca15b27006789e34551c921cf298bb819f6731a982e2c6b86798762"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/ruined_citadel15.nbt"
+hash = "177af2c549cc0a877f92e4ef360aefbc2fe0faddb4cb2d63276fa9674eddb10e"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/ruined_citadel17.nbt"
+hash = "3bdfd3223ec0842013e14b6896d3041a5f9d060e3a58fa2ac1f07bf31e080871"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/ruined_citadel4.nbt"
+hash = "3bb024c8765e8adc67080ec7623e3fd5cbe34e3c0de6be4498782faf92cdb2d1"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/ruined_citadel8.nbt"
+hash = "183abb7c3122b5096d0e73e22f21d510850d6fc4aac801f3a4a6b0a0577afa6f"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/sunken_city_mid_northwest.nbt"
+hash = "414ec82d0eb37d4ed195f4a9d8e8a856b1fba633a5316a7052123a30ae643118"
+
+[[files]]
+file = "kubejs/data/cataclysm/structures/sunken_city_upper_treasureroom.nbt"
+hash = "55261c5bd0d20f12d61c9c91e1f2c6c440e35d4f325f73c977834c57240d9cc5"
 
 [[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/acropolis_biomes.json"
@@ -9614,7 +9850,7 @@ hash = "1092fdea5ae4b464b1fd6a774cfe78dd9a02d2d8cfd4ecea4ee3497fdaffd67d"
 
 [[files]]
 file = "kubejs/data/creatingspace/worldgen/biome/moon_plains.json"
-hash = "713b1976dc8a5a9198218f788d1ee11adbfe5a18f787cace425e9207a85fe277"
+hash = "ea3fcc2afe3e1470ee842b7a7e73d539587db905d59a47427a0df5144f10097f"
 
 [[files]]
 file = "kubejs/data/curios/tags/items/back.json"
@@ -10181,16 +10417,88 @@ file = "kubejs/data/fallout_wastelands_/creatingspace/rocket_accessible_dimensio
 hash = "380b9eaa8da0e933f65aa9063e1ef8a0865f857961e9bba5b0ff78f73615fff5"
 
 [[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/ammotier_1.json"
+hash = "d91cfe1a57acab1254540dc486c00d854b388445063613c9a05d6312d39d008d"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/bo_stier_1.json"
+hash = "3c869bdb8a90a4b01f41f946ecacbc963456f509e15888bb0e33482a6768b8b5"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/cannibaltier_1.json"
+hash = "4cea085cf1c858ad3c3a09f3697f24888d1e3f602fd3b903e9755448bcd54747"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/civiliantier_1.json"
+hash = "6ea1e0ce46314dd681e3da436ef3a81802ec17741972ef970a81cdc25b65e734"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/factorytier_1.json"
+hash = "3862271126a87a1a6b80368ae357209ca1a2948f1847ea87ff078706ec2959de"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/foodtier_1.json"
+hash = "5ff00582cbf8350d5f3b7ead6b7e394a83dcdd127d22a7eedaea2406c4350f6c"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/hospitaltier_1.json"
+hash = "f9c9618728cc812239061a6fcb09606c4c7ff2a7deb1b83e6908c47514cbe5a5"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/industrialtier_1.json"
+hash = "37668d62cab9e7e5fcdb3d1db2cb94b824885302edb56602dce41096cc66a23f"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/lobocheststier_1.json"
+hash = "d2259ea8bc2e4df33cb518218c78fe0e40af6e864074faa526f2cef7e7f3538f"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/militarytier_1.json"
+hash = "167a5c0f683549f19fe0aa2a85e0b5fd9a556d544033403afcf1f29a022620e0"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/militarytier_2.json"
+hash = "c2dd4d472a0d123c8b568355d296e14d38874d8d6beebf51b1da9435ba2c7430"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/militarytier_3.json"
+hash = "e37b72901955dc5cbc19ffd2f8e8c0bda1b2d8a5a7aaf2b2ca49d089b90d724e"
+
+[[files]]
 file = "kubejs/data/fallout_wastelands_/loot_tables/chests/raider.json"
-hash = "0e44057d15d73eb7010d44cac0fa71cff34fcff450cee0be17ac8f830d5160fb"
+hash = "f0b8c6aa0c3a0c5d907cb69d1f547c3301dd42f9d8c78885ec1a15d5f325a775"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/raiderchest.json"
+hash = "6bec7f252dd40363aa4f8b892e67fcf9dcf06dc7eb3abd4114e3217ac0e7363e"
 
 [[files]]
 file = "kubejs/data/fallout_wastelands_/loot_tables/chests/raidertier_1.json"
-hash = "c705ad77515fd20cfa724c69abb68e8addce10dc1e7534f25e8ff0bec64243cc"
+hash = "ce7e2fffc937505952c23a9c3858c358eb09f3b46b878d90cd2b3e5c2fd9eefe"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/scavangertier_1.json"
+hash = "073be0f133725306b1d8d3c85581d98aea9225ec3ba264941c12f125518a25da"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/sciencetier_1.json"
+hash = "e874640c3ff36936244a38decb2c1555b658a153a432b8c65a78f7ca64255080"
 
 [[files]]
 file = "kubejs/data/fallout_wastelands_/loot_tables/chests/scraptier_1.json"
-hash = "96e5772252affee44261716722e02d29727e67f640e5567c4d40f32e5512f5ab"
+hash = "ed110cf5f6a75db231e7e827524effa260d8123120e4a8032631c926035a425c"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/loot_tables/chests/trashtier_1.json"
+hash = "7ceaaca1e879985181cd41360ac4603894466c9ca4b7105ca13cc10167a21831"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/structures/defense_center_01.nbt"
+hash = "92c208835e958a9f80d7b01b9d1f4fcd4563fc68d7e1a1cc3b5fded2df6792a8"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/structures/defense_center_correc1_01.nbt"
+hash = "c7da10ec15961a36a30102fc1268c9b0370280271a3433b343c3d61d02cfbc7b"
 
 [[files]]
 file = "kubejs/data/fallout_wastelands_/structures/factory_ruin_01_01way_v0.nbt"
@@ -10199,6 +10507,14 @@ hash = "419c28cd302b1e7dee5f8048618b69d16cb36ccb56b3957e8b1147d0101f695e"
 [[files]]
 file = "kubejs/data/fallout_wastelands_/structures/factory_ruin_02_01way.nbt"
 hash = "02324b9c42046d77fb771e8fc1a0990e4c826d2b8401ca51d62e164c49879b9a"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/structures/lobotomite_base_01.nbt"
+hash = "62f6d285d63ffcaf45dfcd4bfd482aabd6664bd3f96cb25c6bd543203bde7a4e"
+
+[[files]]
+file = "kubejs/data/fallout_wastelands_/structures/military_base_01.nbt"
+hash = "a84e15a38dfd02ec1c842f1a7fb3faab5e86656df117c18675098fd7f6bd7441"
 
 [[files]]
 file = "kubejs/data/fallout_wastelands_/structures/military_train_01.nbt"
@@ -10433,10 +10749,6 @@ file = "kubejs/data/forge/tags/items/tools/crossbows.json"
 hash = "9c4e43969bec494b6ddf38800a12afa2cf8e971b22175eada65a4c5362c49b52"
 
 [[files]]
-file = "kubejs/data/forge/tags/items/tools/fishing_rods.json"
-hash = "a2707a3fe14edecce1115b62804d7f41f7b541a635815383db2e21455881c4e9"
-
-[[files]]
 file = "kubejs/data/forge/tags/items/tools/hoes.json"
 hash = "14a1980ca5d8fa8cb2963b564e6cf204f9325251cf0317e87806af841214939c"
 
@@ -10469,8 +10781,248 @@ file = "kubejs/data/forge/tags/items/tools/wrenches.json"
 hash = "955bac272eb552bfd6e4c0e340725355e800d981e508030dd305e1f40e7c8130"
 
 [[files]]
+file = "kubejs/data/forgottenruins/loot_tables/chest/burial_chamber.json"
+hash = "cbc03cb7f8528357f8d3df601c91c94e110b2d72946fb3729213c52d32f64b80"
+
+[[files]]
+file = "kubejs/data/forgottenruins/loot_tables/chest/corrupted_garden.json"
+hash = "3e1e6d829d0d5ad4feb2845d52752ab395eb8247af5fe4d9ecbf002c6f4bd40a"
+
+[[files]]
+file = "kubejs/data/forgottenruins/loot_tables/chest/exterior.json"
+hash = "6912617286e3b8445e496b93e009ffc5327fd7fdee803dfc808cbe21a73994cf"
+
+[[files]]
+file = "kubejs/data/forgottenruins/loot_tables/chest/farming.json"
+hash = "0a5df20b11893e1f5bffcca00aaf43767ea0f8d8ba0b4e652cf5148df58f0558"
+
+[[files]]
+file = "kubejs/data/forgottenruins/loot_tables/chest/interior.json"
+hash = "ca8ca9c4568a846ab3dc1f77312556029ee9ecc57d87fb0596dc26f919ec9c3f"
+
+[[files]]
+file = "kubejs/data/forgottenruins/loot_tables/chest/sacred_ruin.json"
+hash = "86c8a3b62797092e08c3b5b5e5224341925157c7485acacbb9aa3c430b307619"
+
+[[files]]
+file = "kubejs/data/forgottenruins/loot_tables/chest/sanctuary_golem.json"
+hash = "3d1f63360630247454af876c02197a9ca932901030c82919747473b2acdc0e48"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/assembly_treasure.json"
+hash = "d88a9c53daa8417a75bc69b0190073185f93cd50b98a18c068646c009b6fe839"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/crypt_loot.json"
+hash = "d72b7d09c98202267a2727dab1068fccb72591eff706a8a574128a677b51856d"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/crypt_tomb.json"
+hash = "41bbea0ec2bd6ecc793e8667c3fb30f3ebfb3b5d5b6c11244352caf8c83b4aa3"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/dark_manor_apothecary.json"
+hash = "90eb57772bdb23f33621a8c5681886561f07798b14b2cf9e666e6dacf435017d"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/dark_manor_attic.json"
+hash = "20ac94b6500335bb0757037acd1871dab74ad0c861fff3afd4740d69ff024cf7"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/dark_manor_clutter.json"
+hash = "de98e08da0c63d0ddac049ee1fce7df335c2e68c2ca31ffdbae4365bf271c98b"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/dark_manor_loom.json"
+hash = "3c83efd403536dfa2ef4db4f823b6122a026369f614ea9150960944d4e66a651"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/dark_manor_treasure.json"
+hash = "3baac6e2cc72b3f9caad26adcefb9a614c554e3378d4984fb65795f0d6948734"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/graveyard_loot.json"
+hash = "4d9eeacbb4a4c7046118368eb04ed9e81dccaced8a26f2b598ac178a10bba0c7"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/graveyard_treasure.json"
+hash = "44107dc2fa79d5afc6adede0d46af96768a97e80ac350e38ba3d00d77590ce95"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/ruined_monastery_alchemy.json"
+hash = "73d20bf26f790732e5c47612bb338232c9bd415afba87def614cccc266507875"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/ruined_monastery_clutter.json"
+hash = "6d302f1801cc13f91570af75f5be596ca823dcbba847c5b856a05f1fb23a278b"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/ruined_monastery_crypt.json"
+hash = "a400969acedb7560c4a630bea0dc93ae04fa5e97c364b46093627ba43f76c016"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/ruined_monastery_loot.json"
+hash = "e7d1cada7117e3fa7937a5cfe77ef8337deadc53f051a698ba61f6fef05ba16c"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/shack_attic.json"
+hash = "3b2ad80300914c3fef8b172a9a8c4df56fa18440a6c5496ebb91ae35012ecad7"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/shack_basement.json"
+hash = "a0f7f5c9dccc7a1bb62451b36c893c6ac70706fc8fd6b7646d43664d19f44b89"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/shack_book.json"
+hash = "5fbe32524264212f0381efb2394bd82630b3729f6979d125b3165903a7d2d939"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/shack_loot.json"
+hash = "cbbf341d839c8fe3e2734814d816e733f934664a47fc7a777c3a38bb2782d46a"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/shack_potion.json"
+hash = "fd80264e57cd99b1089624071e69c9cd9d7bc91243e65d1566c0a21a997e354e"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/shack_treasure.json"
+hash = "7275dd6837c3fcf1a7b6657c18c0e1042bf176365df8727d37f61caf6ec2619a"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/shrine_loot.json"
+hash = "7e8df580a812fe6004d811b025184f85b1a85903787c21b8de7fa3019a82225d"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/shrine_treasure.json"
+hash = "4e1ea47dbba3d8732d26bf7f3cfb6d3e628b38d8fefee585aa168ea7f1a4ce71"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/sorcerous_keep_barrel.json"
+hash = "0c36f9f1b98daed508c5b8a33483e0b0953c60626dfb1613678b7fc899f1e8c4"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/sorcerous_keep_loom.json"
+hash = "3c83efd403536dfa2ef4db4f823b6122a026369f614ea9150960944d4e66a651"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/sorcerous_keep_loot.json"
+hash = "798d1adeea9626da90d61e34bd50c8b6eb2549df0940d1aed68a0338a765a320"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/sorcerous_keep_treasure.json"
+hash = "0d2633050d832d49e77658d58f56413e1893e82c2c8c4c4b35bcfd9dc541c0cd"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/spider_den_loot.json"
+hash = "7bf65c9b8f9313ce7ee1e60e9140c3e4add0317d2bc19069aa90aaa8fe17460f"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/chests/spider_den_treasure.json"
+hash = "3385ade4376bae449415d4b1aef282036446bff302c1c5f66c43d09638804c24"
+
+[[files]]
+file = "kubejs/data/goety/loot_tables/gameplay/void_spawner_loot.json"
+hash = "7276e55e6607b1b2139cd30c5926c636c14c481c6e9e4f74f1194901fdf29025"
+
+[[files]]
 file = "kubejs/data/goety/recipes/end/big_end_stone_bricks_stonecutting.json"
 hash = "90f70e8f0bcda8916c6cda466367258ca22f5bae4e4252a18e17534c880cbed9"
+
+[[files]]
+file = "kubejs/data/goety/structures/ruined_monastery/boss_room.nbt"
+hash = "471accf24f9400bbf6f1f9fab20e7c7d94a1e3bc3f14a51173879596cc976db0"
+
+[[files]]
+file = "kubejs/data/hexerei/loot_tables/chests/dark_coven_basic.json"
+hash = "f8b57568229ef989f78029015fb3980e4a2b92208879438b740612db3604bd49"
+
+[[files]]
+file = "kubejs/data/hexerei/loot_tables/chests/dark_coven_coffer.json"
+hash = "d13d46994b26648aca625d7d79e7335c757403afd357ed60e22178657ff18d42"
+
+[[files]]
+file = "kubejs/data/hexerei/loot_tables/chests/nature_coven_coffer.json"
+hash = "6d072915f66ffbdd479b1ff4e292aecdf6026f54dfd60f2c8ddcb07369767731"
+
+[[files]]
+file = "kubejs/data/hexerei/loot_tables/chests/nature_coven_crow.json"
+hash = "57e41d2f03e909ddf0f02361e7b0fb84a2c91c3e42fbbee9adb0a3fb551a5ad5"
+
+[[files]]
+file = "kubejs/data/hexerei/loot_tables/chests/nature_coven_herbs.json"
+hash = "aea00e5df3e84bdfc3b1d98e296c1f947c45e50b9b4f0a90f687a1b790e7c988"
+
+[[files]]
+file = "kubejs/data/hexerei/structures/owl_post_office.nbt"
+hash = "4dcf0ea01cf25da4291a206c3d0053e47d9c56250f296355fb90427fdd11b116"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/cyclops_cave.json"
+hash = "be5ef4c9b1a6ed3c765ca100e8dd3cba1d1801268071a215fba9e8de1d6c8f8c"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/fire_dragon_female_cave.json"
+hash = "85a8114e040bce41262856ffb63f5ceb78d7d2c6c90610a45594bd97a0bc06c0"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/fire_dragon_male_cave.json"
+hash = "88ec452282956e0c62737a3c5557d50ae07b7549bd286c845a19a8deed268d8c"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/fire_dragon_roost.json"
+hash = "36f308ec542af907d7fe97f9850524cb9dc3c6a44e393fd5a2bd1d383f991f75"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/graveyard.json"
+hash = "dd20bf31135bf7eced5f341a99dba4f3027215c043eba54ed190de50622e4f1c"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/hydra_cave.json"
+hash = "d049f288566857520f1cd46c2a6b58417bea3b68e286aabaa1c9a95c08b7d139"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/ice_dragon_female_cave.json"
+hash = "a73f23111a1d6a5bd07a9aac6392146c0ff2b177756ba7858cacbc8759c4f7c1"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/ice_dragon_male_cave.json"
+hash = "47b5cfc2eb330768ad0dc170b455028c7896f412d384c6811008e7f4b59f3b48"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/ice_dragon_roost.json"
+hash = "3f0291f0ddeb4e54d44b58937a38c534bc4d0910d62fc67996f560db56285ff5"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/lightning_dragon_female_cave.json"
+hash = "eceea6b96f9480de400de2d1cc9518d714aac6ff4a13532fadb7854157820495"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/lightning_dragon_male_cave.json"
+hash = "fab5bc8123739204d7e7e6399b277b33942b7d3b8ed6af82215b07e78c9646fd"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/lightning_dragon_roost.json"
+hash = "420a706259f6232524876fc5a1e0341f36bfa8948fe9ef235c28228d557f9679"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/mausoleum_chest.json"
+hash = "4c3adc95044611adf96d0be6e774b298043d1ba1d895de6903ef765f5ba918b7"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/myrmex_desert_food_chest.json"
+hash = "06c17ed7c05f894e94f73904a536e7da03a1cf886c9d87a8ac98209c5535cf59"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/myrmex_jungle_food_chest.json"
+hash = "3fd9f759b3c59d112f77c78842762aaa1435784c9037369dd50ce316e816c28c"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/myrmex_loot_chest.json"
+hash = "d2c698ce6ad2c64de0a12144dfc66225cae5390b60fdb8032a08dd0bc6adec4f"
+
+[[files]]
+file = "kubejs/data/iceandfire/loot_tables/chest/village_scribe.json"
+hash = "14f90baf3a0b560f9dc8db7f7f54183c2209ef21db5fc4e8d35a9c7ec22d7fd7"
 
 [[files]]
 file = "kubejs/data/immersive_armorer/recipes/gun/chemical_thrower.json"
@@ -10553,24 +11105,208 @@ file = "kubejs/data/jumbofurnace/tags/blocks/jumbofurnaceable.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/kaisyn/loot_tables/outpost/common/armory.json"
+hash = "21cfe03f6a10380bfe6131a1345a79b226bc348b6f8003f625b5156174133c7e"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/outpost/common/food.json"
+hash = "f4a1dadddb0e200f093de0490a0362118bc1b76fa0aac20fd4b0988180e94d3b"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/outpost/exclusives/outpost_beach_barrel.json"
+hash = "e65e4bcdef8548c3a778d9a27003953f6e010fb7d8981cf9b66690956849648c"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/outpost/exclusives/outpost_mediterranean_barrel.json"
+hash = "403b7ccd08a490cc0f72374af1d2ceb4bbdf187a1b1a3eb9dd6c349d011e0ff8"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/outpost/exclusives/outpost_rustic_barrel.json"
+hash = "0260d30d42b60c671c736cc257c97371b15f922c7ae0c953f3b572ab2dabaa5b"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/exclusives/village_classic_blacksmith.json"
+hash = "3354ef234263514817938be086f4559a10daed04e8bb147269b09fb54ee4912e"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/exclusives/village_mediterranean_house.json"
+hash = "e04be55dc3aa82a6f666c4c00776c17c0473cc7270950ef3971bbed870712bdc"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/exclusives/village_piglin_barrel.json"
+hash = "acd3c81c0ac55f1f093ab9457f261f76ffe996c532e0ea3bbfc0597b7961ec8d"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/exclusives/village_piglin_house.json"
+hash = "bd80f4c3281d69d99bf31375295be65b43ff2b96ffe49a52f0f6e08cd5cfbaf5"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/exclusives/village_wandering_trader_hut.json"
+hash = "f64169ea8f2bea4e06eadeafa994f92efad3f9ac308164abc77df0faa148bc9a"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/village_badlands_house.json"
+hash = "8787d7c4abea956555a03448dbf520d245ebc2da54cdb18f25db97a68572d0dc"
+
+[[files]]
 file = "kubejs/data/kaisyn/loot_tables/village/village_birch_forest_house.json"
-hash = "ba6a1fccc794786a79629a97799ad1bb67cc0784fc78b8fe54d6afe6912324be"
+hash = "075fe40ae0164e1fbc1ecdd48ded31b61f459363f18da3225bced927c8f852a5"
 
 [[files]]
 file = "kubejs/data/kaisyn/loot_tables/village/village_forest_ruins/forest_ruins_butcher.json"
-hash = "59605d3fb1c846aaf0368de04b48e379cb2ad4d359dfd03d3438d94a971c59e6"
+hash = "04cb8325f5b028a0dae59b85f696e783baa9df8aaed66a5525aafa5789df3731"
 
 [[files]]
 file = "kubejs/data/kaisyn/loot_tables/village/village_forest_ruins/forest_ruins_library.json"
-hash = "d4f87650244041077cb1e48c40dc3778fd53a180e709afb6082842a170a79ea3"
+hash = "1e4cb4e0e9f22c84200454f35e52bbfc6cee004a0692a4ca56e2265f5d4ff5cc"
 
 [[files]]
 file = "kubejs/data/kaisyn/loot_tables/village/village_forest_ruins/forest_ruins_temple.json"
-hash = "85c5f04f078b9702efd512a0fa39bc5f2de8ffa683dbbe54a20eee430a812d26"
+hash = "28714cd4ca5f5065b8f50aab5246a870e78264d3be731e610add0ade9e1863b8"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/village_jungle_house.json"
+hash = "db508a60fd4703143d2367bf06d8e5855b9cb28d9754301d0d41b76ee87ee5c0"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/village_mushroom_house.json"
+hash = "da8f452c0af301b802e15e0539562c9585239ea56f3e151100ed53ca5056480d"
+
+[[files]]
+file = "kubejs/data/kaisyn/loot_tables/village/village_swamp_house.json"
+hash = "f1907c78c61089d4e5631d691a7cdb0ddd0de7393ea275f4f65a409d2b6553f6"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/camps/beach/base_plate.nbt"
+hash = "80789f2bd584ef68acffd2ccd7dab3f5514d45be730e95b6136ae192f487eb4e"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/camps/snowy_beach/base_plate.nbt"
+hash = "c86a8edfebece2c963a2316cca8b9e9e42c64951918fc1a6d421f694c4b09d43"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/badlands/base_plate.nbt"
+hash = "74187253841869e6fdb94bd7337405204a73b03281ded4566c31775f0d0488b8"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/desert/base_plate.nbt"
+hash = "93fbd8fc81c48720825a91b2f4ade7f2e66fe488ff249f3e78d9205448f6267b"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/exclusives/classic/base_plate.nbt"
+hash = "78cf0fa34d3a9c0d594e143b4ef789fd15119e00b6a385147b1a270c7e599203"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/exclusives/iberian/base_plate.nbt"
+hash = "dbaf4e814562bb2bcea030a8cdc8ef4e1366572930ba46114e49a9f0f517c2af"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/exclusives/mediterranean/base_plate.nbt"
+hash = "9e7513827ace4398248798f1bb3fcba38b8e6afd3bb12d0556023d5ff66c416e"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/exclusives/rustic/base_plate.nbt"
+hash = "9e5a61ba2ccc6283e1ff941bed32665728e138ada10f1c8ea06f9ff6a303d474"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/grove/base_plate.nbt"
+hash = "4a8016bcd53bec3cf600878882c075df2dadd1061b857e35743006ca91303f17"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/jungle/base_plate.nbt"
+hash = "b4b22507af754a1db62922b1c4d75748aa903fe7b32004db320b6908b62b2200"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/forts/old_growth_taiga/base_plate.nbt"
+hash = "95a0d4400f3d0dfbf31835c95d805909ed68b15844c38e64a826492ca45ddd24"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/birch/base_plate.nbt"
+hash = "b3b3236e1c1854c83ba363ced5fff7a1a05479a2701be1d8caa953884409839a"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/exclusives/oriental/base_plate.nbt"
+hash = "ab1c5c67da2ca24ca457857ee8a1217de8dbc61abd2a2c96e7309069306706af"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/exclusives/swedish/base_plate.nbt"
+hash = "ff6fc80fa7aab43d1eb8028772c52296533f50f2f829dd8170e54a2a0168b90b"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/exclusives/tudor/base_plate.nbt"
+hash = "c2bd011546be130015ddae313d2152c2484d11c2c843e445065b4fa272af49c7"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/flower_forest/base_plate.nbt"
+hash = "ddf3addf46dff12a5fef9a8daab845cff499b1fc976bbeed387caf3698787815"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/forest/base_plate.nbt"
+hash = "c3f23dac6ae2251961e7a1dd515431d963d9f7b370ffb2917753a0c17226bb73"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/meadow/base_plate.nbt"
+hash = "5e2e086558728008fe6071c1da1a9e090b50815276c4583d5949b57f2441c716"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/mushroom_fields/base_plate.nbt"
+hash = "d5c27addf6032775e2d8d72a4d50bd6ac8e6ad9436d3a102b24d56c779a4e2a1"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/savanna/base_plate.nbt"
+hash = "a149f5288b00ebfd791b50cf2ac3eb7317f9599663567489d3fd56e2c9d8a262"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/snowy_plains/base_plate.nbt"
+hash = "1bc9bbc2afd2f78fe6056c0ed0099e78a76bf4297e3c9f15c0365c6fc5c38d5d"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/snowy_slopes/base_plate.nbt"
+hash = "86ccbc5ce4744e7a5c057fa9e1050f2924373d7b973356f1c0656c110321284c"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/snowy_taiga/base_plate.nbt"
+hash = "0f6ee5c6bd11a086106e224ac8d7af77f17e4b3e458843553ccffd49775c53ec"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/sunflower_plains/base_plate.nbt"
+hash = "9956fc9ae6be0fd9cdc2346b5287ea41865e1117d18df3c6d2408c673b5e75f0"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/swamp/base_plate.nbt"
+hash = "72ff6641c2f1757feca0c4dc21ee78d2188a7bd98e784f490dbf10819e741fbf"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/outpost/towers/taiga/base_plate.nbt"
+hash = "5abcd63b49c8254fc572cf1bf2714f8a88b54d6fff907b32c16314c1f824efbf"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/ships/pillager_outpost_ocean/base_plate.nbt"
+hash = "d4e05ceebbec229da13a141efe2899a4f816ae9dd772610644f504f3a38504b8"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/ships/pillager_outpost_ocean/variant/base_plate.nbt"
+hash = "5688efe1ea5a89a009ba4e951af428f2276d563adffd50ee0ea8f9d27f6ad34e"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/ships/village_ocean/pieces/mothership/mothership_1.nbt"
+hash = "3b15c406b0106ea962c03f3e9eee012575a818738797977add2d0cb9ab42ef14"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/village/beach_lighthouse/side/beach_main_house_1.nbt"
+hash = "9562afaab6154d653b16f89f9bc904282a34889eba4e397fde50ef7151f2c7a8"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/village/birch_forest_romanian/town_centers/birch_forest_meeting_point_1.nbt"
+hash = "f85ff35fa4633d18bc74f2d727ae94851cd8ef05b69f9f3c01dac8bd00b13ae4"
 
 [[files]]
 file = "kubejs/data/kaisyn/structures/village/exclusives/iberian/professions_misc/iberian_leatherworker_1.nbt"
 hash = "250a3e53e939d07995d651388c9c1cd807ac05351bf956e74a31844ce99e5ca9"
+
+[[files]]
+file = "kubejs/data/kaisyn/structures/village/exclusives/mediterranean/town_centers/med_meeting_point_1.nbt"
+hash = "5c520ce5d736446c9ab3811b17886054a7ebe457ad64788904577fca653dedf2"
 
 [[files]]
 file = "kubejs/data/kaleidoscope_cookery/loot_tables/blocks/lettuce_crop.json"
@@ -10586,7 +11322,11 @@ hash = "94c313830b7d0734a44f8720d609aea3892cd8416f36aa7e56b92a78250627a1"
 
 [[files]]
 file = "kubejs/data/kaleidoscope_cookery/loot_tables/chest/village_chest.json"
-hash = "c334c012e2ca3e66b46f21af993fd64154076b9d435cf4afe9bd33244f473ff0"
+hash = "fe2249c27e68aa293d46f6ee19197742c6eb8dd4e20c6dc0a0ec1e8aa5ce7847"
+
+[[files]]
+file = "kubejs/data/kaleidoscope_cookery/loot_tables/chest/village_hide_chest.json"
+hash = "4b00d8d8a8cc56100fd4e18522cbe910d5b38c5240d1c5dbceb4b79ccaefaea4"
 
 [[files]]
 file = "kubejs/data/kaleidoscope_cookery/loot_tables/straw_hat_seed_drop.json"
@@ -10673,54 +11413,6 @@ file = "kubejs/data/kubejs/forge/biome_modifier/remove_iceandfire_silver_ore.jso
 hash = "654f3598c5a5102cd221134805032dcb3a7b2a0aa391528abcad20cc5accca78"
 
 [[files]]
-file = "kubejs/data/kubejs/recipes/fish/draught_campfire_cooking.json"
-hash = "76907227adbe90c44c6d5db7d106f3a317068c715198ff81f588f0f5111a0e8a"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/draught_smelting.json"
-hash = "31ce5ec2839fc84b82568b881b949a6c181455c0bb99c4c4c15be345aecfae55"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/draught_smoking.json"
-hash = "693f21c4990f0d975227c3131ee16919386e76972f72b085812cedacbc749f76"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/grain_campfire_cooking.json"
-hash = "23a37869e7a8d3e84a78b33d1d10553b434877440b122ff75a883dd62852eded"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/grain_smelting.json"
-hash = "0a2c3b0f28cf64206602e10bbe50db60299a0fd94cab49ad803648e019e15b2b"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/grain_smoking.json"
-hash = "1c7d2da420fcd524553e21c13618f353664924719b2e04ad9b8f211fd91ee631"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/rich_campfire_cooking.json"
-hash = "61b377b04ccd0c82070b847cce5e1b3497e670539d255a03807ecf84551931df"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/rich_smelting.json"
-hash = "45f147c65e64a7bf7186765b25796dc03eb067f89a9bb06f612fc52eba07692b"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/rich_smoking.json"
-hash = "d60dff6c6c48d353f6c60877dbd2f8b0470d1002d8b63c2371880d45979c156d"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/root_campfire_cooking.json"
-hash = "51f5b4ed114d9b336293873b4b2860d1013b67d26a29fca157fe7c0c36356faf"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/root_smelting.json"
-hash = "1d41ef37a98c5406559866735f8fc92b65cbb2e3cc1c97cd1fb1e8d6acae914b"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/fish/root_smoking.json"
-hash = "f8901cf4b14d988142905da14b9d1c331d1a8fda77ca1ef753a6db17f9a5309d"
-
-[[files]]
 file = "kubejs/data/kubejs/recipes/goety/spire_armor_trim.json"
 hash = "7ab5c3ef85aeae614d3d443fb9bf8b8c528cb5520676e4078e5cd6a96cf7ce04"
 
@@ -10759,14 +11451,6 @@ hash = "786a9c98cda8cbf5443b341f2667d7a70e66f268a07e012a07f8d3a3902326dd"
 [[files]]
 file = "kubejs/data/kubejs/recipes/primitive/rock_hand_axe.json"
 hash = "a9d6a720ee6a86fbeab60a92163785150977eefe3d2f6901b6fe8b01d10f09f9"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/starcatcher/primitive_hook_bone.json"
-hash = "fcb70e13de321889d45b0d491e33d092eb53e5859c5679eb707680b7a12c0ec2"
-
-[[files]]
-file = "kubejs/data/kubejs/recipes/starcatcher/primitive_hook_flint.json"
-hash = "95257ce86f514f9a9ed0d9d36da65bc524229062c26ca4e855f66b0bd25f8415"
 
 [[files]]
 file = "kubejs/data/kubejs/recipes/tconstruct/materials/dragonsteel_fire.json"
@@ -10875,130 +11559,6 @@ hash = "032a6d8c4020a557339343d347d839b2cd8c25a7e1ba894b011538828971b322"
 [[files]]
 file = "kubejs/data/kubejs/recipes/transport/thermal_pressure/better_rail_beetle/trestle_erector_2.json"
 hash = "78de69a428aef45b2b4e9cd3f8d03cbe8f68e49c50ad841e508d12c85993cb15"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/cave/canvas.json"
-hash = "dabc18b8c51b2059cb93599a05573a3674009f2c80523acd7cda0d8b3021ab9f"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/cave/pattern.json"
-hash = "161d6c00a3629ef9a070cdeb32cfaa9bfed9d8d53455fdcfa9b5dd9edfa01a92"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/cave/small_ore_chunk_ironstone.json"
-hash = "ea5cad46a71a82a8fd4410ebb0cb3de359816291395ff5c6b50bca460e9a5b62"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/cave/tree_bark.json"
-hash = "a8e2dd34fbbd4ff6640731276a3863e340706350411622f537ff0f7b5f8c0d02"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/cold_river/canvas.json"
-hash = "47d8cf06cec6e7e43fa22dcc86e8df4a6037e43622599356927a3e57039f7721"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/cold_river/rope.json"
-hash = "93238f1a3258bade0297bb2e97f66215d6997bab314395f65e996e6315473f6f"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/cold_river/spruce_bark.json"
-hash = "02ce38a1a0f4651ea8865391aa04e91b618f4835da740e5ac9ed835283dee8ea"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/cold_river/waterskin.json"
-hash = "8259e65a04fb3fae469e9910b797973040de39c5f849c66ee4e1aa4a75b9fb35"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/high_cold_lake/canvas.json"
-hash = "0d18327ae01c84ca5bd7e7d188a133549f74aeb7bc7855afa71c45af050d21a9"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/high_cold_lake/rope.json"
-hash = "435433aeda6bcc32e2ccac7e9b43952cb2d60884317800c4fadb240f380be634"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/high_cold_lake/spruce_bark.json"
-hash = "325c885ca8c1fa65a6dc5ef03e5e8fafb839ae4e00bc6e76c5bf688ae1f26e68"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/high_cold_lake/waterskin.json"
-hash = "08da0880b570ce47ce6f415abc5c99643df499b8f9de12756bb5f1d215b763e2"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/jungle/cinnamon_bark.json"
-hash = "69fcb0f360a121247b1174e3efcf5d955f5d07dbcbbc95f37e9084b7967cf32e"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/mangrove/pickerelweed.json"
-hash = "58f411456380f2401c353e2c36439070e3007d0b24fb412cd6d6e7a923b2d9cb"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/ocean/anglers_gaff.json"
-hash = "acaa818abc8d6d79b32d3ecf7f4016afb478cb09234775bd8e1ff2efc4e3384e"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/river/canvas.json"
-hash = "9bb659ab1aee93edf01cfba74b49c1e6101523318149616b117cd7fa192656e3"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/river/pattern.json"
-hash = "0064fad67886d7e9db9f258cdb64a1c63c9d97f4f7bb00dbf1b5e58aaaf5a4cd"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/river/rope.json"
-hash = "0c837bcd1fd3fa44b790486f8a963249960e0687d8f04e29bfb05d8e7458ad10"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/river/straw.json"
-hash = "c9c5ae558b59d3c2732068b078e8a48ad5d0c55bdf06d9c7935ccb7f7c17f7a3"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/river/wasabi_leaves.json"
-hash = "d9b54b637b77620af225a2647a4eca9e7792a85fa28994b1de4fcfe87365ea10"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/swamp/canvas.json"
-hash = "ea439be630c3bf7ae762d8b4e3d66052c04387774bc7a7c0fbf7ecb019423819"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/swamp/mangrove_bark.json"
-hash = "e81940a0201be10d3f1ef4b5f481add656a00c3c6da175bcfd4801b36dc5fc35"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/swamp/mugwort_leaves.json"
-hash = "2e3ad5be8c12d97db492c9bb64c78da8dc5be31ea67bec8ad01773ab34df4bf6"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/temperate_coast/beachgrass.json"
-hash = "e7900608df5dc7987b306fed6065cdc010adf96f177ffd976c521bd4c4e39a8e"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/temperate_coast/crab_shell.json"
-hash = "469449fb66290501c94c1f6d752246ccf4923d6b04103878c70f3751a634c5ef"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/temperate_coast/driftwood_planks.json"
-hash = "9d659a1538921434a1d88a761232c74e6a3fbbf74c5b8ab2936ff386e2e5c242"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/temperate_coast/rope.json"
-hash = "c8e814c9ce8120e34b471698faeb5ad15498543474726fede9ed7699ebd8526a"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/warm_coast/canvas.json"
-hash = "a812c1bf2d47048a924bd797367c62669271fd33ac0f4a02ccc6d1ad6549eee3"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/warm_coast/coconut_shell.json"
-hash = "ef2fd60dd258490130647977a1e9059b7e1f08a37607cf425721ac49066c5464"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/warm_coast/crab_shell.json"
-hash = "b845133473104f2dd7438a564171fef581bd46e8fc0e1c35c9bbdb4fa7dfa291"
-
-[[files]]
-file = "kubejs/data/kubejs/starcatcher/fish/flotsam/warm_coast/driftwood_planks.json"
-hash = "9e3248dd613c261f5919dae533494ce51a523d8e1836a020a0d3d6e9470df11a"
 
 [[files]]
 file = "kubejs/data/kubejs/tags/blocks/cold_sweat/constant_heat_sources.json"
@@ -11593,6 +12153,34 @@ file = "kubejs/data/minecraft/loot_tables/blocks/packed_ice.json"
 hash = "f4b5eebab14bc66a36f69afc7676add7dfad9bfc2d6cdd507c1400eff87e5c5e"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/basic_chest.json"
+hash = "26a1ad27099f0cadabf345633d4fc638e09aeb06677ad54041b842b882d4cffc"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/chest_level_1.json"
+hash = "3eadcf6ce7d1b71a14803db1007b22bd2289439b13201313eeace668693ea897"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/chest_level_2.json"
+hash = "5d48d45a0c896117776d503dda68b577ac215e31c994124d46d1304b840947ad"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/chest_level_3.json"
+hash = "b5728818c56dc49e3f50ac79ee8d002d1f93eb813f47cfcaf92a6dfb02073e63"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/farm_drop.json"
+hash = "fedae6912307112d36a0b41e0f6cd2dc61a9bae0dd8d817676ccc15163802c16"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/firewell_d.json"
+hash = "686ef280db3af116f178b871a3c36a2bc92ea669fcc8d3e173b8f48d0fa035b9"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/shater.json"
+hash = "c34a17c46bffcbf0cad29e7eee9bd42a24c6a38668816e0807e535dc1f082b43"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_tables/chests/shipwreck_supply.json"
 hash = "05bda2574fdd4dbb58e7cefd2fbda6fc975cbefddab0e99eb6f90757501cc15f"
 
@@ -11601,8 +12189,68 @@ file = "kubejs/data/minecraft/loot_tables/chests/simple_dungeon.json"
 hash = "6a63aee466b074ea543e72d458d8b2fa9b87dbb56d824539fcec8d13eeeb7eac"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_butcher.json"
+hash = "7792ef7568c8f538d71715c488eca4b5edb16c6efeba2919b43b1313f64207f3"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_cartographer.json"
+hash = "d3294310af800f6f99fab7a2c8b56accc97716a9cab2c450901e6acffc105984"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_desert_house.json"
+hash = "cfddac5dab6711c2afcfd32961e8dc3cfcb49457b0138589da9ee4fd1ee8fb10"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_fisher.json"
+hash = "6fe25ad61d1db067539925c23daa8842c19d775774bdc3bcf5e300006186dd98"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_fletcher.json"
+hash = "d075878bbb3c75a8381e6b13f63af851ede46f0d1309491fa3b19aada47f39a7"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_mason.json"
+hash = "ab526805b03a2c35ba997937d05c428a090b1d5b190dcab280832308d8bd12c9"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_plains_house.json"
+hash = "f5332983cd6856456814cd7a94bab811a8a6e9cfa3ccdcce88d58a9f20fc8dd6"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_savanna_house.json"
+hash = "d811aa0f6c616c7ca94cf8163b133c80dcd476ceed3ba97822a0c51304331171"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_shepherd.json"
+hash = "765980f48ddd95f2aaf97365caf71d6017a0cb9a7cc3c832a924727a4e7c19c2"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_snowy_house.json"
+hash = "e4fa5fdfa0e113f6470ad5650d66b5aa7d173dbba09ebafe8476ea4c25813787"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_taiga_house.json"
+hash = "43c2bc52d84f6d573a4734fa635a90dcc22e11ac3d0b0b9e43b25eca9d39e671"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_tannery.json"
+hash = "74cb4004736e8ada0625ec7485785aac573b059ae24e7e85bfb8682c906280bf"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/chests/village/village_temple.json"
+hash = "38e3e7efd75e6bae6a84564d2267844b7593ec1a463873e56a68b236b1cde82c"
+
+[[files]]
 file = "kubejs/data/minecraft/recipes/gyrofuge_panel.json"
 hash = "c6fdd7470a25cd16d0f176096bb1602b68cb8149590d826bdd979e20face980d"
+
+[[files]]
+file = "kubejs/data/minecraft/structures/pillager_outpost/watchtower.nbt"
+hash = "d2b70a62dba7d8e790ebde603561159ab8700462ab9a174f9e47121b154b47a6"
+
+[[files]]
+file = "kubejs/data/minecraft/structures/pillager_outpost/watchtower_overgrown.nbt"
+hash = "472bf2272f244bcbadaa85c1b1513895960d159edbfa3188ca83971f034dc499"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/blocks/crops.json"
@@ -11785,6 +12433,14 @@ file = "kubejs/data/minecraft/tags/worldgen/biome/is_overworld.json"
 hash = "d1ae3b4065d1d47d052fe43dfa67a742feb3256cc205af2f05998cb747374933"
 
 [[files]]
+file = "kubejs/data/natures_spirit/loot_tables/chests/village/village_adobe_house.json"
+hash = "7ccaa7a717e0ed54ab3d7159ef065ebdea627e76e091dd7724241f6ca4b66849"
+
+[[files]]
+file = "kubejs/data/natures_spirit/loot_tables/chests/village/village_coconut.json"
+hash = "f32982eb05bab476087d6c024c5eb04163810b39439267a5d4ac1502919ca42d"
+
+[[files]]
 file = "kubejs/data/nethersdelight/recipes/cutting/hoglin_sausage_alt.json"
 hash = "ac7bd6b6a6625a7f036590d6109c972b94e528886556b1b750718344a791c0d3"
 
@@ -11951,6 +12607,10 @@ hash = "7032a7a08610677bc56a27630e8423346436ac9d982c631ea4f0f895f64c1672"
 [[files]]
 file = "kubejs/data/parcool/advancements/grant_parcool_guide.json"
 hash = "c57ab6bb6fb8d5659e33a3775af423168a5535ad7abf64cb609c546828a91b44"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/loot_tables/chests/mechanic_house.json"
+hash = "9d0a2063b1db616ee5cfe75a1a45f27bff84e91c6006d5cd1db4097107ca2e82"
 
 [[files]]
 file = "kubejs/data/pneumaticcraft/recipes/aerial_interface.json"
@@ -12245,6 +12905,10 @@ file = "kubejs/data/powergrid/loot_tables/blocks/winding.json"
 hash = "1f6e225e4243be9b498e30c713b6d3caf48abff8c589b90cafa82e6ef3d64545"
 
 [[files]]
+file = "kubejs/data/powergrid/powergrid/wire_types/string_light_cord.json"
+hash = "78a673475d9bf4594402cc19ba1fd9374d322bbb786eb579844a482f017dfcec"
+
+[[files]]
 file = "kubejs/data/powergrid/recipes/crafting/capacitor.json"
 hash = "b117191e4081175a98b8c409b13c433b6304fc18a74d10d27659d9e99153df84"
 
@@ -12477,6 +13141,42 @@ file = "kubejs/data/projectvibrantjourneys/loot_tables/blocks/rocks.json"
 hash = "a6239a18f320b1a53e4bc180fca1dafa936255c5d98100c63006f6e9c919df58"
 
 [[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/3x3_pillars.nbt"
+hash = "c3edc6e3844a3a26e9c0ecde450fad839d54b701c1fcb44a50866c4360afbedd"
+
+[[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/3x3_tnt.nbt"
+hash = "71dd7e8e4c4efeb99c0d9c1a9837810c451a336fef52a18f2d09f8c6022224f1"
+
+[[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/3x3_water.nbt"
+hash = "f23c39ce3c75b66cda603aece5425fb78d5b9a3ad0da9ada85039520bca73a87"
+
+[[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/plus_barricade.nbt"
+hash = "225d5a855150a8dfb2a881ba6ca6d1d76585db3c50b4db04126c28d293855225"
+
+[[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/plus_ores.nbt"
+hash = "5ac88da2765c73974a96adadbbdb1af9e20059eb6f7cbfda22614ec99f67bf0a"
+
+[[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/plus_plain.nbt"
+hash = "715f3f8562d941430d81118aa90c57fc4cfce90f7a9371014dfc2d11ed530601"
+
+[[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/triplex_3sect.nbt"
+hash = "749035e7e6788d523b6afb8b2da23c5ca0c8a7b931cf4107986ad98ce89b1ca9"
+
+[[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/triplex_lava.nbt"
+hash = "9e1e56c4082370d9c9f8352cf3aa1bfb50a4e415af3995ac9d68e8df43a1e38d"
+
+[[files]]
+file = "kubejs/data/quark/structures/big_dungeon/starts/triplex_plain.nbt"
+hash = "29c29f2e7201269475b49480d0604c06a624c48642a407fb71a484e9e9567d98"
+
+[[files]]
 file = "kubejs/data/quark/tags/items/big_harvesting_hoes.json"
 hash = "9e9d1ce8da81e879dc0b2d43ff8d527ed8d5717bd780947c165970f6ce492c27"
 
@@ -12486,11 +13186,11 @@ hash = "8c385912025b1d13e45b0f39adb4be44aa99648827398192c2176a6b7962cb58"
 
 [[files]]
 file = "kubejs/data/rats/loot_tables/chest/pet_shop.json"
-hash = "22293fa88a884511e699e9a04c379b73dfbf5bef89bfe01f846a671bc612faea"
+hash = "e361c9f53cd936b9a33e6a769fd7e5723f70027ae722a5fadb61fd9735520528"
 
 [[files]]
 file = "kubejs/data/rats/loot_tables/chest/pet_shop_upstairs.json"
-hash = "c0050fa6648d1495e4f55eaf8ee324f1c99b2eff2d70208281a15e250ad77dd3"
+hash = "aa0529c328857603f278af674ab0b976a9bf265cce48a3a120a6f0e3e44c86ad"
 
 [[files]]
 file = "kubejs/data/rats/recipes/rat_quarry.json"
@@ -12503,6 +13203,14 @@ hash = "4f46a113fa9ab5923a7f3fc096888fa54d0ed1799b88e60b894c71b65c72ba43"
 [[files]]
 file = "kubejs/data/relics/curios/slots/talisman.json"
 hash = "f18e9de7379f4a6aae97140f786b404af733d206831d2c7a4170a7831269610f"
+
+[[files]]
+file = "kubejs/data/relics/loot_modifiers/relic_loot.json"
+hash = "11a4866c50acf2c52ab8e90f0cccc09a7340d310e2cb6fbb6dc5ababb6ae0ea0"
+
+[[files]]
+file = "kubejs/data/savage_and_ravage/loot_tables/chests/enclosure.json"
+hash = "a2e9d36b4516463b34ee624cb6f3af74aa1c33e8d25e76e41319df85888a3d92"
 
 [[files]]
 file = "kubejs/data/sophisticatedbackpacks/loot_tables/inject/chests/abandoned_mineshaft.json"
@@ -12545,10 +13253,6 @@ file = "kubejs/data/sophisticatedstorage/recipes/acacia_barrel.json"
 hash = "4d27c8ee14ba5f2f2868c2ed38b20524cc2ce8cd701ab933f87364cbe908b65b"
 
 [[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/acacia_chest_from_quark_acacia_chest.json"
-hash = "d71e0ee48d442d8a16c4ec542bd32bb3eb428b03ee25d98189061518c5000bff"
-
-[[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/advanced_hopper_upgrade.json"
 hash = "ddeb7e709a9e6bb2894b17f1947d4f058d0e9d901e6fdf935b7d4085b6b56f79"
 
@@ -12557,24 +13261,12 @@ file = "kubejs/data/sophisticatedstorage/recipes/bamboo_barrel.json"
 hash = "cd74953ee330ff1fe447d92fab20e846cf4ece07910c42ed4c33bd64b71186bd"
 
 [[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/bamboo_chest_from_quark_bamboo_chest.json"
-hash = "e65b3359a2a10b4cac1c621da0cc3016b4bdced1249bf91c33f09e51c2f4af9d"
-
-[[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/birch_barrel.json"
 hash = "ffd5390f678f52e1bfff931a82c8050127b3ee95d04ba033a3460474aa3c5d31"
 
 [[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/birch_chest_from_quark_birch_chest.json"
-hash = "c9c36666d88ab95abf3332fd3e279549fbe9374afc4499847876381febf84e7d"
-
-[[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/cherry_barrel.json"
 hash = "5e8f8fc8049016d4da84817bb3a0c8740d9aea42c74e4050e142b6c8a656bf4d"
-
-[[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/cherry_chest_from_quark_cherry_chest.json"
-hash = "ec23dd809f66a6b46901c907a916f70beb43424968d28e2e3695410739b006e4"
 
 [[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/controller.json"
@@ -12585,16 +13277,8 @@ file = "kubejs/data/sophisticatedstorage/recipes/crimson_barrel.json"
 hash = "7fd0c07386cebf851a5cbf5cb6513402c62640deea916639c0061388ade78bb7"
 
 [[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/crimson_chest_from_quark_crimson_chest.json"
-hash = "13891ad37b1950be350c27dbbc8ba9fa1a41491aafa729bd4bd766564228c36a"
-
-[[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/dark_oak_barrel.json"
 hash = "dcebda6f897c83f16c272d2115f853da5bec444d3eaecd1f13d2c7daff84b061"
-
-[[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/dark_oak_chest_from_quark_dark_oak_chest.json"
-hash = "491dffb51310c2ccf144bd485183989b94daed69afd1e643fb6455873d74eccf"
 
 [[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/generic_barrel.json"
@@ -12609,32 +13293,16 @@ file = "kubejs/data/sophisticatedstorage/recipes/jungle_barrel.json"
 hash = "1cbb72010b058d0e44eef8f544e9994d1b3fe8c2a09c0e4f127dd275923f8216"
 
 [[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/jungle_chest_from_quark_jungle_chest.json"
-hash = "2687e274698f6c0d2f28bc844faec36e9995bfa1bd141507fa6559b5d1bb53c9"
-
-[[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/mangrove_barrel.json"
 hash = "8300dd9735fd00112722656e1b2bdad0cee4eedb0d00285a844b4513651209b3"
-
-[[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/mangrove_chest_from_quark_mangrove_chest.json"
-hash = "81786b47c01b80b660ae1dd5720fcc787ee642164bc79c9f5cae367229414ad8"
 
 [[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/oak_barrel.json"
 hash = "e556ce249701a372953db6e4395116625513da0d86c7ca7e7bb23524b62d229a"
 
 [[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/oak_chest_from_quark_oak_chest.json"
-hash = "f18ac98267fb016d4f4ad3d8c09593b7b1490e6ddc61400aae9f7f88b09c0f25"
-
-[[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/spruce_barrel.json"
 hash = "80de498b12d18b24d00129e5fc4a8f41bca4f514cb065124931700ccfacfd33d"
-
-[[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/spruce_chest_from_quark_spruce_chest.json"
-hash = "78dbd7a9e752cc9d140200c8ed2b043f926be2a998b53257072cb6950c609c2b"
 
 [[files]]
 file = "kubejs/data/sophisticatedstorage/recipes/storage_io.json"
@@ -12657,228 +13325,24 @@ file = "kubejs/data/sophisticatedstorage/recipes/warped_barrel.json"
 hash = "282db32bb37d22f5563900c33b7eedc4f08fd168703cd91aa35d3df8bb185467"
 
 [[files]]
-file = "kubejs/data/sophisticatedstorage/recipes/warped_chest_from_quark_warped_chest.json"
-hash = "a705ed3db981853c6f42c8c9c0ec877a23b2587b376cf3591313c3de5c2b2453"
+file = "kubejs/data/takesapillage/loot_tables/chests/bastille/center.json"
+hash = "5cea4df096d9816f4fa31f8762716faefc8d08529341f28264be784bb11ecd71"
 
 [[files]]
-file = "kubejs/data/starcatcher/loot_tables/waterlogged_satchel/extra_loot.json"
-hash = "26010d373ddd9bf3efe5fd311e131d4bcca27bd96f3bafc4c9c109f782444bae"
+file = "kubejs/data/takesapillage/loot_tables/chests/bastille/church.json"
+hash = "ee18a2af5579a873c5479ea40eee50dfa976f1d525d1e6f7e2a2a2022197b0bb"
 
 [[files]]
-file = "kubejs/data/starcatcher/recipes/aquaculture_fillet.json"
-hash = "ac7bd6b6a6625a7f036590d6109c972b94e528886556b1b750718344a791c0d3"
+file = "kubejs/data/takesapillage/loot_tables/chests/bastille/farm.json"
+hash = "12d6100581c56e6b8f200a8528a953c90332f9aab57cd5c5222d997593583061"
 
 [[files]]
-file = "kubejs/data/starcatcher/recipes/cooked_fish.json"
-hash = "0945f65fc47c98aee14c7626d8d6b482392ae67980f1813f02205076207abfd5"
+file = "kubejs/data/takesapillage/loot_tables/chests/bastille/gallows.json"
+hash = "13b3fa86d03e5ba4e039b464f1a5aa8607a9e8c44584c9277f815d51a860db47"
 
 [[files]]
-file = "kubejs/data/starcatcher/recipes/cooked_fish_from_campfire_cooking.json"
-hash = "acf217e0c955f5c2fb82a12fadcd07c711bb5c48a59bb1aedef9bc3ad64fe388"
-
-[[files]]
-file = "kubejs/data/starcatcher/recipes/cooked_fish_from_smoking.json"
-hash = "6a10087d4683d61cabb39343141d984e77651e5a17f49ed60406b68849172974"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/agave_bream.json"
-hash = "b513285c3b75e84dbc748d5985c96e03d185e0285788423ee1902c3aa4d58ff1"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/azure_crystalback_minnow.json"
-hash = "b995aec89982d3523471f2f76ad7b77e657e197e16af0e073f89a60b499a8a23"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/bigeye_tuna.json"
-hash = "fc24e8f1dbb74af20283989b75a02369c0e08632a176a5320d8fb46bcb3d3fb8"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/blossomfish.json"
-hash = "ab91e00303f64404fe315ffd5151a3c516860eed864179e3300fa873597a1bee"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/blue_crystal_fin.json"
-hash = "1b0e6bbeb9f786aa3a5587066901008b96bb64b7b72151408917c3cde68a4460"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/blue_herring.json"
-hash = "b9f3b32be853feefea882fcf28b8b9ce69f290d7c751376ac34f1895d2209e3e"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/bluegigi.json"
-hash = "2383f7eb0b2e6984f50b2f536a423a1f3bfb3e575b5be17580ccb17f7c2e4a2b"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/cactifish.json"
-hash = "2f4f8be62268010c8ac7197786b30d81e9078a7d5a4488a87a94663756fa3918"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/chorus_crab.json"
-hash = "a16a1152e1211c65ef5824df3ffb162eefc761773c1e57e1f13114163130c291"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/crystalback_boreal.json"
-hash = "39cd971b28852d6658e3ee8ea1e4214fcfc41f011a73cc9d097ea212e98d0ea3"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/crystalback_minnow.json"
-hash = "d23e3ad801728b95c86ec506feaaffd48af61e09395329c3c0a46a503a3b529f"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/crystalback_trout.json"
-hash = "f89aad6bab35dd9dedc9c9b5691cc81520591dc5aee0590ab2d3ff2d1c6a26d5"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/deepjaw_herring.json"
-hash = "c777dc56e0d1b11d8600767cd451ece4af4999be321c0eb8e7f2c592ea3b8f77"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/downfall_bream.json"
-hash = "ae62ca321cd0f5a09931352b0491ac66c44e6ce2f0c417d23147c41d4db54a75"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/driftfin.json"
-hash = "f20c6fc512f21245dd1eb1f17e454845a4f7ad0c1b98e243459325e59ee11eee"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/drifting_bream.json"
-hash = "da4860077a9e921522f5aee83e5472cfc8c629cac50566e62e4ac13186dab9da"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/dusktail_snapper.json"
-hash = "abd9ead1cad59e34997301d699ea9e295eaab5962187936b37398c09017a365b"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/elderscale.json"
-hash = "7d1c1e218b3646a3099abf56d6baac6d456a8306480fbcf0d6a316e68dbf3fc6"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/end_glow.json"
-hash = "bf8ff56f2a1bec05e712cfe4d8621966bcfafa85cf0cb0be731ff837d8989b26"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/frostgill_chub.json"
-hash = "5b91b4805be00683913d070c8b546f59a695bf0e4255e828f5cdd73d9ed88197"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/hollowbelly_darter.json"
-hash = "ffcf2057db1e3b4a0df90b97fcc3c31e211caae2d24ea8a34a5c13099a0c39b0"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/icetooth_sturgeon.json"
-hash = "e029e8faab4170128b66cadc61b0f3d523932295d2abb303c59a7d94274385a9"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/joel.json"
-hash = "6d96e1609c291ac499509585b43312bc39d10746f058cf8d60273e0254a15488"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/lightning_bass.json"
-hash = "5cc8873a9aa537d09286b180fe601284ee7098739a03a59ecf5f12091cb086ef"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/mirage_carp.json"
-hash = "fe7ff41a7e4b7d9c41e8b230ad072d712344b23b8455083011c65e7f7b22b7ab"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/mistback_chub.json"
-hash = "97789b1055b5ff403bb19f6bcd4dfc89a8d98329499cda0360d6cd90bf0b264e"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/morganite.json"
-hash = "9e02b02071c92685c4e1649413a7b8f7ac80db80c6aec70f6aa784b25745472c"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/pale_carp.json"
-hash = "366a6a4cb78c92a4636097f72bae3758c4facf5003eae357649abb1bff5937a6"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/pale_pinfish.json"
-hash = "94a3ed98610ac5c0e165fd86903190a1033eec95209ffeeeb6e4504a84c7aac3"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/peakdweller.json"
-hash = "8a53b0c378f0c56b3f6772fc95eb18b0e9236a87fa22a7b29bbf295561933948"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/petaldrift_carp.json"
-hash = "85699638891ff9a3bbbe6f9616a0c1c4f878fd4b13ac9d669a4f0a832b53fcf9"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/pinfish.json"
-hash = "584db26a0f803c72554150312f0827fdcb6b192b69c58ad3bcb07be3fa011fd1"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/pink_koi.json"
-hash = "7f4a977fbf336c781e2466865136706157e45f5f8f02d86efce3f61025d12bc3"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/redscaled_tuna.json"
-hash = "ce9ed941774d825e6d8f676dedf6060aa6eb16c84ee978bdcfb60df4abb14d30"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/rose_siamese_fish.json"
-hash = "953798ef219a800495cc010f73a4c55f13795169856ad343ec901ac4b48f33cb"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/sage_catfish.json"
-hash = "2fc0568ce73e571768a89334f9e55640963c3b5e6f5be473e8957f37a69c0a12"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/sandtail.json"
-hash = "2263144d8c990abeeba5e723d64348fdf5eefc7e6138bfd2680965c9e6ad330f"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/scorchfish.json"
-hash = "d36fcad8c43fd14a37cba48b77434b3254ba24294367638e5459236382404d1e"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/sea_bass.json"
-hash = "ea92dabff46bac09510f54f4dcd27d16734f5af8cea8114138e5e0d4dac7a670"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/silverveil_perch.json"
-hash = "0c07504bfa1195cce16129572ba565a7b76de64c515658afd8d4852074e4ca22"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/sludge_catfish.json"
-hash = "f9bfed87b969f4781e1e34ce4fe4b9d9dbd8a6fd1729514eee9287ad4e560451"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/sun_seeking_carp.json"
-hash = "3a450214e2ff1d0190a1bdb43446c2edef2b0d6d327aa1e6f65221db21540a7b"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/sunny_sturgeon.json"
-hash = "c98a5b4c7316fda8a18158b424020b6bb3dc29e59d803d57b2aeafd8209fdd20"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/thunder_bass.json"
-hash = "96f308ea1eacf4597408e50061263e7616626ecc21b85236fcf7027c1eab90c1"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/twilight_koi.json"
-hash = "07f987e20baeee286887f6e5bc67187ecbbca19faba46359dd163f6b050a2edf"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/vesani.json"
-hash = "f58f9f54d1a653eff99f20df195763046332d36e3af31e6d5e8a61d3145aeb6d"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/voidbiter.json"
-hash = "ecc182f671b7b7ec86806c58585548e06319da8797ec3eab737d47d59da1c16a"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/willow_bream.json"
-hash = "4c31af80d7665ac4f81de1407cca657eee08224de1ec57040ac891a2f7bbc6b2"
-
-[[files]]
-file = "kubejs/data/starcatcher/starcatcher/fish/wintery_pike.json"
-hash = "e99feae992fe662a9de33ea3b7fe31f14ec82baac1a06ccfa27257228de1c42e"
-
-[[files]]
-file = "kubejs/data/starcatcher/tags/items/rods.json"
-hash = "62b915ae06f3541024aff58958e01861a6167457e8c8a90a6ed1c998b2e9b13f"
+file = "kubejs/data/takesapillage/loot_tables/chests/bastille/graveyard.json"
+hash = "6bca2d763f77c8be5d1f3772cb5ab8024e30a007ebfb6cd397525bc72fecec84"
 
 [[files]]
 file = "kubejs/data/takesapillage/structures/pillager_camp/path1.nbt"
@@ -12991,10 +13455,6 @@ hash = "e7eb45654cde40fcfa4ae92defac7d4904a5b2cbda3653205e3d9fbd0801082f"
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/wood.json"
 hash = "00ecee8264d1e9e43c65ed8887aaf14a84b904c65dfdb295e90235c8b9588d24"
-
-[[files]]
-file = "kubejs/data/tconstruct/tinkering/station_layouts/fishing_rod.json"
-hash = "95cb8fb345fbdf378ea58605cd136a4a693386c66cbfef787e9c7351b540b641"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/tool_definitions/battlesign.json"
@@ -13131,6 +13591,246 @@ hash = "46eb721c93f06507fad913f16121d8a4541820e52bab9ab19b687ed65d77b4a4"
 [[files]]
 file = "kubejs/data/the_bumblezone/bz_pollen_puff_entity_flowers/goety.json"
 hash = "0e021b948ab2f2a7cd3ea1d10b923bf0d78682c5bf18b11a3cf1165d7756d6f6"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/ancient_hoops.json"
+hash = "9521fe584f81c6bf508f32d4cbcab07d88fe89fad8d70dd2040969110ec28125"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/battle_cubes.json"
+hash = "b1cf133f4bd343f5c0c486e7f38d30042b3bf346a50b92ad9812bfb73b7afaa7"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/bee_dungeon.json"
+hash = "819791e28bdc486f672108760a2bca17b69c7eea4fd2b948e375057e3e4b3081"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/bee_house.json"
+hash = "724d80050eb0d0bdab855eabb463fa9281e79a9d895e47dd80d1056a309a06ce"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/bumbling_beepartments/housing.json"
+hash = "cacfb083f21e8a13e16b56c3f0fe97f65c969311f2ff4d50e9a7ee4003de477b"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/bumbling_beepartments/shop_cash_drawer.json"
+hash = "ae03d5d39c72d05b4e516906ae84c3dfd03ee60679bfcc199f9ebd431269c86f"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/candle_parkour.json"
+hash = "49871d1dbb6808c25addc81680db4b9e64407d827b2b20de57159742239a056e"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/candle_parkour_top.json"
+hash = "0519a15082bae0eeb68c06fbfcc433e2741f759d2dc027a4a8c9c35d4ccd4661"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/cannon_range.json"
+hash = "a76c599143a81e123eb4b590f17307ef93e6af5ee860d04adf17fcbcb3c5b276"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/cell_maze/rare.json"
+hash = "705458a731a22d360df2560a423544b307f02c62df5d6e54a6427c26ca179e5a"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/floaters.json"
+hash = "552e3d60d5e363bdc1115932f3ecad68f70369c5ecc6fcfa598c9a066963dbcd"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/hive_temple.json"
+hash = "13ca2d1694b5780600c42173085bd05669a0b5acefe841c729aec4ace2695169"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/honey_cave_room.json"
+hash = "73ec03b56de0a343e192776182e6bfd4e5f8c4b8715385d5fb18b4867764a18a"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/honitel.json"
+hash = "0f0183cfe8b8107ca203c3e4cf27079d746ed59d6d1292811c038220a3c79442"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/mite_fortress_barrel.json"
+hash = "01be5ccb36d9084a4ebee788194c98bfe5a4a7df2dccdd22603bed8988e3096b"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/phantasm_aviary/tips.json"
+hash = "3ea08a4947098ec9a217075db574ca75c184163500f8086cb3f4aac83bb4976d"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/pirate_ship/captain.json"
+hash = "aeda58eda55a503d9f76b558b1ed74d94c0c2f3b409f68130044e22f9560bba8"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/pirate_ship/storage.json"
+hash = "8d3e3bb8803292c03e7216a6417711bce28a5a505f6f48f271ae1d41c5fb32e1"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/blue_generic.json"
+hash = "e2102b055c6a22d5b4d730c9b92c36fd1add17bed06a067730ba6b418ee386df"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/green_generic.json"
+hash = "18d3c79a39373ac44046343cf953befc99dc6cd362344099295acd92d4d0fe4f"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/purple_generic.json"
+hash = "7b8b2c3b22698dfe2f56444d702ad015994ca3eed146184a338e5708dca2dea1"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/puzzle_treasure.json"
+hash = "083a8557db0399dfa321f0689403fa05a4d57015c66d19db35767510088eb49f"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/red_generic.json"
+hash = "53de6bd3b82ebdd965e086fe7d0eabd9ae2b9f9f4aaf5d726d6b6487b06737d0"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/sentry_puzzle_treasure.json"
+hash = "1c3e253adece64591e5508fb2a0b9e27c70784c1e9279e2d1935220ad650c6c0"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/sudoku_success.json"
+hash = "fdaa0a22dc23bc240a0d14415dd10b5b980284c71eb1d3b0baede963bf817f1f"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/white_generic.json"
+hash = "85cd2684b60763deefea4b6416f30045c289e87183576895a24e433271a68cbc"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/sempiternal_sanctum/yellow_generic.json"
+hash = "6d6569b9bf5e32d6b0ff9b61380f5be567680cc7e50527f10a43af60bce9d751"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/spider_infested_bee_dungeon.json"
+hash = "3869880f2bff1c56851e6dcca05e3fbd29281453f617107c7204b7d3c9130a8d"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/subway_end.json"
+hash = "49a747ad3c801854131d5fd641990deb1a0e06a60a6be428f00a00c89f5f1b7e"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/subway_tunnel.json"
+hash = "3306414a97ec2314d4852ee57800ce4f2f3b774c48daad97f9b6101103cd1c73"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/throne_pillar.json"
+hash = "451ecf1f917ca785225ed47d28f41c93e01b99d64fb09c05bff3cd7101528931"
+
+[[files]]
+file = "kubejs/data/the_bumblezone/loot_tables/structures/tree_dungeon.json"
+hash = "e375f5e95e5fb6b9ef809c36fb29b9b123eeed531be6551a030cb980d417841e"
+
+[[files]]
+file = "kubejs/data/the_deep_void/loot_tables/chests/cult_temple.json"
+hash = "f0bb34f2feb364e4092b51fcd6892c29d1096a33ddf84d651e0f585d34c67d01"
+
+[[files]]
+file = "kubejs/data/the_deep_void/loot_tables/chests/hunter_cabin.json"
+hash = "f298ff65566849a9fa9e0dcebe9dca9f34c3eb3ebeb7da47e912d1c95cb69752"
+
+[[files]]
+file = "kubejs/data/the_deep_void/loot_tables/chests/void_chest_common.json"
+hash = "97ab8d0288c435ae47d59b797cdb0ad14d9e7839ce2fff5c1440dccdec2b1bf3"
+
+[[files]]
+file = "kubejs/data/the_deep_void/loot_tables/chests/void_chest_treasure.json"
+hash = "f662885b020229ecac7a3769c76ec93675164f715c602fcb4f54bb5c203f54ee"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/cemetary.nbt"
+hash = "3e4ef56d7b05a83088e871e3fabbc214c271b1bfcc0c5912f97e2611095a3426"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/cemetary_new.nbt"
+hash = "012ec3c176a6f0e6253e4ed517c32e0bf6e34e1406f164f6a47f1fd70a72ac5b"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/cemetary_newer.nbt"
+hash = "1dea06bba327f829fb310ed06276f2efb0a42e2a06cada5e4abffe541d134486"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/cult_temple_noair2.nbt"
+hash = "1ae56c8f6a61985874df0854950daf027106ef6dfbd781bfe8d4d72988591bc1"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/desolate_fortification.nbt"
+hash = "5c89b5ab5861955bf7a7efc1d5cfed8576cba678c9552f5a09b9b574c951744b"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/gaol_prison.nbt"
+hash = "78223eb9b97591cc5704ffb3a5f74075f664cf4c3bf9e009bd99cb7362d52714"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/lighthouse.nbt"
+hash = "1c16b2c38e006bd4dea2a1f5ff073ca77228bbaddecd3f98aa5a977e6f06e6ce"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/lighthouse_new.nbt"
+hash = "bdfa508cf3c744fcf76e111c64a2abcc741d58c73a3ab47d815a450774aa9338"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/living_quarters.nbt"
+hash = "321e43ee9e9ae65755cf2c5dc8209a937ee7553e6c97363ffa83ddf0808b0a4d"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/old_watchtower.nbt"
+hash = "352d1247dc5378866365e14828a26d54bf6ddc5d5ec9cc5b66e23418b1ac9e68"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/old_watchtower_new.nbt"
+hash = "51bbeecfb78d3ce9787bcfdfb62f71fd29927c4937b8b628749ceda06908b27b"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/ossuary.nbt"
+hash = "784430c7c39c0434f359610e8174712a5997099669c63cfc51b1ebb786f992a5"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/overtaken_fortress.nbt"
+hash = "82bfc43f45ecbedab4f2681b507adaee25c5ee2182d2aa1eeab819d95c1b94a9"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/penitentiary.nbt"
+hash = "29b62e69a3b6d36ed93fdcb6d8a2099b7d0de1b14597ae5e5a7e3394e5b759de"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/penitentiary_newer.nbt"
+hash = "96e9c842967bd57581b08a2257b388e404a667545c7ca792565cc6002c88f82f"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/penitentiary_redecorated.nbt"
+hash = "6a7fc8fc7597904e9853fd76b0cece84562deeee45327d8d246dad7bcbdf8746"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/rotten_tomb.nbt"
+hash = "6fda493bed9f9f713fef31f9ff5032c48a5a672dc34c88433a0f7a7eb5dccc0b"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/trapped_monolith.nbt"
+hash = "f68709a58af0e7d2153b273765b4ef4ff808ac3a2063da93a7ca845b414c3c30"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/void_cult_temple.nbt"
+hash = "5f3beea687b345e2150191c1d2001e692e737fd106b6abafc88a7ba34b33c5be"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/void_room.nbt"
+hash = "7f413436dc9959cc508598dc08252adb4a3843ea8c38346ac7e2d63653cbcb66"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/void_room_new.nbt"
+hash = "6da44e8d455bbb61149193a90437a01b74d53482868eb55fac043dda8650d109"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/void_temple_new.nbt"
+hash = "8d52b707be4750777a031342b7aa94b650e6e3d0a394628dd92b2bab08540709"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/weaver_sepulcher_nogates.nbt"
+hash = "ce9c0d2ec7f045e5259a0885d909f187c698a49d618271d2e0cff75e9282bfc0"
+
+[[files]]
+file = "kubejs/data/the_deep_void/structures/workshop_new.nbt"
+hash = "0aff12cbde20c9463e7af82ca5a9af8e7b3c7fb5f8f8a15596d8c28afa32ca0d"
 
 [[files]]
 file = "kubejs/data/the_deep_void/weapon_attributes/penitent_cross.json"
@@ -13375,6 +14075,94 @@ hash = "5bbd41cb825ca965f382fca30c5e00ee8ee58cc292d1d8a9118ece96f753ce2e"
 [[files]]
 file = "kubejs/data/twilightforest/creatingspace/rocket_accessible_dimension/twilight_forest.json"
 hash = "93dd554d9083ac92a935ac7e994c7280723bf433706090ee64812c9fe3fe39df"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/aurora_cache.json"
+hash = "db96b8875fe7438a62261a2284e4857ebc47032aa27205b280572e257bbf397c"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/aurora_room.json"
+hash = "55f006922069bfe9df3c2139978c90381b16d0856c71d4840f545b4354c6d647"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/basement.json"
+hash = "0a97bf15a75589d2c5194eba4e1b858a91d93b31dabed6f9fa683152bc970bbb"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/darktower_cache.json"
+hash = "e427b641acaace79b88492c20c6d2d87553384add7b725ca104246d85fdf4dbf"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/fancy_well.json"
+hash = "3fdfd2ecab386a53ef5ab9826343adff2515f5072af4afe1202ff731dc0a610d"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/foundation_basement.json"
+hash = "704a05f535143341b2c6d41b2cf1fc7808c5feb70fa9e04022d88a2ee2c29159"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/graveyard.json"
+hash = "a9f125bd0102ef2a9d3b3632bc525da6b1acc964b29e7ea76938338a2182dbdf"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/hedge_maze.json"
+hash = "e4d51a3e09cfad8217669cfc781a64052e385396cef9f97ec1911dfdffcf6fe8"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/hill_1.json"
+hash = "a2f27778454ae8efd7c92369218b00e27f63ff0d608d79b95467381e24d2a7b1"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/hill_2.json"
+hash = "695e022c39bdc1ea4c6f8841ab214ce3e623c029344ed096b6f4fc5c75440fbd"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/hill_3.json"
+hash = "77b112d62a5bbbe8e8fe5d7e78647d42cccb4d3631ebd9811c87423d63cdefb1"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/labyrinth_dead_end.json"
+hash = "7bed0fb9d6c8b984f44dd10a438d98fc74268c804b2e00729717b6053b705d24"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/labyrinth_vault.json"
+hash = "860bcfb62a15d4f8070f937dcf344a61b801d0d57f781612de3ed72ae4642f4e"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/stronghold_boss.json"
+hash = "dcf82a8565ab35e8db54773a27928c95e11e84c49846870a9481d2a5be76dd5c"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/stronghold_cache.json"
+hash = "814279ca7f6a586e04b3e6385279f11a1eef036616f0a64459055b10aa248ae3"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/stronghold_room.json"
+hash = "05fe9436e47439789d7ab25985010526bcfc7fc983b87d6e101bcc8cc6082ec5"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/tower_library.json"
+hash = "c8ed04ec39aee1bade7295757d6f640e6025fcfc8b7dcba28251b698bb341d0f"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/tower_room.json"
+hash = "63537c37e845484436688fd0131d205f0ac70ee865962bd7f5c0a75797f08d12"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/tree_cache.json"
+hash = "f1e7aec5ea9c3332ab10caaf35bea157bcf9c9701b898bea68bca0ef19e0bbc1"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/troll_garden.json"
+hash = "841f25ae05a7fb10c89528a8cc4d567eb39529e35bb81a82802c26b13fb86e03"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/troll_vault.json"
+hash = "5758624490bbd5f2b9cfda1df355c7bf90425aacd2cdfaab6a637237f01e7af5"
+
+[[files]]
+file = "kubejs/data/twilightforest/loot_tables/chests/well.json"
+hash = "a2f17445e936ba510702329e7f544b6fb10a3bbfe55f888c3c7128d9ef96953c"
 
 [[files]]
 file = "kubejs/data/unearthed/loot_tables/blocks/dolomite_grassy_regolith.json"
@@ -13697,6 +14485,10 @@ file = "kubejs/data/vs_clockwork/recipes/crafting/pneumatics/exhaust.json"
 hash = "bc6d7b129b670f45ae03edd10ae4e9cf07dcf2fb623666c06d724637ed3058a7"
 
 [[files]]
+file = "kubejs/data/vs_clockwork/recipes/crafting/pneumatics/gas_engine.json"
+hash = "cc4eba04e17b927236df804b781b0c4cd78bd0b8715999c9a5b0eb6aba2522ca"
+
+[[files]]
 file = "kubejs/data/vs_clockwork/recipes/crafting/pneumatics/gas_heater.json"
 hash = "d05f05724fc7727dc93a2cdb2ac1ae6a541a7727ccd67c07e62cd90d070815cd"
 
@@ -13850,7 +14642,7 @@ hash = "c7f60de8a85d347dcdb315b59a9f7d6a1892f443853cc362389ceee1b3be25f9"
 
 [[files]]
 file = "kubejs/data/wythers/loot_tables/chests/village/forest_ruins_big_house.json"
-hash = "95dd4e9d84ca840955f67d4824275849af04bbf54ce0483c667a666138c07586"
+hash = "4206fa0a0124d125adb4c24307e2617d840e82aa018782bc5ff854b0d2a56981"
 
 [[files]]
 file = "kubejs/inactive_review/no_complex_grid_defaults.js"
@@ -13893,12 +14685,8 @@ file = "kubejs/server_scripts/compat/retained/check__50_sand_compat.js"
 hash = "56f2fd6078c57f42b66aed52d5e1a4a587d626668edeb5bcac4f38c01ba6a2b1"
 
 [[files]]
-file = "kubejs/server_scripts/compat/retained/check__56_standardize_starcatcher_fishing.js"
-hash = "5de50303c4e055de13881de69758130c313b4c8dfe0cb9d973a8b554bc3b1ad7"
-
-[[files]]
 file = "kubejs/server_scripts/compat/retained/check__75_stone_cobble_tag_compat.js"
-hash = "e1c3d188cc0c7360122682342a29e38496df91a2d4dfd363340ac51da4bec446"
+hash = "3cf15c54c5761dda43a69df704b09f90d202610bb1bae8214c3e29930219226d"
 
 [[files]]
 file = "kubejs/server_scripts/compat/retained/check__90_sand_tag_compat.js"
@@ -13942,7 +14730,7 @@ hash = "fac843d3bd22693cdc124b30669022adad59cb1e053423d9d0b20fef5be23ec0"
 
 [[files]]
 file = "kubejs/server_scripts/compat/retained/refactor__balance__172_storage_recipe_distinction.js"
-hash = "9f53c735e39cd1b3d089b5fb721ccc61a6a6c0627cb6ed1a4cda35d1cf3765fa"
+hash = "c6bb0e5608e5d8e2d12967f0cd58819e791c502979a5b89361e9f3fc524f33e2"
 
 [[files]]
 file = "kubejs/server_scripts/compat/retained/refactor__balance__174_tacz_turrets_electrical_gate.js"
@@ -14026,7 +14814,7 @@ hash = "b098542ef801f883925c6349eef85930112967bec8c582d243ba7e51f654692c"
 
 [[files]]
 file = "kubejs/server_scripts/policy/closed_end_dragon_replacements.js"
-hash = "304a3d7ad28a7124ae11c6750b7b79e7ce746572265d2ac04977b8ca1e943ec0"
+hash = "dc9e55dd985977aeb8005ff4795f13ecc0f1f9f9314b2c1f208248a60d269a3b"
 
 [[files]]
 file = "kubejs/server_scripts/policy/conventional_tool_authority.js"
@@ -14045,8 +14833,12 @@ file = "kubejs/server_scripts/policy/disable_sophisticatedbackpack_jukebox.js"
 hash = "93977064d27b211cfff591179b38933fbd01188d764da5e596e5b1fb000d3184"
 
 [[files]]
+file = "kubejs/server_scripts/policy/exploration_rewards.js"
+hash = "eae719bae8401e366d43021853347885f7fa3738bef4b1d492f40d2a81125bf4"
+
+[[files]]
 file = "kubejs/server_scripts/policy/global_loot_progression.js"
-hash = "d59bf4bb544e6efdd596b7ad936fe3cf41e33eeaabc7e56f253c89dec62c1421"
+hash = "75b6a2c894eb7dce473974369a2c90251a840248c1ec1bc0ed6d5d41f8d7d65b"
 
 [[files]]
 file = "kubejs/server_scripts/policy/native_material_cost_prewarm.js"
@@ -14133,10 +14925,6 @@ file = "kubejs/server_scripts/progression/21_rat_archeology.js"
 hash = "fdc1aa308eb829a1cbbdd9e407630258db8f646cef07b9df04bce4cbc8bb798e"
 
 [[files]]
-file = "kubejs/server_scripts/progression/22_fish_families.js"
-hash = "ca1cd94f303b1c98fa40c40f4d83ae715ee3144558c9d6bd5dfaf0c4641ee5c0"
-
-[[files]]
 file = "kubejs/server_scripts/progression/22_underwater_works.js"
 hash = "28cdd70f767357b469e1ff84a1b40b46fa9ceea12039c62dc6030c7544ed0b5d"
 
@@ -14170,7 +14958,7 @@ hash = "33bc29ead16aca1548e0ede4fbd68718da8e0976dcfedace328a4cf0b82c9518"
 
 [[files]]
 file = "kubejs/server_scripts/progression/60_aerospace.js"
-hash = "0e9c9752bedb66c56c9adaa10785a0daccdf53acb2bee6cdfe4f412de2ebeb1a"
+hash = "4c6b86452202ed1d0b65314c9025b10dd50865c04cc3ac9afeb6a1bdff6bbe91"
 
 [[files]]
 file = "kubejs/server_scripts/progression/70_transition_components.js"
@@ -14214,7 +15002,7 @@ hash = "73ca476ab0be149897415c33bf2e06e576b340e77c779ec4fa29bc7d56caa85c"
 
 [[files]]
 file = "kubejs/server_scripts/progression/86_dimension_transport.js"
-hash = "d5955aa511bbe919c565ccd7d7a425f046b3c05380116b66d1eb3640e4ad9798"
+hash = "7edec054079ffed795fecc9004382a9c3eda46b7800b3bdb9a218591e037a77a"
 
 [[files]]
 file = "kubejs/server_scripts/progression/assembly_lines.js"
@@ -14254,7 +15042,7 @@ hash = "3ea31e8bbe8dc2e98b874d982cbd7ff00521ebe51d6854d2c3ca79d140c2bf7b"
 
 [[files]]
 file = "kubejs/server_scripts/zz_recipe_clash_remediation.js"
-hash = "4d4b2cc2c598b6b30e4120e35812c28bcd75b1813414e26a13027482143d734b"
+hash = "9af8f610dd31e03a79253bb85b9c3897675c47a2257e0ae0f305d612310803d2"
 
 [[files]]
 file = "kubejs/startup_scripts/99_world_axioms.js"
@@ -14305,10 +15093,6 @@ file = "kubejs/startup_scripts/progression/20_transition_items.js"
 hash = "3adc9613d39f59591945b2aaebc6b51b7015369c0d31b65ef2ce8b75130af1c5"
 
 [[files]]
-file = "kubejs/startup_scripts/progression/22_fish_families.js"
-hash = "feada559e792c51a275b3a9e5cb21fbdb60578739fc765082ab581145889fe72"
-
-[[files]]
 file = "kubejs/startup_scripts/progression/aerospace_alloys.js"
 hash = "384079ceb6343cf3468c6fb28a5b01fae05b17cf40aa19082d62db992c4a5b51"
 
@@ -14330,12 +15114,12 @@ hash = "5858d796a1e23a1f564e1e380fdb03561b49724d294fa5b5a3c098ccfb08cdf2"
 
 [[files]]
 file = "mods/accelerated-rendering.pw.toml"
-hash = "24976f7ca7bd43a73fa4546def95312267f8d016ff836badb209f43c032cd097"
+hash = "ec3e6c2d212ba267eeb85cd3a5ba3880719b500e523c14081d17507a5d937771"
 metafile = true
 
 [[files]]
 file = "mods/advanced-chimneys.pw.toml"
-hash = "349a86502dca67bf96ce924c28ea6645a3e9d5673f1d46283558887d30704b7d"
+hash = "72d5700f6215ee470914eee18afc06dc19f9a24ff7524b1edc8e5da71d3b7035"
 metafile = true
 
 [[files]]
@@ -14350,7 +15134,7 @@ metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
-hash = "bd9d2555c8ce2d6dbd32a4ba7abb29def6a9baebf865e320399c5681dd2950d2"
+hash = "ade3b812d95faf58feb0b0f1d684a31708a60767f7056cfa48685dc8b72908aa"
 metafile = true
 
 [[files]]
@@ -14360,7 +15144,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "32cf4b9e9f90cb1ccdba20ff12179efa05f86b03de7f9ad59f8a99aad4ea4488"
+hash = "d54edbdabbcd3a293ff8fc006b6736fdfc6c1fe58da62165b17ad30e89084f74"
 metafile = true
 
 [[files]]
@@ -14375,7 +15159,7 @@ metafile = true
 
 [[files]]
 file = "mods/applied-energistics-2.pw.toml"
-hash = "0f4c2198603cd84a14dc6741729d0b0dcf509574776e620c36c3e7180082db32"
+hash = "837835bafefef1a9b4215bd05adb23a9f4d2d83602b432aa68f124023079c2b7"
 metafile = true
 
 [[files]]
@@ -14410,7 +15194,7 @@ metafile = true
 
 [[files]]
 file = "mods/artifacts.pw.toml"
-hash = "9224b29b7fc388a0a030f8a6e87b26b24ec73dbc853bcdd531a144ed8e59ccea"
+hash = "2f982c0cb4438a7a9e8506a44383cd051efefd342f3d339a4b3ef7077c34b2f3"
 metafile = true
 
 [[files]]
@@ -14420,192 +15204,192 @@ metafile = true
 
 [[files]]
 file = "mods/better-abyssal-city-0.1.0.jar"
-hash = "382556db04ca91f4c5ffe1fed1c45768e88f1909ace0c35b596673aed5212aa1"
+hash = "265bdc9ebc378286520ca7a2e8dc99ff8ec6c0ad046fb72234ebb92989123932"
 
 [[files]]
 file = "mods/better-bee-swarms-0.1.0.jar"
-hash = "718fe96c98bf4991c1a281709f02559a4a96aaf288b895a8cc9b18bea4842a6d"
+hash = "efeb7469e72513d2014820749f620f2d8d691c56fe0eb03733398d68c93e585e"
 
 [[files]]
 file = "mods/better-block-placement-preview-0.1.0.jar"
-hash = "3ccb4cfe4a79d3f16cb76119d0cb0480b0cf4f2cc40fae0d78d57113d24d6959"
+hash = "0aac873f74bc0d5268e6b668ac26ce0e1e61a039ddd36329c96cbbf126e91aa3"
 
 [[files]]
 file = "mods/better-bumblezone-crops-0.1.0.jar"
-hash = "6e8a897ef57d4cf7ed0fe6920e539874930f0c77aee52ea1cab74cca43ba8d76"
+hash = "354c60df9022058c62be8f430df59084dfb7cad9bbbe52a99009b933c6b73dfc"
 
 [[files]]
 file = "mods/better-cave-encounters-0.2.1.jar"
-hash = "97a21093647705910ddc5fc82c997151b2a92146572251e931e8402d57731ee1"
+hash = "5b7e4d960e076346eb8c3ef051eacb50f59ccf48f97efebfd17007734ac5dbcc"
 
 [[files]]
 file = "mods/better-celestial-events-0.1.0.jar"
-hash = "9174ad4ff4452c7f354a77cfeeb1fbc34a86e163fc3762fb0206bac6cbdd9aea"
+hash = "888960c82d1ed709947b2e45182d8366c0e53859388729469d50e3f0ec5b2945"
 
 [[files]]
 file = "mods/better-compat-fixes-0.1.9.jar"
-hash = "be7991bec297d6e0e76cd0d8ad54deb42e0813f7a5dbbcb78909e04eb9889a3a"
+hash = "b0514074d9fef0b3e5774f8dd17f37f442df93d1b039ab16f3186bef89b3eee2"
 
 [[files]]
 file = "mods/better-craftable-bouquets-0.1.0.jar"
-hash = "498fa08f8c65eb219e6011298b36be8d54d3f3f054ebdce89900792c4c50e63e"
+hash = "962651193f546db53bfe9ffe39827a571f4bfb657d72aa2154d65f76c459edda"
 
 [[files]]
 file = "mods/better-create-kinetic-loss-0.1.0.jar"
-hash = "6b783baccf65d9a7fd3584f5a6eaca64263c012fd483d76cfb5cb11c72756f21"
+hash = "b25554e34559e59dce5f9796570c3e15604b6f98596bbc344e6ff69d1cdf2629"
 
 [[files]]
 file = "mods/better-create-train-fuel-0.1.0.jar"
-hash = "7c2ba57f7728dd0481d95ae0284258cdcae0d9bede3581361a9a5724ef2b4e6c"
+hash = "cfffa21c5c414f1b914c69328f39fec8e8188b8bece496ea74e09ecc291c7a86"
 
 [[files]]
 file = "mods/better-deaths-door-1.0.0.jar"
-hash = "26a2abda5956c55e789e70e1923cd707c96ffb2b79a260cd9e5d56849e9f5488"
+hash = "0d870e9c8aaa50974ca1ab842de9ea51f1f67a1d1c334a059029973197c6d180"
 
 [[files]]
 file = "mods/better-dimension-fonts-1.0.0.jar"
-hash = "fa3526b7194a3d24e155437d0029e2264aec838a7416c1556937ba24fd9769f9"
+hash = "3dabceb4e66aeb09c7b8adf321bf49a67f9cdb218b0856ab57691542a8af5874"
 
 [[files]]
 file = "mods/better-discovery-guides-1.0.0.jar"
-hash = "880386e4f0b715c22a8bf8bdc2732f991f102fbae5819d87ce388a69bdebadec"
+hash = "0b62c10b10f269a238bdfb9020b0d0a4b01067df224d086d39a3d47a1b8f6da5"
 
 [[files]]
 file = "mods/better-drinking-water-1.1.0.jar"
-hash = "9621148bc76a3cfbd11d35c8de71398751e6ae70e06f549999e7efb528fa1a75"
+hash = "9cb44f46cb55385d76bec759ba644a07fb8ffec1a7e9fcd109051491474daeaf"
 
 [[files]]
 file = "mods/better-exploration-load-control-0.1.0.jar"
-hash = "b08bd69947c8d374608800b405f61a251c48495c93771f6d6576063d71f31412"
+hash = "06c2c35586f5029551bb20df1440b2d39ee1df2704fbcea2c98d64b2adde20ce"
 
 [[files]]
 file = "mods/better-gameplay-notices-1.0.1.jar"
-hash = "5f65e20fb1b24da8e9aae4dbb87da11f1760310cb969dc498732f79564c58615"
+hash = "403a1eff384a19dabd823c576562fc28cb67dd4dee32fd60b1924b2d06a8a767"
 
 [[files]]
 file = "mods/better-hexerei-dynamic-trees-1.0.1.jar"
-hash = "fc6892894a07aafd3e1777c2d4ef062963949597e53d984eb6284d945814694b"
+hash = "0cd844b8e977045b3297e54703078906ac749b78cb15b9faaafb2e7fc7c88386"
 
 [[files]]
 file = "mods/better-industrial-heat-0.1.0.jar"
-hash = "43f23924a6684621a6dd15b90fdadf7555baef0c517a2ce4df89d4e8687aaf10"
+hash = "c69a1967fc2a88de36cc20338e43da258631bab79e0dfbeaea76034a0d2d562a"
 
 [[files]]
 file = "mods/better-journal-inventory-0.1.0.jar"
-hash = "85bcf3a5ff4979ec5678b4643abc30492cc3d07552bb6c4b8a539c5cce123825"
+hash = "fa0b19d6d6b2f045dfb0de95a36a65122b7deb647f6de9c7b671d7b94de92719"
 
 [[files]]
 file = "mods/better-magic-chunk-anchors-0.1.0.jar"
-hash = "6faaf1df53b40d6f0cc0eeb4ca5ad2e00e7c80267d258fdf984892aaf390d628"
+hash = "21f874bf17168eecad9ebfd7704d6448de0590400e00846b558a6be8f6e12f38"
 
 [[files]]
 file = "mods/better-malum-dynamic-trees-1.0.1.jar"
-hash = "c026e7f5864af6be2ab2a1b747ce7b222adee677b81fcd27587d445a2a1e80ed"
+hash = "d2b63588fb22227927a481144de87e9ab248dd014c755cffd32ffb0c27c3b422"
 
 [[files]]
 file = "mods/better-manufacturing-0.1.0.jar"
-hash = "cbe0967290d83b74c11abc488d1d2bdb83d09a6056c0e317b99ae4bdb23b7871"
+hash = "c5b6ce8ba10e39f084ffc73f6252ad5344e9d973f2c74f60534ebab4efea9030"
 
 [[files]]
 file = "mods/better-mining-lamp-0.1.0.jar"
-hash = "1e7426ef2da3e518d1b8b9e22b655b3e54ba75d128445f903867707e5cc2ebe4"
+hash = "ae2c927577cf778425252984924e6bbb715153d28e846890654edcabd665c016"
 
 [[files]]
 file = "mods/better-oc2r-create-controls-0.1.0.jar"
-hash = "35f3d09242fabdcceba18defdc1b64982c384a42ce2aaa1e22732ba0bf8cb7e7"
+hash = "797de487fe1d09c37896dd48ab29553ae11d252203f9ea20f2ad3c41b7fe8d4e"
 
 [[files]]
 file = "mods/better-oc2r-wireless-messaging-1.0.0.jar"
-hash = "8d8b961e2a4121115eaf6fa7de64657e84b9f321ad5e9f8cf3c5def289641f1a"
+hash = "1205ba78ceca23823893764d7bd77d0f54cbf180fc977aa6e2d01d38caa0477f"
 
 [[files]]
 file = "mods/better-ore-geology-0.3.0.jar"
-hash = "e30277f3e00d14e93bec802db7339d4064a79e323905799dcd042643f966674a"
+hash = "dad903837d4689ebed13e8dabf8005d48ed556b1964a709aec59983bd4e2881f"
 
 [[files]]
 file = "mods/better-party.pw.toml"
-hash = "8b15a44dd9e21cf3ab0783ee1c7906d813e456dd5af8d319fab2c67adbbd8c7e"
+hash = "c1d9b1d603492c5f17ce629c3bf837b99fd72ff4f7c444631d0d7bdb9304dd6a"
 metafile = true
 
 [[files]]
 file = "mods/better-pillager-campaigns-0.5.4.jar"
-hash = "78894a033e5b2a89a24b5e75833ab7e84b1565a5ca6418c4c9345038aea98b01"
+hash = "5c4522ac91064fb85cd8c8659127bbb1d85d2b933ca9b1ae49d10c1570168677"
 
 [[files]]
 file = "mods/better-player-traces-0.1.0.jar"
-hash = "92a6262e7503996e3f20ee214b0bccefd2a797469a19e82f27d934bc18fa1c93"
+hash = "40cd8242c724b4c5c304e78812ad8ba07261b017e52f2d3f3918fe55e03bb180"
 
 [[files]]
 file = "mods/better-rail-beetle-0.1.0.jar"
-hash = "ad4ea3d68dfaf46979d7edd8b0614a3b5c126df9fc2cd2606aec2a8195be03ab"
+hash = "9ec6029b5829aa53b84043ccd94afa496c730716f35eb82da737a6a91126e0c6"
 
 [[files]]
 file = "mods/better-regolith-farming-0.1.0.jar"
-hash = "d8587eeff97e83c473035a20de6f962ab4000dcb3871658dd839922922f237b8"
+hash = "cef3345892b811b7f4d4d8d1af2396ae1bc7fafd7d5f989514cba1d1d0b5209e"
 
 [[files]]
 file = "mods/better-rehooked-grappling-0.1.0.jar"
-hash = "66f7cf42813064662abe2d9f124e68b360905ae895f42467a0e4384ccb6e1cb3"
+hash = "b5e1048ba77cca6ab435f4942b2ba7e64be3ea016950cb4e334f28aa450a5b91"
 
 [[files]]
 file = "mods/better-rpg-progression-1.0.1.jar"
-hash = "4d1fdd5b897673b700021537e1c388915cd4440ee82a1d1d8046390e74263fcb"
+hash = "215039b38ee5920fa37650ab2af28bf42ae70885cfc51f176390c02e6e919df7"
 
 [[files]]
 file = "mods/better-runtime-diagnostics-0.1.0.jar"
-hash = "7ead4928cc9749122537279245d5d553ab987dad274a6093b2ba0ab95b577a12"
+hash = "f175ea5f37a7ab3b43066e4ed89366a361eb2b22d20f0a882695a2d8ee432d5c"
 
 [[files]]
 file = "mods/better-seasonal-daylight-0.1.0.jar"
-hash = "ca90e43350c3a069d0f348b2656196280c1dc1976c2a9e1dbcb70c036a2476bf"
+hash = "ae636b34fef5b4c8396d1c8a91cbe4997eaecbb613d0ac460c4efc889c52d257"
 
 [[files]]
 file = "mods/better-seasonal-trees-0.1.0.jar"
-hash = "c580417e1a0503469407bd18cf24e1e1c018794a4fd736837123cf737768283f"
+hash = "2a11b091e96ffb6597a7378c5807db261f6723eadc17476adeb00c6d21105593"
 
 [[files]]
 file = "mods/better-spawns-1.0.0.jar"
-hash = "78937be6bbb0c2caff2b12c9f6f304538b80c625843079e8e57056c8ce710ff1"
+hash = "4ebf4de90ac579bdd296bb874f8a568181f09ad4a09c70be786514f7620bd997"
 
 [[files]]
 file = "mods/better-spicy-farmers-0.1.0.jar"
-hash = "31e24d846febfe9c6aae3bf07d0f2f90e55801f4cec58402f23e8b4e23fa659b"
+hash = "de2d3d504799cdc08626d4caeb7e8fe6b473b635548f50cf060468420a770157"
 
 [[files]]
 file = "mods/better-spirit-commerce-1.0.1.jar"
-hash = "49709c6b19148d440131616aea345ab1b0ed887ff031e369a5b40f3aee9ca263"
+hash = "8173d05f29d0ff488e3dcda2a7d97244bc45a74d200f94f83089ae1de22a7d39"
 
 [[files]]
 file = "mods/better-survival-hud-1.0.0.jar"
-hash = "d2f7d0eba79ee3063e34b827768380b01baad423d9382814f59ca904373278d5"
+hash = "a6bd9489dadce8912f686c9e19b3b83b86cb455f53de8fd5b721f403e327b5bc"
 
 [[files]]
 file = "mods/better-survival-physiology-0.1.1.jar"
-hash = "10f2890d001b3efcb23a1903d4513bdbfddb7997c5361ddf5bb921007a99c839"
+hash = "b479580c31d2687ea8b394374b0936a8b96c838efee8a81638e42601896df23d"
 
 [[files]]
 file = "mods/better-tinkers-loot-affixes-1.0.0.jar"
-hash = "bb9b833815b5df4e8996e558d960ceb784b9eedfcc7e355a39878a9ed0e5c5f5"
+hash = "71792e138af5adb30efffa284ea3bd4bb9438f350fe808b97f79e17661fa96d7"
 
 [[files]]
 file = "mods/better-village-fortifications-1.0.0.jar"
-hash = "c98060d4fa4a87d6e493f43c746ddd2d596e73fa34587fba64a56a352f691951"
+hash = "737d0620aaa04841a2e0102c450faf8c8163ccc926acedea6e2cb20e2c4af895"
 
 [[files]]
 file = "mods/better-weathering-offline-progress-0.1.0.jar"
-hash = "f2de77bf94f6fee72fd29a84ff90252601a830dacb017e821da759498bdd332e"
+hash = "132656c64858aa55b983d40e4cca8edc08036f99c6525f39bcf28413089f9fd5"
 
 [[files]]
 file = "mods/better-wild-fruit-trees-0.1.1.jar"
-hash = "df6809ed5b9ce05e5a29c9a3513012b72fc353104da74cb1d6555b5e840098c1"
+hash = "8291167faf49c2668e2ab29b0d7e4ab8ba6ce9006e018ecc3366309b9793bd4b"
 
 [[files]]
 file = "mods/better-wildfire-0.1.0.jar"
-hash = "8a67b4173b52d6a6ae8c182b92872d809d845ad08cc41611bb6b73389979454a"
+hash = "2442f3002aca99cc8feb2e7d725c716bda451bcd0f5737df3c35d1c3be158162"
 
 [[files]]
 file = "mods/better-world-management-0.1.0.jar"
-hash = "3e50f041a0902ec010a7419ae028510446c7b5b3a7c1f06eeec95b9d59447c80"
+hash = "687a1fda5813fbf22264d90f2e2a6484c41aedf6d6a22e8292108b8e8acf10de"
 
 [[files]]
 file = "mods/bettergrassify.pw.toml"
@@ -14614,7 +15398,7 @@ metafile = true
 
 [[files]]
 file = "mods/blood-magic.pw.toml"
-hash = "3b879bca4fd5bb5a90e9f0ce5d975c89f5676071997cb2e61383a40242fa0b3d"
+hash = "b9db465dc932e15bc8b652bb6b675f4b53abc12367eac2a451fc380008474663"
 metafile = true
 
 [[files]]
@@ -14648,28 +15432,23 @@ hash = "3b5e437ec22197c027495d620e4c5f564da76bef30da8fa21490bcac96a6c6e3"
 metafile = true
 
 [[files]]
-file = "mods/chunks-fade-in.pw.toml"
-hash = "5fa7c3048fd68a20646cdd49009f4d34ac61a8ec273e45b5e110e7ab891e844a"
-metafile = true
-
-[[files]]
 file = "mods/citadel.pw.toml"
 hash = "5a4b03567f23fe0aac7806bd7cc9734138bf5fc098e98c1bb552d5b288bef258"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "96204145e12506e0625d8b9bfa05aad54e9a62fd511bae39f0d57fcb5e39f4cc"
+hash = "d658d6e9437c3d7078f9d8bf3ae46e952990b198d278ce2b131f875e1ee5c296"
 metafile = true
 
 [[files]]
 file = "mods/cold-sweat.pw.toml"
-hash = "6485c6e5abfd83f8e71abe7fc68c6fd4c3e70c5e10ff03690955481c647bdea4"
+hash = "cbed2f3783d85583f12ab06b55a5c6c7bc76eaa67065f7071edb25430604c113"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "040855a4f760c0502d19076be5a40cdc555df6c988c104fa6990bd50aeb2f753"
+hash = "4af470bcda84c388b5f41fec4306410d4cd1826f0901f97877090231e2f6d0ec"
 metafile = true
 
 [[files]]
@@ -14699,7 +15478,7 @@ metafile = true
 
 [[files]]
 file = "mods/constructs-arsenal.pw.toml"
-hash = "3292d0eca52dcfc51d0662b842cf5e1920e7b12297a1a7ffb69271a7f3f6ede4"
+hash = "c280e0da062aee7fbd4f2fffcc651c78021423c37aa1206611c74d61373aba94"
 metafile = true
 
 [[files]]
@@ -14719,12 +15498,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-clockwork.pw.toml"
-hash = "07f0dc6cf4e33e032ca3f5a678dfdf669f6914033728ef9ad396eb1d0bf15215"
+hash = "218917ae5d902f2dd3a9b5dd91cfe584700ab946dfe56e9831d53ceb36cc28f3"
 metafile = true
 
 [[files]]
 file = "mods/create-creating-space.pw.toml"
-hash = "a19a1352ab8936483bf0bf5376ff284e5320d63a8698519b41de37294dc1b5bf"
+hash = "e4288d94bcec30c27c3659575313cf997f56d23d7749550d894321565f58d9c0"
 metafile = true
 
 [[files]]
@@ -14754,7 +15533,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "23ee78721a3b10820048c827c4fdc2be3275c8f79463a8bc8e90096af2640654"
+hash = "c4f845dcc7d28b16f4dcb9c501c2266d36d90bd312f022f93925c061fde5756d"
 metafile = true
 
 [[files]]
@@ -14769,7 +15548,7 @@ metafile = true
 
 [[files]]
 file = "mods/dawn-of-time.pw.toml"
-hash = "b47ea19b5671d0d6c9b6bd3fbefd25aae11ddae2a909d1bf6e6f772104ea89ca"
+hash = "845504d6e3bc8fbf5536b88265b412a2b8b3fb54353d19011eabff0cd16b3000"
 metafile = true
 
 [[files]]
@@ -14779,7 +15558,7 @@ metafile = true
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
-hash = "6a18fc39dbe317dcdba9aac9d5457e1bb2aa6decf77a6f4d6e67d7fbff0831d0"
+hash = "f51610f852866800c995ec6ac2d094fab0b6af9ee9efb00d8a33b614c6eae80c"
 metafile = true
 
 [[files]]
@@ -14819,12 +15598,12 @@ metafile = true
 
 [[files]]
 file = "mods/dynamiclights-reforged.pw.toml"
-hash = "8f2270a50a633db681826cbfb691e6efdb25e1e0c4702125c13d525b52fe229f"
+hash = "c5508d0566ce4b16b24d8cb9504e9d18bae75b15e11bbc80125ab151d7b73a18"
 metafile = true
 
 [[files]]
 file = "mods/dynamictrees.pw.toml"
-hash = "50ab145ed9bc4fcf6da3e7766beee6059ac2710e6babb172e18e68cd6d9e509d"
+hash = "b299c3a87b88255dcdc93723d729dac99709d39fdaeecb81396b8788e9b4569b"
 metafile = true
 
 [[files]]
@@ -14869,7 +15648,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "527ad79a0087c1a8d1a583c541c8a09b2ce30f5c2b172843b56ef02c53bfdcd3"
+hash = "063b40d70a0457f96aae79de7768abd88c42395e655541630b6f495bb1296794"
 metafile = true
 
 [[files]]
@@ -14885,11 +15664,6 @@ metafile = true
 [[files]]
 file = "mods/epic-fight-tinker-compat.pw.toml"
 hash = "362c03811c548b379126af4943dfb1ffd265a6fe8272ee7508f810717d48552b"
-metafile = true
-
-[[files]]
-file = "mods/epic-parcool.pw.toml"
-hash = "897dc7223fdba0bc0227716fb78de3c874ffe047083fb6dbd9feac0fe647edd7"
 metafile = true
 
 [[files]]
@@ -14923,13 +15697,18 @@ hash = "f3f87cf17a1e93a765ad23d551fbbae51c2b2059af41d7e25f6bff4cf6618cc5"
 metafile = true
 
 [[files]]
+file = "mods/fancy-tab-sections.pw.toml"
+hash = "f99fe972a149f25225bce89250ee0c44ee40ddf592f4c69e46250c8a142f70fe"
+metafile = true
+
+[[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "90891e466f3793b8555b147b7d61971f6143783f311cedc427a2185e6daacc81"
+hash = "1c0692e461dc65a0f44e979b400dcead25e4b283f8ce504fab95a146fce341cd"
 metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "21ba13b128e773c2b603af4f9142975a6059affb5b2241c9db69943c3e7aabf6"
+hash = "349c06c50fa315e9eb618d115f7d1391062706021c645e14f86afae3109d4662"
 metafile = true
 
 [[files]]
@@ -14964,7 +15743,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgeendertech.pw.toml"
-hash = "3223dbaa5377e7d683cbe96e6802cd8b6bb3b541304a5576bf844eda2f33bc46"
+hash = "2b2923aba07dcf84f0f31d78442cb95f5dd924e787e204490fa5dc8391b1b346"
 metafile = true
 
 [[files]]
@@ -14979,7 +15758,7 @@ metafile = true
 
 [[files]]
 file = "mods/fowlplay.pw.toml"
-hash = "9de74ef9a2a047121bd2ead91fff43af9390f74b0205fa942693af37b8351622"
+hash = "c03a09d1d5199f94554deb181d0bdf8f8ee906b74dd964d200b8bf22acf1288d"
 metafile = true
 
 [[files]]
@@ -14994,7 +15773,7 @@ metafile = true
 
 [[files]]
 file = "mods/fruits-delight.pw.toml"
-hash = "8b4d4f87a45907749c6c901e92891ba7501ffe7b36d9bb335696a841d290b2e8"
+hash = "5bd2a289d7e9331b32376762c2610fb29d435d049770ac9c07a5871d149afbae"
 metafile = true
 
 [[files]]
@@ -15009,7 +15788,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "8f1af185eaf7a3451f710eeb9a762857b12ecbb3bff77043fa96c3c310a27621"
+hash = "afdd446c9508667572f3bd77c1610c3a36dec4440c994eed2d169f6675699d6c"
 metafile = true
 
 [[files]]
@@ -15019,12 +15798,12 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "898fd2704dd260ae8f3dc20b4416439751f0a9e76367c4f0bbdac886b6987802"
+hash = "b855f143da40d3975a390e76987a55c2ad307b5014208238bded1385bef3268c"
 metafile = true
 
 [[files]]
 file = "mods/genetic-animals.pw.toml"
-hash = "6620e4c841843656716df4e32d90240ad8d2e496457c4e4635f9bcde836ad23f"
+hash = "8e43c44787e7b411e814edb85eacfce4167388a49aecaa3178d071d709b1d253"
 metafile = true
 
 [[files]]
@@ -15044,12 +15823,12 @@ metafile = true
 
 [[files]]
 file = "mods/goety.pw.toml"
-hash = "605ab3ce79d289cba6892615e2f82ba55682116c415053a2c3b226b336878b59"
+hash = "6d8d703a921e2ed10d73b6a0b2fde17fb606fa69fcf8de4b289428070ef01661"
 metafile = true
 
 [[files]]
 file = "mods/guard-villagers.pw.toml"
-hash = "cfd6e4b9eb13eb30b49a629c7ed92e87d16b700589e95af795e9a7bfe2854998"
+hash = "5a0d060a61b2d1eb05c73d66415841c2b6b00e577c1f5932512053e6fdf43917"
 metafile = true
 
 [[files]]
@@ -15089,7 +15868,7 @@ metafile = true
 
 [[files]]
 file = "mods/in-control.pw.toml"
-hash = "76f540bbde11b99c21e9edab6688b62138bd630dcf758251f4ea543619dc7e86"
+hash = "07d854b60ca2faacc3133e26f89d427e4b68fa27e802db7b16ff7819aebe9ac1"
 metafile = true
 
 [[files]]
@@ -15099,12 +15878,12 @@ metafile = true
 
 [[files]]
 file = "mods/it-takes-a-pillage.pw.toml"
-hash = "df7b7df68af83378b61168f2451154447d813001f4a46cfa2dcee69e6d87fd7f"
+hash = "37718a878020b4df7bc5962771d7e58be2dc757c077dcd05dfc5a285fa4f8290"
 metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "2ec43d88a80ffb1f254c8acfb914638dde45c723399a3df32def2d178c4fb5b0"
+hash = "bc4fd5133b5fe416def40e66fcaf4fceaf97ebb2182481b4997689233f82d9c7"
 metafile = true
 
 [[files]]
@@ -15119,12 +15898,17 @@ metafile = true
 
 [[files]]
 file = "mods/kaleidoscope-cookery.pw.toml"
-hash = "9f4f953509a94b3040299fc1ed619e960e346b7a460f2191073d589ad16d7fce"
+hash = "77a71a24d6d9cc07bf882b19506e7a3d6fb6c3c607eeeda14ded3c6f49051a5a"
 metafile = true
 
 [[files]]
 file = "mods/keepcuriosinventory.pw.toml"
 hash = "1a72045b2b3de318165a09a322b02f20eb4d1b6d3290b87c40899d0f02d5dc5a"
+metafile = true
+
+[[files]]
+file = "mods/kelvin-vs.pw.toml"
+hash = "2e044c5679d9c5e9112b8567069f6c8bd180d32743067c96348ffcda6d66b964"
 metafile = true
 
 [[files]]
@@ -15134,12 +15918,12 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "1678327ac50408273c1828b631929128d3fdfd54cda7b2e823ce9352495a68ff"
+hash = "9f9711d67d906fd15153085849669ea6f4ccac382eaece652a8a5f12cbcb1c6c"
 metafile = true
 
 [[files]]
 file = "mods/kubejs-addon-blood-magic.pw.toml"
-hash = "a8741233d9aaf6e45488a35bf77770646137e4502e558806debe2b754e0edb42"
+hash = "2df4577f07b3ba7115cd8371a7839af573c43c04ba7d2ebdd085f018fbf9f83c"
 metafile = true
 
 [[files]]
@@ -15154,7 +15938,12 @@ metafile = true
 
 [[files]]
 file = "mods/large-ore-deposits.pw.toml"
-hash = "065f6fc2822830e063b6839ca6df52a341a2543e43b3256c743e7fa13e9367ae"
+hash = "b6c4644221c62b5ef5007a8b458c24e7aea57ae6503e29dcc312ab8b957b2d76"
+metafile = true
+
+[[files]]
+file = "mods/libtooltips.pw.toml"
+hash = "cec7e2ab0125eab644e1d8561dd4c766e9a09bd98d6843fc9fcf414acd35fee3"
 metafile = true
 
 [[files]]
@@ -15164,7 +15953,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "1d623ba29fcb52d5db733af383a13273792ac3dc1ac7a8f9e3f58a17ae1bc2c7"
+hash = "be2898a941566e0de7efa048536aadebf24b4bd15533b4a9b671cd0bedb68a3a"
 metafile = true
 
 [[files]]
@@ -15204,7 +15993,7 @@ metafile = true
 
 [[files]]
 file = "mods/mantle.pw.toml"
-hash = "6164ce697ea02e49911afd5666dcb1d5f83ed0fff9b290def0a7a7c440c1c39b"
+hash = "87794d8ea2eefedf0c045fdfc9bb70b97f2b40130b95e61af773dfbbcd4205a1"
 metafile = true
 
 [[files]]
@@ -15218,18 +16007,18 @@ hash = "0b9cc190139b0eb2d5f0153f05717ed53edd499ad2a3eeee99ea75d22fd0ef1c"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "03a5bb8a837798f5d7e061dfd45ab73b497d5c101970923bbdcf1bf1f48c0e96"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
-hash = "c74d4384dfc749a8172a8c6f69f9cd2ebbba56afed4e5b7cbbf459b30c90d17b"
+hash = "9e8fba78a17a6da29b34fd576270a305edf567a0b8de316e27d0157add52ac99"
 metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
 hash = "80124bd3e7bc9917e41ee22534baddfd0578f1cad90906e4c5f0c8966ce1367a"
-metafile = true
-
-[[files]]
-file = "mods/more-artifacts.pw.toml"
-hash = "a0841f01b7ec14e64cc3d65948bab6de3a59d2efa92c0ef3ee43d512f05c12ea"
 metafile = true
 
 [[files]]
@@ -15274,12 +16063,12 @@ metafile = true
 
 [[files]]
 file = "mods/oc2r.pw.toml"
-hash = "8e3834e431956cc612e45943355764e970f237d6222dbfa6632c1273d05726b9"
+hash = "f022a349f2f90e0dabf6f402c14a49caea4f449305b8ab186504ccf2cb8cbc0a"
 metafile = true
 
 [[files]]
 file = "mods/occultism.pw.toml"
-hash = "173bfdd9a39233cbbcfca3db2e55291a8da1949ca35b059ef64c48ba90e4cf5b"
+hash = "ee562f88df4b86480af109887921f13fdbca9bbf89b7f590c43be41448d77117"
 metafile = true
 
 [[files]]
@@ -15289,12 +16078,12 @@ metafile = true
 
 [[files]]
 file = "mods/parcool.pw.toml"
-hash = "559f891c6a4195cf8b23f98b5b1044f7f56647fa7546fb07a198a59f34f22c07"
+hash = "5a4fb93c7658da86e0386ccda15ad1a086585cccd9f98167d19a058d104cef05"
 metafile = true
 
 [[files]]
 file = "mods/particular-reforged.pw.toml"
-hash = "b833da79546d4561fab1708f0451dce08f8714c1d63b5981ea3b6751bc35814c"
+hash = "d842de37ab38336f27f31335c1b9cddf3dc824407c408a6fd8b2ead22ff70220"
 metafile = true
 
 [[files]]
@@ -15304,7 +16093,7 @@ metafile = true
 
 [[files]]
 file = "mods/ping-wheel.pw.toml"
-hash = "c2c97ca62b3b9b141c6f3be96768e17f184fd16cf55ebf7ef7e60f988f6bd680"
+hash = "6d01bc9f8f0b705c9d8a8020849393145648602dd2bfb2dbc28b36d965a16a5a"
 metafile = true
 
 [[files]]
@@ -15324,12 +16113,12 @@ metafile = true
 
 [[files]]
 file = "mods/pneumaticcraft-repressurized.pw.toml"
-hash = "62f429f37e8e20637dd5ca5479045fd6831d5b65bcfe3c49cc5a4c6eaf9eb540"
+hash = "7d4b10ac67c1287c3cfdc5dcb35f159556cfd01350315cddf81779b2796ac249"
 metafile = true
 
 [[files]]
 file = "mods/pollution-of-the-realms.pw.toml"
-hash = "9ea9ca6ec940bf69bd4896538bdc19dd17a623d70abfdae6946c4383258fd61b"
+hash = "eae2ce56f4b4c446977cb494d0cb775d3fb31a20a511aa5a1b409c1fdf2bb547"
 metafile = true
 
 [[files]]
@@ -15344,7 +16133,7 @@ metafile = true
 
 [[files]]
 file = "mods/power-grid.pw.toml"
-hash = "f04f4da5a3f0fe80638b7e64ec4406815b689772615c2f9535251a11545cc9cb"
+hash = "5e7783db288c3031b67928bed50ac2c0743f98802d0162b21b2aabb0d3961d74"
 metafile = true
 
 [[files]]
@@ -15434,7 +16223,7 @@ metafile = true
 
 [[files]]
 file = "mods/scalable-tnt-0.1.0.jar"
-hash = "bc2f543f78eeeef424b548a8a9d97808cb753852578700792d2b6442d72f2fc2"
+hash = "906fae30d4898a50ac65fa14b3b1fd4d83f28ba0945db92c98df657992046819"
 
 [[files]]
 file = "mods/searchables.pw.toml"
@@ -15443,7 +16232,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "2720aee58db6299559f89ea9dc8b1d573b8324f2b4af1e594c5239607585487b"
+hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
 metafile = true
 
 [[files]]
@@ -15453,7 +16242,7 @@ metafile = true
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
-hash = "21a65898c3292880bf020c3c7e1e9da3e3725b046625d24cb5e0742d342621a0"
+hash = "faa9f1ca876873f4b68a9ce423013e68fb51328ba4b7068cca6fe93794f67569"
 metafile = true
 
 [[files]]
@@ -15463,22 +16252,22 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-options-api.pw.toml"
-hash = "5240c62752415b5d66d4beffec4fe98c253eba8ebcbb2a5c1097fc3ad3de0b00"
+hash = "8b3daec44af8dfea2bd12ac08289bec35c6859fbc6fd9c72e251f1f1d52d9702"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "2561f8494640e66d11d22fa064a9ef9eff44d4e2a614ead87ad6c5ed887383c6"
+hash = "083c82131c5d1fb03b86557ea966cef59e5639eeacfd7e0725deb4ed9db601c9"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "228b67d1e0c562f646503405e0494df09f13f25e5df307876a85064efb85103d"
+hash = "a32c44d4d4236ab91b2ad6184057abc1df6945679ea5ed93b2bd28b80b74b4c9"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "35fe64d1a9a23a8a5c6731bbba6d04bdf410f81bc237268118e69e73e4fc4cf5"
+hash = "b4e1d6a330d32a770d6e909a1d143123b95a59010ca884a5d1754cbd144a0aac"
 metafile = true
 
 [[files]]
@@ -15503,12 +16292,12 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "66cfe773f8a9bfb1487976bb249c1596c4c76751aa1b177c8c40479457a25460"
+hash = "12aac4a9b0d52514db301324b7d0a632679aa8d7ef0849e1372fecc01054f9ae"
 metafile = true
 
 [[files]]
 file = "mods/structure-generation-improver-sgi-foundations.pw.toml"
-hash = "ff30b13cf09e5b28c87dd95df09967a59bfa6df7838cea65702d243c08df162d"
+hash = "404f7c830fde50b68426da8ce0d42d15722349674e2282dc1eaa97b281c2a6e5"
 metafile = true
 
 [[files]]
@@ -15518,17 +16307,17 @@ metafile = true
 
 [[files]]
 file = "mods/subterranean-wilderness-revival.pw.toml"
-hash = "bede157100edc1fc5a113fd6a19412bf5a72d72ed8fd414c6b85820f42b8be5b"
+hash = "dd507b622959c45bc5b0577ce41d901d8a5bb411584fca4de829f08f360c4c4c"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "148bc9c5989ac676d91b6f07a5e871d7b5d11c1b7b46fe30c3894c1512069a88"
+hash = "b686aa66797d05d76a8669099eb24a90630c32af39012ee50b86f1942b797eb9"
 metafile = true
 
 [[files]]
 file = "mods/tacz-turrets.pw.toml"
-hash = "a560daed4432ee7da7bc27cac1c54aa64a322e13c48fc0483a3ec9d0c9e22cae"
+hash = "4e5ba448997276ab8b511a2d50be189893ad9741d6c3f42b7d27c41680ede5d9"
 metafile = true
 
 [[files]]
@@ -15553,12 +16342,12 @@ metafile = true
 
 [[files]]
 file = "mods/the-bumblezone.pw.toml"
-hash = "d26035fd302a32b7edff0b9dd22c78650e82f4f4f2682ca2992c4f6ca8f7744c"
+hash = "23b27f2141b4c6495b8f6fef337697c5b63ae11912b0cd521b07659084ee22fc"
 metafile = true
 
 [[files]]
 file = "mods/the-deep-void.pw.toml"
-hash = "e1167f93270b84ac441a87b8eefa87043ec2e050c5eb64104eb89a2ffa76efcc"
+hash = "df8618aab2d88b806b38c84b87815661cf95567688fef3341068ed302eb4f158"
 metafile = true
 
 [[files]]
@@ -15568,7 +16357,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-one-probe.pw.toml"
-hash = "14fae398a2c37d3ff4c37058a4841449b4275071fa31ebb416a7a5d4986a6dbf"
+hash = "3a2f48a5e1aacccadd867a6c19241e2e4741acaad61323014d30d00b278cdde6"
 metafile = true
 
 [[files]]
@@ -15583,7 +16372,7 @@ metafile = true
 
 [[files]]
 file = "mods/timeless-and-classics-zero.pw.toml"
-hash = "8a075e55a4f27c8ff9ba92f99f09ba4598c9195e69a839d240e81225fdf88509"
+hash = "9bfaf7f4d2a7440218859c5173f1b8a6e67751e3dc48eae3fc2f45bfdd756308"
 metafile = true
 
 [[files]]
@@ -15593,22 +16382,22 @@ metafile = true
 
 [[files]]
 file = "mods/tinkers-battle-spades.pw.toml"
-hash = "f610fd7127b1aff5c0b72b8e3c166567b446f3497a265059bba6ed334fc84914"
+hash = "50820e3a064a2a7bc6a09c7001a3cd9498e0b8bf8bb24338613cf17f20607731"
 metafile = true
 
 [[files]]
 file = "mods/tinkers-construct-additional-weaponry.pw.toml"
-hash = "7d3e6c1d13f81b3c7d7ae7d468d8380761137a3a24cb9e1211bec983492106f6"
+hash = "0f24d1c7c5336a470c8b42b1de3f992c38f03facf73c3d76012f423397f6b321"
 metafile = true
 
 [[files]]
 file = "mods/tinkers-construct.pw.toml"
-hash = "74a64acbd2275c16e47fb17e74bcd431779674cefa1f54f67f15b4d9b955aec7"
+hash = "170b813fb73ae1f8113e5c47dc2d76e842e1f4b0c1d7bf20e99f0485e12a86ee"
 metafile = true
 
 [[files]]
 file = "mods/tinkers-katanas.pw.toml"
-hash = "2c38846da17ae4e073cc30fa105501a635ed5ed7c0704b49b415f33253d7f3fa"
+hash = "2e9c47ba2106574130bf906210bf769440d2c568fce91507504c1deaa367a680"
 metafile = true
 
 [[files]]
@@ -15623,12 +16412,12 @@ metafile = true
 
 [[files]]
 file = "mods/tinkers-things-json.pw.toml"
-hash = "1082239757f2e02aa88b740e01dd289db31a30bbe16d84fae45f97cf0db14e6f"
+hash = "89f28f6668edc5ffd24b05ba736943ee2d92e0c49ad3ea9421c217464746640a"
 metafile = true
 
 [[files]]
 file = "mods/tinkers-weaponry.pw.toml"
-hash = "40e6ec637ce752d74bc4510ddb1578a1dcd21bd7792b135c568dd7e925f4019a"
+hash = "56f9718c236689effe97734095684ae5e4060e61cf07b65610c956ea5683ebfe"
 metafile = true
 
 [[files]]
@@ -15662,8 +16451,13 @@ hash = "97e78254f2db3f32811b04cafd138df7e64a0da0a9b2812f7573ace98e6f837f"
 metafile = true
 
 [[files]]
+file = "mods/txnilib.pw.toml"
+hash = "f363491c0e81f6b11d853e997d86da256e5e3c58fdd668badc326870d5857f9e"
+metafile = true
+
+[[files]]
 file = "mods/ubes-delight.pw.toml"
-hash = "5e480331ef0c5b30daaebfb73500f6f31be7f95579442b8834fc3a70c31bc439"
+hash = "cfb28b228cc381e7a38c5c09b8729317a711a0a3d112f2259f921389ef28db3c"
 metafile = true
 
 [[files]]
@@ -15702,6 +16496,11 @@ hash = "4ded4d3aef90c90d3004fbb73ba363322bb74da6458cba65604e9ae0fe52a67a"
 metafile = true
 
 [[files]]
+file = "mods/wds-selling-bin.pw.toml"
+hash = "241c39ef1af3be5df40da364df5ca33d3a9f3f157d5c998e0e5bce8bf977911a"
+metafile = true
+
+[[files]]
 file = "mods/weapons-of-miracles.pw.toml"
 hash = "d442ef0ea45c8fd312da3d22a9450853d8c92048b2a468e47ec40e7f806090f3"
 metafile = true
@@ -15728,7 +16527,7 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-better-caves.pw.toml"
-hash = "6ac9a79d2b09bbe053a6dbc2ca4a7b31fb15d0a3984b5609cad6d6bdb9a2a42f"
+hash = "413a09dad105eeeb6137889be6e225ccd63e25bdc1995ef7745851f053c28c72"
 metafile = true
 
 [[files]]
@@ -15738,7 +16537,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "95334a7d50dbcf591a2f3d65b596b0110f78a5b1392f5c911cc18d8b3c3f6994"
+hash = "16b4f83b2621dec157c8b109e291e5c0d65c337ec5858d4b5ba22a01b1dff5a1"
 
 [[files]]
 file = "recipe-policies.yml"
@@ -15802,11 +16601,11 @@ hash = "f6f084ae1df2f43e4a0e70b7d361ea766a0db9be9429ef43614d3d1ad8c20be4"
 
 [[files]]
 file = "shaderpacks/Mellow-v3.5.zip"
-hash = "3b0c94cce8ea9cb53a962dd6df3871e7032a3b4273652bdfb3c3f065fa4b2f32"
+hash = "f45b01c31a3ee319e0f508df953cd74daced3f6caff4d2785182b0c659fab207"
 
 [[files]]
 file = "shaderpacks/Mellow-v3.5.zip.txt"
-hash = "9e01e15bee77674f6b5ebfa35c8a4bbd5efdcb69a611b6fd0d9ac7df2a2092cf"
+hash = "740ab96c8c72289051d824b2d7aa52d1fdd0be7510cd1f1b1436c52b78dfeaf4"
 
 [[files]]
 file = "tacz/applied-armorer.pw.toml"
@@ -15815,7 +16614,7 @@ metafile = true
 
 [[files]]
 file = "tacz/create-armorer.pw.toml"
-hash = "17eb2a1bee7d35971c16b7f78d51d447a10ab3a349a5b1704639cbffb72daeb0"
+hash = "879b9f9a796decf0fce97e234931e0ec7cab8519f969390f10df36388feb1642"
 metafile = true
 
 [[files]]

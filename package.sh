@@ -2,7 +2,7 @@
 set -euo pipefail
 ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 MC_VERSION=1.20.1
-FORGE_VERSION=47.4.22
+FORGE_VERSION=47.4.29
 FORGE_COORD="$MC_VERSION-$FORGE_VERSION"
 fail() { printf 'package failed: %s\n' "$*" >&2; exit 1; }
 
@@ -30,7 +30,7 @@ resolve_artifacts() {
   python3 - "$manifest_root" "$1" "$2" "$cache_root" <<'PY'
 import fcntl, fnmatch, hashlib, os, pathlib, shutil, sys, tempfile, tomllib, urllib.request
 root, target, side, cache_root = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2]), sys.argv[3], pathlib.Path(sys.argv[4]).expanduser()
-client_only = ('ambientsounds*','bettergrassify*','configured*','controlling*','DistantHorizons*','embeddium*','entityculling*','hold-my-items*','mouse-tweaks*','no-more-popups*','no-recipe-book*','oculus*','presence-footsteps*','shoulder-surfing*','sound-physics*','the-one-probe*','true-darkness*','darkness*')
+client_only = ('ambientsounds*','bettergrassify*','configured*','controlling*','embeddium*','entityculling*','hold-my-items*','mouse-tweaks*','no-more-popups*','no-recipe-book*','oculus*','presence-footsteps*','shoulder-surfing*','sound-physics*','the-one-probe*','true-darkness*','darkness*')
 stats = {'hits': 0, 'downloads': 0, 'uncached': 0}
 
 def new_hasher(algorithm, manifest):
@@ -147,8 +147,8 @@ stage_side() {
   resolve_artifacts "$target" "$side"
 }
 
-# The original Epic ParCool and VS binaries must be resolved on BOTH sides.
-# Better Compat Fixes owns the Mixin cancellation, never a third-party JAR edit.
+# Native ParCool and stock VS must resolve on BOTH sides, without Epic ParCool.
+# Better Compat Fixes owns the VS Mixin cancellation, never a third-party JAR edit.
 verify_upstream_interfaces() {
   python3 -B - "$ROOT" "$1" "$2" <<'PY'
 import hashlib, json, pathlib, sys, tomllib, zipfile
@@ -157,15 +157,20 @@ def require(condition, reason):
     if not condition:
         raise SystemExit('original interface mods contract: ' + reason)
 rows = (
-    ('epic-parcool.pw.toml', 'epic x parcool-forge-20.12.0.1-1.20.1.jar',
-     'd38194b73c91e5af84ef28a7a07e0eb4340ef76d',
-     '775066b30d2ce573c9230dc019b26ba42c4a21a4806d626424555962cbfbf6ca', 1259252, 6870242),
+    ('parcool.pw.toml', 'ParCool-1.20.1-4.0.2.0.jar',
+     '41c6c1942042076368661fdae8aa6a64641563f5',
+     'b7bea183d472a36d8a99a55574240a0179f168fb01eb0cf4cb75b28078ecb5cd', 482378, 9415747),
     ('valkyrien-skies.pw.toml', 'valkyrienskies-120-2.4.11.jar',
      'bd3478fcd43d4168950dfa7e77188d7bb12fd43e',
      'f99f24de62015451a047f90484cf9d25970cac350105b581c22b2d5247ebfd53', 258371, 7906689),
 )
 require(not list((root / 'mods').glob('*-bc-interface.*.jar')), 'derived upstream JAR remains in source mods')
 require(not list((server / 'mods').glob('*-bc-interface.*.jar')), 'derived upstream JAR remains on server')
+require(not (root / 'mods/epic-parcool.pw.toml').exists(), 'obsolete Epic ParCool descriptor')
+for folder in (root / 'mods', server / 'mods'):
+    for jar in folder.glob('*.jar'):
+        with zipfile.ZipFile(jar) as binary:
+            require('mixins.epicparcool.json' not in binary.namelist(), f'Epic ParCool in {folder}: {jar.name}')
 provider = root / 'mods/better-compat-fixes-0.1.9.jar'
 require(provider.is_file(), 'source-owned compatibility provider missing')
 with zipfile.ZipFile(provider) as archive:
@@ -177,6 +182,8 @@ with zipfile.ZipFile(provider) as archive:
 with zipfile.ZipFile(client) as archive:
     manifest = json.loads(archive.read('manifest.json'))
     lock = json.loads(archive.read('better-content-artifacts.json'))
+    require(not any(entry.get('projectID') == 1259252 for entry in manifest['files']), 'Epic ParCool in manifest')
+    require(not any(entry.get('project_id') == 1259252 for entry in lock['artifacts']), 'Epic ParCool in lock')
     for descriptor, name, sha1, sha256, project, file in rows:
         original = tomllib.loads((root / 'mods' / descriptor).read_text())
         require(original['side'] == 'both' and original['filename'] == name, f'not both sides: {name}')
@@ -294,7 +301,7 @@ with zipfile.ZipFile(output, 'a', compression=zipfile.ZIP_DEFLATED) as archive:
     archive.writestr('better-content-artifacts.json', json.dumps({'schema': 'bc.client_artifacts.v1', 'artifacts': artifacts}, indent=2))
 PY
   stage_side server "$stage"
-  verify_upstream_interfaces "$client_dir/better-content.zip" "$stage" || fail 'original Epic ParCool / VS compatibility contract failed'
+  verify_upstream_interfaces "$client_dir/better-content.zip" "$stage" || fail 'native ParCool / VS compatibility contract failed'
   install_server "$stage" false production 25565
   cat > "$stage/SERVER_README.txt" <<'TXT'
 Better Content server distribution

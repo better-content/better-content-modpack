@@ -59,6 +59,27 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "name": "better_content:f_field_0",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:canned_beef",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:potato_crisps",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:iguana_on_stick",
+          "weight": 1
+        }
+      ]
     }
   ]
 }

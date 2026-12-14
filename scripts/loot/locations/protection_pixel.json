@@ -1,0 +1,48 @@
+{
+  "protection_pixel:chests/plateloottable": {
+    "kind": "injection",
+    "native": "protection-pixel.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 2},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "protection_pixel:brassarmorplate",
+              "weight": 29,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "protection_pixel:ironarmorplate",
+              "weight": 70,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "protection_pixel:alloyarmorplate",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "protection_pixel:armorplatekit",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "protection_pixel:equipmentkit",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "protection_pixel:chests/plateloottable"
+    }
+  }
+}

@@ -1,13 +1,13 @@
 name = "Structure Generation Improver (SGI: Foundations!)"
-filename = "structure_generation_improver-1.0.3-forge-1.20.1.jar"
+filename = "structure_generation_improver-1.1.0-forge-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e41b8b983d60b4ef484a1779b95f7d8a93e623a8"
+hash = "8f6785344a1bfb9527578ad2a9425e0e23578889"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8102460
+file-id = 9681427
 project-id = 1473087

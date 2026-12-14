@@ -1,13 +1,13 @@
 name = "The One Probe"
-filename = "theoneprobe-1.20.1-10.0.4.jar"
+filename = "theoneprobe-1.20.1-10.0.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e89095b9dce0aff74dc9c9677305cbcfae901249"
+hash = "baf5f329d358d9d9d8b5ed1ae1fee73c8894080b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8856919
+file-id = 10078620
 project-id = 245211

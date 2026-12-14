@@ -1,0 +1,36 @@
+{
+  "ubesdelight:chests/ud_village_plains_house": {
+    "kind": "injection",
+    "native": "ubes-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "ubesdelight:ube"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "ubesdelight:garlic"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "ubesdelight:ginger"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1.0, "max": 3.0, "type": "minecraft:uniform"}}],
+              "name": "ubesdelight:lemongrass_seeds"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

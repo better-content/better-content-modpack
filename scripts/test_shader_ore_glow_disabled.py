@@ -2,6 +2,7 @@
 """Check the shipped Mellow default and its ore lighting policy."""
 import hashlib
 from pathlib import Path
+import re
 import tomllib
 import unittest
 from zipfile import ZipFile
@@ -36,6 +37,27 @@ class OreGlowDisabledTests(unittest.TestCase):
             self.assertRegex(program, r'#if [^\n]+!defined MELLOW_PARTICLE_PASS\)\s+'
                                       r'if \(transition_to_dh\(PlayerPos, false, Dither\)\) \{\s+'
                                       r'discard;\s+\}\s+#endif')
+
+    def test_mellow_uses_stock_dh_transition(self):
+        # Mellow 3.5 embeds the shared helper in each of these fragment programs.
+        stock = ('bool transition_to_dh(vec3 PlayerPos, const bool IsDHPass, float Dither) { '
+                 'float Bias = float(IsDHPass) * far / 32; float Fade = Dither * 8; '
+                 'return length(PlayerPos) > far - DH_CUTOFF - Bias + Fade; }')
+        programs = ('dh_terrain', 'dh_water', 'gbuffers_terrain', 'gbuffers_water',
+                    'gbuffers_entities', 'gbuffers_textured_lit', 'clrwl_gbuffers')
+        with ZipFile(ROOT / SHADER) as archive:
+            for path in ['shaders/lib/distant_horizons.glsl',
+                         *(f'shaders/program/{name}.fsh' for name in programs)]:
+                with self.subTest(path=path):
+                    source = re.sub(r'//[^\n]*', '', archive.read(path).decode())
+                    code = ' '.join(source.split())
+                    self.assertEqual(code.count(stock), 1)
+                    if path.endswith('.fsh'):
+                        self.assertRegex(source, r'(?m)^#define DH_CUTOFF 16\b')
+                        condition = ('!transition_to_dh(PlayerPos, true, Dither)' if Path(path).name.startswith('dh_')
+                                     else 'transition_to_dh(PlayerPos, false, Dither)')
+                        self.assertEqual(code.count(f'if ({condition}) {{ discard; }}'), 1)
+        self.assertNotRegex((ROOT / SETTINGS).read_text(), r'(?m)^\s*DH_CUTOFF\s*=')
 
     def test_mellow_is_only_shader_and_enabled(self):
         self.assertEqual({path.name for path in (ROOT / 'shaderpacks').iterdir()},

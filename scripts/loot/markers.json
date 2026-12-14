@@ -1,0 +1,62 @@
+{
+  "twilightforest/structures/feature/druid_hut/*": {
+    "lootSRT": ["twilightforest:chests/basement"],
+    "lootSLT": ["twilightforest:chests/basement"],
+    "lootEST": ["twilightforest:chests/basement"],
+    "lootWST": ["twilightforest:chests/basement"],
+    "lootSS": ["twilightforest:chests/basement"],
+    "lootWS": ["twilightforest:chests/basement"],
+    "lootES": ["twilightforest:chests/basement"]
+  },
+  "twilightforest/structures/feature/well/fancy_well_bottom.nbt": {"loot": ["twilightforest:chests/fancy_well"]},
+  "twilightforest/structures/feature/well/simple_well_bottom.nbt": {"lootN": ["twilightforest:chests/well"]},
+  "twilightforest/structures/lich_tower/side_tower_rooms/*": {
+    "chest": ["twilightforest:chests/tower_library", "twilightforest:chests/tower_room"]
+  },
+  "minecraft/structures/shipwreck/*": {
+    "map_chest": ["minecraft:chests/shipwreck_map"],
+    "supply_chest": ["minecraft:chests/shipwreck_supply"],
+    "treasure_chest": ["minecraft:chests/shipwreck_treasure"]
+  },
+  "minecraft/structures/underwater_ruin/*": {
+    "chest": ["minecraft:chests/underwater_ruin_small", "minecraft:chests/underwater_ruin_big"]
+  },
+  "minecraft/structures/end_city/*": {"Chest": ["minecraft:chests/end_city_treasure"]},
+  "minecraft/structures/igloo/*": {"chest": ["minecraft:chests/igloo_chest"]},
+  "minecraft/structures/woodland_mansion/*": {
+    "ChestNorth": ["minecraft:chests/woodland_mansion"],
+    "ChestSouth": ["minecraft:chests/woodland_mansion"],
+    "ChestWest": ["minecraft:chests/woodland_mansion"]
+  },
+  "alexscaves/structures/underground_cabin_*": {
+    "loot_chest": [
+      "alexscaves:chests/underground_cabin_abyssal_chasm",
+      "alexscaves:chests/underground_cabin_candy_cavity",
+      "alexscaves:chests/underground_cabin_forlorn_hollows",
+      "alexscaves:chests/underground_cabin_magnetic_caves",
+      "alexscaves:chests/underground_cabin_primordial_caves",
+      "alexscaves:chests/underground_cabin_toxic_caves"
+    ]
+  },
+  "alexscaves/structures/caveman_house_*": {"loot_chest": ["alexscaves:chests/caveman_house"]},
+  "alexscaves/structures/abyssal_ruins_*": {"loot_chest": ["alexscaves:chests/abyssal_ruins"]},
+  "alexscaves/structures/forlorn_hut_*": {"loot_chest": ["alexscaves:chests/forlorn_ruins"]},
+  "alexscaves/structures/magnetic_ruins_*": {"loot_chest": ["alexscaves:chests/magnetic_ruins"]},
+  "alexscaves/structures/toxic_ruins_*": {"loot_chest": ["alexscaves:chests/toxic_ruins"]},
+  "alexscaves/structures/gingerbread_*": {"loot_chest": ["alexscaves:chests/gingerbread_town"]},
+  "alexscaves/structures/licowitch_tower.nbt": {
+    "loot_chest": ["alexscaves:chests/licowitch_tower"],
+    "secret_loot_chest": ["alexscaves:chests/licowitch_tower_secret"]
+  },
+  "aether/structures/bronze_dungeon/*": {
+    "Chest": ["aether:chests/dungeon/bronze/bronze_dungeon"],
+    "Treasure Chest": ["aether:chests/dungeon/bronze/bronze_dungeon_reward"]
+  },
+  "aether/structures/silver_dungeon/*": {
+    "Chest": ["aether:chests/dungeon/silver/silver_dungeon"],
+    "Treasure Chest": ["aether:chests/dungeon/silver/silver_dungeon_reward"]
+  },
+  "aether/structures/gold_dungeon/*": {
+    "Treasure Chest": ["aether:chests/dungeon/gold/gold_dungeon_reward"]
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "minecraft:chests/shipwreck_map": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "ShipwreckPieces map_chest marker",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"decoration": "red_x", "function": "minecraft:exploration_map", "skip_existing_chunks": false, "zoom": 1},
+                {"function": "minecraft:set_name", "name": {"translate": "filled_map.buried_treasure"}}
+              ],
+              "name": "minecraft:map"
+            }
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:compass"},
+            {"type": "minecraft:item", "name": "minecraft:map"},
+            {"type": "minecraft:item", "name": "minecraft:clock"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:paper",
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:feather",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:book",
+              "weight": 5
+            }
+          ],
+          "rolls": 3.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 2.0, "function": "minecraft:set_count"}],
+              "name": "minecraft:coast_armor_trim_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/shipwreck_map"
+    }
+  },
+  "minecraft:chests/shipwreck_supply": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "ShipwreckPieces supply_chest marker",
+    "calls": [
+      "immersive_weathering:injects/shipwreck_supply",
+      "supplementaries:inject/shipwreck_storage_flax"
+    ],
+    "hooks": {
+      "order": 2,
+      "chance": 0.06,
+      "items": [
+        "soap_on_a_rope",
+        "grapnel_bundle",
+        "climbing_vine",
+        "anglers_gaff"
+      ]
+    },
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 12.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:paper",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 6.0,
+                    "min": 2.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:potato",
+              "weight": 7
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 4.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:moss_block",
+              "weight": 7
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 6.0,
+                    "min": 2.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:poisonous_potato",
+              "weight": 7
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 8.0,
+                    "min": 4.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:carrot",
+              "weight": 7
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 4,
+                    "max": 10
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:wheat",
+              "weight": 7
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "effects": [
+                    {
+                      "type": "minecraft:night_vision",
+                      "duration": {
+                        "type": "minecraft:uniform",
+                        "max": 10.0,
+                        "min": 7.0
+                      }
+                    },
+                    {
+                      "type": "minecraft:jump_boost",
+                      "duration": {
+                        "type": "minecraft:uniform",
+                        "max": 10.0,
+                        "min": 7.0
+                      }
+                    },
+                    {
+                      "type": "minecraft:weakness",
+                      "duration": {
+                        "type": "minecraft:uniform",
+                        "max": 8.0,
+                        "min": 6.0
+                      }
+                    },
+                    {
+                      "type": "minecraft:blindness",
+                      "duration": {
+                        "type": "minecraft:uniform",
+                        "max": 7.0,
+                        "min": 5.0
+                      }
+                    },
+                    {
+                      "type": "minecraft:poison",
+                      "duration": {
+                        "type": "minecraft:uniform",
+                        "max": 20.0,
+                        "min": 10.0
+                      }
+                    },
+                    {
+                      "type": "minecraft:saturation",
+                      "duration": {
+                        "type": "minecraft:uniform",
+                        "max": 10.0,
+                        "min": 7.0
+                      }
+                    }
+                  ],
+                  "function": "minecraft:set_stew_effect"
+                }
+              ],
+              "name": "minecraft:suspicious_stew",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 8.0,
+                    "min": 2.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:coal",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 2,
+                    "max": 6
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:rotten_flesh",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 3.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:pumpkin",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 3.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:bamboo",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 5.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:gunpowder",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "max": 2.0,
+                    "min": 1.0
+                  },
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:tnt"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_randomly"
+                }
+              ],
+              "name": "minecraft:leather_helmet",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_randomly"
+                }
+              ],
+              "name": "minecraft:leather_chestplate",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_randomly"
+                }
+              ],
+              "name": "minecraft:leather_leggings",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_randomly"
+                }
+              ],
+              "name": "minecraft:leather_boots",
+              "weight": 3
+            }
+          ],
+          "rolls": {
+            "type": "minecraft:uniform",
+            "max": 10.0,
+            "min": 3.0
+          }
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:empty",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "count": 2.0,
+                  "function": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:coast_armor_trim_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/shipwreck_supply"
+    }
+  },
+  "minecraft:chests/shipwreck_treasure": {
+    "kind": "container",
+    "native": "vanilla",
+    "placement": "ShipwreckPieces treasure_chest marker",
+    "calls": [
+      "immersive_weathering:injects/shipwreck_treasure",
+      "supplementaries:inject/shipwreck_treasure_globe",
+      "pneumaticcraft:custom/common_dungeon_loot",
+      "pneumaticcraft:custom/uncommon_dungeon_loot",
+      "pneumaticcraft:custom/rare_dungeon_loot"
+    ],
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 90
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 40
+            },
+            {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:experience_bottle", "weight": 5}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_nugget",
+              "weight": 50
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:lapis_lazuli",
+              "weight": 20
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:empty", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 2.0, "function": "minecraft:set_count"}],
+              "name": "minecraft:coast_armor_trim_smithing_template"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "minecraft:chests/shipwreck_treasure"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "better_content:expeditions/trapped_monolith",
+  "pools": [
+    {
+      "name": "better_content:site_stock",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "the_deep_void:chests/void_chest_treasure"
+        }
+      ]
+    },
+    {
+      "name": "better_content:monolith_0",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "the_deep_void:sorrow_armor_trim",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "name": "better_content:void_minerals_1",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "the_deep_void:onyx",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "the_deep_void:lavendite",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "the_deep_void:cinnabar",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "name": "better_content:monolith_power_2",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "relics:shadow_glaive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:midnight_robe",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.14
+        }
+      ]
+    }
+  ]
+}

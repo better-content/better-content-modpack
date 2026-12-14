@@ -1,0 +1,101 @@
+{
+  "archaeology, including the Goety brushable-block typo": [
+    "artifacts:inject/archaeology/desert_pyramid",
+    "artifacts:inject/archaeology/desert_well",
+    "artifacts:inject/archaeology/ocean_ruin_cold",
+    "artifacts:inject/archaeology/ocean_ruin_warm",
+    "artifacts:inject/archaeology/trail_ruins_rare",
+    "goety:archaelogy/ruined_monastery",
+    "goety:archaeology/buried_ritual",
+    "goety:archaeology/ruined_monastery",
+    "goety:archaeology/spider_den",
+    "minecraft:archaeology/desert_pyramid",
+    "minecraft:archaeology/desert_well",
+    "minecraft:archaeology/ocean_ruin_cold",
+    "minecraft:archaeology/ocean_ruin_warm",
+    "minecraft:archaeology/trail_ruins_common",
+    "minecraft:archaeology/trail_ruins_rare",
+    "the_bumblezone:archaeology/ancient_shrine_suspicious",
+    "the_bumblezone:archaeology/battle_cubes_suspicious",
+    "the_bumblezone:archaeology/cell_maze_suspicious",
+    "the_bumblezone:archaeology/pollinated_stream_suspicious",
+    "the_bumblezone:archaeology/sempiternal_sanctum_blue_suspicious",
+    "the_bumblezone:archaeology/sempiternal_sanctum_green_suspicious",
+    "the_bumblezone:archaeology/sempiternal_sanctum_purple_suspicious",
+    "the_bumblezone:archaeology/sempiternal_sanctum_red_suspicious",
+    "the_bumblezone:archaeology/sempiternal_sanctum_white_suspicious",
+    "the_bumblezone:archaeology/sempiternal_sanctum_yellow_suspicious",
+    "the_bumblezone:archaeology/subway_suspicious"
+  ],
+  "mob drops and villager gifts": [
+    "artifacts:inject/entities/cow",
+    "artifacts:inject/entities/mooshroom",
+    "goety:inject/entities/cave_spider",
+    "goety:inject/entities/frog",
+    "goety:inject/entities/ravager",
+    "goety:inject/entities/spider",
+    "goety:inject/entities/witch",
+    "goety:inject/entities/zoglin",
+    "immersive_weathering:injects/blaze_ash",
+    "immersive_weathering:injects/farmer_gift",
+    "immersive_weathering:injects/hoglin_tallow",
+    "immersive_weathering:injects/mason_gift",
+    "immersive_weathering:injects/pig_tallow",
+    "immersive_weathering:injects/toolsmith_gift",
+    "immersive_weathering:injects/weaponsmith_gift",
+    "minecraft:entities/cow",
+    "minecraft:entities/mooshroom"
+  ],
+  "native helper not reached after Artifacts override": [
+    "artifacts:items/drinking_hat"
+  ],
+  "datagen-only witnesses in structure_loot_unused.py": [
+    "bloodmagic:chests/simple_dungeon/test_gems",
+    "rats:chest/plague_doctor_hut"
+  ],
+  "trap dispenser, not chest loot": [
+    "minecraft:chests/jungle_temple_dispenser"
+  ],
+  "fishing": [
+    "supplementaries:inject/fishing_treasure_antique_ink"
+  ],
+  "test helper without a known physical caller": [
+    "supplementaries:inject/test"
+  ],
+  "block drop ID also present in ancient pot NBT: shared, do not overwrite": [
+    "the_deep_void:blocks/ancient_pot"
+  ],
+  "Wares trade and package helpers": [
+    "wares:agreement/village/desert_payment_buy",
+    "wares:agreement/village/desert_payment_sell",
+    "wares:agreement/village/desert_requested_buy",
+    "wares:agreement/village/desert_requested_sell",
+    "wares:agreement/village/plains_payment_buy",
+    "wares:agreement/village/plains_payment_sell",
+    "wares:agreement/village/plains_requested_buy",
+    "wares:agreement/village/plains_requested_sell",
+    "wares:agreement/village/savanna_payment_buy",
+    "wares:agreement/village/savanna_payment_sell",
+    "wares:agreement/village/savanna_requested_buy",
+    "wares:agreement/village/savanna_requested_sell",
+    "wares:agreement/village/snowy_payment_buy",
+    "wares:agreement/village/snowy_payment_sell",
+    "wares:agreement/village/snowy_requested_buy",
+    "wares:agreement/village/snowy_requested_sell",
+    "wares:agreement/village/taiga_payment_buy",
+    "wares:agreement/village/taiga_payment_sell",
+    "wares:agreement/village/taiga_requested_buy",
+    "wares:agreement/village/taiga_requested_sell",
+    "wares:agreement/wandering_trader/dyes",
+    "wares:agreement/wandering_trader/rare_price",
+    "wares:agreement/wandering_trader/rare_ware",
+    "wares:agreement/wandering_trader/regular_price",
+    "wares:agreement/wandering_trader/regular_ware",
+    "wares:gameplay/empty_package",
+    "wares:package/village/desert",
+    "wares:package/village/plains",
+    "wares:package/village/savanna",
+    "wares:package/village/snowy",
+    "wares:package/village/taiga"
+  ]
+}

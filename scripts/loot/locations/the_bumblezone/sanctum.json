@@ -1,0 +1,1881 @@
+{
+  "the_bumblezone:structures/sempiternal_sanctum/blue_generic": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 2, "max": 4},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:glow_berries",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:gunpowder",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:writable_book", "type": "minecraft:item", "weight": 1},
+            {
+              "name": "minecraft:book",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:raw_gold", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_iron", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_copper", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        },
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 1, "max": 2},
+          "entries": [
+            {
+              "name": "minecraft:amethyst_shard",
+              "type": "minecraft:item",
+              "weight": 90,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3, "max": 7}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 65,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 55,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}],
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "minecraft:decorated_pot", "type": "minecraft:item", "weight": 25},
+            {
+              "name": "the_bumblezone:stinger_spear",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "name": "minecraft:netherite_scrap",
+              "type": "minecraft:item",
+              "weight": 15,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "the_bumblezone:banner_pattern_peace", "type": "minecraft:item", "weight": 6, "quality": 1},
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":5}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":6}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":7}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":8}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":9}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":10}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {"name": "minecraft:decorated_pot_sherds", "type": "minecraft:tag", "expand": true, "weight": 1, "quality": 1},
+            {
+              "name": "minecraft:trim_templates",
+              "type": "minecraft:tag",
+              "expand": true,
+              "weight": 1,
+              "quality": 1,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {
+              "name": "the_bumblezone:royal_jelly_bottle",
+              "type": "minecraft:item",
+              "weight": 5,
+              "quality": 2,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            }
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "name": "minecraft:blue_dye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "quality": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:spider_eye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:bone",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:cobweb", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:blue_candle", "type": "minecraft:item", "weight": 2, "quality": 1},
+            {"name": "minecraft:chain", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:flower_pot", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/compasses": {
+    "kind": "helper",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_red_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/red",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_purple_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/purple",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_blue_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/blue",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_green_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/green",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/yellow",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_white_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/white",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {"type": "minecraft:empty", "weight": 74}
+          ],
+          "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/green_generic": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 2, "max": 4},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:glow_berries",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:gunpowder",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:writable_book", "type": "minecraft:item", "weight": 1},
+            {
+              "name": "minecraft:book",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:raw_gold", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_iron", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_copper", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        },
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 1, "max": 2},
+          "entries": [
+            {
+              "name": "minecraft:amethyst_shard",
+              "type": "minecraft:item",
+              "weight": 90,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3, "max": 7}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 65,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 55,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}],
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "minecraft:decorated_pot", "type": "minecraft:item", "weight": 25},
+            {
+              "name": "the_bumblezone:stinger_spear",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "name": "minecraft:netherite_scrap",
+              "type": "minecraft:item",
+              "weight": 15,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "the_bumblezone:banner_pattern_pluses", "type": "minecraft:item", "weight": 6, "quality": 1},
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":5}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":6}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":7}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":8}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":9}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":10}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {"name": "minecraft:decorated_pot_sherds", "type": "minecraft:tag", "expand": true, "weight": 1, "quality": 1},
+            {
+              "name": "minecraft:trim_templates",
+              "type": "minecraft:tag",
+              "expand": true,
+              "weight": 1,
+              "quality": 1,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {
+              "name": "the_bumblezone:royal_jelly_bottle",
+              "type": "minecraft:item",
+              "weight": 5,
+              "quality": 2,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            }
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "name": "minecraft:green_dye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "quality": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:spider_eye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:bone",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:cobweb", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:green_candle", "type": "minecraft:item", "weight": 2, "quality": 1},
+            {"name": "minecraft:chain", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:flower_pot", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/guarantee_compasses": {
+    "kind": "helper",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_red_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/red",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_purple_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/purple",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_blue_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/blue",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_green_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/green",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/yellow",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_compass",
+              "type": "minecraft:item",
+              "weight": 1,
+              "quality": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"CustomName\": \"item.the_bumblezone.honey_compass_sanctum_structure\"}"},
+                {
+                  "function": "minecraft:set_nbt",
+                  "tag": "{\"CustomDescription\": \"item.the_bumblezone.honey_compass_white_sanctum_structure_description\"}"
+                },
+                {"function": "minecraft:set_nbt", "tag": "{\"Locked\": 1b}"},
+                {
+                  "function": "the_bumblezone:honey_compass_locate_structure",
+                  "destination": "the_bumblezone:honey_compass/sempiternal_sanctums/white",
+                  "skip_existing_chunks": false,
+                  "search_radius": 50
+                }
+              ]
+            }
+          ],
+          "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/purple_generic": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 2, "max": 4},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:glow_berries",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:gunpowder",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:writable_book", "type": "minecraft:item", "weight": 1},
+            {
+              "name": "minecraft:book",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:raw_gold", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_iron", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_copper", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        },
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 1, "max": 2},
+          "entries": [
+            {
+              "name": "minecraft:amethyst_shard",
+              "type": "minecraft:item",
+              "weight": 90,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3, "max": 7}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 65,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 55,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}],
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "minecraft:decorated_pot", "type": "minecraft:item", "weight": 25},
+            {
+              "name": "the_bumblezone:stinger_spear",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "name": "minecraft:netherite_scrap",
+              "type": "minecraft:item",
+              "weight": 15,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "the_bumblezone:banner_pattern_eyes", "type": "minecraft:item", "weight": 6, "quality": 1},
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":5}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":6}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":7}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":8}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":9}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":10}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {"name": "minecraft:decorated_pot_sherds", "type": "minecraft:tag", "expand": true, "weight": 1, "quality": 1},
+            {
+              "name": "minecraft:trim_templates",
+              "type": "minecraft:tag",
+              "expand": true,
+              "weight": 1,
+              "quality": 1,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {
+              "name": "the_bumblezone:royal_jelly_bottle",
+              "type": "minecraft:item",
+              "weight": 5,
+              "quality": 2,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            }
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "name": "minecraft:purple_dye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "quality": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:spider_eye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:bone",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:cobweb", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:purple_candle", "type": "minecraft:item", "weight": 2, "quality": 1},
+            {"name": "minecraft:chain", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:flower_pot", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/puzzle_treasure": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [{"rolls": 1, "entries": [{"name": "minecraft:netherite_scrap", "type": "minecraft:item", "weight": 1}]}]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/red_generic": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 2, "max": 4},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:glow_berries",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:gunpowder",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:writable_book", "type": "minecraft:item", "weight": 1},
+            {
+              "name": "minecraft:book",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:raw_gold", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_iron", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_copper", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        },
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 1, "max": 2},
+          "entries": [
+            {
+              "name": "minecraft:amethyst_shard",
+              "type": "minecraft:item",
+              "weight": 90,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3, "max": 7}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 65,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 55,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}],
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "minecraft:decorated_pot", "type": "minecraft:item", "weight": 25},
+            {
+              "name": "the_bumblezone:stinger_spear",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "name": "minecraft:netherite_scrap",
+              "type": "minecraft:item",
+              "weight": 15,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "the_bumblezone:banner_pattern_swords", "type": "minecraft:item", "weight": 6, "quality": 1},
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":5}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":6}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":7}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":8}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":9}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":10}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {"name": "minecraft:decorated_pot_sherds", "type": "minecraft:tag", "expand": true, "weight": 1, "quality": 1},
+            {
+              "name": "minecraft:trim_templates",
+              "type": "minecraft:tag",
+              "expand": true,
+              "weight": 1,
+              "quality": 1,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {
+              "name": "the_bumblezone:royal_jelly_bottle",
+              "type": "minecraft:item",
+              "weight": 5,
+              "quality": 2,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            }
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "name": "minecraft:red_dye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "quality": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:spider_eye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:bone",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:cobweb", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:red_candle", "type": "minecraft:item", "weight": 2, "quality": 1},
+            {"name": "minecraft:chain", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:flower_pot", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/sentry_puzzle_treasure": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [{"rolls": 1, "entries": [{"name": "minecraft:netherite_scrap", "type": "minecraft:item", "weight": 1}]}]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/sudoku_failed": {
+    "kind": "failure",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:splash_potion",
+              "functions": [{"function": "minecraft:set_potion", "id": "minecraft:strong_harming"}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:splash_potion",
+              "functions": [{"function": "minecraft:set_potion", "id": "minecraft:strong_poison"}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/sudoku_success": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [{"rolls": 1, "entries": [{"name": "minecraft:netherite_scrap", "type": "minecraft:item", "weight": 1}]}]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/white_generic": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 2, "max": 4},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:glow_berries",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:gunpowder",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:writable_book", "type": "minecraft:item", "weight": 1},
+            {
+              "name": "minecraft:book",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:raw_gold", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_iron", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_copper", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        },
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 1, "max": 2},
+          "entries": [
+            {
+              "name": "minecraft:amethyst_shard",
+              "type": "minecraft:item",
+              "weight": 90,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3, "max": 7}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 65,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 55,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}],
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "minecraft:decorated_pot", "type": "minecraft:item", "weight": 25},
+            {
+              "name": "the_bumblezone:stinger_spear",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "name": "minecraft:netherite_scrap",
+              "type": "minecraft:item",
+              "weight": 15,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "the_bumblezone:banner_pattern_arrows", "type": "minecraft:item", "weight": 6, "quality": 1},
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":5}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":6}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":7}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":8}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":9}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":10}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {"name": "minecraft:decorated_pot_sherds", "type": "minecraft:tag", "expand": true, "weight": 1, "quality": 1},
+            {
+              "name": "minecraft:trim_templates",
+              "type": "minecraft:tag",
+              "expand": true,
+              "weight": 1,
+              "quality": 1,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {
+              "name": "the_bumblezone:royal_jelly_bottle",
+              "type": "minecraft:item",
+              "weight": 5,
+              "quality": 2,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            }
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "name": "minecraft:white_dye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "quality": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:spider_eye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:bone",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:cobweb", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:white_candle", "type": "minecraft:item", "weight": 2, "quality": 1},
+            {"name": "minecraft:chain", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:flower_pot", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "the_bumblezone:structures/sempiternal_sanctum/yellow_generic": {
+    "kind": "container",
+    "native": "the-bumblezone.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "random_sequence": "the_bumblezone:structures",
+      "pools": [
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 2, "max": 4},
+          "entries": [
+            {
+              "name": "minecraft:honeycomb",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:glow_berries",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:gunpowder",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:writable_book", "type": "minecraft:item", "weight": 1},
+            {
+              "name": "minecraft:book",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:raw_gold", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_iron", "type": "minecraft:item", "weight": 1, "quality": 1},
+            {"name": "minecraft:raw_copper", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        },
+        {
+          "rolls": {"type": "minecraft:uniform", "min": 1, "max": 2},
+          "entries": [
+            {
+              "name": "minecraft:amethyst_shard",
+              "type": "minecraft:item",
+              "weight": 90,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 3, "max": 7}}]
+            },
+            {
+              "name": "minecraft:emerald",
+              "type": "minecraft:item",
+              "weight": 65,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:diamond",
+              "type": "minecraft:item",
+              "weight": 55,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}],
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "minecraft:decorated_pot", "type": "minecraft:item", "weight": 25},
+            {
+              "name": "the_bumblezone:stinger_spear",
+              "type": "minecraft:item",
+              "weight": 20,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "name": "minecraft:netherite_scrap",
+              "type": "minecraft:item",
+              "weight": 15,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {"name": "the_bumblezone:banner_pattern_sun", "type": "minecraft:item", "weight": 6, "quality": 1},
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 6,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":5}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":6}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 4,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":7}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":8}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":9}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "name": "the_bumblezone:honey_crystal_shield",
+              "type": "minecraft:item",
+              "weight": 1,
+              "functions": [
+                {"function": "minecraft:set_nbt", "tag": "{\"ShieldLevel\":10}"},
+                {"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:stingless_bee_helmet_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_1",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:bumble_bee_chestplate_trans_2",
+              "weight": 1,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:honey_bee_leggings_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_1",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "the_bumblezone:carpenter_bee_boots_2",
+              "weight": 3,
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}]
+            },
+            {"name": "minecraft:decorated_pot_sherds", "type": "minecraft:tag", "expand": true, "weight": 1, "quality": 1},
+            {
+              "name": "minecraft:trim_templates",
+              "type": "minecraft:tag",
+              "expand": true,
+              "weight": 1,
+              "quality": 1,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            },
+            {
+              "name": "the_bumblezone:royal_jelly_bottle",
+              "type": "minecraft:item",
+              "weight": 5,
+              "quality": 2,
+              "conditions": [{"condition": "the_bumblezone:essence_only_spawn"}]
+            }
+          ]
+        },
+        {
+          "rolls": 3,
+          "entries": [
+            {
+              "name": "the_bumblezone:bee_stinger",
+              "type": "minecraft:item",
+              "weight": 5,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "name": "minecraft:yellow_dye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "quality": 1,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:spider_eye",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"type": "minecraft:uniform", "min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:string",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "name": "minecraft:bone",
+              "type": "minecraft:item",
+              "weight": 3,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "name": "minecraft:paper",
+              "type": "minecraft:item",
+              "weight": 2,
+              "functions": [{"function": "minecraft:set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"name": "minecraft:cobweb", "type": "minecraft:item", "weight": 2},
+            {"name": "minecraft:yellow_candle", "type": "minecraft:item", "weight": 2, "quality": 1},
+            {"name": "minecraft:chain", "type": "minecraft:item", "weight": 1},
+            {"name": "minecraft:flower_pot", "type": "minecraft:item", "weight": 1, "quality": 1}
+          ]
+        }
+      ]
+    }
+  }
+}

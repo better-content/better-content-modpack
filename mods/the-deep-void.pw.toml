@@ -1,13 +1,13 @@
 name = "The Deep Void"
-filename = "the_deep_void-1.98.1-forge-1.20.1.jar"
+filename = "the_deep_void-1.99.6-forge-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "faa95b5af7eaf398f109c3abab054a0036a18022"
+hash = "151e856f186508f05b2589714f90dc25f04e182f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8507128
+file-id = 10193940
 project-id = 982999

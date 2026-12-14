@@ -1,13 +1,13 @@
 name = "Tinkers' Construct: Additional Weaponry"
-filename = "Additional-Weaponry-1.20.1-1.1.5.jar"
+filename = "Additional-Weaponry-1.20.1-1.1.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e3c90bd60e7c2b324f0d7d0457c0510094c26b86"
+hash = "ca4135ed103167157fdf14be9f05ddd2666815b4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8567248
+file-id = 9807382
 project-id = 1379381

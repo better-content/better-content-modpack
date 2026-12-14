@@ -14600,9 +14600,20 @@
       "id": "ubesdelight:farmersdelight/cooking/lumpia_from_cooking_pot",
       "json": {
         "ingredients": [
-          {
-            "tag": "farmersdelight:cabbage_roll_ingredients"
-          },
+          [
+            {
+              "tag": "forge:raw_meat"
+            },
+            {
+              "tag": "forge:raw_fishes"
+            },
+            {
+              "tag": "forge:vegetables"
+            },
+            {
+              "tag": "forge:mushrooms"
+            }
+          ],
           {
             "tag": "forge:salad_ingredients"
           },
@@ -60443,9 +60454,20 @@
       "cookingtime": 200,
       "experience": 2,
       "ingredients": [
-        {
-          "tag": "farmersdelight:cabbage_roll_ingredients"
-        },
+        [
+          {
+            "tag": "forge:raw_meat"
+          },
+          {
+            "tag": "forge:raw_fishes"
+          },
+          {
+            "tag": "forge:vegetables"
+          },
+          {
+            "tag": "forge:mushrooms"
+          }
+        ],
         {
           "tag": "forge:salad_ingredients"
         },
@@ -320042,9 +320064,20 @@
           "id": "ubesdelight:farmersdelight/cooking/lumpia_from_cooking_pot",
           "json": {
             "ingredients": [
-              {
-                "tag": "farmersdelight:cabbage_roll_ingredients"
-              },
+              [
+                {
+                  "tag": "forge:raw_meat"
+                },
+                {
+                  "tag": "forge:raw_fishes"
+                },
+                {
+                  "tag": "forge:vegetables"
+                },
+                {
+                  "tag": "forge:mushrooms"
+                }
+              ],
               {
                 "tag": "forge:salad_ingredients"
               },
@@ -320062,7 +320095,7 @@
             "time": 200,
             "type": "kaleidoscope_cookery:pot"
           },
-          "preservation_review": "Exact ingredient groups, result count/NBT, native serving carrier and ingredient remainders verified against live facts. Native station water/oil/handling and XP behavior are explicit process changes, not claims of identical apparatus."
+          "preservation_review": "Ube’s Delight 0.4.15: preserve the first slot as four tag alternatives, the other three slots and one lumpia. Verified against the pinned recipe, not a new in-world serving test."
         }
       ],
       "family": "canonical_native_cooking",
@@ -320078,9 +320111,20 @@
         "conditions": [],
         "cookingtime": 200,
         "ingredients": [
-          {
-            "tag": "farmersdelight:cabbage_roll_ingredients"
-          },
+          [
+            {
+              "tag": "forge:raw_meat"
+            },
+            {
+              "tag": "forge:raw_fishes"
+            },
+            {
+              "tag": "forge:vegetables"
+            },
+            {
+              "tag": "forge:mushrooms"
+            }
+          ],
           {
             "tag": "forge:salad_ingredients"
           },
@@ -320112,11 +320156,42 @@
         "fluids_out": [],
         "input_groups": [
           {
-            "alternatives": [],
-            "ingredient": {
-              "tag": "farmersdelight:cabbage_roll_ingredients"
-            },
-            "membership": "generated/runtime-dumps/tags.json#item_tags/farmersdelight:cabbage_roll_ingredients",
+            "alternatives": [
+              {
+                "count": 1,
+                "id": "forge:raw_meat",
+                "kind": "tag"
+              },
+              {
+                "count": 1,
+                "id": "forge:raw_fishes",
+                "kind": "tag"
+              },
+              {
+                "count": 1,
+                "id": "forge:vegetables",
+                "kind": "tag"
+              },
+              {
+                "count": 1,
+                "id": "forge:mushrooms",
+                "kind": "tag"
+              }
+            ],
+            "ingredient": [
+              {
+                "tag": "forge:raw_meat"
+              },
+              {
+                "tag": "forge:raw_fishes"
+              },
+              {
+                "tag": "forge:vegetables"
+              },
+              {
+                "tag": "forge:mushrooms"
+              }
+            ],
             "slot": 0
           },
           {
@@ -320147,7 +320222,22 @@
         "inputs": [
           {
             "count": 1,
-            "id": "farmersdelight:cabbage_roll_ingredients",
+            "id": "forge:raw_meat",
+            "kind": "tag"
+          },
+          {
+            "count": 1,
+            "id": "forge:raw_fishes",
+            "kind": "tag"
+          },
+          {
+            "count": 1,
+            "id": "forge:vegetables",
+            "kind": "tag"
+          },
+          {
+            "count": 1,
+            "id": "forge:mushrooms",
             "kind": "tag"
           },
           {
@@ -320178,7 +320268,7 @@
           "time": 200
         }
       },
-      "source_sha256": "9e454bc34928cb99f8363c44579430c331995fe00d495393a3b8a7a4387bf8ff"
+      "source_sha256": "fc55be9cd1ae4b9a0d9b7bd2e27bce46a971be9d02dd462c887a9b0015aea54e"
     },
     "ubesdelight:farmersdelight/cooking/mechado_from_cooking_pot": {
       "action": "redirect",
@@ -334205,7 +334295,7 @@
     "ubesdelight:farmersdelight/cooking/fish_sauce_bottle_from_water_bucket_from_cooking_pot_extra": "eea79178462d5d69dfed759a1326d79fdd7e6d1be3c46b149663098487cbb3d5",
     "ubesdelight:farmersdelight/cooking/halo_halo_from_cooking_pot": "588d81fcabd89ac814c6732866f66329ff7563cdc526a9e32a55f58d0b795440",
     "ubesdelight:farmersdelight/cooking/leche_flan_from_cooking_pot": "fbc1c90d90a5d1fe561291e73ef2654f9c974c01bfba92df7bcdd7224ea450f6",
-    "ubesdelight:farmersdelight/cooking/lumpia_from_cooking_pot": "9e454bc34928cb99f8363c44579430c331995fe00d495393a3b8a7a4387bf8ff",
+    "ubesdelight:farmersdelight/cooking/lumpia_from_cooking_pot": "fc55be9cd1ae4b9a0d9b7bd2e27bce46a971be9d02dd462c887a9b0015aea54e",
     "ubesdelight:farmersdelight/cooking/mechado_from_cooking_pot": "6e00c052ee0b29b7de7388f386c2112e8632559b9673c395a7a9aaed8c051326",
     "ubesdelight:farmersdelight/cooking/milk_powder_from_milk_bottle_from_cooking_pot": "e4f4d29968bbf1570a3e0a1d9604d31039adb0e7b5cc625c894c84e0fec84161",
     "ubesdelight:farmersdelight/cooking/milk_tea_ube_from_cooking_pot_multiple": "9d874dc90fa881a7265aea136b8de83bd9db909f052d2c9dd51afb3a80ff4f99",

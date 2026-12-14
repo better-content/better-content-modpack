@@ -1,0 +1,471 @@
+{
+  "aether:chests/dungeon/silver/silver_dungeon": {
+    "kind": "container",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_loot", "weight": 8},
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_disc", "weight": 2},
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_trash"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_cape_config": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "conditions": [{"condition": "aether:config_enabled", "config": "[Loot, Valkyrie Cape in loot]"}],
+              "functions": [{"add": false, "count": 1.0, "function": "minecraft:set_count"}],
+              "name": "aether:valkyrie_cape"
+            },
+            {
+              "type": "minecraft:item",
+              "conditions": [{"condition": "aether:config_enabled", "config": "[Loot, Golden Feather in loot]"}],
+              "functions": [{"add": false, "count": 1.0, "function": "minecraft:set_count"}],
+              "name": "aether:golden_feather"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_cape_config"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_disc": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:music_disc_aether_tune"},
+            {"type": "minecraft:item", "name": "aether:music_disc_ascending_dawn", "weight": 2}
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_shard",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 16.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_torch",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:golden_amber",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:flint",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:zanite_gemstone",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "aether:holystone_sword"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:healing_stone",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "minecraft:name_tag"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 10.0, "min": 3.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_disc"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_gravitite": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:gravitite_sword", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:gravitite_axe", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:gravitite_helmet", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:gravitite_chestplate", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:gravitite_leggings", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:gravitite_boots", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:gravitite_gloves", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:gravitite_pickaxe", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:gravitite_ore"}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_gravitite"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_gummies": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:blue_gummy_swet",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:golden_gummy_swet",
+              "weight": 6
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_gummies"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_loot": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:golden_gummy_swet",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "aether:zanite_sword", "weight": 6},
+            {"type": "minecraft:item", "name": "aether:golden_dart_shooter", "weight": 6},
+            {"type": "minecraft:item", "name": "aether:enchanted_dart_shooter", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:poison_dart_shooter", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:white_moa_egg", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:zanite_pickaxe", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_sword", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:name_tag", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:shield", "weight": 2}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:zanite_gemstone"
+            },
+            {"type": "minecraft:item", "name": "aether:blue_moa_egg", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:golden_amber",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "aether:skyroot_remedy_bucket"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "aether:golden_dart",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:enchanted_dart",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:poison_dart",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "aether:golden_pendant", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:iron_pendant", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_pendant", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_ring", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:aechor_petal",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:blue_gummy_swet"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:healing_stone",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:enchanted_berry",
+              "weight": 2
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_shard",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_torch",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:flint", "weight": 3},
+            {"type": "minecraft:item", "name": "minecraft:feather", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:string", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "aether:golden_ring", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:pillar"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:pillar_top"
+            },
+            {"type": "minecraft:item", "name": "aether:angelic_stone"},
+            {"type": "minecraft:item", "name": "aether:light_angelic_stone"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_loot"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_reward": {
+    "kind": "container",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_valkyrie"}],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_treasure"}],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_gummies"}],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "aether:lightning_sword", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:holy_sword", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:invisibility_cloak", "weight": 6},
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_gravitite", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:enchanted_dart_shooter", "weight": 8},
+            {"type": "minecraft:item", "name": "aether:poison_dart_shooter", "weight": 6},
+            {"type": "minecraft:item", "name": "minecraft:golden_sword", "weight": 4},
+            {"type": "minecraft:item", "name": "minecraft:iron_sword", "weight": 4},
+            {"type": "minecraft:item", "name": "minecraft:saddle", "weight": 6},
+            {"type": "minecraft:item", "name": "aether:music_disc_aether_tune"},
+            {"type": "minecraft:item", "name": "aether:music_disc_ascending_dawn"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:golden_amber",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:zanite_gemstone",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:enchanted_berry",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:blue_berry",
+              "weight": 8
+            },
+            {"type": "minecraft:item", "name": "aether:angelic_stone", "weight": 2},
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_valkyrie", "weight": 10},
+            {"type": "minecraft:item", "name": "aether:regeneration_stone", "weight": 3}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 10.0, "min": 6.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_reward"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_trash": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_shard",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "aether:ambrosium_torch",
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "minecraft:flint", "weight": 3},
+            {"type": "minecraft:item", "name": "minecraft:feather", "weight": 2},
+            {"type": "minecraft:item", "name": "minecraft:string", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:zanite_gemstone", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:pillar"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "aether:pillar_top"
+            },
+            {"type": "minecraft:item", "name": "aether:angelic_stone"},
+            {"type": "minecraft:item", "name": "aether:light_angelic_stone"},
+            {"type": "minecraft:item", "name": "aether:holystone_sword"},
+            {"type": "minecraft:item", "name": "minecraft:name_tag"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 12.0, "min": 5.0}
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_trash"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_treasure": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_valkyrie", "weight": 8},
+            {"type": "minecraft:item", "name": "aether:lightning_sword", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:holy_sword", "weight": 2},
+            {"type": "minecraft:item", "name": "aether:invisibility_cloak"},
+            {"type": "minecraft:item", "name": "aether:regeneration_stone", "weight": 3}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_treasure"
+    }
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_valkyrie": {
+    "kind": "helper",
+    "native": "aether.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "aether:chests/dungeon/silver/silver_dungeon_cape_config", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:valkyrie_helmet", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:valkyrie_chestplate", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:valkyrie_leggings", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:valkyrie_boots", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:valkyrie_gloves", "weight": 4},
+            {"type": "minecraft:item", "name": "aether:valkyrie_pickaxe", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:valkyrie_axe", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:valkyrie_shovel", "weight": 3},
+            {"type": "minecraft:item", "name": "aether:valkyrie_hoe", "weight": 2}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "aether:chests/dungeon/silver/silver_dungeon_valkyrie"
+    }
+  }
+}

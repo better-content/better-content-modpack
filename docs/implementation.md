@@ -66,7 +66,7 @@ checkout is unchanged, changed, or based on a legacy JAR without an identity. Pr
 
 ### Canonical Active Inventory
 
-The next-source candidate manifest has **47 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City. Better Spaceflight is retired; the old local JAR is kept outside the export under `disabled/better-spaceflight/` and the merged source archive is private. Creating Space 1.7.13 is a pinned third-party download, not an active custom build. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water and Undergarden remain excluded. No gameplay qualification, world migration or source-test result follows from manifest membership.
+The next-source candidate manifest has **47 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City. Better Spaceflight is retired; the old local JAR is kept outside the export under `disabled/better-spaceflight/` and the merged source archive is private. Creating Space 1.7.21 is a pinned third-party download, not an active custom build. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water and Undergarden remain excluded. No gameplay qualification, world migration or source-test result follows from manifest membership.
 
 | Repository | Mod ID | Runtime artifact | Local validation and staging |
 |---|---|---|---|
@@ -401,9 +401,9 @@ TConstruct-part bootstrap and must be reviewed before pack use.
 
 Clockwork source-only fixes retain pinned native inputs and previous pack gates
 for the gas thruster, air compressor and several bearings/gyro. A narrow
-pre-consumption Deployer recipe filter rejects only part-free gas-engine and
-reactionwheel item applications while the configured duct/flywheel path keeps
-native work and settings inheritance. A Clockwork-only marked-plank source
+pre-consumption Deployer recipe filter rejects part-free reactionwheel item
+applications while the configured flywheel path keeps native work and settings
+inheritance. Gas engines now use the upstream shaped recipe with two configured ducts. A Clockwork-only marked-plank source
 craft now consumes one same-species native-tag plank plus three/two real broad
 blade and tough-handle pairs; the exact native Create cutting IDs retain their
 100-tick work and three/two outputs. The saw hook rejects malformed or unmarked
@@ -412,19 +412,17 @@ blade, with the native initial BladeLength of one. The finishing route retains
 native blade NBT and rejects malformed explicit lengths; legacy stock blades
 retain their safe native fallback. Saw-hook composition, source tag expansion
 and subsequent self-cutting remain **unverified**, not acceptance evidence.
-Four WIP IDs (heater, copter bearing, OC2R gateway and monitor)
+Three WIP IDs (heater, OC2R gateway and monitor)
 remain active and unresolved without an invented route or unsupported exclusion.
-In the pinned OC2R 2.2.12 JAR, gateway and monitor are registered blocks
+In OC2R 2.2.12, gateway and monitor were registered blocks
 with implementation classes and assets, but neither occurs in the complete
 native recipe or block-loot-table sets; the effective pack has no identified
 recipe or removal for either. That static absence does not prove a negative
 about every in-world/dynamic acquisition, so both remain selected pending
 source/loaded resolution. The pinned Compressed Creativity heater is registered
 and has a block-drop loot table but no established direct native recipe; a drop
-from an already-placed block does not establish first survival acquisition. The
-pinned Clockwork copter bearing has a registered block/item and models but no
-found native or pack recipe/loot route; its owner bearing class shows no
-item-producing interaction. Neither static observation proves exclusion.
+from an already-placed block does not establish first survival acquisition. Clockwork 0.5.7.2 now provides `vs_clockwork:crafting/kinetics/copter_bearing`;
+this establishes a static recipe, not a loaded acquisition test.
 PowerGrid source-only gauge conversion variants now pay a part while retaining
 the native one-gauge input; source review found winding placement from a paid
 copper coil, transformers assembled from paid plated cores, and CRT encasing
@@ -537,6 +535,8 @@ See the [script summaries](../kjs-script-summaries.md) for their roles. This is 
 live recipe: the duplicate logistics path is inert, and some scripts are conditional.
 The current aerospace script is active with Creating Space.
 
+**Exploration loot** has [one nonshipping authoring directory](../scripts/loot/README.md). Edit its location records, [reward assignments](../scripts/loot/rewards.json), [placement rules](../scripts/loot/placements.json), provider bindings and actions. Do not hand-edit the projected loot JSON, generated NBT overrides, exploration reward script, starter hook / found Beetle scripts or mechanic-house loot block. The global progression and raw-metal filters retain independent ownership. `python3 scripts/loot check` verifies the committed projections without launching Minecraft; the archive audit and loaded-definition comparison are separate checks.
+
 The `compat/retained` and `compat/reviewed` names classify ownership history;
 they do not disable execution. `kubejs/inactive_review` is outside every active
 script root and remains non-executable. No action-named directory is treated as
@@ -606,7 +606,7 @@ Generated runtimes and old profiling directories are not authorities for active 
 
 ### Active integration state
 
-Bumblezone 7.13.4 remains an active Font expedition realm; Rats 8.1.3 remains installed but
+Bumblezone 7.20.1 remains an active Font expedition realm; Rats 8.1.3 remains installed but
 normal Ratlantis player access is retired. `better_bumblezone_crops` owns Bumblezone food flora and
 propagation. Ordinary Rats resources and creatures remain; Ratlantis rehoming into Overworld coastal or cave biomes is removed.
 Better Ratlantis Logistics, its custom components, bait restriction, abyss and vaults are removed. Nature's Spirit remains the canonical mahogany
@@ -632,10 +632,10 @@ The pinned Valkyrien Skies transport family is active on both sides:
 
 - Valkyrien Skies `valkyrienskies-120-2.4.11.jar` (original pinned upstream artifact);
 - Eureka `eureka-1201-1.6.3.jar`;
-- VS: Clockwork `clockwork-0.5.6.jar`;
+- VS: Clockwork `clockwork-0.5.7.2.jar` with standalone `kelvin-1.20.1-0.5.2.jar`; the shaped gas engine inherits the mean transfer rating of its two configured ducts;
 - Trackwork `trackwork-1.20.1-1.2.4.jar`.
 
-Epic ParCool and Valkyrien Skies now both resolve their original JARs on client and server. Better Compat Fixes supplies narrowly bound MixinSquared cancellations for the server-only client references and the unsupported VS interface injector, plus its source-owned vibration bridge. This is an **unqualified candidate**: cancellation occurs at Mixin target pre-apply, and neither earlier configuration errors nor Epic ParCool's server entrypoint have been cleared by a native run. Earlier locally modified JARs remain only in historical builds/commits and recovery, not the new Packwiz index.
+ParCool 4 and Valkyrien Skies resolve their original JARs on both sides. Epic Fight remains in battle mode; `camera_mode = "ALWAYS_BACK"` removes its detached shoulder rotation so third-person Dodge follows movement input. There is no Epic ParCool bridge, gesture override or bridge-specific Mixin cancellation. Better Compat Fixes retains the narrowly bound VS MixinSquared cancellations and its vibration bridge. Earlier locally modified JARs remain only in historical builds/commits and recovery, not the active Packwiz index.
 
 Eureka owns primitive post-Part-Builder wooden watercraft, Trackwork is a peer of Create trains,
 and powered Eureka/Clockwork flight progresses through Aether, Airtight lift, PneumaticCraft gas
@@ -698,19 +698,25 @@ Oculus starts with [Mellow v3.5](https://modrinth.com/shader/mellow/version/DmXr
 `shaderpacks/Mellow-v3.5.zip.txt` supplies its settings; the basename must match the bundled archive.
 The archive has a local Overworld `gbuffers_particles` pass: it reuses `gbuffers_textured_lit`
 without the Distant Horizons terrain-distance discard, since DH does not replace Weather2 cloud
-particles with LODs. The bundled terrain shaders fade only where both Minecraft and DH have opaque
-depth coverage. Where Minecraft has none, DH stays solid beyond the near cutoff; closer LODs are
-still suppressed. On shader updates, check for a see-through ring at the terrain handoff, coarse
-terrain appearing too close, and a known Weather2 storm seen from ground level with DH enabled.
+particles with LODs. Terrain and water use Mellow v3.5's stock DH transition (8-block dither,
+default `DH_CUTOFF` of 16). On shader updates, check shorelines, gaps or nearby coarse terrain
+at the handoff, and a known Weather2 storm seen from ground level with DH enabled.
 Keep rigid host blocks and assemblies out of plant-motion mappings. Ordinary ores, including
 SubWild-hosted deposits, should not glow; Mellow maps only lit redstone ore states to a light class
 (`scripts/test_shader_ore_glow_disabled.py`).
 
 Better Ore Geology's optional EV substrate data covers SubWild's full terrain lining blocks and
-its vanilla surface palettes. The private lining type matches only the nine geological deposits.
+its vanilla surface palettes except snow blocks and regular, packed and blue ice. These four exclusions
+retire 36 EV IDs relative to Build 132; check a backup copy of existing saves before updating.
+The private lining type matches only the nine geological deposits.
 Gravel, blackstone and basalt reuse their existing EV IDs and retain their other type. No ore
 placement frequencies or height bands change. See the owning mod's `tools/check_subwild_chunks.py`
 for the distinction between block registration and naturally exposed matching ore in saved chunks.
+
+Better Ore Geology’s client integration with BetterGrassify 1.4.4 treats vanilla grass, `config/bettergrass.json5`
+`moreBlocks` and their grassy ore margins as connected turf in FANCY mode. Keep that list limited to grassy
+terrain, not plants or the EV margins themselves: the ore model uses BetterGrassify’s slope test but draws its
+own tinted grass beneath an untinted mineral layer. Registering ore IDs directly would repaint the minerals.
 
 ### C2ME, Distant Horizons, and world generation
 
@@ -760,7 +766,7 @@ and mulch), Unearthed (plain and grassy regolith and overgrown stone), and Bette
 may leave the substitute rather than restore the original soil. Ordinary species restrictions still
 apply. Dirt-like aliases may admit trees in newly generated chunks as well as player planting;
 there is no existing-chunk sweep. Do not put these definitions under `datapacks/*/trees` (Dynamic
-Trees 1.4.10 does not load them from there) or restore references to unregistered `rooty_unearthed_*`
+Trees 1.4.11 does not load them from there) or restore references to unregistered `rooty_unearthed_*`
 blocks.
 
 Realistic Block Physics gives narrow Create transmission blocks an anchored-network profile.

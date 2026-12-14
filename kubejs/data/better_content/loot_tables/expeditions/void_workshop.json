@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "better_content:expeditions/void_workshop",
+  "pools": [
+    {
+      "name": "better_content:site_stock",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "the_deep_void:chests/void_chest_treasure"
+        }
+      ]
+    },
+    {
+      "name": "better_content:void_minerals_0",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "the_deep_void:onyx",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "the_deep_void:lavendite",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "the_deep_void:cinnabar",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.58
+        }
+      ]
+    }
+  ]
+}

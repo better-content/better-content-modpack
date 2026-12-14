@@ -30,8 +30,8 @@ private const val MAX_ARCHIVE_BYTES = 4L * 1024 * 1024 * 1024
 // The upstream pinned Deep Void JAR contains two malformed Better Combat data members.
 // These hashes pin the unchanged third-party binary and exact minimal comma-only repair payloads;
 // no other malformed member, changed JAR or missing client/server overlay can qualify.
-private const val PINNED_DEEP_VOID_JAR = "018c80220b13abba85ddeba05a7d4850e2b989d9a14d6f008d65e2e94000f375"
-private const val DEEP_VOID_JAR_PATH = "better-content-server/mods/the_deep_void-1.98.1-forge-1.20.1.jar"
+private const val PINNED_DEEP_VOID_JAR = "6ed7d9bf62418adff5a829ab6df474ea62d51432842f1babc2889da6616faf2e"
+private const val DEEP_VOID_JAR_PATH = "better-content-server/mods/the_deep_void-1.99.6-forge-1.20.1.jar"
 private data class DeepVoidRepair(val rawSha256: String, val overlaySha256: String)
 private val deepVoidRepairs = mapOf(
     "data/the_deep_void/weapon_attributes/penitent_cross.json" to DeepVoidRepair(

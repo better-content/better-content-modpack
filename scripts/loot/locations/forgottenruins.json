@@ -1,0 +1,1083 @@
+{
+  "forgottenruins:chest/burial_chamber": {
+    "kind": "container",
+    "native": "forgotten-ruins.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "chest",
+      "pools": [
+        {
+          "rolls": 8,
+          "bonus_rolls": 2,
+          "entries": [
+            {"type": "item", "name": "poppy"},
+            {
+              "type": "item",
+              "name": "wither_rose",
+              "functions": [{"function": "set_name", "name": {"text": "Faded Offering", "italic": false, "color": "dark_gray"}}]
+            },
+            {"type": "item", "name": "allium"},
+            {"type": "item", "name": "blue_orchid"},
+            {"type": "item", "name": "bone"},
+            {"type": "item", "name": "rotten_flesh"},
+            {"type": "item", "name": "suspicious_stew"},
+            {"type": "item", "name": "gold_nugget"},
+            {"type": "item", "name": "gold_ingot"},
+            {"type": "item", "name": "candle"},
+            {"type": "item", "name": "glow_ink_sac"},
+            {"type": "item", "name": "cobweb"},
+            {
+              "type": "item",
+              "name": "book",
+              "functions": [{"function": "set_name", "name": {"text": "Burial Record", "italic": false}}]
+            },
+            {
+              "type": "item",
+              "name": "skeleton_skull",
+              "functions": [{"function": "set_name", "name": {"text": "Ancestral Skull", "italic": false}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "golden_sword",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ceremonial Blade", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "stone_sword",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Worn Dagger", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "golden_axe",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Offering Cleaver", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "golden_helmet",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Burial Mask", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_chestplate",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Anointed Robe", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "armoroftheages:anubis_armor_head",
+              "functions": [
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:anubis_armor_chest",
+              "functions": [
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:anubis_armor_legs",
+              "functions": [
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:anubis_armor_feet",
+              "functions": [
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "leather_helmet",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ceremonial Hood", "italic": false}},
+                {"function": "set_nbt", "tag": "{display:{color:16766720}}"},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_chestplate",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ceremonial Robe", "italic": false}},
+                {"function": "set_nbt", "tag": "{display:{color:16766720}}"},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_leggings",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ceremonial Legwraps", "italic": false}},
+                {"function": "set_nbt", "tag": "{display:{color:16766720}}"},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_boots",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ceremonial Sandals", "italic": false}},
+                {"function": "set_nbt", "tag": "{display:{color:16766720}}"},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "golden_helmet",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ornamented Mask", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "golden_chestplate",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ornamented Chestplate", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "golden_leggings",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ornamented Leggings", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "golden_boots",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ornamented Sandals", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "forgottenruins:chest/corrupted_garden": {
+    "kind": "container",
+    "native": "forgotten-ruins.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "chest",
+      "pools": [
+        {
+          "rolls": 8,
+          "bonus_rolls": 2,
+          "entries": [
+            {"type": "item", "name": "vine"},
+            {"type": "item", "name": "spore_blossom"},
+            {"type": "item", "name": "brown_mushroom"},
+            {"type": "item", "name": "red_mushroom"},
+            {"type": "item", "name": "mud"},
+            {"type": "item", "name": "moss_block"},
+            {"type": "item", "name": "dead_bush"},
+            {"type": "item", "name": "lily_pad"},
+            {"type": "item", "name": "coarse_dirt"},
+            {"type": "item", "name": "mangrove_roots"},
+            {"type": "item", "name": "mangrove_propagule"},
+            {"type": "item", "name": "rotten_flesh"},
+            {"type": "item", "name": "suspicious_stew"},
+            {
+              "type": "item",
+              "name": "splash_potion",
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CustomPotionEffects:[{Id:7,Amplifier:0,Duration:300},{Id:9,Amplifier:0,Duration:200}],display:{Name:'{\"text\":\"Rotten Vapors\"}'}}"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "splash_potion",
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CustomPotionEffects:[{Id:18,Duration:300},{Id:2,Duration:200}],display:{Name:'{\"text\":\"Decay Essence\"}'}}"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "potion",
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CustomPotionEffects:[{Id:17,Amplifier:9,Duration:300},{Id:1,Amplifier:1,Duration:600}],display:{Name:'{\"text\":\"Hunger Rush\"}'}}"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "potion",
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CustomPotionEffects:[{Id:19,Amplifier:2,Duration:200},{Id:5,Amplifier:2,Duration:300}],display:{Name:'{\"text\":\"Rage Spores\"}'}}"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "potion",
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CustomPotionEffects:[{Id:2,Amplifier:1,Duration:300},{Id:11,Amplifier:1,Duration:600}],display:{Name:'{\"text\":\"Weighted Defense\"}'}}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "wooden_sword",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Corrupt Root", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.9, "max": 0.99}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "wooden_shovel",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Witch\u2019s Shovel", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.9, "max": 0.99}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "stone_hoe",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Ritual Hoe", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.9, "max": 0.99}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "stone_shovel",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Rotted Digger", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.9, "max": 0.99}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "leather_helmet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_chestplate",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_leggings",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_boots",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.85, "max": 0.95}}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "armoroftheages:bamboo_hat",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.75, "max": 0.9}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:quetzalcoatl_armor_head",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:quetzalcoatl_armor_chest",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:quetzalcoatl_armor_legs",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:quetzalcoatl_armor_feet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "forgottenruins:chest/exterior": {
+    "kind": "container",
+    "native": "forgotten-ruins.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "chest",
+      "pools": [
+        {
+          "rolls": 6.0,
+          "bonus_rolls": 2.0,
+          "functions": [{"function": "set_count", "count": {"type": "uniform", "min": 1, "max": 3}}],
+          "entries": [
+            {"type": "item", "name": "string", "weight": 3},
+            {"type": "item", "name": "raw_iron", "weight": 1},
+            {"type": "item", "name": "stick", "weight": 3},
+            {"type": "item", "name": "leather", "weight": 1},
+            {"type": "item", "name": "arrow", "weight": 2},
+            {"type": "item", "name": "flint", "weight": 1},
+            {"type": "item", "name": "iron_nugget", "weight": 1},
+            {"type": "item", "name": "flower_pot", "weight": 1},
+            {"type": "item", "name": "torch", "weight": 2},
+            {"type": "item", "name": "lantern", "weight": 1},
+            {"type": "item", "name": "ladder", "weight": 1},
+            {"type": "item", "name": "bone", "weight": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "forgottenruins:chest/farming": {
+    "kind": "container",
+    "native": "forgotten-ruins.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "chest",
+      "pools": [
+        {
+          "rolls": 8.0,
+          "bonus_rolls": 2.0,
+          "functions": [{"function": "set_count", "count": {"type": "uniform", "min": 1, "max": 3}}],
+          "entries": [
+            {"type": "item", "name": "acacia_leaves", "weight": 1},
+            {"type": "item", "name": "oak_leaves", "weight": 1},
+            {"type": "item", "name": "campfire", "weight": 3},
+            {"type": "item", "name": "red_mushroom", "weight": 1},
+            {"type": "item", "name": "brown_mushroom", "weight": 2},
+            {"type": "item", "name": "wheat_seeds", "weight": 1},
+            {"type": "item", "name": "pumpkin_seeds", "weight": 1},
+            {"type": "item", "name": "melon_seeds", "weight": 1},
+            {"type": "item", "name": "melon_slice", "weight": 1},
+            {"type": "item", "name": "melon", "weight": 1},
+            {"type": "item", "name": "bone_meal", "weight": 2},
+            {"type": "item", "name": "hay_block", "weight": 1},
+            {"type": "item", "name": "wheat", "weight": 1}
+          ]
+        },
+        {
+          "rolls": 1.0,
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "item",
+              "name": "stone_hoe",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "stone_shovel",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_hoe",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_shovel",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "forgottenruins:chest/interior": {
+    "kind": "container",
+    "native": "forgotten-ruins.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "chest",
+      "pools": [
+        {
+          "rolls": 6.0,
+          "bonus_rolls": 2.0,
+          "functions": [{"function": "set_count", "count": {"type": "uniform", "min": 1, "max": 3}}],
+          "entries": [
+            {"type": "item", "name": "apple", "weight": 3},
+            {"type": "item", "name": "candle", "weight": 1},
+            {"type": "item", "name": "melon_slice", "weight": 1},
+            {"type": "item", "name": "carrot", "weight": 3},
+            {"type": "item", "name": "cooked_beef", "weight": 1},
+            {"type": "item", "name": "cooked_chicken", "weight": 2},
+            {"type": "item", "name": "cookie", "weight": 1},
+            {"type": "item", "name": "pumpkin_pie", "weight": 1},
+            {"type": "item", "name": "bread", "weight": 2},
+            {"type": "item", "name": "egg", "weight": 2},
+            {"type": "item", "name": "sugar", "weight": 1},
+            {"type": "item", "name": "honey_bottle", "weight": 2},
+            {"type": "item", "name": "cooked_cod", "weight": 1},
+            {"type": "item", "name": "mushroom_stew", "weight": 1},
+            {"type": "item", "name": "beetroot_soup", "weight": 1},
+            {"type": "item", "name": "potato", "weight": 1},
+            {"type": "item", "name": "cake", "weight": 1}
+          ]
+        }
+      ]
+    }
+  },
+  "forgottenruins:chest/sacred_ruin": {
+    "kind": "container",
+    "native": "forgotten-ruins.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "chest",
+      "pools": [
+        {
+          "rolls": 8,
+          "bonus_rolls": 2,
+          "entries": [
+            {"type": "item", "name": "cobweb", "weight": 3},
+            {"type": "item", "name": "iron_ingot"},
+            {"type": "item", "name": "iron_nugget"},
+            {"type": "item", "name": "gold_ingot"},
+            {"type": "item", "name": "candle", "weight": 2},
+            {"type": "item", "name": "bone", "weight": 2},
+            {"type": "item", "name": "gold_nugget"},
+            {"type": "item", "name": "poppy", "weight": 2},
+            {
+              "type": "item",
+              "name": "skeleton_skull",
+              "weight": 1,
+              "functions": [{"function": "set_name", "name": {"text": "Watcher\u2019s Skull", "color": "dark_gray", "italic": false}}]
+            },
+            {
+              "type": "item",
+              "name": "potion",
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CustomPotionEffects:[{Id:11,Amplifier:0,Duration:600}],display:{Name:'{\"text\":\"Guardian\u2019s Brew\"}'}}"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "potion",
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CustomPotionEffects:[{Id:10,Amplifier:0,Duration:400}],display:{Name:'{\"text\":\"Holy Mist\"}'}}"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "arrow",
+              "functions": [{"function": "set_count", "count": {"type": "uniform", "min": 2, "max": 5}}]
+            },
+            {
+              "type": "item",
+              "name": "tipped_arrow",
+              "functions": [
+                {
+                  "function": "set_nbt",
+                  "tag": "{CustomPotionEffects:[{Id:24,Duration:300}],Potion:\"minecraft:long_glowing\",display:{Name:'{\"text\":\"Marking Arrow\"}'}}"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "wooden_sword",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Moldy Sword", "italic": false, "color": "dark_green"}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.95, "max": 0.99}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "wooden_axe",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Moldy Axe", "italic": false, "color": "dark_green"}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.95, "max": 0.99}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "wooden_shovel",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Moldy Shovel", "italic": false, "color": "dark_green"}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.95, "max": 0.99}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "wooden_hoe",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Moldy Hoe", "italic": false, "color": "dark_green"}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.95, "max": 0.99}}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "iron_sword",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Cracked Defender", "italic": false}},
+                {"function": "set_enchantments", "enchantments": {"knockback": 2}, "add": true},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.3, "max": 0.5}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "stone_sword",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Rusting Blade", "italic": false}},
+                {"function": "set_enchantments", "enchantments": {"knockback": 1}, "add": true},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "bow",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Defender\u2019s Reach", "italic": false}},
+                {"function": "set_enchantments", "enchantments": {"punch": 1}, "add": true},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.4, "max": 0.6}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "shield",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Guardian\u2019s Bastion", "italic": false}},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.2, "max": 0.4}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_helmet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_chestplate",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_leggings",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "leather_boots",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.8, "max": 0.95}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_helmet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_chestplate",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_leggings",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_boots",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "diamond_helmet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.3}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "diamond_chestplate",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.3}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "diamond_leggings",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.3}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "diamond_boots",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.3}}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "armoroftheages:holy_armor_head",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.2}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:holy_armor_chest",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.2}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:holy_armor_legs",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.2}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:holy_armor_feet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.2}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:iron_plate_armor_head",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.2}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:iron_plate_armor_chest",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.2}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:iron_plate_armor_legs",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.2}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:iron_plate_armor_feet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.2}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "forgottenruins:chest/sanctuary_golem": {
+    "kind": "container",
+    "native": "forgotten-ruins.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "chest",
+      "pools": [
+        {
+          "rolls": 6,
+          "bonus_rolls": 2,
+          "entries": [
+            {"type": "item", "name": "copper_block"},
+            {"type": "item", "name": "copper_ingot"},
+            {"type": "item", "name": "redstone", "weight": 3},
+            {"type": "item", "name": "observer"},
+            {"type": "item", "name": "piston"},
+            {"type": "item", "name": "repeater"},
+            {"type": "item", "name": "comparator"},
+            {"type": "item", "name": "iron_block"},
+            {"type": "item", "name": "iron_ingot"},
+            {"type": "item", "name": "iron_nugget"},
+            {"type": "item", "name": "experience_bottle"},
+            {"type": "item", "name": "amethyst_shard"},
+            {"type": "item", "name": "quartz"},
+            {"type": "item", "name": "glowstone_dust"},
+            {
+              "type": "item",
+              "name": "book",
+              "functions": [{"function": "set_name", "name": {"text": "Mechanism Logbook", "italic": false}}]
+            },
+            {
+              "type": "item",
+              "name": "redstone_block",
+              "functions": [{"function": "set_name", "name": {"text": "Golem Heart", "italic": false, "color": "red"}}]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "iron_sword",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Arc Reactor", "italic": false}},
+                {"function": "set_enchantments", "enchantments": {"knockback": 1, "sharpness": 2}, "add": true},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.3, "max": 0.5}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "netherite_sword",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Overcharged Saber", "italic": false}},
+                {"function": "set_enchantments", "enchantments": {"smite": 2, "sweeping": 2}, "add": true},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.01, "max": 0.03}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "bow",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Voltaic Longbow", "italic": false}},
+                {"function": "set_enchantments", "enchantments": {"power": 2, "punch": 1}, "add": true},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.3, "max": 0.5}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "shield",
+              "functions": [
+                {"function": "set_name", "name": {"text": "Pulse Barrier", "italic": false, "color": "red"}},
+                {
+                  "function": "set_nbt",
+                  "tag": "{BlockEntityTag:{Base:15,Patterns:[{Pattern:\"bs\",Color:14},{Pattern:\"mr\",Color:14},{Pattern:\"cre\",Color:14}]}}"
+                },
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.3, "max": 0.5}},
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "iron_helmet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_chestplate",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_leggings",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "iron_boots",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.5, "max": 0.7}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "golden_helmet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.6, "max": 0.8}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "golden_chestplate",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.6, "max": 0.8}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "golden_leggings",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.6, "max": 0.8}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "golden_boots",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.6, "max": 0.8}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "diamond_helmet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.3}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "diamond_chestplate",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.3}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "diamond_leggings",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.3}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "diamond_boots",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.3}}
+              ]
+            }
+          ]
+        },
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "item",
+              "name": "armoroftheages:exalted_aurum_armor_head",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:exalted_aurum_armor_chest",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:exalted_aurum_armor_legs",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}}
+              ]
+            },
+            {
+              "type": "item",
+              "name": "armoroftheages:exalted_aurum_armor_feet",
+              "functions": [
+                {"function": "minecraft:enchant_randomly", "conditions": [{"condition": "minecraft:random_chance", "chance": 0.5}]},
+                {"function": "set_damage", "damage": {"type": "uniform", "min": 0.1, "max": 0.25}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

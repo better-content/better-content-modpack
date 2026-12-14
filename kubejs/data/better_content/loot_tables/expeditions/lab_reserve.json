@@ -1,0 +1,95 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "better_content:expeditions/lab_reserve",
+  "pools": [
+    {
+      "name": "better_content:site_stock",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "fallout_wastelands_:chests/industrialtier_1"
+        }
+      ]
+    },
+    {
+      "name": "better_content:f_science_0",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:motherboard",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:vaccum_tube",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:copperwires",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "better_content:f_science_1",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:motherboard",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:vaccum_tube",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:copperwires",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "better_content:f_battery_2",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "fallout_wastelands_:fission_battery",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.27
+        }
+      ]
+    }
+  ]
+}

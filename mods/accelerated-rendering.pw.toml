@@ -1,13 +1,13 @@
 name = "Accelerated Rendering"
-filename = "acceleratedrendering-1.0.14-1.20.1-alpha.jar"
+filename = "acceleratedrendering-1.0.17-1.20.1-alpha.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "4c38a700ea356ec1bb1f9eedab83d27342ac65d6"
+hash = "1805c52ac50234541db8acf6e48ac7a5bcbc2818"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8448250
+file-id = 9944364
 project-id = 1314021

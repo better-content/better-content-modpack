@@ -47,7 +47,16 @@ internal object TeleSoakProbes {
         return ids
     }
 
-    /** Forge 47.4.22 /forge tps overall mean of its actual server tick-time ring. */
+    /** The packaged server can differ from the checkout or the client manifest. */
+    fun forgeTpsSource(serverLog: String): String {
+        // Log4j shortens the logger and includes its marker in the pack-session profile.
+        val banner = Regex("""(?m)^\[\S+] \[[^\]\r\n]+/INFO] \[[\w.]+\.MinecraftForge(?:/FORGE)?]: MinecraftForge v(\d+\.\d+\.\d+) Initialized$""")
+        val version = banner.findAll(serverLog).map { it.groupValues[1] }.distinct().singleOrNull()
+        requireNotNull(version) { "missing or conflicting Forge initialization versions in the server log" }
+        return "Forge $version /forge tps Overall Mean TPS"
+    }
+
+    /** /forge tps overall mean of the actual server tick-time ring. */
     fun overallTps(consoleAfterCommand: String): Double {
         val samples = consoleAfterCommand.lineSequence().mapNotNull { tpsLine.find(it)?.groupValues?.get(2)?.toDoubleOrNull() }.toList()
         require(samples.size == 1 && samples.single().isFinite() && samples.single() in 0.0..20.0001) {

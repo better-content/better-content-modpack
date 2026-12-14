@@ -77,7 +77,7 @@ class OfflineInventoryTest {
         val jar = zipped("data/$resource" to "{\"id\":1 \"pitch\":2}".toByteArray())
         val client = candidate("client", "better-content-artifacts.json" to lock.toByteArray(),
             "overrides/kubejs/data/$resource" to overlay)
-        val server = candidate("server", "better-content-server/mods/the_deep_void-1.98.1-forge-1.20.1.jar" to jar,
+        val server = candidate("server", "better-content-server/mods/the_deep_void-1.99.6-forge-1.20.1.jar" to jar,
             "better-content-server/kubejs/data/$resource" to overlay)
         val failure = assertThrows(IllegalArgumentException::class.java) { inspectCandidate(client, server) }
         assertTrue(failure.message!!.contains("invalid data JSON"))

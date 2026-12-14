@@ -1,13 +1,13 @@
 name = "Subterranean Wilderness Revival"
-filename = "subwild-1.0.4-1.20.1.jar"
+filename = "subwild-1.0.5-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c06b93b2014b37aefe95ae1be6efe7f8ba4c2b9e"
+hash = "f84e67eb94fd1534d39f28042414e20e6aae626f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7973286
+file-id = 9517024
 project-id = 1496336

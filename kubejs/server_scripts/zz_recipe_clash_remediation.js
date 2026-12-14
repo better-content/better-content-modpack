@@ -20,8 +20,7 @@ var BC_CLASH_PATTERNS = {
     'immersive_weathering:prismarine_brick_wall': ['SSS', 'S S', ' S '],
     'supplementaries:stone_tile': ['000', ' 0 '],
     'untamedwilds:blocks/candle_from_fat': ['#S'],
-    'dawnoftimebuilder:charred_spruce_roof_support': ['III', 'I I'],
-    'dawnoftimebuilder:waxed_acacia_roof_support': ['III', 'I I'],
+    // Dawn of Time 1.5.54 distinguishes both roof supports with a row of slabs.
     'cold_sweat:boiler': ['CCC', 'DDD', 'C C'],
     'vs_eureka:ballast': ['#C#', 'C#C', 'C# '],
     'quark:building/crafting/furnaces/blackstone_furnace': ['# #', '###', '###'],
@@ -193,7 +192,6 @@ ServerEvents.recipes(function (event) {
     // the same item's remainder behavior applies to both recipes. Only the
     // count differs; no new wrench, damage or container behavior is invented.
     bcClashCoalesce(event, ['fallout_wastelands_:heavycalibercasingcraft', 'fallout_wastelands_:heavycalibercrafting'])
-    bcClashCoalesce(event, ['the_deep_void:peeping_roots', 'the_deep_void:peeping_roots_wood'])
 
     Object.keys(BC_CLASH_PATTERNS).forEach(function (id) {
         bcClashRewrite(event, id, function (data) {

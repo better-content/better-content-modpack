@@ -1,0 +1,87 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "vs_clockwork"
+        },
+        {
+          "type": "forge:mod_loaded",
+          "modid": "better_manufacturing"
+        }
+      ],
+      "recipe": {
+        "type": "better_manufacturing:part_variant",
+        "pattern": [
+          " P ",
+          "DTD",
+          " P "
+        ],
+        "key": {
+          "P": {
+            "item": "create:iron_sheet"
+          },
+          "D": {
+            "item": "vs_clockwork:duct"
+          },
+          "T": {
+            "item": "create:fluid_tank"
+          }
+        },
+        "result": {
+          "item": "vs_clockwork:gas_engine"
+        },
+        "function": "better_manufacturing:clockwork/gas_engine",
+        "parts": [
+          {
+            "role": "left",
+            "slot": 3
+          },
+          {
+            "role": "right",
+            "slot": 5
+          }
+        ]
+      }
+    },
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "vs_clockwork"
+        },
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "forge:mod_loaded",
+            "modid": "better_manufacturing"
+          }
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " P ",
+          "DTD",
+          " P "
+        ],
+        "key": {
+          "P": {
+            "item": "create:iron_sheet"
+          },
+          "D": {
+            "item": "vs_clockwork:duct"
+          },
+          "T": {
+            "item": "create:fluid_tank"
+          }
+        },
+        "result": {
+          "item": "vs_clockwork:gas_engine"
+        }
+      }
+    }
+  ]
+}

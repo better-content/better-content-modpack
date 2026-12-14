@@ -84,6 +84,13 @@ internal fun stopAndSaveServer(server: ManagedProcess, log: Path, timeout: Durat
     }
 }
 
+// Limit only the disposable client. The dedicated server keeps the candidate's generation settings.
+internal fun sessionClientDhOptions(text: String): String = text
+    .replace(Regex("(?m)^([ \\t]*)numberOfThreads = \\d+$"), "$1numberOfThreads = 1")
+    .replace(Regex("(?m)^([ \\t]*)enableDistantGeneration = true$"), "$1enableDistantGeneration = false")
+    .replace(Regex("(?m)^([ \\t]*)generatorPlan = \"(?:SURFACE_THEN_CHUNKS|SURFACE_ONLY|CHUNKS_ONLY)\"$"),
+        "$1generatorPlan = \"DISABLED\"")
+
 internal fun sessionClientOptions(text: String): String {
     // Minecraft 1.20.1 accepts client simulation distances only in [5, 33].
     // Four is valid for the dedicated server, but is rejected by the client codec.
@@ -113,6 +120,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
     private val heat = if (request.tier == SessionTier.INDUSTRIAL_HEAT) HeatSession(evidence) else null
     private var peer: ManagedProcess? = null
     private val serverLog = evidence.directory.resolve("server.log")
+    private val forgeTpsSource by lazy { TeleSoakProbes.forgeTpsSource(serverLog.readText()) }
     private val clientLog = evidence.directory.resolve("client.log")
     private val clientRoot = epochRuntime?.restoredRoots?.getValue("client") ?: epochRuntime?.directory?.resolve("client") ?: fixture.resolve("client")
     private lateinit var serverRoot: Path
@@ -242,9 +250,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
             options.writeText(sessionClientOptions(options.readText()))
         }
         val dh = clientRoot.resolve("config/DistantHorizons.toml")
-        if (Files.isRegularFile(dh)) dh.writeText(dh.readText()
-            .replace(Regex("(?m)^numberOfThreads = \\d+$"), "numberOfThreads = 1")
-            .replace("enableDistantGeneration = true", "enableDistantGeneration = false"))
+        if (Files.isRegularFile(dh)) dh.writeText(sessionClientDhOptions(dh.readText()))
     }
 
     override fun startServer() {
@@ -690,7 +696,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         // the existing 30-second console and 120-second hop deadlines.
         val started = System.nanoTime()
         var checkedClientDuringWait = false
-        server!!.waitUntil(Duration.ofSeconds(30), "fresh Forge 47.4.22 overall TPS sample") {
+        server!!.waitUntil(Duration.ofSeconds(30), "fresh Forge overall TPS sample") {
             ensureConnected()
             val sampled = runCatching { TeleSoakProbes.overallTps(readLogFrom(serverLog, offset).text) }.isSuccess
             if (!sampled && !checkedClientDuringWait &&
@@ -704,7 +710,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
             sampled || runCatching { TeleSoakProbes.overallTps(readLogFrom(serverLog, offset).text) }.isSuccess
         }
         val tps = TeleSoakProbes.overallTps(readLogFrom(serverLog, offset).text)
-        evidence.event("forge_tps", mapOf("tps" to tps, "source" to "Forge 47.4.22 /forge tps Overall Mean TPS"))
+        evidence.event("forge_tps", mapOf("tps" to tps, "source" to forgeTpsSource))
         return tps
     }
 

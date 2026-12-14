@@ -1,0 +1,96 @@
+{
+  "sophisticatedbackpacks:inject/chests/abandoned_mineshaft": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/abandoned_mineshaft",
+      "type": "minecraft:chest"
+    }
+  },
+  "sophisticatedbackpacks:inject/chests/bastion_treasure": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/bastion_treasure",
+      "type": "minecraft:chest"
+    }
+  },
+  "sophisticatedbackpacks:inject/chests/desert_pyramid": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/desert_pyramid",
+      "type": "minecraft:chest"
+    }
+  },
+  "sophisticatedbackpacks:inject/chests/end_city_treasure": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "sophisticatedbackpacks:diamond_backpack", "weight": 3},
+            {"type": "minecraft:item", "name": "sophisticatedbackpacks:gold_backpack", "weight": 5},
+            {"type": "minecraft:item", "name": "sophisticatedbackpacks:advanced_magnet_upgrade", "weight": 2},
+            {"type": "minecraft:empty", "weight": 90}
+          ],
+          "name": "main",
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/end_city_treasure"
+    }
+  },
+  "sophisticatedbackpacks:inject/chests/nether_bridge": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/nether_bridge",
+      "type": "minecraft:chest"
+    }
+  },
+  "sophisticatedbackpacks:inject/chests/shipwreck_treasure": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/shipwreck_treasure",
+      "type": "minecraft:chest"
+    }
+  },
+  "sophisticatedbackpacks:inject/chests/simple_dungeon": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/simple_dungeon",
+      "type": "minecraft:chest"
+    }
+  },
+  "sophisticatedbackpacks:inject/chests/spawn_bonus_chest": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/spawn_bonus_chest",
+      "type": "minecraft:chest"
+    }
+  },
+  "sophisticatedbackpacks:inject/chests/woodland_mansion": {
+    "kind": "injection",
+    "native": "sophisticated-backpacks.pw.toml",
+    "table": {
+      "pools": [],
+      "random_sequence": "sophisticatedbackpacks:inject/chests/woodland_mansion",
+      "type": "minecraft:chest"
+    }
+  }
+}

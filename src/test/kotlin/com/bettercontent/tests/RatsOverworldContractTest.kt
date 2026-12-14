@@ -151,9 +151,8 @@ class RatsOverworldContractTest {
         assertEquals("forge:gems/diamond", quarry.path("key").path("D").path("tag").asText())
         assertEquals(8, quarry.path("parts")[0].path("slot").asInt())
         for (fish in listOf("chorus_crab", "end_glow", "voidbiter")) {
-            val restrictions = json("kubejs/data/starcatcher/starcatcher/fish/$fish.json").path("world_restrictions")
-            assertEquals("minecraft:overworld", restrictions.path("dimensions")[0].asText())
-            assertTrue(restrictions.path("biomes").size() > 0)
+            assertFalse(java.io.File("kubejs/data/starcatcher/starcatcher/fish/$fish.json").exists(),
+                "The pack no longer moves native End fish to the Overworld")
         }
     }
 }

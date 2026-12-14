@@ -1,0 +1,765 @@
+{
+  "alexscaves:chests/abyssal_ruins": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "abyssal_ruins",
+          "rolls": {"min": 8, "max": 10},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [{"function": "set_nbt", "tag": "{CaveBiome:\"alexscaves:abyssal_chasm\"}"}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:book",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:gunpowder",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:pearl",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:tripodfish",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:lanternfish",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:muck",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 8}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:marine_snow",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 8}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:hero_pottery_sherd",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:guardian_pottery_sherd",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {"type": "item", "name": "alexscaves:diving_helmet", "weight": 5},
+            {"type": "item", "name": "alexscaves:diving_chestplate", "weight": 5},
+            {"type": "item", "name": "alexscaves:diving_leggings", "weight": 5},
+            {"type": "item", "name": "alexscaves:diving_boots", "weight": 5},
+            {"type": "item", "name": "alexscaves:game_controller", "weight": 1},
+            {
+              "type": "item",
+              "name": "alexscaves:scrap_metal",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 6}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:copper_ingot",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}],
+              "name": "minecraft:book",
+              "weight": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/caveman_house": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "caveman_house",
+          "rolls": {"min": 8, "max": 11},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [{"function": "set_nbt", "tag": "{CaveBiome:\"alexscaves:primordial_caves\"}"}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:bone",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:bowl",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:limestone_spear",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 6}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:charcoal",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:flint",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:amber",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:tough_hide",
+              "weight": 21,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:dinosaur_pottery_sherd",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:footprint_pottery_sherd",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:fiddlehead",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:dinosaur_nugget",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 10}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:pine_nuts",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 10}}]
+            },
+            {"type": "item", "name": "alexscaves:tree_star", "weight": 9},
+            {"type": "item", "name": "alexscaves:primitive_club", "weight": 4},
+            {"type": "item", "name": "alexscaves:primordial_helmet", "weight": 2},
+            {"type": "item", "name": "alexscaves:primordial_tunic", "weight": 2},
+            {"type": "item", "name": "alexscaves:primordial_pants", "weight": 2}
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/forlorn_ruins": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "forlorn_ruins",
+          "rolls": {"min": 8, "max": 10},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [{"function": "set_nbt", "tag": "{CaveBiome:\"alexscaves:forlorn_hollows\"}"}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:book",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:bone",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:string",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:moth_ball",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:burrowing_arrow",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 8}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:peering_coprolith",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {"type": "item", "name": "alexscaves:occult_gem", "weight": 6},
+            {
+              "type": "item",
+              "name": "alexscaves:guano",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:dark_tatters",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/gingerbread_town": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "gingerbread_town",
+          "rolls": {"min": 1, "max": 4},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 3,
+              "functions": [{"function": "set_nbt", "tag": "{CaveBiome:\"alexscaves:candy_cavity\"}"}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:candy_cane",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:gingerbread_crumbs",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"type": "item", "name": "minecraft:bread", "weight": 7},
+            {
+              "type": "item",
+              "name": "minecraft:cookie",
+              "weight": 14,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"type": "item", "name": "alexscaves:peppermint_powder", "weight": 5},
+            {"type": "item", "name": "alexscaves:vanilla_ice_cream_scoop", "weight": 5},
+            {"type": "item", "name": "alexscaves:chocolate_ice_cream_scoop", "weight": 5},
+            {"type": "item", "name": "alexscaves:sweetberry_ice_cream_scoop", "weight": 5},
+            {"type": "item", "name": "alexscaves:caramel_apple", "weight": 1},
+            {"type": "item", "name": "alexscaves:sprinkles", "weight": 4}
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/licowitch_tower": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "licowitch_tower",
+          "rolls": {"min": 3, "max": 8},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [{"function": "set_nbt", "tag": "{CaveBiome:\"alexscaves:candy_cavity\"}"}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:disc_fragment_tasty",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:candy_cane",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:peppermint_powder",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:gumball_pile",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"type": "item", "name": "alexscaves:purple_soda_bottle", "weight": 6},
+            {"type": "item", "name": "alexscaves:caramel_apple", "weight": 6},
+            {"type": "item", "name": "alexscaves:sundrop", "weight": 6},
+            {
+              "type": "item",
+              "name": "alexscaves:frostmint_spear",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {"type": "item", "name": "alexscaves:radiant_essence", "weight": 3},
+            {"type": "item", "name": "minecraft:name_tag", "weight": 2},
+            {"type": "item", "name": "minecraft:cookie", "weight": 14},
+            {
+              "type": "item",
+              "name": "alexscaves:vanilla_ice_cream_scoop",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:chocolate_ice_cream_scoop",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:sweetberry_ice_cream_scoop",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:hot_chocolate_bottle",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:purple_soda_bottle_rocket",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 14.0, "treasure": true}],
+              "name": "minecraft:book",
+              "weight": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/licowitch_tower_secret": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "licowitch_tower_secret",
+          "rolls": {"min": 12, "max": 14},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 12,
+              "functions": [{"function": "set_nbt", "tag": "{CaveBiome:\"alexscaves:candy_cavity\"}"}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:candy_cane",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:disc_fragment_tasty",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:radiant_essence",
+              "weight": 36,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:diamond",
+              "weight": 39,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:gold_ingot",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"type": "item", "name": "alexscaves:alex_meal", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}],
+              "name": "minecraft:book",
+              "weight": 18
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/magnetic_ruins": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "magnetic_ruins",
+          "rolls": {"min": 8, "max": 10},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [{"function": "set_nbt", "tag": "{CaveBiome:\"alexscaves:magnetic_caves\"}"}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:book",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:iron_ingot",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:iron_boots",
+              "weight": 1,
+              "functions": [
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.8}, "function": "minecraft:set_damage"},
+                {"function": "minecraft:enchant_randomly"}
+              ]
+            },
+            {"type": "item", "name": "minecraft:name_tag", "weight": 2},
+            {
+              "type": "item",
+              "name": "alexscaves:azure_neodymium_ingot",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:scarlet_neodymium_ingot",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:raw_azure_neodymium",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:raw_scarlet_neodymium",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:scrap_metal",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 6}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:notor_gizmo",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:metal_swarf",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:raw_iron",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 4}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:arrow",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 6}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:seeking_arrow",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 9}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:tnt",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}],
+              "name": "minecraft:book",
+              "weight": 3
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:telecore",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:notor_gizmo",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {"type": "item", "name": "alexscaves:polarity_armor_trim_smithing_template", "weight": 5}
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/toxic_ruins": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "toxic_ruins",
+          "rolls": {"min": 8, "max": 10},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "alexscaves:cave_tablet",
+              "weight": 10,
+              "functions": [{"function": "set_nbt", "tag": "{CaveBiome:\"alexscaves:toxic_caves\"}"}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:bone",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:spelunkie",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:slam",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:green_soylent",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:cinder_brick",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 12}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:poisonous_potato",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:rotten_flesh",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {"type": "item", "name": "alexscaves:waste_drum", "weight": 7},
+            {"type": "item", "name": "minecraft:music_disc_11", "weight": 1},
+            {"type": "item", "name": "alexscaves:uranium_rod", "weight": 3},
+            {
+              "type": "item",
+              "name": "alexscaves:radon_bottle",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "alexscaves:cinder_block",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {"type": "item", "name": "alexscaves:hazmat_mask", "weight": 2},
+            {"type": "item", "name": "alexscaves:hazmat_chestplate", "weight": 2},
+            {"type": "item", "name": "alexscaves:hazmat_leggings", "weight": 2},
+            {"type": "item", "name": "alexscaves:hazmat_boots", "weight": 2}
+          ]
+        }
+      ]
+    }
+  },
+  "alexscaves:chests/witch_hut": {
+    "kind": "container",
+    "native": "alexs-caves.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "name": "witch_hut",
+          "rolls": {"min": 4, "max": 10},
+          "entries": [
+            {"type": "item", "name": "minecraft:brewing_stand", "weight": 3},
+            {"type": "item", "name": "minecraft:fermented_spider_eye", "weight": 4},
+            {
+              "type": "item",
+              "name": "minecraft:book",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:brown_mushroom",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:red_mushroom",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:gunpowder",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:sugar",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:redstone",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:glass_bottle",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:glowstone_dust",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:stick",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 8}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:golden_carrot",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "item",
+              "name": "minecraft:glistering_melon_slice",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {"type": "item", "name": "minecraft:rabbit_foot", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10.0, "treasure": true}],
+              "name": "minecraft:book",
+              "weight": 3
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

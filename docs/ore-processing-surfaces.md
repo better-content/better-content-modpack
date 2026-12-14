@@ -6,7 +6,9 @@ See [processing depth](progression.md#processing-depth) and the [72 mesh choices
 
 | Process | Compatible inputs and machines | Boundary |
 |---|---|---|
-| Crushing I | One chunk → one feed in either Millstone, an AE2 Inscriber, Hexerei Pestle and Mortar or Foliot. Goety Pulverize leaves stone/deepslate and one feed from a matching placed native ore. | Host liberation alone is not crushing. Twilight’s Crumble Horn swaps blocks and cannot return both a loose feed and the host. |
+| Mining | A player gets one full chunk + actual host from a margin, or 2–4 full chunks (equal odds) from a core. | Fortune affects neither. Silk Touch preserves the block. |
+| Intact blocks | Kaleidoscope Cookery Millstone or Create Crushing Wheels: one core → exactly three chunks; one native margin → one chunk + host. Separate EV margins in the crafting grid. | One chunk + matching host rebuilds a margin only. No EV cores. |
+| Crushing I | One chunk → one feed in either Millstone, an AE2 Inscriber, Hexerei Pestle and Mortar or Foliot. Goety Pulverize leaves stone/deepslate and one feed from a matching placed native margin. | Host liberation alone is not crushing. Twilight’s Crumble Horn swaps blocks and cannot return both a loose feed and the host. |
 | Crushing II | One chunk → two feeds with Crushing Wheels, Ars Crush or an advanced Occultism crusher. | No third tier. Keep Ars magic rolls, not extra ore. |
 | Separation | One crushed feed, four mesh choices × two water states; hand, Sifter and Brass Sifter use the same recipe. | Centrifuge and Gyrofuge do not select a constituent. No Spout, pressure, magnetic, ARC, alchemy or cauldron family split. |
 | Melting | Tinkers’ Melter, Smeltery and Foundry consume standard melting recipes. Seven direct full-chunk routes pay 5 mB, versus 10 mB per meltable nugget. | No small-chunk melt, new tungsten fluid, furnace substitute, separate pan rate or modifier-specific ore bonus. Pan and tool behavior still need an in-game check. |

@@ -1,13 +1,13 @@
 name = "Tinkers' Weaponry"
-filename = "tinkersweaponry-1.20.1-0.0.5.jar"
+filename = "tinkersweaponry-1.20.1-0.0.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d188eec9c5e41d7f73d8f0e7067bc57541d4d6dd"
+hash = "395c9a7624b8b82c4036b45bdeeba89cf99ae717"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7775998
+file-id = 8933524
 project-id = 1422043

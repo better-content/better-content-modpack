@@ -1,13 +1,13 @@
 name = "Fowl Play"
-filename = "fowlplay-1.2.3+1.20.1-forge.jar"
+filename = "fowlplay-1.2.4-1.20.1-forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "dcafd69f5199b73078213fff06786b08c5307a43"
+hash = "e6167e2e3e2ee01542ef3f1bac52561b0b7aa3f4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8578733
+file-id = 9797328
 project-id = 1246320

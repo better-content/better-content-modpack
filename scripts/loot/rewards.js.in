@@ -1,0 +1,20 @@
+// priority: 50
+// Generated from scripts/loot/rewards.json. Exact IDs only; the progression filters run separately.
+// These supplements run after Forge additions, not in the raw tables shared with mob backpacks.
+LootJS.modifiers(event => {
+    function roll(ctx, probability, total, choices) {
+        const random = ctx.getRandom()
+        if (probability < 1 && random.nextFloat() >= probability) return
+        let ticket = random.nextInt(total)
+        for (let i = 0; i < choices.length; ++i) {
+            const option = choices[i]
+            ticket -= option[3]
+            if (ticket < 0) {
+                const count = option[1] === option[2] ? option[1] : option[1] + random.nextInt(option[2] - option[1] + 1)
+                ctx.getLoot().add(Item.of(option[0], count))
+                return
+            }
+        }
+    }
+@assignments@
+})

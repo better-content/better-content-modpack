@@ -1,0 +1,385 @@
+{
+  "goety:gameplay/plushie_reward": {
+    "kind": "helper",
+    "native": "goety.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:gift",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:empty",
+              "weight": 1
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie",
+              "weight": 1
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_1",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_2",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_3",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_4",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_5",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_6",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_7",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_8",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_9",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_10",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_11",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_12",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_13",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_14",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_15",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_16",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "goety:plushie_17",
+              "weight": 2
+            }
+          ],
+          "rolls": 1.0
+        }
+      ]
+    }
+  },
+  "goety:gameplay/vault_common": {
+    "kind": "helper",
+    "native": "goety.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"count": {"type": "minecraft:uniform", "max": 10.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"count": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:experience_bottle",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"count": {"type": "minecraft:uniform", "max": 6.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "goety:jade",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "goety:chorus_sapling",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:ghast_tear",
+              "weight": 3
+            },
+            {"type": "minecraft:item", "name": "goety:void_barrel", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "functions": [{"count": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "goety:mystic_core", "weight": 2},
+            {"type": "minecraft:item", "name": "goety:occult_fabric", "weight": 2},
+            {"type": "minecraft:item", "name": "goety:spirit_fabric", "weight": 2},
+            {"type": "minecraft:item", "name": "goety:gale_fabric", "weight": 2},
+            {"type": "minecraft:item", "name": "goety:dark_fabric", "weight": 2},
+            {"type": "minecraft:item", "name": "goety:magic_fabric", "weight": 2},
+            {"type": "minecraft:item", "name": "goety:chill_fabric", "weight": 2},
+            {
+              "type": "minecraft:item",
+              "functions": [{"count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "goety:empty_focus"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "goety:gameplay/vault_rare": {
+    "kind": "helper",
+    "native": "goety.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:emerald_block", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:iron_block", "weight": 4},
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 30.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:crossbow",
+              "weight": 4
+            },
+            {"type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 30.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_axe",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 30.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_sword",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 30.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_chestplate",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_randomly",
+                  "options": ["minecraft:knockback", "minecraft:punch", "minecraft:smite", "minecraft:looting", "minecraft:multishot"]
+                }
+              ],
+              "name": "minecraft:book",
+              "weight": 2
+            },
+            {"type": "minecraft:item", "name": "minecraft:diamond_block"}
+          ],
+          "rolls": 1.0
+        }
+      ]
+    }
+  },
+  "goety:gameplay/vault_unique": {
+    "kind": "helper",
+    "native": "goety.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:enchanted_golden_apple", "weight": 3},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "goety:dark_ingot",
+              "weight": 3
+            },
+            {"type": "minecraft:item", "name": "goety:soul_emerald"},
+            {"type": "minecraft:item", "name": "minecraft:elytra"},
+            {"type": "minecraft:item", "name": "goety:forbidden_piece"},
+            {"type": "minecraft:item", "name": "goety:forbidden_fragment"}
+          ],
+          "rolls": 1.0
+        }
+      ]
+    }
+  },
+  "goety:gameplay/void_spawner_key": {
+    "kind": "container",
+    "native": "goety.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [{"rolls": 1, "bonus_rolls": 0.0, "entries": [{"type": "minecraft:item", "name": "goety:void_key"}]}]
+    }
+  },
+  "goety:gameplay/void_spawner_loot": {
+    "kind": "container",
+    "native": "goety.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:beetroot",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:golden_carrot",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bread",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:chorus_fruit",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {"function": "minecraft:set_potion", "id": "minecraft:strength"}
+              ],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {"function": "minecraft:set_potion", "id": "minecraft:swiftness"}
+              ],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {"function": "minecraft:set_potion", "id": "minecraft:regeneration"}
+              ],
+              "name": "minecraft:potion"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "goety:gameplay/void_vault_reward": {
+    "kind": "container",
+    "native": "goety.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "goety:gameplay/vault_rare", "weight": 8},
+            {"type": "minecraft:loot_table", "name": "goety:gameplay/vault_common", "weight": 2}
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "goety:gameplay/vault_common"}],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "conditions": [{"chance": 0.5, "condition": "minecraft:random_chance"}],
+          "entries": [{"type": "minecraft:loot_table", "name": "goety:gameplay/vault_unique"}],
+          "rolls": 1.0
+        }
+      ]
+    }
+  }
+}

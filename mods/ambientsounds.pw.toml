@@ -1,13 +1,13 @@
 name = "AmbientSounds 6"
-filename = "AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar"
+filename = "AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "61f0bcbfd404de4aeb0627b5b83a72d069fb1825"
+hash = "1df48ac0981bac8c9abf7252262660a5212ea2e5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9254806
+file-id = 10214476
 project-id = 254284

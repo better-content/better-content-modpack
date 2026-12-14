@@ -1,13 +1,13 @@
 name = "Create : Creating Space"
-filename = "creatingspace-1.20.1-1.7.13.jar"
+filename = "creatingspace-1.20.1-1.7.21.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7b341b9c32fec9fcf020ae6d8429c59917415f7b"
+hash = "13b2545ab6bda86d0851a4f8c127966dc1a3befb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7850072
+file-id = 8640738
 project-id = 858897

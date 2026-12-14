@@ -65,7 +65,7 @@ if (process.argv.length>2) {
     }
     for (const material of ['sand','red_sand','gravel','dirt']) grid('subwild:'+material,'subwild:'+material+'_pile',4,'minecraft:'+material,1)
     grid('natures_spirit:calcite_block','natures_spirit:calcite_shard',4,'minecraft:calcite',1)
-    grid('kubejs:starcatcher/primitive_hook_flint','minecraft:flint',4,'starcatcher:hook',1)
+    assert(!rows.has('kubejs:starcatcher/primitive_hook_flint'), 'retired fishing substitution')
     grid('upgrade_aquatic:prismarine_rod','minecraft:prismarine_shard',2,'upgrade_aquatic:prismarine_rod',1)
     grid('minecraft:magma_block','minecraft:magma_cream',4,'minecraft:magma_block',1)
     grid('minecraft:prismarine','minecraft:prismarine_shard',4,'minecraft:prismarine',1)

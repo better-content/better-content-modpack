@@ -1,0 +1,224 @@
+{
+  "/EpicFightLootTables.class": {
+    "note": "LootTableLoadEvent; skill book settings",
+    "tables": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/bastion_other",
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/pillager_outpost",
+      "minecraft:chests/shipwreck_map",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_library",
+      "minecraft:chests/underwater_ruin_big",
+      "minecraft:chests/woodland_mansion"
+    ]
+  },
+  "/ModLootInject.class": {
+    "note": "Goety injection helpers; see calls",
+    "tables": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/ancient_city",
+      "minecraft:chests/ancient_city_ice_box",
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/pillager_outpost",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/stronghold_library",
+      "minecraft:chests/woodland_mansion"
+    ]
+  },
+  "/iceandfire/event/ServerEvents.class": {
+    "note": "Ice and Fire loot load callback",
+    "tables": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/igloo_chest",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/village/village_armorer",
+      "minecraft:chests/village/village_cartographer",
+      "minecraft:chests/village/village_toolsmith",
+      "minecraft:chests/woodland_mansion"
+    ]
+  },
+  "/ModLootInjects.class": {
+    "note": "Moonlight event injections",
+    "tables": [
+      "minecraft:chests/buried_treasure",
+      "minecraft:chests/shipwreck_supply",
+      "minecraft:chests/shipwreck_treasure"
+    ]
+  },
+  "/AncientTomesModule.class": {
+    "note": "Quark tomes; actual table list is configurable",
+    "tables": [
+      "minecraft:chests/ancient_city",
+      "minecraft:chests/bastion_treasure",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_library",
+      "minecraft:chests/underwater_ruin_big",
+      "minecraft:chests/underwater_ruin_small",
+      "minecraft:chests/woodland_mansion"
+    ]
+  },
+  "/EndermoshMusicDiscModule.class": {
+    "note": "Quark disc; check enable flag",
+    "tables": [
+      "minecraft:chests/end_city_treasure"
+    ]
+  },
+  "/ColorRunesModule.class": {
+    "note": "Quark runes",
+    "tables": [
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/simple_dungeon"
+    ]
+  },
+  "/AncientWoodModule.class": {
+    "note": "Quark ancient city settings",
+    "tables": [
+      "minecraft:chests/ancient_city"
+    ]
+  },
+  "/RelicLootModifier.class": {
+    "note": "Active Forge modifier with per-relic table regexes, not an enumeration",
+    "path_prefix": ""
+  },
+  "/RelicUtils$Levelgen.class": {
+    "note": "Relic generation constants, not guaranteed drops",
+    "tables": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/bastion_bridge",
+      "minecraft:chests/bastion_hoglin_stable",
+      "minecraft:chests/bastion_other",
+      "minecraft:chests/bastion_treasure",
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/igloo_chest",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/ruined_portal",
+      "minecraft:chests/shipwreck_treasure",
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/stronghold_library",
+      "minecraft:chests/underwater_ruin_big",
+      "minecraft:chests/underwater_ruin_small",
+      "minecraft:chests/village/village_desert_house",
+      "minecraft:chests/village/village_plains_house",
+      "minecraft:chests/village/village_savanna_house",
+      "minecraft:chests/village/village_snowy_house",
+      "minecraft:chests/village/village_taiga_house"
+    ]
+  },
+  "/LootTablesInjects.class": {
+    "note": "Moonlight event helpers; see calls",
+    "tables": [
+      "minecraft:chests/abandoned_mineshaft",
+      "minecraft:chests/end_city_treasure",
+      "minecraft:chests/jungle_temple",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/pillager_outpost",
+      "minecraft:chests/shipwreck_supply",
+      "minecraft:chests/shipwreck_treasure",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/woodland_mansion"
+    ]
+  },
+  "/WOMChestLootTables.class": {
+    "note": "Forge event; registration conditional",
+    "tables": [
+      "minecraft:chests/bastion_bridge",
+      "minecraft:chests/bastion_hoglin_stable",
+      "minecraft:chests/bastion_other",
+      "minecraft:chests/bastion_treasure",
+      "minecraft:chests/desert_pyramid",
+      "minecraft:chests/end_city_treasure",
+      "minecraft:chests/nether_bridge",
+      "minecraft:chests/pillager_outpost",
+      "minecraft:chests/simple_dungeon",
+      "minecraft:chests/stronghold_corridor",
+      "minecraft:chests/stronghold_crossing",
+      "minecraft:chests/underwater_ruin_big",
+      "minecraft:chests/underwater_ruin_small",
+      "minecraft:chests/woodland_mansion"
+    ]
+  },
+  "/AddLootTableModifierMixin.class": {
+    "note": "Thirst rolls nested helper without re-entering global modifiers",
+    "tables": [
+      "thirst:chests/abandoned_mineshaft",
+      "thirst:chests/abandoned_mineshaft_bc",
+      "thirst:chests/abandoned_mineshaft_fr",
+      "thirst:chests/bastion_other",
+      "thirst:chests/bastion_other_bc",
+      "thirst:chests/bastion_other_fr",
+      "thirst:chests/nether_bridge",
+      "thirst:chests/nether_bridge_bc",
+      "thirst:chests/nether_bridge_fr",
+      "thirst:chests/shipwreck_supply",
+      "thirst:chests/shipwreck_supply_bc",
+      "thirst:chests/shipwreck_supply_fr",
+      "thirst:chests/simple_dungeon",
+      "thirst:chests/simple_dungeon_bc",
+      "thirst:chests/simple_dungeon_fr"
+    ]
+  },
+  "/GlobalAffixLoot.class": {
+    "note": "Forge event; chests/ prefix, cache and currency chances from server config",
+    "path_prefix": "chests/"
+  },
+  "/TFLootTables.class": {
+    "note": "Constructs Twilight Forest IDs from unqualified names",
+    "tables": [
+      "twilightforest:chests/aurora_cache",
+      "twilightforest:chests/aurora_room",
+      "twilightforest:chests/basement",
+      "twilightforest:chests/darktower_boss",
+      "twilightforest:chests/darktower_cache",
+      "twilightforest:chests/darktower_key",
+      "twilightforest:chests/fancy_well",
+      "twilightforest:chests/foundation_basement",
+      "twilightforest:chests/graveyard",
+      "twilightforest:chests/hedge_maze",
+      "twilightforest:chests/hill_1",
+      "twilightforest:chests/hill_2",
+      "twilightforest:chests/hill_3",
+      "twilightforest:chests/labyrinth_dead_end",
+      "twilightforest:chests/labyrinth_room",
+      "twilightforest:chests/labyrinth_vault",
+      "twilightforest:chests/labyrinth_vault_jackpot",
+      "twilightforest:chests/quest_grove_dropper",
+      "twilightforest:chests/stronghold_boss",
+      "twilightforest:chests/stronghold_cache",
+      "twilightforest:chests/stronghold_room",
+      "twilightforest:chests/tower_library",
+      "twilightforest:chests/tower_room",
+      "twilightforest:chests/tree_cache",
+      "twilightforest:chests/troll_garden",
+      "twilightforest:chests/troll_vault",
+      "twilightforest:chests/troll_vault_with_lamp",
+      "twilightforest:chests/useless",
+      "twilightforest:chests/well"
+    ]
+  },
+  "/UndergroundCabinStructurePiece.class": {
+    "note": "Cabin table selected by biome",
+    "tables": [
+      "alexscaves:chests/underground_cabin_abyssal_chasm",
+      "alexscaves:chests/underground_cabin_candy_cavity",
+      "alexscaves:chests/underground_cabin_forlorn_hollows",
+      "alexscaves:chests/underground_cabin_magnetic_caves",
+      "alexscaves:chests/underground_cabin_primordial_caves",
+      "alexscaves:chests/underground_cabin_toxic_caves",
+      "minecraft:chests/simple_dungeon"
+    ]
+  }
+}

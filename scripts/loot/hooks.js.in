@@ -1,0 +1,23 @@
+// ReHooked's six introductory prototypes are loot-only; stronger native tiers
+// retain their authored mechanical-assembly routes.
+LootJS.modifiers(event => {
+    if (!Platform.isLoaded('rehooked') || !Platform.isLoaded('better_rehooked_grappling')) return
+
+    const earlyTables = {
+@rates@
+    }
+    const placement = {
+@placements@
+    }
+
+    Object.entries(placement).forEach(([name, tables]) => {
+        const item = `better_rehooked_grappling:${name}`
+        if (!Item.exists(item)) return
+        tables.forEach(table => {
+            const chance = earlyTables[table]
+            event.addLootTableModifier(table)
+                .addLoot(Item.of(item).withCount(1))
+                .randomChance(chance)
+        })
+    })
+})

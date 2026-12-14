@@ -10,7 +10,6 @@
     "tutorials": true
   },
   "modded": {
-    "chunks_fade_in": false,
     "fastquit": false,
     "frozenlib": false,
     "nether_weather": false,

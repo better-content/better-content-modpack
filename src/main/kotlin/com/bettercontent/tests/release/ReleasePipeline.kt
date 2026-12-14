@@ -44,14 +44,14 @@ private val mapper = jacksonObjectMapper()
 private const val SOURCE_METADATA_ENTRY = "META-INF/better-content-source.properties"
 private const val SOURCE_METADATA_SCHEMA = "bc.custom_mod_source.v1"
 private const val RETIRED_COOKING_ARTIFACT = "better-cooking-0.1.0.jar"
-private const val PINNED_KC_SHA256 = "0eee5579b36746825d6586c65051d9e68fc84178a19dec4372fc9d64b8629d62"
+private const val PINNED_KC_SHA256 = "18748b04e951ba42b6850716c16e315d4cc8b33a6f7b76e3d9f1c27b74fdd8c9"
 private const val SPICE_PLACED_EVENT = "com/bettercontent/betterspicyfarmers/api/event/NativePlacedServingEvent.class"
 private const val WATER_DRINK_EVENT = "com/bettercontent/betterdrinkingwater/api/NativeDrinkProducedEvent.class"
 private fun pinnedKaleidoscopeJar(): Path = Path.of(System.getProperty("user.home"),
-    ".cache/bc/packwiz-downloads/mods/kaleidoscopecookery-1.6.0-forge+mc1.20.1.jar")
+    ".cache/bc/packwiz-downloads/mods/kaleidoscopecookery-1.7.0-forge-mc1.20.1.jar")
 private fun requirePinnedKaleidoscopeJar(): Path = pinnedKaleidoscopeJar().also {
     require(Files.isRegularFile(it) && Hashes.sha256(it) == PINNED_KC_SHA256) {
-        "pinned KC 1.6.0 source input is missing or changed"
+        "pinned KC 1.7.0 source input is missing or changed"
     }
 }
 private fun typedSourceClasses(workspace: Path, repository: String, marker: String): Path =

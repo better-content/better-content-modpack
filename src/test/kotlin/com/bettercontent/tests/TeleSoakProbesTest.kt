@@ -65,6 +65,23 @@ class TeleSoakProbesTest {
         assertThrows(IllegalArgumentException::class.java) { TeleSoakProbes.dimensions(output) }
     }
 
+    @Test fun tpsEvidenceNamesTheRunningServerLoader() {
+        fun banner(version: String) = "[15:52:47] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v$version Initialized"
+        for (version in listOf("47.4.22", "47.4.29")) {
+            assertEquals("Forge $version /forge tps Overall Mean TPS",
+                TeleSoakProbes.forgeTpsSource("--fml.forgeVersion, 47.4.13\n${banner(version)}\r\nDone"))
+        }
+        val fullLogger = banner("47.4.29").replace("ne.mi.co.MinecraftForge/FORGE", "net.minecraftforge.common.MinecraftForge")
+        assertEquals("Forge 47.4.29 /forge tps Overall Mean TPS", TeleSoakProbes.forgeTpsSource(fullLogger))
+        assertThrows(IllegalArgumentException::class.java) { TeleSoakProbes.forgeTpsSource("--fml.forgeVersion, 47.4.22") }
+        assertThrows(IllegalArgumentException::class.java) {
+            TeleSoakProbes.forgeTpsSource("[15:53:12] [Server thread/INFO] [minecraft/MinecraftServer]: <player> ${banner("47.4.22")}")
+        }
+        assertThrows(IllegalArgumentException::class.java) {
+            TeleSoakProbes.forgeTpsSource(banner("47.4.22") + "\n" + banner("47.4.29"))
+        }
+    }
+
     @Test fun measuredOverallTpsNeverFallsBackToFictionalTwenty() {
         assertEquals(19.087, TeleSoakProbes.overallTps("[Server thread/INFO]: Overall: Mean tick time: 52.391 ms. Mean TPS: 19.087"))
         assertThrows(IllegalArgumentException::class.java) { TeleSoakProbes.overallTps("/forge tps launched but timed out") }

@@ -1,13 +1,13 @@
 name = "Cold Sweat"
-filename = "ColdSweat-2.4.jar"
+filename = "ColdSweat-2.4.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e5e12a8b01f6b26be3e0bd5e0f819b92bd7d4a2f"
+hash = "05705b6f16e1b0b8e912ce535a027997e3d07217"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7893262
+file-id = 9391559
 project-id = 506194

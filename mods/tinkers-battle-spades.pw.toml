@@ -1,13 +1,13 @@
 name = "Tinkers' Battle Spades"
-filename = "TinkersBattleSpades-1.20.1-1.2.1.jar"
+filename = "TinkersBattleSpades-1.20.1-1.3.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "79e9e78cf836a8b2bf2073ecce6adcb4ec4eb88a"
+hash = "5e6615aefac1cfb5fa021c33166b9c678f3f4c0e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7677408
+file-id = 8993975
 project-id = 1295229

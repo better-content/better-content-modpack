@@ -2,9 +2,6 @@
 // and creative/flight/global-bypass items must not enter through random tables.
 
 var BC_LOOT_REMOVE_ITEMS = [
-    // Fishing acquisition is standardized on Starcatcher rods.
-    'minecraft:fishing_rod',
-    'tconstruct:fishing_rod',
     'rats:chunky_cheese_token',
     'minecraft:dragon_head',
     'minecraft:dragon_egg',

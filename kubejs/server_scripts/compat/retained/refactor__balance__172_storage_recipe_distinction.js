@@ -17,6 +17,9 @@ ServerEvents.recipes(function (event) {
         var chestId = 'sophisticatedstorage:' + wood + '_chest'
         event.remove({ id: barrelId })
         event.remove({ id: chestId })
+        // Upstream now parses Quark conversions. Keep the same plank cost even if
+        // disabled variant chests remain registered and pass Forge's item_exists.
+        event.remove({ id: chestId + '_from_quark_' + wood + '_chest' })
 
         event.shaped(Item.of('sophisticatedstorage:barrel', '{woodType:"' + wood + '"}'), ['PPP', 'PLP', 'PPP'], {
             P: 'minecraft:' + wood + '_planks', L: 'minecraft:lever'

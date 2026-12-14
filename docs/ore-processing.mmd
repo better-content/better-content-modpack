@@ -1,8 +1,9 @@
 flowchart LR
     Sample[Surface sample] --> Small[Small chunk]
     Small -->|9 to 1| Chunk([Full ore chunk])
-    Margin[Mine a margin] --> Chunk
-    Core[Core or Silk-Touched margin] -->|Separate host rock| Chunk
+    Margin[Mine or separate a margin] -->|1 + host returned| Chunk
+    Core[Mine a core] -->|2, 3 or 4 equally likely| Chunk
+    Silk[Silk-Touched core] -->|Kaleidoscope Millstone or Create Wheels: 3| Chunk
 
     Chunk --> Hand[String Mesh · dry or wet]
     Hand --> One([1 primary unit · no power needed])
@@ -41,7 +42,7 @@ flowchart LR
     classDef machine fill:#e7f1fa,stroke:#44789f,color:#17364d;
     classDef arcane fill:#f2eafa,stroke:#9163ac,color:#432555;
     classDef result fill:#e3f4e9,stroke:#428465,color:#193e2b;
-    class Sample,Small,Margin,Core,Chunk,Conc raw;
+    class Sample,Small,Margin,Core,Silk,Chunk,Conc raw;
     class Hand,Mill,Wheels,Feed,Dry,Zinc,Brass,Spout,Pressure,Heat,Melt machine;
     class Magic,Blood,Hex,Ars,Occ,Chip arcane;
     class One,Base,Zout,Bout,Assay,Nuggets,Diamond,Stock result;

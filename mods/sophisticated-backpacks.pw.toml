@@ -1,13 +1,13 @@
 name = "Sophisticated Backpacks"
-filename = "sophisticatedbackpacks-1.20.1-3.24.35.1675.jar"
+filename = "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e971c86081ff00e5ade62d5b9aeb15d0905a8ded"
+hash = "70ec713232d99a9dffccc6a5c827d22facbb3774"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7916619
+file-id = 10219307
 project-id = 422301

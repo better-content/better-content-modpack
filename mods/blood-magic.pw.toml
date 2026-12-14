@@ -1,13 +1,13 @@
 name = "Blood Magic "
-filename = "bloodmagic-1.20.1-3.3.7-49.jar"
+filename = "BloodMagic-1.18-1.20.1-3.3.8-50.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c3966f3dc894f3d1594aa7617cf6dd7be0a204a4"
+hash = "2b5380bcfebcd475c3389c73cc45e0000692a76a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7956981
+file-id = 8516586
 project-id = 224791

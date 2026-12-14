@@ -1,13 +1,13 @@
 name = "ForgeEndertech"
-filename = "ForgeEndertech-1.20.1-11.1.11.2-build.2374.jar"
+filename = "ForgeEndertech-1.20.1-11.1.12.0-build.2396.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "61a7122c1863aea27b1a1942b7502c7d34f011e5"
+hash = "92998744f522fc39c0c91a79d48183d4481cd557"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9309713
+file-id = 9919349
 project-id = 244844

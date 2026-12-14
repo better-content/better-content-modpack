@@ -47,7 +47,7 @@ provider = "NULL"
 
 	[ingame.camera]
 		#Allowed Values: ALWAYS_BACK, WHEN_AIMING, ALWAYS
-		camera_mode = "ALWAYS"
+		camera_mode = "ALWAYS_BACK"
 		#Range: -10 ~ 10
 		horizontal_location = -5
 		#Range: -2 ~ 5

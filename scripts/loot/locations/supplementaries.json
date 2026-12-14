@@ -1,0 +1,368 @@
+{
+  "supplementaries:inject/dungeon_blue_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.01}],
+          "entries": [{"type": "item", "weight": 1, "name": "supplementaries:bomb_blue", "quality": 1}]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/dungeon_flax": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.19}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:flax_seeds",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/dungeon_quiver": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.05}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:quiver",
+              "functions": [{"function": "supplementaries:random_arrows"}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/end_city_stasis": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.25}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "minecraft:enchanted_book",
+              "functions": [{"function": "set_nbt", "tag": "{StoredEnchantments:[{lvl:1s,id:\"supplementaries:stasis\"}]}"}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/fortress_blue_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": {"min": 0, "max": 2},
+          "conditions": [{"condition": "random_chance", "chance": 0.035}],
+          "entries": [{"type": "item", "weight": 1, "name": "supplementaries:bomb_blue"}]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/fortress_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.145}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:bomb",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/mansion_quiver": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.09}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:quiver",
+              "functions": [{"function": "supplementaries:random_arrows", "min": 4, "max": 18}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/mineshaft_blue_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": {"min": 0, "max": 2},
+          "conditions": [{"condition": "random_chance", "chance": 0.025}],
+          "entries": [{"type": "item", "weight": 1, "name": "supplementaries:bomb_blue"}]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/mineshaft_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.12}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:bomb",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/mineshaft_flax": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.14}],
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "weight": 1,
+              "name": "supplementaries:flax_seeds",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/mineshaft_rope": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.35}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:rope",
+              "functions": [{"function": "set_count", "count": {"min": 5, "max": 17}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/pillager_flax": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 1}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:flax_seeds",
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 6}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/shipwreck_storage_flax": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.2}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:flax_seeds",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/shipwreck_treasure_globe": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": {"min": 0, "max": 2},
+          "conditions": [{"condition": "random_chance", "chance": 0.25}],
+          "entries": [{"type": "item", "weight": 1, "name": "supplementaries:globe"}]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/stronghold_blue_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": {"min": 0, "max": 2},
+          "conditions": [{"condition": "random_chance", "chance": 0.03}],
+          "entries": [{"type": "item", "weight": 1, "name": "supplementaries:bomb_blue"}]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/stronghold_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.25}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:bomb",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/temple_blue_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "bonus_rolls": {"min": 0, "max": 2},
+          "conditions": [{"condition": "random_chance", "chance": 0.07}],
+          "entries": [{"type": "item", "weight": 1, "name": "supplementaries:bomb_blue"}]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/temple_bomb": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.1}],
+          "entries": [
+            {
+              "type": "item",
+              "weight": 1,
+              "name": "supplementaries:bomb",
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "supplementaries:inject/temple_spikes": {
+    "kind": "injection",
+    "native": "supplementaries.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "pools": [
+        {
+          "rolls": 1,
+          "conditions": [{"condition": "random_chance", "chance": 0.38}],
+          "entries": [
+            {"type": "item", "weight": 4, "name": "supplementaries:bamboo_spikes"},
+            {
+              "type": "item",
+              "weight": 3,
+              "name": "supplementaries:bamboo_spikes_tipped",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Potion:\"minecraft:poison\"}"},
+                {"function": "set_damage", "damage": {"min": 0.2, "max": 0.9}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,13 +1,13 @@
 name = "Dynamic Trees"
-filename = "DynamicTrees-1.20.1-1.4.10.jar"
+filename = "DynamicTrees-1.20.1-1.4.11.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6fdd23dfdbdf0fa88c468b1cae6a2dbefa019923"
+hash = "54b922ba139e914484b47ddfb21d83ab91c5f376"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7502488
+file-id = 8227003
 project-id = 252818

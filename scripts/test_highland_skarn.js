@@ -80,7 +80,10 @@ assert.deepEqual(alloy.result, {fluid:hastelloy, amount:310})
 assert.equal(alloy.result.amount, alloy.inputs.reduce((sum, input) => sum + input.amount, 0))
 assert(!stockPolicy.removed_ids.includes(alloyId))
 assert(!stockPolicy.heat.some(([id]) => id === alloyId))
-for (const id of ['alloy_recipe/hastelloy_ingot_mixing', 'standard_recipes/hastelloy_ingot', 'standard_recipes/hastelloy_nugget']) {
+assert(!removals.some(filter => filter.id === 'creatingspace:crafting/rocket_controls_reset'))
+for (const id of ['alloy_recipe/hastelloy_ingot_mixing', 'crafting/hastelloy_ingot_from_nuggets', 'crafting/hastelloy_nuggets_from_ingot',
+    'crafting/hastelloy_block', 'crafting/hastelloy_ingot_from_block', 'crafting/machines/rocket_casing',
+    'crafting/machines/rocket_controls', 'crafting/machines/cryogenic_tank', 'cobalt_ore', 'crushed_raw_cobalt']) {
     assert(removals.some(filter => filter.id === 'creatingspace:' + id), 'remove native recipe ' + id)
 }
 assert.deepEqual([...recipes].filter(([, recipe]) => recipe.result?.fluid === hastelloy).map(([id]) => id), [

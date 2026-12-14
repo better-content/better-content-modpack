@@ -130,9 +130,11 @@ def load_table_baseline(root, *, template_references, injections, worldgen_consu
     return tables
 
 
-def load(root, fetch=True, pack_tables=True, details=None):
+def load(root, fetch=True, pack_tables=True, details=None, *, registry=None, generated_providers=(),
+         template_inputs=()):
     tables, sources, templates, code, injections = {}, {}, {}, {}, {}
-    layers, worldgen_documents = {}, {}
+    layers, worldgen_documents, sidecars = {}, {}, {}
+    placements, markers, inventories = {}, [], []
     archives = _archives(root, fetch)
 
     def accept(name, raw, source):
@@ -146,12 +148,15 @@ def load(root, fetch=True, pack_tables=True, details=None):
             templates[name] = (source, raw)
         elif '/loot_modifiers/' in name and name.endswith('.json'):
             injections[source + '!' + name] = json.loads(raw)
+        elif name.endswith('.json') and ('/mantle/loot_injectors/' in name or '/modifiers/loot_tables/' in name):
+            sidecars[source + '!' + name] = json.loads(raw)
         elif '/worldgen/' in name and name.endswith('.json'):
             # Native Gson accepts comments in some upstream worldgen JSON.
             # Quoted resource literals are discovery witnesses, not a claim that
             # a processor/configured feature is enabled in the runtime registry.
             worldgen_documents[source + '!' + name] = re.findall(r'"(?:loot_table|loot_table_id|LootTable)"\s*:\s*"([a-z0-9_.-]+:[a-z0-9_./-]+)"', raw.decode('utf-8'))
-        elif name.endswith('.class') and (b'LootTable' in raw or b'loot_table' in raw or b'chests/' in raw):
+        elif name.endswith('.class') and (b'LootTable' in raw or b'loot_table' in raw or b'chests/' in raw
+                                          or b'chest/' in raw or b'LootModifier' in raw):
             code[source + '!' + name] = raw
 
     for owner, path in archives:
@@ -162,29 +167,44 @@ def load(root, fetch=True, pack_tables=True, details=None):
     for data in [root / 'kubejs/data', *sorted((root / 'datapacks').glob('*/data'))]:
         for path in sorted(data.rglob('*')):
             if path.is_file():
-                if not pack_tables and data == root / 'kubejs/data' and '/loot_tables/' in str(path):
-                    continue
+                if data == root / 'kubejs/data':
+                    relative = path.relative_to(data).as_posix()
+                    if (not pack_tables and re.match(r'[^/]+/loot_tables/', relative)) or relative in generated_providers:
+                        continue
+                    if registry is not None and relative == 'forge/loot_modifiers/global_loot_modifiers.json':
+                        continue
                 accept('data/' + path.relative_to(data).as_posix(), path.read_bytes(), str(data.parent.relative_to(root)))
 
+    if registry is not None:
+        # A prospective build must not get its activation order from its own output.
+        injections['kubejs!data/forge/loot_modifiers/global_loot_modifiers.json'] = registry
     references, prefilled = {}, []
     for name, (source, raw) in templates.items():
         if raw[:2] == b'\x1f\x8b':
             raw = gzip.decompress(raw)
-        if b'LootTable' not in raw and b'Items' not in raw:
+        if b'LootTable' not in raw and b'Items' not in raw and b'metadata' not in raw:
             continue
         nbt = NbtReader(raw).root()
         palettes = nbt.get('palettes') or [nbt.get('palette', [])]
-        for block in nbt.get('blocks', []):
+        for block in nbt.get('blocks', []) + nbt.get('entities', []):
             tag = block.get('nbt', {})
-            names = sorted({p[block['state']]['Name'] for p in palettes})
+            if not tag:
+                continue
+            names = (sorted({p[block['state']]['Name'] for p in palettes}) if 'state' in block
+                     else [tag.get('id', 'unknown_entity')])
             witness = source + '!' + name + ':' + ','.join(names)
-            if tag.get('LootTable'):
-                key = tag['LootTable']
+            site = {'template': source + '!' + name, 'blocks': names, 'pos': block.get('pos')}
+            if tag.get('metadata'):
+                markers.append(dict(site, marker=tag['metadata']))
+            key = tag.get('LootTable') or tag.get('specialLootChest_table')
+            if key:
                 if ':' not in key:
                     key = 'minecraft:' + key
                 references.setdefault(key, set()).add(witness)
+                placements.setdefault(key, []).append(site)
             elif tag.get('Items'):
                 prefilled.append(witness)
+                inventories.append(dict(site, items=tag['Items']))
     candidates = {k for k, v in tables.items() if v.get('type', '').removeprefix('minecraft:') == 'chest'
                   or re.match(r'[^:]+:(?:chests?|injects?)/', k)} | references.keys()
     # CHEST/path names discover candidates only; roles are finite reviewed input.
@@ -195,13 +215,17 @@ def load(root, fetch=True, pack_tables=True, details=None):
     # helper tables cannot disappear merely because they omit a CHEST type.
     resource_references = {}
     for source, document in worldgen_documents.items():
-        for key in set(strings(document)) & tables.keys():
+        for key in set(strings(document)):
             resource_references.setdefault(key, []).append(source)
-            candidates.add(key)
+            if key in tables:
+                candidates.add(key)
     candidates = _complete_candidates(tables, candidates, injections)
     if details is not None:
+        if template_inputs:
+            details['template_inputs'] = {path: templates['data/' + path] for path in template_inputs}
         details['table_layers'] = {key: value for key, value in layers.items() if len(value) > 1}
         details['worldgen_consumers'] = {key: sorted(value) for key, value in resource_references.items()}
+        details.update(placements=placements, markers=markers, inventories=inventories, sidecars=sidecars)
     return tables, sources, references, candidates, code, injections, prefilled
 
 

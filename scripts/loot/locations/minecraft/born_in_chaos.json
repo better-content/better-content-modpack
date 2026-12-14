@@ -1,0 +1,1180 @@
+{
+  "minecraft:chests/basic_chest": {
+    "kind": "container",
+    "native": "born-in-chaos.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3, "max": 6},
+          "bonus_rolls": {"min": 0, "max": 3},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pieceofdarkmetal",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:smoked_flesh",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:brown_mushroom",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:coal",
+              "weight": 36,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_ingot",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gold_ingot",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:name_tag",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:arrow",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_horse_armor",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:apple",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:string",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:mushroom_stew",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:wheat",
+              "weight": 60,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 9}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:carrot",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:potato",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:poisonous_potato",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:emerald",
+              "weight": 16,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bread",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:saddle",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bone",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:book",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monster_flesh",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:dark_upgrade",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:copper_ingot",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/basic_chest"
+    }
+  },
+  "minecraft:chests/chest_level_1": {
+    "kind": "container",
+    "native": "born-in-chaos.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 4, "max": 8},
+          "bonus_rolls": {"min": 1, "max": 3},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:shattered_skull",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:smoked_flesh",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:seedof_chaos",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pieceofdarkmetal",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monster_skin",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:red_mushroom",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_ingot",
+              "weight": 45,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gold_ingot",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:emerald",
+              "weight": 23,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 9}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:name_tag",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_sword",
+              "weight": 10,
+              "functions": [
+                {"function": "set_count", "count": {"min": 1, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 10, "max": 20}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_pickaxe",
+              "weight": 10,
+              "functions": [
+                {"function": "set_count", "count": {"min": 1, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 10, "max": 20}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_axe",
+              "weight": 10,
+              "functions": [
+                {"function": "set_count", "count": {"min": 1, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 10, "max": 20}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_horse_armor",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_apple",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gunpowder",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:carrot",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:arrow",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 7, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bone",
+              "weight": 70,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:rotten_flesh",
+              "weight": 60,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:book",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:coal",
+              "weight": 70,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:diamond",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monster_flesh",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:dark_upgrade",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/chest_level_1"
+    }
+  },
+  "minecraft:chests/chest_level_2": {
+    "kind": "container",
+    "native": "born-in-chaos.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 5, "max": 9},
+          "bonus_rolls": {"min": 1, "max": 3},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:seedof_chaos",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pieceofdarkmetal",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pileof_dark_metal",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monster_skin",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:nightmare_claw",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_ingot",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gold_ingot",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 9}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:diamond",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:emerald",
+              "weight": 60,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 9}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:diamond_sword",
+              "weight": 4,
+              "functions": [
+                {"function": "set_count", "count": {"min": 1, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 10, "max": 25}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:diamond_pickaxe",
+              "weight": 4,
+              "functions": [
+                {"function": "set_count", "count": {"min": 1, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 10, "max": 25}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:diamond_axe",
+              "weight": 4,
+              "functions": [
+                {"function": "set_count", "count": {"min": 1, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 10, "max": 25}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_horse_armor",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:name_tag",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_apple",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:enchanted_golden_apple",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gunpowder",
+              "weight": 45,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:book",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl",
+              "weight": 17,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:anluka_doors",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monster_flesh",
+              "weight": 14,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:dark_upgrade",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:shattered_skull",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/chest_level_2"
+    }
+  },
+  "minecraft:chests/chest_level_3": {
+    "kind": "container",
+    "native": "born-in-chaos.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 5, "max": 9},
+          "bonus_rolls": {"min": 1, "max": 4},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:shattered_skull",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:seedof_chaos",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pieceofdarkmetal",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pileof_dark_metal",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:nightmare_claw",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monster_skin",
+              "weight": 40,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:death_totem",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:nightmare_scythe",
+              "weight": 1,
+              "functions": [
+                {"function": "set_count", "count": {"min": 0, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 25, "max": 35}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:great_reaper_axe",
+              "weight": 1,
+              "functions": [
+                {"function": "set_count", "count": {"min": 0, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 25, "max": 35}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:dark_ritual_dagger",
+              "weight": 1,
+              "functions": [
+                {"function": "set_count", "count": {"min": 0, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 25, "max": 35}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:skullbreaker_hammer",
+              "weight": 1,
+              "functions": [
+                {"function": "set_count", "count": {"min": 0, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 25, "max": 35}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_ingot",
+              "weight": 70,
+              "functions": [{"function": "set_count", "count": {"min": 7, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gold_ingot",
+              "weight": 60,
+              "functions": [{"function": "set_count", "count": {"min": 6, "max": 9}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:diamond",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:emerald",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 6, "max": 9}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_apple",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:enchanted_golden_apple",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:ender_pearl",
+              "weight": 24,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:music_disc_11",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:name_tag",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:anluka_doors",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:dark_upgrade",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:dark_rod",
+              "weight": 17,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/chest_level_3"
+    }
+  },
+  "minecraft:chests/farm_drop": {
+    "kind": "container",
+    "native": "born-in-chaos.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3, "max": 9},
+          "bonus_rolls": {"min": 0, "max": 3},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:wheat",
+              "weight": 60,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:apple",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_apple",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:wheat_seeds",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 6, "max": 9}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:carrot",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:potato",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:pumpkin_pie",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bread",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_carrot",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:saddle",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:egg",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:sweet_berries",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 5, "max": 8}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:rabbit_hide",
+              "weight": 36,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:beetroot",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 5, "max": 8}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:honeycomb",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:book",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:experience_bottle",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:sunflower",
+              "weight": 23,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_ingot",
+              "weight": 24,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_hoe",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:coal",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 4}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/farm_drop"
+    }
+  },
+  "minecraft:chests/firewell_d": {
+    "kind": "container",
+    "native": "born-in-chaos.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 5, "max": 10},
+          "bonus_rolls": {"min": 0, "max": 3},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pieceofdarkmetal",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pileof_dark_metal",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:fire_dust",
+              "weight": 100,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:shattered_skull",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:seedof_chaos",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:magma_block",
+              "weight": 60,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gold_ingot",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_ingot",
+              "weight": 27,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_apple",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bone",
+              "weight": 70,
+              "functions": [{"function": "set_count", "count": {"min": 4, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:blaze_powder",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:magma_cream",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:blaze_rod",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:nether_wart",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:coal",
+              "weight": 80,
+              "functions": [{"function": "set_count", "count": {"min": 5, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:fire_charge",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:experience_bottle",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:coal_block",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:smoldering_scorched_log",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:anluka_doors",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:dark_upgrade",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/firewell_d"
+    }
+  },
+  "minecraft:chests/shater": {
+    "kind": "container",
+    "native": "born-in-chaos.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3, "max": 6},
+          "bonus_rolls": {"min": 0, "max": 2},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:smoked_flesh",
+              "weight": 60,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:holiday_candy",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 3, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:pieceofdarkmetal",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monster_skin",
+              "weight": 17,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:intoxicating_decoction",
+              "weight": 45,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:serpumpkinhead_m",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:cultivated_pumpkin",
+              "weight": 50,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:copper_ingot",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:golden_apple",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:rabbit_hide",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:sweet_berries",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:glow_berries",
+              "weight": 45,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:melon_slice",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:carrot",
+              "weight": 36,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:sugar",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:name_tag",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:saddle",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:cake",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monster_flesh",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:dark_upgrade",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:intoxicating_dagger",
+              "weight": 1,
+              "functions": [
+                {"function": "set_count", "count": {"min": 1, "max": 1}},
+                {"function": "enchant_with_levels", "treasure": true, "levels": {"min": 25, "max": 35}}
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:mint_candy",
+              "weight": 35,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:mint_ice_cream",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:transmuting_elixir",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:caramel_pepper",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:gummy_vampire_teeth",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:chocolate_heart",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:coffee_candy",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:killer_rabbit_ears_helmet",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:rotten_easter_egg",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:spiritual_easter_egg",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "born_in_chaos_v1:monstrous_easter_egg",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "minecraft:chests/shater"
+    }
+  }
+}

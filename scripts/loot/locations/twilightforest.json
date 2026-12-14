@@ -1,0 +1,2784 @@
+{
+  "twilightforest:chests/aurora_cache": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:coal",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:ice",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:packed_ice",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:maze_wafer",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:aurora_block"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:arctic_fur"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:arctic_fur",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "twilightforest:ice_bow", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:ender_bow", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:ice_sword", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:sharpness": 4.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:power": 4.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:punch": 2.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:unbreaking": 2.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"enchantments": ["twilightforest:chill_aura"], "function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:infinity": 1.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/aurora_cache"
+    }
+  },
+  "twilightforest:chests/aurora_room": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:maze_wafer"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ice_bomb"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:ice"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:packed_ice"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:arctic_fur"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:arctic_helmet"},
+            {"type": "minecraft:item", "name": "twilightforest:arctic_chestplate"},
+            {"type": "minecraft:item", "name": "twilightforest:arctic_leggings"},
+            {"type": "minecraft:item", "name": "twilightforest:arctic_boots"},
+            {"type": "minecraft:item", "name": "twilightforest:knightmetal_chestplate"},
+            {"type": "minecraft:item", "name": "twilightforest:knightmetal_sword"},
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_life_1"}
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": false}],
+              "name": "twilightforest:ice_bow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 5.0, "treasure": false}],
+              "name": "twilightforest:ender_bow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 25.0, "treasure": false}],
+              "name": "twilightforest:ice_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"enchantments": ["twilightforest:chill_aura"], "function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "twilightforest:glass_sword"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/aurora_room"
+    }
+  },
+  "twilightforest:chests/basement": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:water\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:poisonous_potato",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:potato",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:carrot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_slice",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:water_bucket", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:torch",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:mushroom_stew", "weight": 75},
+            {"type": "minecraft:item", "name": "minecraft:milk_bucket", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:sweet_berries",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_seeds",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bread"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cooked_beef"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cooked_porkchop"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:baked_potato"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cooked_chicken"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cooked_cod"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glistering_melon_slice",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:apple",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:map", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:golden_apple",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:golden_carrot",
+              "weight": 25
+            },
+            {"type": "minecraft:item", "name": "minecraft:cake", "weight": 25},
+            {"type": "minecraft:item", "name": "minecraft:oak_boat", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:hollow_oak_sapling", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_home", "weight": 15},
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_radiance", "weight": 15}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/basement"
+    }
+  },
+  "twilightforest:chests/darktower_boss": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:carminite"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:fiery_tears"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {"bonus_rolls": 0.0, "entries": [{"type": "minecraft:item", "name": "twilightforest:ur_ghast_trophy"}], "rolls": 1.0}
+      ],
+      "random_sequence": "twilightforest:chests/darktower_boss"
+    }
+  },
+  "twilightforest:chests/darktower_cache": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:charcoal",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:experiment_115",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:red_wool", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:redstone",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:redstone_lamp"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1"}
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:steeleaf_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/darktower_cache"
+    }
+  },
+  "twilightforest:chests/darktower_key": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:experiment_115",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glowstone_dust",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:redstone",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:steeleaf_ingot"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_helmet"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_chestplate"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_leggings"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_boots"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_pickaxe"},
+            {"type": "minecraft:item", "name": "twilightforest:ironwood_chestplate"},
+            {"type": "minecraft:item", "name": "twilightforest:ironwood_sword"}
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_life_1"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:feather_falling": 3.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:knockback": 2.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:efficiency": 3.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book"
+            }
+          ],
+          "rolls": 1.0
+        },
+        {"bonus_rolls": 0.0, "entries": [{"type": "minecraft:item", "name": "twilightforest:tower_key"}], "rolls": 1.0}
+      ],
+      "random_sequence": "twilightforest:chests/darktower_key"
+    }
+  },
+  "twilightforest:chests/fancy_well": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 15.0, "min": 5.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 6.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_nugget"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:string"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 20.0, "min": 5.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:bucket"},
+            {"type": "minecraft:item", "name": "minecraft:water_bucket"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:raw_ironwood"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:copper_ingot"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 5.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:experience_bottle",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_life_1", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_steps", "weight": 50},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "weight": 25
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_2", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 17.0, "min": 5.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:transformation_powder",
+              "weight": 25
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/fancy_well"
+    }
+  },
+  "twilightforest:chests/foundation_basement": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:water\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:poisonous_potato",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:water_bucket", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:torch",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:milk_bucket", "weight": 75}
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:awkward\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:mundane\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:thick\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:pumpkin_seeds"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glistering_melon_slice",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:map", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_thread", "weight": 50},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:golden_apple",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:golden_carrot",
+              "weight": 25
+            },
+            {"type": "minecraft:item", "name": "minecraft:oak_boat", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:hollow_oak_sapling", "weight": 25}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/foundation_basement"
+    }
+  },
+  "twilightforest:chests/graveyard": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 32.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:pumpkin_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:pumpkin_pie"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 16.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:torchberries"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:moon_dial"}
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:transformation_powder"
+            },
+            {
+              "type": "minecraft:item",
+              "conditions": [{"condition": "twilightforest:uncrafting_table_enabled"}],
+              "name": "twilightforest:uncrafting_table"
+            },
+            {"type": "minecraft:item", "name": "minecraft:golden_apple"}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/graveyard"
+    }
+  },
+  "twilightforest:chests/hedge_maze": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:oak_planks",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:brown_mushroom",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:red_mushroom",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:string",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_slice"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:pumpkin_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cobweb",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:apple",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:shears", "weight": 75},
+            {"type": "minecraft:item", "name": "minecraft:saddle", "weight": 75},
+            {"type": "minecraft:item", "name": "minecraft:bow", "weight": 75},
+            {"type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 25},
+            {"type": "minecraft:item", "name": "minecraft:mushroom_stew", "weight": 25},
+            {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 25},
+            {"type": "minecraft:item", "name": "minecraft:diamond_hoe", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_motion", "weight": 15}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/hedge_maze"
+    }
+  },
+  "twilightforest:chests/hill_1": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:string",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:bucket", "weight": 75}
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:torch"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder"
+            },
+            {"type": "minecraft:item", "name": "minecraft:bread"},
+            {"type": "minecraft:item", "name": "twilightforest:ore_magnet"}
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:liveroot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:iron_pickaxe", "weight": 75},
+            {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:transformation_powder",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:steeleaf_ingot",
+              "weight": 25
+            },
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_findings", "weight": 25}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/hill_1"
+    }
+  },
+  "twilightforest:chests/hill_2": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:carrot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:ladder",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:bucket", "weight": 75}
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:baked_potato"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:torch"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:ore_magnet"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "twilightforest:magic_map", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:transformation_powder",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "conditions": [{"condition": "twilightforest:uncrafting_table_enabled"}],
+              "name": "twilightforest:uncrafting_table",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 25
+            },
+            {"type": "minecraft:item", "name": "twilightforest:peacock_feather_fan", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_life_1", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_wayfarer", "weight": 25}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/hill_2"
+    }
+  },
+  "twilightforest:chests/hill_3": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:potato",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cod",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:torchberries",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:torch"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:steeleaf_ingot"
+            },
+            {"type": "minecraft:item", "name": "minecraft:pumpkin_pie"},
+            {"type": "minecraft:item", "name": "twilightforest:ore_magnet"}
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:transformation_powder",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "enchantments": {"minecraft:efficiency": 1.0, "minecraft:fortune": 1.0},
+                  "function": "minecraft:set_enchantments"
+                }
+              ],
+              "name": "twilightforest:ironwood_pickaxe",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "twilightforest:magic_map", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "weight": 25
+            },
+            {"type": "minecraft:item", "name": "twilightforest:moonworm_queen", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_life_1", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:ironwood_block", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_maker", "weight": 20}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/hill_3"
+    }
+  },
+  "twilightforest:chests/labyrinth_dead_end": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:coal",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:mushroom_stew", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:maze_wafer",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:paper",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:leather",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:milk_bucket"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:paper"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1"}
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:golden_apple"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 18.0, "min": 5.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:red_thread"
+            },
+            {"type": "minecraft:item", "name": "minecraft:blaze_rod"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"enchantments": ["twilightforest:fire_react"], "function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:steeleaf_ingot"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/labyrinth_dead_end"
+    }
+  },
+  "twilightforest:chests/labyrinth_room": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot"
+            },
+            {"type": "minecraft:item", "name": "minecraft:milk_bucket"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:maze_wafer"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:steeleaf_ingot"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_helmet"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_chestplate"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_leggings"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_boots"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_pickaxe"},
+            {"type": "minecraft:item", "name": "twilightforest:ironwood_chestplate"},
+            {"type": "minecraft:item", "name": "twilightforest:ironwood_sword"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 15.0, "min": 5.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:red_thread"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "twilightforest:maze_map_focus"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:tnt"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"enchantments": ["twilightforest:fire_react"], "function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_healing\"}"}],
+              "name": "minecraft:potion"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/labyrinth_room"
+    }
+  },
+  "twilightforest:chests/labyrinth_vault": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:maze_wafer"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_regeneration\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_healing\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_swiftness\"}"}],
+              "name": "minecraft:potion"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "enchantments": {"minecraft:infinity": 1.0, "minecraft:punch": 2.0},
+                  "function": "minecraft:set_enchantments"
+                }
+              ],
+              "name": "minecraft:bow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "enchantments": {"minecraft:flame": 1.0, "minecraft:power": 3.0},
+                  "function": "minecraft:set_enchantments"
+                }
+              ],
+              "name": "minecraft:bow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"enchantments": ["twilightforest:fire_react"], "function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:steeleaf_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "enchantments": {"minecraft:efficiency": 4.0, "minecraft:unbreaking": 2.0},
+                  "function": "minecraft:set_enchantments"
+                }
+              ],
+              "name": "twilightforest:steeleaf_shovel"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:efficiency": 5.0}, "function": "minecraft:set_enchantments"}],
+              "name": "twilightforest:steeleaf_axe"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:protection": 3.0}, "function": "minecraft:set_enchantments"}],
+              "name": "twilightforest:steeleaf_chestplate"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:protection": 2.0}, "function": "minecraft:set_enchantments"}],
+              "name": "twilightforest:steeleaf_boots"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:fire_protection": 4.0}, "function": "minecraft:set_enchantments"}],
+              "name": "twilightforest:steeleaf_leggings"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:respiration": 3.0}, "function": "minecraft:set_enchantments"}],
+              "name": "twilightforest:steeleaf_helmet"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:emerald_block"},
+            {"type": "minecraft:item", "name": "minecraft:ender_chest"},
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "enchantments": {"minecraft:efficiency": 4.0, "minecraft:silk_touch": 1.0},
+                  "function": "minecraft:set_enchantments"
+                }
+              ],
+              "name": "twilightforest:steeleaf_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "enchantments": {"minecraft:knockback": 2.0, "minecraft:sharpness": 4.0},
+                  "function": "minecraft:set_enchantments"
+                }
+              ],
+              "name": "twilightforest:steeleaf_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "enchantments": {"minecraft:bane_of_arthropods": 5.0, "minecraft:fire_aspect": 2.0},
+                  "function": "minecraft:set_enchantments"
+                }
+              ],
+              "name": "twilightforest:steeleaf_sword"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/labyrinth_vault"
+    }
+  },
+  "twilightforest:chests/labyrinth_vault_jackpot": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "twilightforest:chests/labyrinth_vault"}],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "add": false,
+                  "enchantments": {"minecraft:efficiency": 4.0, "minecraft:fortune": 2.0, "minecraft:unbreaking": 3.0},
+                  "function": "minecraft:set_enchantments"
+                }
+              ],
+              "name": "twilightforest:mazebreaker_pickaxe"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/labyrinth_vault_jackpot"
+    }
+  },
+  "twilightforest:chests/quest_grove_dropper": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:white_wool"},
+            {"type": "minecraft:item", "name": "minecraft:orange_wool"},
+            {"type": "minecraft:item", "name": "minecraft:magenta_wool"},
+            {"type": "minecraft:item", "name": "minecraft:light_blue_wool"},
+            {"type": "minecraft:item", "name": "minecraft:yellow_wool"},
+            {"type": "minecraft:item", "name": "minecraft:lime_wool"},
+            {"type": "minecraft:item", "name": "minecraft:pink_wool"},
+            {"type": "minecraft:item", "name": "minecraft:gray_wool"},
+            {"type": "minecraft:item", "name": "minecraft:light_gray_wool"},
+            {"type": "minecraft:item", "name": "minecraft:cyan_wool"},
+            {"type": "minecraft:item", "name": "minecraft:purple_wool"},
+            {"type": "minecraft:item", "name": "minecraft:blue_wool"},
+            {"type": "minecraft:item", "name": "minecraft:brown_wool"},
+            {"type": "minecraft:item", "name": "minecraft:green_wool"},
+            {"type": "minecraft:item", "name": "minecraft:red_wool"},
+            {"type": "minecraft:item", "name": "minecraft:black_wool"}
+          ],
+          "rolls": 4.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/quest_grove_dropper"
+    }
+  },
+  "twilightforest:chests/stronghold_boss": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "twilightforest:knightmetal_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "twilightforest:knightmetal_pickaxe"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "twilightforest:knightmetal_axe"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "twilightforest:phantom_helmet"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "twilightforest:phantom_chestplate"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": false}],
+              "name": "twilightforest:phantom_helmet"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": false}],
+              "name": "twilightforest:phantom_chestplate"
+            }
+          ],
+          "rolls": 1.0
+        },
+        {"bonus_rolls": 0.0, "entries": [{"type": "minecraft:item", "name": "twilightforest:knight_phantom_trophy"}], "rolls": 1.0}
+      ],
+      "random_sequence": "twilightforest:chests/stronghold_boss"
+    }
+  },
+  "twilightforest:chests/stronghold_cache": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:coal"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:arrow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:maze_wafer"
+            },
+            {"type": "minecraft:item", "name": "minecraft:blue_wool"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:bucket"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:armor_shard"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:knightmetal_ingot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "minecraft:bow",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "minecraft:iron_sword",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 15.0, "treasure": false}],
+              "name": "twilightforest:ironwood_sword",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10.0, "treasure": false}],
+              "name": "twilightforest:steeleaf_sword",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:bane_of_arthropods": 4.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:sharpness": 4.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:smite": 4.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:unbreaking": 2.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:protection": 3.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:projectile_protection": 3.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"enchantments": ["twilightforest:destruction"], "function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "enchantments": {"minecraft:feather_falling": 3.0}, "function": "minecraft:set_enchantments"}],
+              "name": "minecraft:enchanted_book",
+              "weight": 25
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/stronghold_cache"
+    }
+  },
+  "twilightforest:chests/stronghold_room": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:milk_bucket", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:maze_wafer",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:ironwood_ingot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:steeleaf_ingot"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_life_1"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_helmet"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_chestplate"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_leggings"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_boots"},
+            {"type": "minecraft:item", "name": "twilightforest:steeleaf_pickaxe"},
+            {"type": "minecraft:item", "name": "twilightforest:ironwood_chestplate"},
+            {"type": "minecraft:item", "name": "twilightforest:ironwood_sword"}
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 25.0, "treasure": false}],
+              "name": "twilightforest:ironwood_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "twilightforest:steeleaf_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": false}],
+              "name": "minecraft:iron_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": false}],
+              "name": "minecraft:bow"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 15.0, "treasure": false}],
+              "name": "minecraft:diamond_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"enchantments": ["twilightforest:destruction"], "function": "minecraft:enchant_randomly"}],
+              "name": "minecraft:book"
+            },
+            {"type": "minecraft:item", "name": "twilightforest:maze_map_focus"}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/stronghold_room"
+    }
+  },
+  "twilightforest:chests/tower_library": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:water\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glass_bottle",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:ladder",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:paper",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bone",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:clay_ball",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 5.0, "treasure": false}],
+              "name": "minecraft:iron_leggings"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:fire_charge"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:book"
+            },
+            {"type": "minecraft:item", "name": "minecraft:map"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:poison\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:awkward\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:weakness\"}"}],
+              "name": "minecraft:potion"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10.0, "treasure": false}],
+              "name": "minecraft:stone_sword",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 15.0, "treasure": false}],
+              "name": "minecraft:wooden_sword",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 5.0, "treasure": false}],
+              "name": "minecraft:bow",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:weakness\"}"}],
+              "name": "minecraft:splash_potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_regeneration\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_healing\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_swiftness\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10.0, "treasure": false}],
+              "name": "minecraft:golden_pickaxe",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "minecraft:iron_sword",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": false}],
+              "name": "minecraft:bow",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bookshelf",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:ender_pearl",
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:experience_bottle",
+              "weight": 25
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/tower_library"
+    }
+  },
+  "twilightforest:chests/tower_room": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:water\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glass_bottle",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:sugar",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:spider_eye",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:ghast_tear", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:magma_cream",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:fermented_spider_eye", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glistering_melon_slice",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:blaze_powder",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:paper",
+              "weight": 75
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10.0, "treasure": false}],
+              "name": "minecraft:golden_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 7.0, "treasure": false}],
+              "name": "minecraft:golden_sword"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:swiftness\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:healing\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:fire_resistance\"}"}],
+              "name": "minecraft:potion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:harming\"}"}],
+              "name": "minecraft:potion"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 10.0, "treasure": false}],
+              "name": "minecraft:golden_helmet",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:transformation_powder",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_life_1", "weight": 75},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:healing\"}"}],
+              "name": "minecraft:splash_potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_harming\"}"}],
+              "name": "minecraft:splash_potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_swiftness\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_nbt", "tag": "{Potion:\"minecraft:strong_regeneration\"}"}],
+              "name": "minecraft:potion",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 20.0, "treasure": false}],
+              "name": "minecraft:golden_axe",
+              "weight": 25
+            },
+            {"type": "minecraft:item", "name": "minecraft:ender_pearl", "weight": 25},
+            {"type": "minecraft:item", "name": "minecraft:diamond", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:moonworm_queen", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:peacock_feather_fan", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:obsidian",
+              "weight": 25
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/tower_room"
+    }
+  },
+  "twilightforest:chests/tree_cache": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:loot_table", "name": "twilightforest:chests/useless", "weight": 25},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:poisonous_potato",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:potato",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:carrot",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_slice",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_seeds",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "minecraft:water_bucket", "weight": 75},
+            {"type": "minecraft:item", "name": "minecraft:milk_bucket", "weight": 75}
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:twilight_oak_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:canopy_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:mangrove_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:darkwood_sapling"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:firefly"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:pumpkin_pie",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:apple",
+              "weight": 75
+            },
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_keeping_1", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:charm_of_life_1", "weight": 75},
+            {"type": "minecraft:item", "name": "twilightforest:hollow_oak_sapling", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:time_sapling", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:transformation_sapling", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:mining_sapling", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:sorting_sapling", "weight": 25},
+            {"type": "minecraft:item", "name": "twilightforest:music_disc_superstitious", "weight": 25}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/tree_cache"
+    }
+  },
+  "twilightforest:chests/troll_garden": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:red_mushroom"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:brown_mushroom"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:carrot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:potato"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bone_meal"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:uberous_soil"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {"bonus_rolls": 0.0, "entries": [{"type": "minecraft:item", "name": "twilightforest:magic_beans"}], "rolls": 1.0}
+      ],
+      "random_sequence": "twilightforest:chests/troll_garden"
+    }
+  },
+  "twilightforest:chests/troll_vault": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 16.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:coal"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 16.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:torchberries"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald"
+            }
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "twilightforest:trollsteinn"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:obsidian"
+            }
+          ],
+          "rolls": 2.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/troll_vault"
+    }
+  },
+  "twilightforest:chests/troll_vault_with_lamp": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:loot_table", "name": "twilightforest:chests/troll_vault"}],
+          "rolls": 1.0
+        },
+        {"bonus_rolls": 0.0, "entries": [{"type": "minecraft:item", "name": "twilightforest:lamp_of_cinders"}], "rolls": 1.0}
+      ],
+      "random_sequence": "twilightforest:chests/troll_vault_with_lamp"
+    }
+  },
+  "twilightforest:chests/useless": {
+    "kind": "helper",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:poppy"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:dandelion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:feather"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:flint"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cactus"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:sugar_cane"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:sand"
+            },
+            {"type": "minecraft:item", "name": "minecraft:flower_pot"},
+            {"type": "minecraft:item", "name": "minecraft:bone_meal"}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/useless"
+    }
+  },
+  "twilightforest:chests/well": {
+    "kind": "container",
+    "native": "the-twilight-forest.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_nugget",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:string",
+              "weight": 75
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick",
+              "weight": 75
+            },
+            {"type": "minecraft:empty", "weight": 25}
+          ],
+          "rolls": 4.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:bucket"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:pumpkin_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:ink_sac"
+            },
+            {"type": "minecraft:item", "name": "minecraft:water_bucket"},
+            {"type": "minecraft:item", "name": "minecraft:bowl"},
+            {"type": "minecraft:item", "name": "twilightforest:raw_ironwood"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:copper_ingot"
+            }
+          ],
+          "rolls": 2.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "minecraft:shears"},
+            {"type": "minecraft:item", "name": "minecraft:saddle"},
+            {"type": "minecraft:item", "name": "minecraft:diamond"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:experience_bottle"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "twilightforest:chests/well"
+    }
+  }
+}

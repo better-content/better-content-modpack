@@ -1,0 +1,506 @@
+{
+  "farmersdelight:chests/fd_abandoned_mineshaft": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "farmersdelight:cooking_pot"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.15}, "function": "minecraft:set_damage"}],
+              "name": "farmersdelight:skillet"
+            },
+            {"type": "minecraft:empty", "weight": 6}
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:tomato_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:cabbage_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:rice"
+            },
+            {"type": "minecraft:empty", "weight": 2}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:rope"
+            },
+            {"type": "minecraft:empty", "weight": 2}
+          ],
+          "rolls": 3.0
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_abandoned_mineshaft"
+    }
+  },
+  "farmersdelight:chests/fd_bastion_hoglin_stable": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.15}, "function": "minecraft:set_damage"},
+                {"function": "minecraft:enchant_randomly"}
+              ],
+              "name": "farmersdelight:diamond_knife"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "farmersdelight:golden_knife",
+              "weight": 2
+            },
+            {"type": "minecraft:empty", "weight": 2}
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:ham",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:smoked_ham",
+              "weight": 2
+            },
+            {"type": "minecraft:empty", "weight": 2}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_bastion_hoglin_stable"
+    }
+  },
+  "farmersdelight:chests/fd_bastion_treasure": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.8}, "function": "minecraft:set_damage"},
+                {"function": "minecraft:enchant_randomly"}
+              ],
+              "name": "farmersdelight:diamond_knife"
+            },
+            {"type": "minecraft:item", "name": "farmersdelight:diamond_knife"},
+            {"type": "minecraft:empty", "weight": 6}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_bastion_treasure"
+    }
+  },
+  "farmersdelight:chests/fd_end_city_treasure": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "farmersdelight:diamond_knife"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                }
+              ],
+              "name": "farmersdelight:iron_knife"
+            },
+            {"type": "minecraft:empty", "weight": 6}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_end_city_treasure"
+    }
+  },
+  "farmersdelight:chests/fd_pillager_outpost": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:onion",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:onion_crate",
+              "weight": 2
+            },
+            {"type": "minecraft:empty", "weight": 2}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_pillager_outpost"
+    }
+  },
+  "farmersdelight:chests/fd_ruined_portal": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_randomly"}],
+              "name": "farmersdelight:golden_knife"
+            },
+            {"type": "minecraft:empty", "weight": 3}
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_ruined_portal"
+    }
+  },
+  "farmersdelight:chests/fd_shipwreck_supply": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:tomato_seeds",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:cabbage_seeds",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:onion",
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:rice",
+              "weight": 6
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:rope",
+              "weight": 2
+            },
+            {"type": "minecraft:empty"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_shipwreck_supply"
+    }
+  },
+  "farmersdelight:chests/fd_simple_dungeon": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:tomato_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:cabbage_seeds"
+            },
+            {"type": "minecraft:empty", "weight": 2}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:rope"
+            },
+            {"type": "minecraft:empty", "weight": 2}
+          ],
+          "rolls": 3.0
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_simple_dungeon"
+    }
+  },
+  "farmersdelight:chests/fd_village_butcher": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "farmersdelight:flint_knife"},
+            {"type": "minecraft:item", "name": "farmersdelight:iron_knife"},
+            {"type": "minecraft:empty"}
+          ],
+          "rolls": 1.0
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "farmersdelight:ham"},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:minced_beef",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:bacon",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:mutton_chops",
+              "weight": 3
+            },
+            {"type": "minecraft:empty"}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_village_butcher"
+    }
+  },
+  "farmersdelight:chests/fd_village_desert_house": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:tomato_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:rice"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_village_desert_house"
+    }
+  },
+  "farmersdelight:chests/fd_village_plains_house": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:onion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:tomato_seeds"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_village_plains_house"
+    }
+  },
+  "farmersdelight:chests/fd_village_savanna_house": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:tomato_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:cabbage_seeds"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_village_savanna_house"
+    }
+  },
+  "farmersdelight:chests/fd_village_snowy_house": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:onion"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:cabbage_seeds"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_village_snowy_house"
+    }
+  },
+  "farmersdelight:chests/fd_village_taiga_house": {
+    "kind": "injection",
+    "native": "farmers-delight.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:cabbage_seeds"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "farmersdelight:rice"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}
+        }
+      ],
+      "random_sequence": "farmersdelight:chests/fd_village_taiga_house"
+    }
+  }
+}

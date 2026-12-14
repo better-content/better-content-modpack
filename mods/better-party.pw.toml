@@ -1,13 +1,13 @@
 name = "Better Party"
-filename = "better-party-forge-1.20.1-1.1.9.jar"
+filename = "better-party-forge-1.20.1-1.2.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a450190ef8580669611dd3c222b6ffd2386986a4"
+hash = "00d5bb54a828ba35ad114f9c20cdbc9f4c0968d6"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9434919
+file-id = 10225379
 project-id = 1610184

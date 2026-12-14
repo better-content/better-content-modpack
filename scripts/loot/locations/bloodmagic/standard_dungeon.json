@@ -1,0 +1,2436 @@
+{
+  "bloodmagic:chests/standard_dungeon/decent_alchemy": {
+    "kind": "container",
+    "native": "blood-magic.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:ironsand",
+              "quality": 1,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:goldsand",
+              "quality": 2,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 15.0, "min": 7.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:coalsand",
+              "quality": -2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:redstone",
+              "quality": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glowstone_dust",
+              "quality": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder",
+              "quality": 2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 14.0, "min": 6.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:nether_wart",
+              "quality": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:golden_carrot",
+              "quality": 2,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:phantom_membrane",
+              "quality": 2,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rabbit_foot",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:plantoil",
+              "quality": 2,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:weak_tau",
+              "quality": 2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:blaze_powder",
+              "quality": -1,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:magma_cream",
+              "quality": -1,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:slime_ball",
+              "quality": -1,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:fermented_spider_eye",
+              "quality": -1,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:spider_eye",
+              "quality": -1,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:sugar",
+              "quality": -1,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:honeycomb",
+              "quality": -1,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glistering_melon_slice",
+              "quality": -1,
+              "weight": 5
+            },
+            {"type": "minecraft:item", "name": "bloodmagic:basiccuttingfluid", "quality": 4, "weight": 6},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:mundanepowercatalyst",
+              "quality": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:mundanelengtheningcatalyst",
+              "quality": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:combinationalcatalyst",
+              "quality": 3,
+              "weight": 7
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:simplecatalyst",
+              "quality": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_potion", "id": "minecraft:poison"}],
+              "name": "minecraft:splash_potion",
+              "weight": 5
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}
+        }
+      ],
+      "random_sequence": "bloodmagic:chests/standard_dungeon/decent_alchemy"
+    }
+  },
+  "bloodmagic:chests/standard_dungeon/decent_loot": {
+    "kind": "container",
+    "native": "blood-magic.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 20.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_copper",
+              "quality": -4,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_iron",
+              "quality": 1,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_gold",
+              "quality": 2,
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "quality": 4,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "quality": 5,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strong_tau",
+              "quality": 3,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:bow_power_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:fortune_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:hidden_knowledge_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:holy_water_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:looting_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:melee_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:quick_draw_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:silk_touch_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:smelting_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_boots",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_chestplate",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_helmet",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_leggings",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_boots",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_chestplate",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_helmet",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_leggings",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_netherite",
+              "quality": 3,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_hellforged",
+              "quality": 6,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"damage": {"type": "minecraft:uniform", "max": 50.0, "min": 20.0}, "function": "bloodmagic:set_will_range"}],
+              "name": "bloodmagic:basemonstersoul",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:corrosivecrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:steadfastcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:vengefulcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:destructivecrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:defaultcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 7.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:syntheticpoint",
+              "weight": 5
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}
+        }
+      ],
+      "random_sequence": "bloodmagic:chests/standard_dungeon/decent_loot"
+    }
+  },
+  "bloodmagic:chests/standard_dungeon/decent_smithy": {
+    "kind": "container",
+    "native": "blood-magic.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 20.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_copper",
+              "quality": -4,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_iron",
+              "quality": 1,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 11.0, "min": 5.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_gold",
+              "quality": 2,
+              "weight": 16
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 14.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:coal",
+              "quality": 2,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "quality": 4,
+              "weight": 7
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "quality": 5,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_netherite",
+              "quality": 5,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_hellforged",
+              "quality": 5,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:corrupted_dust",
+              "quality": 4,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strong_tau",
+              "quality": 3,
+              "weight": 8
+            },
+            {"type": "minecraft:item", "name": "bloodmagic:primitive_explosive_cell", "quality": 5, "weight": 10},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:bow_power_anointment_2",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:holy_water_anointment_2",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:looting_anointment_2",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:melee_anointment_2",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:quick_draw_anointment_2",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:smelting_anointment_l",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:bow_velocity_anointment_2",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 40.0, "min": 20.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_nugget",
+              "quality": -4,
+              "weight": 12
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:leather",
+              "quality": -4,
+              "weight": 14
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "quality": 1,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_pickaxe",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_axe",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_sword",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_shovel",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_hoe",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_helmet",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_chestplate",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_leggings",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 20.0, "min": 10.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.9}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_boots",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_pickaxe",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_axe",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_sword",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_shovel",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_hoe",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_helmet",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_chestplate",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_leggings",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 25.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.9, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_boots",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "bloodmagic:set_living_upgrade",
+                  "points": {"type": "minecraft:uniform", "max": 225.0, "min": 150.0},
+                  "upgrades": ["bloodmagic:digging"]
+                }
+              ],
+              "name": "bloodmagic:upgradetome",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "bloodmagic:set_living_upgrade",
+                  "points": {"type": "minecraft:uniform", "max": 350.0, "min": 250.0},
+                  "upgrades": ["bloodmagic:melee_damage"]
+                }
+              ],
+              "name": "bloodmagic:upgradetome",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:corrosivecrystal",
+              "quality": 3,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:defaultcrystal",
+              "quality": 3,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:steadfastcrystal",
+              "quality": 3,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:vengefulcrystal",
+              "quality": 3,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:destructivecrystal",
+              "quality": 3,
+              "weight": 2
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 7.0, "min": 4.0}
+        }
+      ],
+      "random_sequence": "bloodmagic:chests/standard_dungeon/decent_smithy"
+    }
+  },
+  "bloodmagic:chests/standard_dungeon/enchanting_loot": {
+    "kind": "container",
+    "native": "blood-magic.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 24.0, "min": 10.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:paper",
+              "quality": -4,
+              "weight": 30
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:book",
+              "quality": -2,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:enchant_with_levels", "levels": 30.0, "treasure": true}],
+              "name": "minecraft:book",
+              "quality": 1,
+              "weight": 12
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 22.0, "min": 10.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:lapis_lazuli",
+              "quality": -2,
+              "weight": 18
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:experience_bottle",
+              "quality": 3,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_boots",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_chestplate",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_helmet",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_leggings",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_pickaxe",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_axe",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_shovel",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "minecraft:diamond_sword",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "bloodmagic:soulsword",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "bloodmagic:soulpickaxe",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "bloodmagic:soulscythe",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "bloodmagic:soulaxe",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 25.0},
+                  "treasure": true
+                }
+              ],
+              "name": "bloodmagic:soulshovel",
+              "quality": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {
+                  "function": "bloodmagic:set_living_upgrade",
+                  "points": {"type": "minecraft:uniform", "max": 400.0, "min": 200.0},
+                  "upgrades": ["bloodmagic:experienced"]
+                }
+              ],
+              "name": "bloodmagic:upgradetome",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:weak_tau",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strong_tau",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:corrosivecrystal"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:steadfastcrystal"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:vengefulcrystal"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:destructivecrystal"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:defaultcrystal"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}
+        }
+      ],
+      "random_sequence": "bloodmagic:chests/standard_dungeon/enchanting_loot"
+    }
+  },
+  "bloodmagic:chests/standard_dungeon/great_loot": {
+    "kind": "container",
+    "native": "blood-magic.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 20.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_copper",
+              "quality": -4,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_iron",
+              "quality": 1,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_gold",
+              "quality": 2,
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "quality": 4,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "quality": 5,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strong_tau",
+              "quality": 3,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:bow_power_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:fortune_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:hidden_knowledge_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:holy_water_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:looting_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:melee_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:quick_draw_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:silk_touch_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:smelting_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_boots",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_chestplate",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_helmet",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_leggings",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_boots",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_chestplate",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_helmet",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_leggings",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_netherite",
+              "quality": 3,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_hellforged",
+              "quality": 6,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"damage": {"type": "minecraft:uniform", "max": 50.0, "min": 20.0}, "function": "bloodmagic:set_will_range"}],
+              "name": "bloodmagic:basemonstersoul",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:corrosivecrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:steadfastcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:vengefulcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:destructivecrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:defaultcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 7.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:syntheticpoint",
+              "weight": 5
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 20.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_copper",
+              "quality": -4,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_iron",
+              "quality": 1,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_gold",
+              "quality": 2,
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "quality": 4,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "quality": 5,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strong_tau",
+              "quality": 3,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:bow_power_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:fortune_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:hidden_knowledge_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:holy_water_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:looting_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:melee_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:quick_draw_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:silk_touch_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:smelting_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_boots",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_chestplate",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_helmet",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_leggings",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_boots",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_chestplate",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_helmet",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_leggings",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_netherite",
+              "quality": 3,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_hellforged",
+              "quality": 6,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"damage": {"type": "minecraft:uniform", "max": 50.0, "min": 20.0}, "function": "bloodmagic:set_will_range"}],
+              "name": "bloodmagic:basemonstersoul",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:corrosivecrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:steadfastcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:vengefulcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:destructivecrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:defaultcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 7.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:syntheticpoint",
+              "weight": 5
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}
+        }
+      ],
+      "random_sequence": "bloodmagic:chests/standard_dungeon/great_loot"
+    }
+  },
+  "bloodmagic:chests/standard_dungeon/mines_key": {
+    "kind": "container",
+    "native": "blood-magic.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 20.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_copper",
+              "quality": -4,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_iron",
+              "quality": 1,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:raw_gold",
+              "quality": 2,
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "quality": 4,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "quality": 5,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strong_tau",
+              "quality": 3,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:bow_power_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:fortune_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:hidden_knowledge_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:holy_water_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:looting_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:melee_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:quick_draw_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:silk_touch_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:smelting_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_boots",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_chestplate",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_helmet",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 1.0, "min": 0.7}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:diamond_leggings",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_boots",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_chestplate",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_helmet",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"add": false, "count": 1.0, "function": "minecraft:set_count"},
+                {
+                  "function": "minecraft:enchant_with_levels",
+                  "levels": {"type": "minecraft:uniform", "max": 39.0, "min": 20.0},
+                  "treasure": true
+                },
+                {"add": false, "damage": {"type": "minecraft:uniform", "max": 0.8, "min": 0.5}, "function": "minecraft:set_damage"}
+              ],
+              "name": "minecraft:iron_leggings",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_netherite",
+              "quality": 3,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sand_hellforged",
+              "quality": 6,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"damage": {"type": "minecraft:uniform", "max": 50.0, "min": 20.0}, "function": "bloodmagic:set_will_range"}],
+              "name": "bloodmagic:basemonstersoul",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:corrosivecrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:steadfastcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:vengefulcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:destructivecrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:defaultcrystal",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 7.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:syntheticpoint",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:bow_power_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:fortune_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:hidden_knowledge_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:holy_water_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:looting_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:melee_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:quick_draw_anointment_2"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:silk_touch_anointment_l"
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:smelting_anointment_l"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 3.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 1.0, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:mineentrancekey"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "bloodmagic:chests/standard_dungeon/mines_key"
+    }
+  },
+  "bloodmagic:chests/standard_dungeon/poor_loot": {
+    "kind": "container",
+    "native": "blood-magic.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 15.0, "min": 6.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:copperfragment",
+              "quality": -4,
+              "weight": 25
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:ironfragment",
+              "quality": 1,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:goldfragment",
+              "quality": 2,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:diamond",
+              "quality": 3,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "quality": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "quality": -2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:feather",
+              "quality": -2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh",
+              "quality": -2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 3.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder",
+              "quality": -2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 12.0, "min": 8.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:warped_stem",
+              "quality": -1,
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 15.0, "min": 9.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick",
+              "quality": -1,
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:sugar_cane",
+              "quality": -1,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 7.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:sulfur",
+              "quality": 1,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:simplekey",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strong_tau",
+              "quality": 3,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 6.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:weak_tau",
+              "quality": 3,
+              "weight": 5
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 4.0, "min": 2.0}
+        }
+      ],
+      "random_sequence": "bloodmagic:chests/standard_dungeon/poor_loot"
+    }
+  },
+  "bloodmagic:chests/standard_dungeon/strong_alchemy": {
+    "kind": "container",
+    "native": "blood-magic.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:ironsand",
+              "quality": 1,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:goldsand",
+              "quality": 2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 15.0, "min": 7.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:coalsand",
+              "quality": -2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:redstone",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glowstone_dust",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 14.0, "min": 6.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:nether_wart",
+              "quality": 2,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:golden_carrot",
+              "quality": 2,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:phantom_membrane",
+              "quality": 2,
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rabbit_foot",
+              "quality": 2,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:ghast_tear",
+              "quality": 4,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glow_berries",
+              "quality": 4,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:amethyst_shard",
+              "quality": 4,
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 9.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strong_tau",
+              "quality": 2,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:mundanepowercatalyst",
+              "quality": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:mundanelengtheningcatalyst",
+              "quality": 2,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:combinationalcatalyst",
+              "quality": 3,
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 1.0, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:averagepowercatalyst",
+              "quality": 5,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 1.0, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:averagelengtheningcatalyst",
+              "quality": 5,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:strengthenedcatalyst",
+              "quality": 1,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:standardfillingagent",
+              "quality": 5,
+              "weight": 4
+            },
+            {"type": "minecraft:item", "name": "bloodmagic:intermediatecuttingfluid", "quality": 4, "weight": 9},
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_potion", "id": "minecraft:strong_healing"}],
+              "name": "minecraft:splash_potion",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_potion", "id": "minecraft:healing"}],
+              "name": "minecraft:splash_potion",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_potion", "id": "minecraft:strong_regeneration"}],
+              "name": "minecraft:splash_potion",
+              "weight": 3
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "minecraft:set_potion", "id": "minecraft:long_regeneration"}],
+              "name": "minecraft:splash_potion",
+              "weight": 4
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:corrosivecrystal",
+              "quality": 3,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:defaultcrystal",
+              "quality": 3,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:steadfastcrystal",
+              "quality": 3,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:vengefulcrystal",
+              "quality": 3,
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "bloodmagic:destructivecrystal",
+              "quality": 3,
+              "weight": 2
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 6.0, "min": 4.0}
+        }
+      ],
+      "random_sequence": "bloodmagic:chests/standard_dungeon/strong_alchemy"
+    }
+  }
+}

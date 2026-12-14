@@ -1,0 +1,2024 @@
+{
+  "fallout_wastelands_:chests/ammotier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 6},
+          "bonus_rolls": {"min": 1, "max": 6},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fusion_core",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:energy_cell",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 8}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:dynamite_item",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fivemm_ammo",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 14}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:thirtytwoammo",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 8}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ninemmammo",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 8}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tenmmammo",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:arrow",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:gunpowder",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:smallcalibercasing",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:heavycalibercasing",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:hunting_casing",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 10}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/ammotier_1"
+    }
+  },
+  "fallout_wastelands_:chests/bo_stier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:stimpack",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:energy_cell",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fusion_core",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_51b_pa_helmet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_51b_pa_chestplate",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_51b_pa_leggings",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_51b_pa_boots",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/bo_stier_1"
+    }
+  },
+  "fallout_wastelands_:chests/cannibaltier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 3, "max": 10},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:iguana_on_stick",
+              "weight": 24,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:dented_can",
+              "weight": 22,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:rotten_flesh",
+              "weight": 23,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather",
+              "weight": 25,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:gore",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ripper",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:hunting_casing",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:hachet",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:machete",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:knife",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:whiskey",
+              "weight": 18,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:strange_meat_patty",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/cannibaltier_1"
+    }
+  },
+  "fallout_wastelands_:chests/civiliantier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 0, "max": 4},
+          "bonus_rolls": {"min": 1, "max": 2},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:robco_repairman_chestplate",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:robco_repairman_leggings",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:robco_repairman_boots",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:handyman_suit_helmet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:handyman_suit_chestplate",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:handyman_suit_leggings",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:handyman_suit_boots",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:road_leather_chestplate",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:road_leather_helmet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:road_leather_leggings",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:road_leather_boots",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:rollingpin",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:revolver_32",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:thirtytwoammo",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:jerrican",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:bottle_cap",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nuka_cola",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:baseball_bat",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:vodka",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:beer",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:hachet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:cigarettepack",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:coffepot",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wonderglue",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:abraxo_cleaner",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:coffee",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:varmint_rifle",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/civiliantier_1"
+    }
+  },
+  "fallout_wastelands_:chests/enclavelootable": {
+    "kind": "unresolved",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": 1,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:enclave_antiradsuit_helmet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:enclave_antiradsuit_chestplate",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:enclave_antiradsuit_leggings",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:enclave_antiradsuit_boots",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:enclaveofficier_suit_helmet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:enclaveofficier_suit_leggings",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:enclaveofficier_suit_chestplate",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:enclaveofficier_suit_boots",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ripper",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:energy_cell",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:plasmarifle",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/enclavelootable"
+    }
+  },
+  "fallout_wastelands_:chests/factorytier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 8},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:industrialhull",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wrench",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:copperwires",
+              "weight": 16,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wastelandbrickitem",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:aluminum_ingot",
+              "weight": 14,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:asbestos",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:lead_ingot",
+              "weight": 16,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fusion_core",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fertilizer",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:motor",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:super_sledge",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:acid",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wonderglue",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fission_battery",
+              "weight": 16,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:industrialshovel",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:plasticsheet",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:scrapmetal",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:energy_cell",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/factorytier_1"
+    }
+  },
+  "fallout_wastelands_:chests/foodtier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 0, "max": 5},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:sugar_bombs",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:gecko_egg",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nuka_cola",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tato",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:abraxo_cleaner",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:noodles",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:cram",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:instamash",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:corn",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 0, "max": 4},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:beer",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:gamma_gulp_beer",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:scotch",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wine",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:roentgen_rum",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:vodka",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:whiskey",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:absinthe",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/foodtier_1"
+    }
+  },
+  "fallout_wastelands_:chests/hospitaltier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 0, "max": 6},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:psycho",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:stimpack",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:neutronade",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:cloth",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 4}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/hospitaltier_1"
+    }
+  },
+  "fallout_wastelands_:chests/industrialtier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 4},
+          "bonus_rolls": {"min": 1, "max": 4},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:industrialshovel",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:industrialhammer",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wrench",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:industrialhull",
+              "weight": 14,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:handyman_suit_chestplate",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:handyman_suit_leggings",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:handyman_suit_boots",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:asbestos",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:cloth",
+              "weight": 16,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:motor",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:abraxo_cleaner",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:copperwires",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 8}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tiningot",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:aluminum_ingot",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:steel_ingot",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:lead_ingot",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:uranium_ingot",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wonderglue",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:plasticsheet",
+              "weight": 16,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fission_battery",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_ingot",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:copper_ingot",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wasteland_brick",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 8}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nailgun",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/industrialtier_1"
+    }
+  },
+  "fallout_wastelands_:chests/lobocheststier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 4},
+          "bonus_rolls": {"min": 0, "max": 4},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:lobotomite_suit_helmet",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:lobotomite_suit_chestplate",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:lobotomite_suit_leggings",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:lobotomite_suit_boots",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:sugar_bombs",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:beer",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:energy_cell",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:empty_nuka_cola_bottle",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:hachet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:industrialshovel",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:industrialhammer",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:knife",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nail",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:vodka",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:absinthe",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:radroach_meat",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:molder_wood_log",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:coffepot",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:iron_nugget",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 8}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:rotten_flesh",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:bottle_cap",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wrench",
+              "weight": 10,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:lead_nugget",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:jerrican",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:copperwires",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:coal",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:deathclaw_gauntlet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/lobocheststier_1"
+    }
+  },
+  "fallout_wastelands_:chests/militarytier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 2, "max": 6},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:combatarmor_helmet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:combatarmor_chestplate",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:combatarmor_leggings",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:combatarmor_boots",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:scrapmetal",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ripper",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:bottle_cap",
+              "weight": 18,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:dented_can",
+              "weight": 14,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 5}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wonderglue",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 2, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:army_repairman_suit_chestplate",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:army_repairman_suit_leggings",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:army_repairman_suit_boots",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:security_baton",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:canned_beef",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:road_leather_helmet",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/militarytier_1"
+    }
+  },
+  "fallout_wastelands_:chests/militarytier_2": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 3},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:laserrifle",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fivemmminigun",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ninemmpistol",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:super_sledge",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:revolver_32",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:military_hull",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tenmmpistol",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:stimpack",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:combatarmor_chestplate",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fivemm_ammo",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/militarytier_2"
+    }
+  },
+  "fallout_wastelands_:chests/militarytier_3": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 0, "max": 2},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ripper",
+              "weight": 18,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:super_sledge",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_45_pa_helmet",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_45_pa_chestplate",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_45_pa_leggings",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_45_pa_boots",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_51b_pa_helmet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_51b_pa_chestplate",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_51b_pa_leggings",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:t_51b_pa_boots",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:laserrifle",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:plasmarifle",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fivemmminigun",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tenmmammo",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 15, "max": 15}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ninemmammo",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 15, "max": 15}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:thirtytwoammo",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 15, "max": 15}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fivemm_ammo",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 30, "max": 30}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/militarytier_3"
+    }
+  },
+  "fallout_wastelands_:chests/raider": {
+    "kind": "container",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 1,
+            "max": 2
+          },
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:bottle_cap",
+              "weight": 4,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 3,
+                    "max": 8
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:cigarettepack",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 2
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:iguana_on_stick",
+              "weight": 2
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tire_iron",
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fallout_wastelands_:chests/raiderchest": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 7},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:bottle_cap",
+              "weight": 30,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 10}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nuka_cola",
+              "weight": 20,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wine",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:beer",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:scotch",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:jerrican",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:psycho",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tire_iron",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ninemmammo",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:thirtytwoammo",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 7}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:potato_crisps",
+              "weight": 15,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:canned_beef",
+              "weight": 14,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:iguana_on_stick",
+              "weight": 13,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:noodles",
+              "weight": 17,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/raiderchest"
+    }
+  },
+  "fallout_wastelands_:chests/raidertier_1": {
+    "kind": "container",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 1,
+            "max": 2
+          },
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:ninemmammo",
+              "weight": 4,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 4,
+                    "max": 10
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:thirtytwoammo",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 3,
+                    "max": 8
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:cloth",
+              "weight": 2,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:leather_boots",
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fallout_wastelands_:chests/raidertier_2": {
+    "kind": "unresolved",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 5},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:chinesepistol",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:revolver_32",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nailgun",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:deathclaw_gauntlet",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:psycho",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:dynamite_item",
+              "weight": 8,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nuka_cola_quantum",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tenmmhomemadeassaultrifle",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:industrialhammer",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:varmint_rifle",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/raidertier_2"
+    }
+  },
+  "fallout_wastelands_:chests/scavangertier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 0, "max": 2},
+          "bonus_rolls": {"min": 1, "max": 4},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:scrapmetal",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:asbestos",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:bottle_cap",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:cigarettepack",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fertilizer",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 1}}]
+            }
+          ]
+        },
+        {
+          "rolls": {"min": 0, "max": 4},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:copperwires",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 0, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:dented_can",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:wonderglue",
+              "weight": 0,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:empty_neutronade_bottle",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/scavangertier_1"
+    }
+  },
+  "fallout_wastelands_:chests/sciencetier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 1, "max": 6},
+          "bonus_rolls": {"min": 0, "max": 2},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:redstone",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:energy_cell",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 6}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:scrapmetal",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:acid",
+              "weight": 9,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fusion_core",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:motherboard",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:vaccum_tube",
+              "weight": 11,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:fertilizer",
+              "weight": 12,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 4}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:laserrifle",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/sciencetier_1"
+    }
+  },
+  "fallout_wastelands_:chests/scraptier_1": {
+    "kind": "container",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {
+            "type": "minecraft:uniform",
+            "min": 2,
+            "max": 3
+          },
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:scrapmetal",
+              "weight": 5,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:copperwires",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 1,
+                    "max": 2
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tinnugget",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 2,
+                    "max": 5
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nail",
+              "weight": 3,
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "type": "minecraft:uniform",
+                    "min": 2,
+                    "max": 4
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:dented_can",
+              "weight": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fallout_wastelands_:chests/trashtier_1": {
+    "kind": "container",
+    "native": "fallout-wastelands.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "rolls": {"min": 0, "max": 8},
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:tinnugget",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:stick",
+              "weight": 6,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:bottle_cap",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 3}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:rotten_flesh",
+              "weight": 7,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:cloth",
+              "weight": 1,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:nail",
+              "weight": 5,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bucket",
+              "weight": 4,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:empty_nuka_cola_bottle",
+              "weight": 3,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 1}}]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "fallout_wastelands_:dented_can",
+              "weight": 2,
+              "functions": [{"function": "set_count", "count": {"min": 1, "max": 2}}]
+            }
+          ]
+        }
+      ],
+      "random_sequence": "fallout_wastelands_:chests/trashtier_1"
+    }
+  }
+}

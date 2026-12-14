@@ -1,0 +1,13 @@
+name = "TxniLib"
+filename = "txnilib-2.0.0-1.20.1-forge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "b644732cd372c8791f65b9b372fd90ea61965080"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10148723
+project-id = 1104882

@@ -49,6 +49,16 @@ const prefix = geo + 'compat/'
 const sift = (family, select) => recipes.get(prefix+'createsifter/sifting/'+family+'/'+select).results
 for (const [family, material] of Object.entries(primary)) {
     const feed = geo+'crushed_'+family, chunk = geo+'ore_chunk_'+family
+    const core = 'core_' + family
+    const wheels = prefix + 'create/crushing/' + core
+    const mill = prefix + 'kaleidoscope_cookery/millstone/' + core
+    assert(!removedIds.has(wheels) && !removedIds.has(mill))
+    assert.deepEqual(shipped[wheels].ingredients, [item(geo + core)])
+    assert.deepEqual(shipped[wheels].results, [{item: chunk, count: 3}])
+    assert.deepEqual(shipped[mill].ingredient, item(geo + core))
+    assert.deepEqual(shipped[mill].result, {item: chunk, count: 3})
+    assert(!shipped[mill].results && !shipped[geo + 'crafting/ore_reassembly/' + core])
+    assert(!recipes.has('kubejs:geology/pulverize/' + core))
     const secondary = new Set()
     for (const mesh of ['string','andesite','zinc','brass']) for (const moisture of ['dry','wet']) {
         const id = prefix+'createsifter/sifting/'+family+'/'+mesh+'_'+moisture
@@ -90,6 +100,9 @@ for (const [family, material] of Object.entries(primary)) {
     for (const [machine,key] of [['inscriber','result'],['mortar','output']]) assert.deepEqual(recipes.get('kubejs:geology/'+machine+'/'+family)[key],item(feed))
     for (const host of ['stone','deepslate']) {
         const ore = (host==='stone'?'':'deepslate_') + family
+        const join = shipped[geo+'crafting/ore_reassembly/'+ore]
+        assert.deepEqual(join.ingredients, [item(chunk), item('minecraft:'+host)])
+        assert.deepEqual(join.result, item(geo+ore))
         const r = recipes.get('kubejs:geology/pulverize/'+ore)
         assert.deepEqual(r.ingredient,[item(geo+ore)]);assert.equal(r.block_result,'minecraft:'+host)
         assert.deepEqual(r.item_result,{item:feed,count:1})

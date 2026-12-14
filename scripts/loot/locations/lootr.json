@@ -1,0 +1,24 @@
+{
+  "lootr:chests/elytra": {
+    "kind": "container",
+    "native": "lootr.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": 1.0, "function": "minecraft:set_count"}],
+              "name": "minecraft:elytra"
+            }
+          ],
+          "rolls": 1.0
+        }
+      ],
+      "random_sequence": "lootr:chests/elytra"
+    }
+  }
+}

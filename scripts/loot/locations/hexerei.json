@@ -1,0 +1,504 @@
+{
+  "hexerei:chests/courier_package": {
+    "kind": "container",
+    "native": "hexerei.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [{"type": "minecraft:item", "name": "hexerei:packing_peanut", "weight": 1}],
+          "rolls": {"type": "minecraft:uniform", "max": 3.0, "min": 2.0}
+        },
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "hexerei:waxing_kit", "weight": 1},
+            {"type": "minecraft:item", "name": "hexerei:mushroom_witch_hat", "weight": 1},
+            {"type": "minecraft:item", "name": "hexerei:broom_brush", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:candle", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:herb_jar", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:courier_letter", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:dried_sage_bundle", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:infused_fabric", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:gold_rings", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:small_satchel", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:honey_bottle", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:cake", "weight": 5},
+            {"type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 5}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 1.0, "min": 2.0}
+        }
+      ],
+      "random_sequence": "hexerei:chests/nature_coven_1"
+    }
+  },
+  "hexerei:chests/dark_coven_basic": {
+    "kind": "container",
+    "native": "hexerei.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "hexerei:broom_brush", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:blood_sigil", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:dried_sage_bundle", "weight": 10},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:blood_bottle",
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:wax_blend",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:infused_fabric",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:animal_fat",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:tallow_bottle",
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:infused_fabric_carpet_ornate",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:infused_fabric_carpet",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:sage",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:rotten_flesh",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glass_bottle",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 4.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:redstone",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:emerald",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gunpowder",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bone",
+              "weight": 40
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}
+        }
+      ],
+      "random_sequence": "hexerei:chests/nature_coven_1"
+    }
+  },
+  "hexerei:chests/dark_coven_coffer": {
+    "kind": "container",
+    "native": "hexerei.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 18.0, "min": 9.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_nugget",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 24.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_block"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}
+        }
+      ],
+      "random_sequence": "hexerei:chests/nature_coven_coffer"
+    }
+  },
+  "hexerei:chests/nature_coven_coffer": {
+    "kind": "container",
+    "native": "hexerei.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 18.0, "min": 9.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:iron_nugget",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 24.0, "min": 4.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 15
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_ingot",
+              "weight": 5
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_block"
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 5.0, "min": 2.0}
+        }
+      ],
+      "random_sequence": "hexerei:chests/nature_coven_coffer"
+    }
+  },
+  "hexerei:chests/nature_coven_crow": {
+    "kind": "container",
+    "native": "hexerei.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "hexerei:crow_ankh_amulet", "weight": 1},
+            {"type": "minecraft:item", "name": "hexerei:crow_flute", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:crow_blank_amulet", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:seed_mixture",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:sage_seed",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:wheat_seeds",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:beetroot_seeds",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:pumpkin_seeds",
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:melon_seeds",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:potato",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:carrot",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:gold_nugget",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:stick",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 2.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:feather",
+              "weight": 40
+            },
+            {"type": "minecraft:item", "name": "minecraft:white_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:light_gray_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:gray_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:black_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:red_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:brown_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:magenta_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:pink_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:purple_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:light_blue_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:lime_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:yellow_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:orange_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:blue_dye", "weight": 20},
+            {"type": "minecraft:item", "name": "minecraft:cyan_dye", "weight": 20}
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}
+        }
+      ],
+      "random_sequence": "hexerei:chests/nature_coven_1"
+    }
+  },
+  "hexerei:chests/nature_coven_herbs": {
+    "kind": "container",
+    "native": "hexerei.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {"type": "minecraft:item", "name": "hexerei:herb_enhanced_broom_brush", "weight": 1},
+            {"type": "minecraft:item", "name": "hexerei:broom_brush", "weight": 5},
+            {"type": "minecraft:item", "name": "hexerei:dried_sage_bundle", "weight": 5},
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:yellow_dock_flowers",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:yellow_dock_leaves",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:mugwort_flowers",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:mugwort_leaves",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:mandrake_root",
+              "weight": 20
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:mandrake_flowers",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:sage",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:belladonna_flowers",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:belladonna_berries",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:dried_yellow_dock_flowers",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:dried_yellow_dock_leaves",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:dried_mugwort_flowers",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:dried_mugwort_leaves",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:dried_mandrake_flowers",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:dried_sage",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 5.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:dried_belladonna_flowers",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 10.0, "min": 2.0}, "function": "minecraft:set_count"}],
+              "name": "hexerei:sage_seed",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:dandelion",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:poppy",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cornflower",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:cornflower",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:glow_berries",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:dead_bush",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:brown_mushroom",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:red_mushroom",
+              "weight": 40
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"add": false, "count": {"type": "minecraft:uniform", "max": 8.0, "min": 1.0}, "function": "minecraft:set_count"}],
+              "name": "minecraft:bone_meal",
+              "weight": 40
+            }
+          ],
+          "rolls": {"type": "minecraft:uniform", "max": 8.0, "min": 4.0}
+        }
+      ],
+      "random_sequence": "hexerei:chests/nature_coven_1"
+    }
+  }
+}

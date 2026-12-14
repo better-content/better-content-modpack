@@ -1,13 +1,13 @@
 name = "Ube's Delight"
-filename = "ubesdelight-forge-1.20.1-0.4.11.jar"
+filename = "ubesdelight-forge-1.20.1-0.4.15.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d5d9a8b07e36b1fbb1d57eaf70087bc4f0d4c762"
+hash = "ab85c414f11113940a5de09cea67b7e8589f20b0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7734900
+file-id = 8991612
 project-id = 903894

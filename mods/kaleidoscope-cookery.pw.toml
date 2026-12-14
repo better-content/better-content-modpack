@@ -1,13 +1,13 @@
 name = "Kaleidoscope Cookery"
-filename = "kaleidoscopecookery-1.6.0-forge+mc1.20.1.jar"
+filename = "kaleidoscopecookery-1.7.0-forge-mc1.20.1.jar"
 side = "both"
 
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"
-hash = "e44b450aa485b1474eaf13981790e2d80c7c72b6"
+hash = "c3ade9e9d0a5a4a0cd161d0f5b5661aa2b9c4fe8"
 
 [update]
 [update.curseforge]
 project-id = 1309203
-file-id = 9019240
+file-id = 9788729

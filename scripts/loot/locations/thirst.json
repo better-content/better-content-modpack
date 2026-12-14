@@ -1,0 +1,456 @@
+{
+  "thirst:chests/abandoned_mineshaft": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 2}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 3}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/abandoned_mineshaft_bc": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "brewinandchewin:beer",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 10}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/abandoned_mineshaft_fr": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "farmersdelight:apple_cider",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "farmersrespite:yellow_tea",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/bastion_other": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 2}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 3}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/bastion_other_bc": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "brewinandchewin:red_rum",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "brewinandchewin:strongroot_ale",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/bastion_other_fr": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "farmersrespite:rose_hip_tea",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 10}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/nether_bridge": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 2}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 3}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/nether_bridge_bc": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "brewinandchewin:red_rum",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "brewinandchewin:strongroot_ale",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/nether_bridge_fr": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "farmersrespite:rose_hip_tea",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 10}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/shipwreck_supply": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 2}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 3}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/shipwreck_supply_bc": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 3}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "brewinandchewin:mead",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 3}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "brewinandchewin:salty_folly",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/shipwreck_supply_fr": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 3}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"}
+              ],
+              "name": "farmersrespite:black_tea",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/simple_dungeon": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 2}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [
+                {"function": "set_nbt", "tag": "{Purity: 3}"},
+                {"count": {"type": "minecraft:uniform", "max": 3.0, "min": 1.0}, "function": "minecraft:set_count"},
+                {"function": "set_potion", "id": "water"}
+              ],
+              "name": "minecraft:potion",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/simple_dungeon_bc": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "brewinandchewin:vodka",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 10}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  },
+  "thirst:chests/simple_dungeon_fr": {
+    "kind": "injection",
+    "native": "thirst-was-taken.pw.toml",
+    "delivery": "matched",
+    "table": {
+      "type": "minecraft:chest",
+      "pools": [
+        {
+          "bonus_rolls": 0.0,
+          "entries": [
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "farmersrespite:dandelion_tea",
+              "weight": 10
+            },
+            {
+              "type": "minecraft:item",
+              "functions": [{"function": "set_nbt", "tag": "{Purity: 3}"}],
+              "name": "farmersrespite:yellow_tea",
+              "weight": 10
+            },
+            {"type": "minecraft:empty", "weight": 20}
+          ],
+          "rolls": 1
+        }
+      ]
+    }
+  }
+}

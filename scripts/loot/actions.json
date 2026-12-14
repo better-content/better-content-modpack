@@ -1,0 +1,55 @@
+{
+  "starter_package": {
+    "item": "better_rail_beetle:better_rail_beetle",
+    "nbt": "{RailBeetleStarterPackage:1b}"
+  },
+  "hook_order": [
+    "soap_on_a_rope",
+    "block_and_tackle",
+    "grapnel_bundle",
+    "climbing_vine",
+    "ratchet_reel",
+    "anglers_gaff"
+  ],
+  "settings": {
+    "config/quark-common.toml": {
+      "[tools.ancient_tomes]/\"Loot Tables\"": [
+        "minecraft:chests/stronghold_library,20",
+        "minecraft:chests/simple_dungeon,20",
+        "minecraft:chests/bastion_treasure,25",
+        "minecraft:chests/woodland_mansion,15",
+        "minecraft:chests/nether_bridge,0",
+        "minecraft:chests/underwater_ruin_big,0",
+        "minecraft:chests/underwater_ruin_small,0",
+        "minecraft:chests/ancient_city,4",
+        "quark:misc/monster_box,5"
+      ],
+      "[tools.endermosh_music_disc]/\"Add To End City Loot\"": false,
+      "[world.ancient_wood]/\"Ancient City Loot Weight\"": 0,
+      "[world.ancient_wood]/\"Ancient City Loot Quality\"": 1
+    },
+    "server-config/config-overrides/quark-common.toml": "config/quark-common.toml",
+    "defaultconfigs/better_tinkers_loot_affixes-server.toml": {
+      "/chestCacheChance": 0.06,
+      "/chestCurrencyChance": 0.15
+    },
+    "config/epicfight-common.toml": {
+      "[loot]/skill_book_chest_drop_chance_modifier": 0
+    },
+    "config/farmersdelight-common.toml": {
+      "[world]/generateFDChestLoot": true
+    },
+    "config/pneumaticcraft-common.toml": {
+      "[General]/enable_dungeon_loot": true
+    },
+    "config/sophisticatedbackpacks-common.toml": {
+      "[common]/chestLootEnabled": true
+    },
+    "config/tconstruct-common.toml": {
+      "[loot]/slimy_loot": true
+    },
+    "config/ars_nouveau-common.toml": {
+      "[item]/spawnTomes": false
+    }
+  }
+}
