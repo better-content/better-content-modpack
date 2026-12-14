@@ -607,7 +607,19 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
             evidence.event("font_entry_requested", mapOf("dimension" to dimension, "path" to "test-gated real Font interaction"))
         } else {
             val target = requestedLanding!!
-            server!!.send("execute in $dimension run tp $username ${target.x} ${target.y} ${target.z}")
+            if (dimension == "the_deep_void:endless_abyss" && previousDimension != dimension) {
+                // Deep Void 1.99.6 forces every dimension entry to (10, 5, 0).
+                // Enter there first, without touching the fresh test chunk. Only
+                // move on from the native spawn; verifyArrival still proves the
+                // remote position, dimension and client receipt on every visit.
+                // Decimal coordinates prevent command parsing from adding a half-block offset.
+                server!!.send("execute in $dimension run tp $username 10.0 5.0 0.0")
+                server!!.send("execute as $username at @s if dimension $dimension positioned 10.0 5.0 0.0 " +
+                    "if entity @s[distance=..0.01] run tp @s ${target.x} ${target.y} ${target.z}")
+                evidence.event("abyss_entry_requested", mapOf("dimension" to dimension, "remote_x" to target.x))
+            } else {
+                server!!.send("execute in $dimension run tp $username ${target.x} ${target.y} ${target.z}")
+            }
         }
     }
 

@@ -28,11 +28,19 @@ class CookingFixedPortTest(unittest.TestCase):
         self.assertEqual(first.count({'tag': 'forge:grain/rice'}), 3)
         self.assertEqual(second.count({'tag': 'forge:grain/rice'}), 1)
 
-    def test_all_82_prior_definitions_remain_canonically_unchanged(self):
-        original = sorted((row for row in self.plan['definitions'] if row['id'] not in checker.PORTS),
+    def test_82_prior_definitions_preserved_except_native_lumpia_first_slot(self):
+        original = sorted((copy.deepcopy(row) for row in self.plan['definitions'] if row['id'] not in checker.PORTS),
                           key=lambda row: row['id'])
         self.assertEqual(len(original), 82)
         self.assertEqual(len(self.plan['definitions']), 84)
+        # Assert Ube's Delight 0.4.15's exact alternatives before reconstructing
+        # the historical first slot for the unchanged 82-definition checksum.
+        lumpia = next(row for row in original if row['id'] ==
+                      'ubesdelight:farmersdelight/cooking/lumpia_from_cooking_pot')
+        slots = lumpia['json']['ingredients']
+        self.assertEqual(slots[0], [{'tag': 'forge:' + tag} for tag in
+                                    ('raw_meat', 'raw_fishes', 'vegetables', 'mushrooms')])
+        slots[0] = {'tag': 'farmersdelight:cabbage_roll_ingredients'}
         self.assertEqual(checker.fingerprint(original), self.ORIGINAL_DEFINITIONS_SHA256)
         changed = copy.deepcopy(original)
         changed[0]['json']['time'] = 999
