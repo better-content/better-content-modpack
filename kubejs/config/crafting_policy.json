@@ -1047,6 +1047,10 @@
       "primary_role": "content",
       "support_state": "not_applicable"
     },
+    "better_nuclear_engineering": {
+      "primary_role": "content",
+      "support_state": "not_applicable"
+    },
     "better_mining_lamp": {
       "primary_role": "content",
       "support_state": "not_applicable"
@@ -1568,6 +1572,10 @@
       "support_state": "not_applicable"
     },
     "yungsapi": {
+      "primary_role": "infrastructure",
+      "support_state": "not_applicable"
+    },
+    "zerocore": {
       "primary_role": "infrastructure",
       "support_state": "not_applicable"
     },
