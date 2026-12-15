@@ -85,7 +85,14 @@ internal fun stopAndSaveServer(server: ManagedProcess, log: Path, timeout: Durat
 }
 
 // Limit only the disposable client. The dedicated server keeps the candidate's generation settings.
-internal fun sessionClientDhOptions(text: String): String = text
+internal fun sessionClientDhOptions(text: String): String = buildString {
+    append(text)
+    // The stock DH 3 config omits these tables until first launch. Limit the fixture before then.
+    if (text.startsWith("_version = 6\n")) {
+        if ("[common.multiThreading]" !in text) append("\n[common.multiThreading]\nnumberOfThreads = 1\n")
+        if ("[common.worldGenerator]" !in text) append("\n[common.worldGenerator]\ngeneratorPlan = \"DISABLED\"\n")
+    }
+}
     .replace(Regex("(?m)^([ \\t]*)numberOfThreads = \\d+$"), "$1numberOfThreads = 1")
     .replace(Regex("(?m)^([ \\t]*)enableDistantGeneration = true$"), "$1enableDistantGeneration = false")
     .replace(Regex("(?m)^([ \\t]*)generatorPlan = \"(?:SURFACE_THEN_CHUNKS|SURFACE_ONLY|CHUNKS_ONLY)\"$"),

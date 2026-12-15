@@ -10,6 +10,14 @@ import java.util.zip.ZipEntry
 import java.util.zip.ZipOutputStream
 
 class SessionLifecycleTest {
+    @Test fun disposableClientLimitsDhBeforeDefaultsAreGenerated() {
+        val input = "_version = 6\n[common.logging.warning]\nshowGarbageCollectorWarning = false\n"
+        val expected = input + "\n[common.multiThreading]\nnumberOfThreads = 1\n" +
+            "\n[common.worldGenerator]\ngeneratorPlan = \"DISABLED\"\n"
+        assertEquals(expected, sessionClientDhOptions(input))
+        assertEquals(expected, sessionClientDhOptions(expected))
+    }
+
     @Test fun disposableClientLimitsBothDhSchemasWithoutChangingRenderingOrRequestLimits() {
         val keep = "\ttransparency = \"DISABLED\"\n\tmaxGenerationRequestDistance = 16\n# generatorPlan = \"CHUNKS_ONLY\""
         for (mode in listOf("SURFACE_THEN_CHUNKS", "SURFACE_ONLY", "CHUNKS_ONLY", "DISABLED")) {

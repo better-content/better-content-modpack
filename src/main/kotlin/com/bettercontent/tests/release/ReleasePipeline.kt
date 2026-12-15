@@ -1915,7 +1915,7 @@ private fun finalizeVisualRelease(root: Path, pendingPath: Path, reviewPath: Pat
         writeNewJson(pair.release.resolve("ready.json"), mapOf("schema" to "bc.release_ready.v3", "run_id" to runId, "status" to "passed",
             "created_at" to Instant.now().toString(), "candidates" to pair.document(), "required_gates" to listOf("smoke", "tele-soak", "in-world-visual"),
             "pending" to pendingSnapshot, "visual_review" to fileSnapshot(reviewPath), "proofs" to allProofs + fileSnapshot(attempt),
-            "fresh_source_count" to 47, "frozen_wlm_sha256" to FROZEN_WLM_SHA256, "frozen_supervisor_sha256" to FROZEN_SUPERVISOR_SHA256))
+            "fresh_source_count" to plan.sources.size, "frozen_wlm_sha256" to FROZEN_WLM_SHA256, "frozen_supervisor_sha256" to FROZEN_SUPERVISOR_SHA256))
         println("fresh release ready after real in-world visual acceptance: ${pair.release.resolve("ready.json")}")
     } catch (error: Exception) {
         runCatching { audit("failed") }.exceptionOrNull()?.let(error::addSuppressed)

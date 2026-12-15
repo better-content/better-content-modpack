@@ -1,0 +1,2 @@
+# Skip the first-join guide; keep Starcatcher's first-fishing reward.
+give_guide = false

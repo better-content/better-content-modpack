@@ -287,6 +287,18 @@
       ]
     },
     {
+      "repository": "better-nuclear-engineering",
+      "modId": "better_nuclear_engineering",
+      "artifact": "better-nuclear-engineering-0.1.0.jar",
+      "tasks": [
+        "check",
+        "stageRuntimeJar"
+      ],
+      "dependsOn": [
+        "better-industrial-heat"
+      ]
+    },
+    {
       "repository": "better-oc2r-create-controls",
       "modId": "better_oc2r_create_controls",
       "artifact": "better-oc2r-create-controls-0.1.0.jar",

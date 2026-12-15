@@ -1,0 +1,3 @@
+[game]
+# All actions are available without learning them.
+enable_skill_tree = false
