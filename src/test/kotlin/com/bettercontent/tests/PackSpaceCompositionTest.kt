@@ -18,7 +18,7 @@ class PackSpaceCompositionTest {
         val mods = manifest.path("mods")
         // Settlement Roads retired after World Management replaced Buried Encounters.
         // ChemLib Hazards is a compile-only fixture and must not ship.
-        assertEquals(47, mods.size())
+        assertEquals(48, mods.size())
         val rows = mods.associateBy { it.path("repository").asText() }
         assertEquals(mods.size(), rows.size, "active repository identities must be unique")
         val indexed = Files.readString(root.resolve("index.toml"))
@@ -40,6 +40,7 @@ class PackSpaceCompositionTest {
             "better-bee-swarms" to "better_bee_swarms",
             "better-compat-fixes" to "better_compat_fixes",
             "better-manufacturing" to "better_manufacturing",
+            "better-nuclear-engineering" to "better_nuclear_engineering",
             "better-seasonal-daylight" to "better_seasonal_daylight",
             "better-seasonal-trees" to "better_seasonal_trees",
             "better-world-management" to "better_world_management"
