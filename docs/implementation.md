@@ -694,13 +694,31 @@ last complete one.
 
 ### Shader defaults
 
-Oculus starts with [Mellow v3.5](https://modrinth.com/shader/mellow/version/DmXr7SxM) enabled.
-`shaderpacks/Mellow-v3.5.zip.txt` supplies its settings; the basename must match the bundled archive.
+Oculus starts with [Mellow v3.5.1](https://modrinth.com/shader/mellow/version/PBhzx8fG) enabled.
+`shaderpacks/Mellow-v3.5.1.zip.txt` supplies its settings; the basename must match the bundled archive.
+To rebuild the local ZIP, run `python3 scripts/patch_mellow.py '/path/to/Mellow v3.5.1.zip'`
+with the original Modrinth download. The script verifies the upstream SHA-512. Keep the shader
+hashes in sync and leave a full Packwiz refresh to the distribution workflow.
 The archive has a local Overworld `gbuffers_particles` pass: it reuses `gbuffers_textured_lit`
 without the Distant Horizons terrain-distance discard, since DH does not replace Weather2 cloud
-particles with LODs. Terrain and water use Mellow v3.5's stock DH transition (8-block dither,
-default `DH_CUTOFF` of 16). On shader updates, check shorelines, gaps or nearby coarse terrain
-at the handoff, and a known Weather2 storm seen from ground level with DH enabled.
+particles with LODs.
+
+Pair the patched ZIP with the Better Compat Fixes build containing `MellowLodProgramMixin`.
+On Oculus 1.8.0 / DH 3.4.1 / Embeddium 0.3.31, DH draws first. Before the DH passes the
+client supplies `bcVanillaSections`: a camera-relative 16³-block section map from Embeddium's
+main-view geometry lists and visible mesh faces. Solid/cutout and translucent availability
+are separate. The DH shaders use the interpolated position inside the owning face, not a
+jittered pixel or the depth of a seabed in a neighboring chunk. Without the bridge the DH
+side uses the stock near discard, so the ZIP alone cannot provide the close fallback.
+
+The reverse check combines live `dhDepthTex0` with a frame-cleared R8 marker (`colortex10`)
+for DH terrain, translucency, water or a sole opaque surface. An opaque floor isn't evidence
+of water. Mellow keeps the original 8-block dither, DH bias and `DH_CUTOFF` of 16. Section
+availability isn't a per-block guarantee and cannot recover LODs clipped or never submitted.
+Check in-game: approach cached terrain before vanilla draws, repeat with an empty LOD cache,
+inspect settled leaf cutouts and shallow water across chunk edges, and check Weather2 clouds.
+Compare the normal handoff to stock 3.5.1 using the same camera and settings.
+
 Keep rigid host blocks and assemblies out of plant-motion mappings. Ordinary ores, including
 SubWild-hosted deposits, should not glow; Mellow maps only lit redstone ore states to a light class
 (`scripts/test_shader_ore_glow_disabled.py`).
@@ -728,8 +746,8 @@ thread-safe compatibility change and an explicitly authorized server lifecycle g
 Distant Horizons remains enabled during compatibility validation. Server generation is bounded by
 `maxGenerationRequestDistance = 16`, synchronous load requests by
 `maxSyncOnLoadRequestDistance = 32`, and per-player transfer by 256 KiB/s with adaptive transfer
-enabled. LOD transparency is disabled to avoid incorrect Distant Horizons/Oculus/shader depth
-composition; nearby vanilla and shader water remain unchanged.
+enabled. The current pack leaves LOD transparency to DH's defaults. Check the generated
+client config rather than assuming an existing installation uses the same transparency mode.
 
 `better_exploration_load_control` owns the foreground tick-budget governor. After a 100-tick sample warmup it
 temporarily overrides only Distant Horizons' optional distant generation when the sliding p95
@@ -859,6 +877,6 @@ transform patch. This is not a runtime visual acceptance: camera movement, FOV c
 Oculus/shader combinations, terrain seams, and depth/fade appearance still require the
 separate candidate/runtime visual review.
 
-`config/DistantHorizons.toml` keeps LOD transparency `DISABLED`; the pack performance guide
-documents this as the compatibility setting for DH/Oculus/shader depth composition. DH
-remains enabled. This setting is independent of the transform finding above.
+The earlier `DISABLED` transparency override is no longer in `config/DistantHorizons.toml`.
+DH remains enabled. Test `COMPLETE` and `DISABLED` separately: only `COMPLETE` draws the
+separate transparent terrain pass on DH 3.4.1. This is independent of the transform finding above.

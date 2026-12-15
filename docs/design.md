@@ -415,7 +415,7 @@ Pinned KubeJS cancels the vanilla recipe-loading path when script listeners exis
 
 ### Soften distant chunk pop-in
 
-**Retired exception: distant fade only.** The separate chunk animation mod was removed after reports of sliding terrain beneath Distant Horizons LODs. Mellow uses its stock Distant Horizons transition. Revisit distant pop-in if abrupt terrain changes still disrupt play.
+**Retired exception: distant fade only.** The separate chunk animation mod was removed after reports of sliding terrain beneath Distant Horizons LODs. Mellow and the matching Better Compat Fixes client bridge aim to keep the stock transition when both renderers cover the same area and retain the sole available terrain otherwise. Check the handoff in-game, including transparent leaves and shorelines, before treating it as visually verified. Revisit distant pop-in if abrupt terrain changes still disrupt play.
 
 ### Death stats screen color overhaul
 
@@ -441,9 +441,15 @@ Keep these as presentation work while the playtest prioritizes blockers. Revisit
 
 **Bounded decision — 14 December 2026.** The user accepts the gameplay changes that ship with the named technical migrations: ParCool 4’s native controls and skill tree, Starcatcher 5’s fishing, tournaments, constellations, aquariums and required Selling Bin, and Power Grid 0.6.2’s solar panels and circuitry. This is not approval for separate pack-authored systems, rebalancing or unrelated upgrades. Evaluate native fishing without the pack’s alterations. The candidate removes More Artifacts, not Artifacts. Original Build 132 includes both. Check new-player access, multiplayer synchronization and save continuity on isolated copies. Pause on material blockers; these are migration decisions, not verified gameplay or a general change to the freeze.
 
+### Epic ParCool poses in battle mode
+
+**Deferred — not approved for implementation.** Reproducing Epic ParCool’s exact Dodge and Hang On choreography can wait: the Forge bridge targets ParCool 3 and asset reuse terms conflict. Revisit if players still struggle to recognize these moves or a compatible, authorized release becomes available.
+
+**Native pose fix — tested in isolation, not shipped in Build 138.** The [migration diagnostic](audits/build-132-mod-updates/Better-Content-Build-132-migration-plan.md#parcool-camera-ab--resolved-14-december-2026) recorded matching actions but upright characters. With the Better Compat Fixes client change, the player and observer both saw ParCool 4’s rolls and ledge grabs. Epic Fight stayed in battle mode and retained first-person rendering and attacks.
+
 ### One ParCool-owned stamina pool for movement and combat
 
-**Deferred — not approved for implementation.** Players should be able to read and manage one stamina resource across ParCool movement and Epic Fight combat, with ParCool stamina as the source of truth and Epic Fight's separate stamina pool and display suppressed. The smallest useful scope is consistent costs, eligibility, recovery and HUD behavior for existing actions; do not add moves, progression or a new stamina system. Today the pack includes Epic ParCool, but ParCool's built-in Epic Fight stamina option runs in the opposite ownership direction, and Better Survival Physiology currently targets Epic Fight stamina. Defer the integration while preparing the friends' shared world rather than risk combat, multiplayer synchronization or save continuity for an unverified benefit. Reconsider if actual players report that two pools materially obstruct movement/combat or make stamina feedback confusing, or after stabilization if this becomes an explicitly approved priority. First check existing configuration and compatible add-ons against the pinned versions; any implementation needs server-authoritative behavior and safe handling of existing saved stamina.
+**Deferred — not approved for implementation.** Players should be able to read and manage one stamina resource across ParCool movement and Epic Fight combat, with ParCool stamina as the source of truth and Epic Fight's separate stamina pool and display suppressed. The smallest useful scope is consistent costs, eligibility, recovery and HUD behavior for existing actions; do not add moves, progression or a new stamina system. The pack now uses ParCool 4 without Epic ParCool. ParCool's built-in Epic Fight stamina option runs in the opposite ownership direction, and Better Survival Physiology currently targets Epic Fight stamina. Defer the integration while preparing the friends' shared world rather than risk combat, multiplayer synchronization or save continuity for an unverified benefit. Reconsider if actual players report that two pools materially obstruct movement/combat or make stamina feedback confusing, or after stabilization if this becomes an explicitly approved priority. First check existing configuration and compatible add-ons against the pinned versions; any implementation needs server-authoritative behavior and safe handling of existing saved stamina.
 
 ### Seasonal flowering shrubs and flowers
 
