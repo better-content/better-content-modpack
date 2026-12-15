@@ -10,7 +10,7 @@ ServerEvents.tags('item', event => {
     event.add('better_ore_geology:radioactive_forms/uranium/final_forms', 'fallout_wastelands_:uranium_nugget')
     event.add('better_ore_geology:radioactive_forms/thorium/final_forms', 'kubejs:thorium_nugget')
     if (Platform.isLoaded('better_nuclear_engineering')) {
-        const nuclear = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json'))).nuclear_nuggets
+        var nuclear = JSON.parse(String(JsonIO.readString('kubejs/config/ore_products.json'))).nuclear_nuggets
         Object.keys(nuclear).forEach(m => event.add('better_ore_geology:radioactive_forms/' + m + '/final_forms', nuclear[m]))
     }
 })

@@ -92,8 +92,8 @@ ServerEvents.recipes(event => {
         ;['gold', 'sand'].forEach(c => rewrite('tconstruct:smeltery/casting/metal/uranium/nugget_' + c + '_cast', d => {
             d.result = nuclear.uranium
         }))
-        const thorium = 'better_ore_geology:molten_thorium'
-        const target = 'better_nuclear_engineering:thorium_ingot'
+        var thorium = 'better_ore_geology:molten_thorium'
+        var target = 'better_nuclear_engineering:thorium_ingot'
         // The irradiation target is ingot-sized. Never cold-pack stock in a Basin.
         event.remove({id:'better_nuclear_engineering:compacting/thorium_ingot'})
         event.remove({id:'better_nuclear_engineering:compacting/thorium_dust'})
