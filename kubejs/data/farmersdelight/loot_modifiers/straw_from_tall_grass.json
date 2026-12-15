@@ -7,14 +7,9 @@
       "condition": "minecraft:any_of",
       "terms": [
         { "condition": "minecraft:block_state_property", "block": "minecraft:tall_grass" },
-        { "condition": "minecraft:block_state_property", "block": "natures_spirit:large_flaxen_fern" },
-        { "condition": "minecraft:block_state_property", "block": "natures_spirit:large_lush_fern" },
-        { "condition": "minecraft:block_state_property", "block": "natures_spirit:tall_beach_grass" },
-        { "condition": "minecraft:block_state_property", "block": "natures_spirit:tall_frigid_grass" },
-        { "condition": "minecraft:block_state_property", "block": "natures_spirit:tall_melic_grass" },
-        { "condition": "minecraft:block_state_property", "block": "natures_spirit:tall_oat_grass" },
-        { "condition": "minecraft:block_state_property", "block": "natures_spirit:tall_scorched_grass" },
-        { "condition": "minecraft:block_state_property", "block": "natures_spirit:tall_sedge_grass" },
+        { "condition": "minecraft:block_state_property", "block": "regions_unexplored:bladed_tall_grass" },
+        { "condition": "minecraft:block_state_property", "block": "regions_unexplored:sandy_tall_grass" },
+        { "condition": "minecraft:block_state_property", "block": "regions_unexplored:steppe_tall_grass" },
         { "condition": "minecraft:block_state_property", "block": "projectvibrantjourneys:watergrass" }
       ]
     }

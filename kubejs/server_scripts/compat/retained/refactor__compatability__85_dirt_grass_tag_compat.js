@@ -3,7 +3,6 @@
 var BC_DIRT_IDENTITY_RECIPES = [
     'minecraft:coarse_dirt',
     'immersive_weathering:sandy_dirt',
-    'natures_spirit:sandy_soil',
     'unearthed:siltstone',
     'unearthed:conglomerate',
     'dawnoftimebuilder:rammed_dirt'

@@ -33,7 +33,6 @@ Current inventory: **125 scripts** — 10 client, 98 server, and 17 startup. Com
 - `kubejs/server_scripts/compat/retained/refactor__balance__110_extreme_y_band_reward_gates.js` — Uses high-altitude and deep-underground materials to gate powerful terrain-reward utilities.
 - `kubejs/server_scripts/compat/retained/refactor__balance__125_magic_power_spike_gates.js` — Adds Blood Magic slate requirements to especially powerful rituals, focuses, generators, and magic networks.
 - `kubejs/server_scripts/compat/retained/refactor__balance__127_ars_manuscript_progression.js` — Reauthors Ars glyph inscription around magical depth proofs and origin-specific catalysts.
-- `kubejs/server_scripts/compat/retained/refactor__balance__146_hexerei_mahogany_to_natures_spirit.js` — Replaces Hexerei mahogany outputs with the pack’s Nature’s Spirit mahogany equivalents.
 - `kubejs/server_scripts/compat/retained/refactor__balance__165_protection_pixel_post_ae2_gates.js` — Makes Protection Pixel armor a post-AE2 branch requiring advanced manufacturing and chemistry.
 - `kubejs/server_scripts/compat/retained/refactor__balance__166_tome_of_blood_post_ae2_gates.js` — Makes Tome of Blood a post-AE2 hybrid combat-magic progression branch.
 - `kubejs/server_scripts/compat/retained/refactor__balance__169_backpack_post_ae2_utility_gates.js` — Gates backpack automation and body-logistics upgrades behind AE2-era components.

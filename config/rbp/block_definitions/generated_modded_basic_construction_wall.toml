@@ -190,16 +190,6 @@ Blocks = [
 	"malum:twisted_rock_bricks_wall",
 	"malum:twisted_rock_tiles_wall",
 	"malum:twisted_rock_wall",
-	"natures_spirit:chert_brick_wall",
-	"natures_spirit:chert_tile_wall",
-	"natures_spirit:cobbled_travertine_wall",
-	"natures_spirit:mossy_cobbled_travertine_wall",
-	"natures_spirit:mossy_travertine_brick_wall",
-	"natures_spirit:pink_sandstone_wall",
-	"natures_spirit:polished_chert_wall",
-	"natures_spirit:polished_travertine_wall",
-	"natures_spirit:travertine_brick_wall",
-	"natures_spirit:travertine_tile_wall",
 	"pneumaticcraft:compressed_brick_wall",
 	"pneumaticcraft:pressure_chamber_wall",
 	"pneumaticcraft:reinforced_brick_wall",
@@ -284,7 +274,7 @@ Blocks = [
 	"unearthed:slate_brick_wall",
 	"unearthed:slate_wall",
 	"unearthed:weathered_rhyolite_wall",
-	"unearthed:white_granite_wall",
+	"unearthed:white_granite_wall"
 ]
 
 [Physics]

@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
-    "natures_spirit:shiitake_mushroom_block",
+    "regions_unexplored:blue_bioshroom_block",
+    "regions_unexplored:green_bioshroom_block",
+    "regions_unexplored:pink_bioshroom_block",
+    "regions_unexplored:yellow_bioshroom_block",
     "quark:glow_shroom_block"
   ]
 }

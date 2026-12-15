@@ -10,11 +10,9 @@ var stoneLikeEntries = [
     '#unearthed:igneous',
     '#unearthed:metamorphic',
     '#unearthed:sedimentary',
-    '#natures_spirit:chalk',
-    '#natures_spirit:kaolin',
-    '#natures_spirit:kaolin_bricks',
-    'natures_spirit:travertine',
-    'natures_spirit:chert',
+    'regions_unexplored:chalk',
+    'regions_unexplored:argillite',
+    'regions_unexplored:mossy_stone',
 ]
 
 var cobbleLikeEntries = [
@@ -25,8 +23,6 @@ var cobbleLikeEntries = [
     'unearthed:cobbled_slate',
     'unearthed:mossy_cobbled_phyllite',
     'unearthed:mossy_cobbled_slate',
-    'natures_spirit:cobbled_travertine',
-    'natures_spirit:mossy_cobbled_travertine',
 ]
 
 ServerEvents.tags('item', function (event) {
@@ -59,8 +55,7 @@ ServerEvents.tags('item', function (event) {
     addAllToTargets(event, normalStoneTargets, cobbleLikeEntries)
     addAllToTargets(event, mossyCobbleTargets, [
         'unearthed:mossy_cobbled_phyllite',
-        'unearthed:mossy_cobbled_slate',
-        'natures_spirit:mossy_cobbled_travertine'
+        'unearthed:mossy_cobbled_slate'
     ])
 })
 
@@ -85,7 +80,6 @@ ServerEvents.tags('block', function (event) {
     addAllToTargets(event, ['forge:normal_stone'], cobbleLikeEntries)
     addAllToTargets(event, mossyCobbleTargets, [
         'unearthed:mossy_cobbled_phyllite',
-        'unearthed:mossy_cobbled_slate',
-        'natures_spirit:mossy_cobbled_travertine'
+        'unearthed:mossy_cobbled_slate'
     ])
 })

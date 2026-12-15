@@ -1,0 +1,58 @@
+[
+  {
+    "block": "regions_unexplored:argillite",
+    "mass": 2650.0
+  },
+  {
+    "block": "regions_unexplored:argillite_grass_block",
+    "mass": 2650.0
+  },
+  {
+    "block": "regions_unexplored:chalk",
+    "mass": 2400.0
+  },
+  {
+    "block": "regions_unexplored:chalk_brick_slab",
+    "mass": 1200.0
+  },
+  {
+    "block": "regions_unexplored:chalk_brick_stairs",
+    "mass": 1800.0
+  },
+  {
+    "block": "regions_unexplored:chalk_bricks",
+    "mass": 2400.0
+  },
+  {
+    "block": "regions_unexplored:chalk_grass_block",
+    "mass": 2400.0
+  },
+  {
+    "block": "regions_unexplored:chalk_pillar",
+    "mass": 2400.0
+  },
+  {
+    "block": "regions_unexplored:chalk_slab",
+    "mass": 1200.0
+  },
+  {
+    "block": "regions_unexplored:chalk_stairs",
+    "mass": 1800.0
+  },
+  {
+    "block": "regions_unexplored:mossy_stone",
+    "mass": 2650.0
+  },
+  {
+    "block": "regions_unexplored:polished_chalk",
+    "mass": 2400.0
+  },
+  {
+    "block": "regions_unexplored:polished_chalk_slab",
+    "mass": 1200.0
+  },
+  {
+    "block": "regions_unexplored:polished_chalk_stairs",
+    "mass": 1800.0
+  }
+]

@@ -28,7 +28,7 @@
   },
   "minerals": {
     "coal": "minecraft:coal", "flint": "minecraft:flint", "clay": "minecraft:clay_ball",
-    "sand": "subwild:sand_pile", "gravel": "subwild:gravel_pile", "calcite": "natures_spirit:calcite_shard",
+    "sand": "subwild:sand_pile", "gravel": "subwild:gravel_pile", "calcite": "kubejs:calcite_shard",
     "sulfur": "bloodmagic:sulfur", "redstone": "minecraft:redstone", "quartz": "minecraft:quartz",
     "lapis": "minecraft:lapis_lazuli", "amethyst": "better_ore_geology:amethyst_chip",
     "emerald": "better_ore_geology:emerald_chip", "diamond": "better_ore_geology:diamond_chip",

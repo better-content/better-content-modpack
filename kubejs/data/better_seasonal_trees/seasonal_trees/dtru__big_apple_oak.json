@@ -1,0 +1,18 @@
+{
+  "speciesId": "dtru:big_apple_oak",
+  "habit": "TEMPERATE",
+  "requiredMods": [
+    "dynamictrees"
+  ],
+  "leafOutStart": 0,
+  "leafOutDuration": 0.3333333333333333,
+  "shedStart": 8,
+  "shedEnd": 9,
+  "bloomStart": 0,
+  "bloomEnd": 0.3333333333333333,
+  "autumnColor": "#C88B34",
+  "bloomVisual": "apple",
+  "optionalMods": [
+    "dtru"
+  ]
+}

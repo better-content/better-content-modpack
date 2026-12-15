@@ -131,8 +131,6 @@
     {"category": "minecraft:tag_recipes/item", "id": "jei:/minecraft//terracotta"},
     {"category": "minecraft:tag_recipes/item", "id": "jei:/minecraft//trim_materials"},
     {"category": "minecraft:tag_recipes/item", "id": "jei:/morered//red_alloyable_ingots"},
-    {"category": "minecraft:tag_recipes/item", "id": "jei:/natures_spirit//chalk"},
-    {"category": "minecraft:tag_recipes/item", "id": "jei:/natures_spirit//kaolin"},
     {"category": "minecraft:tag_recipes/item", "id": "jei:/oc2r//tool_materials"},
     {"category": "minecraft:tag_recipes/item", "id": "jei:/occultism//miners/ores"},
     {"category": "minecraft:tag_recipes/item", "id": "jei:/pneumaticcraft//upgrade_components"},

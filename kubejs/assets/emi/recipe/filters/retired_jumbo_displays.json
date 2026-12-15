@@ -52,8 +52,6 @@
     {"category": "jumbofurnace:jumbo_smelting", "id": "jei:/minecraft/terracotta"},
     {"category": "jumbofurnace:jumbo_smelting", "id": "jei:/minecraft/white_glazed_terracotta"},
     {"category": "jumbofurnace:jumbo_smelting", "id": "jei:/minecraft/yellow_glazed_terracotta"},
-    {"category": "jumbofurnace:jumbo_smelting", "id": "jei:/natures_spirit/smooth_pink_sandstone"},
-    {"category": "jumbofurnace:jumbo_smelting", "id": "jei:/natures_spirit/travertine"},
     {"category": "jumbofurnace:jumbo_smelting", "id": "jei:/occultism/smelting/burnt_otherstone"},
     {"category": "jumbofurnace:jumbo_smelting", "id": "jei:/projectvibrantjourneys/glowcap_to_glowstone_dust"},
     {"category": "jumbofurnace:jumbo_smelting", "id": "jei:/quark/tweaks/smelting/bone_meal_utility"},

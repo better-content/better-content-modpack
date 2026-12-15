@@ -43,7 +43,10 @@ class Projections(unittest.TestCase):
         historical = set(read(ROOT / SOURCE / 'loaded.lock.json')['tables'])
         moved = {'creatingspace:abandoned_moon_base_loot', 'creatingspace:crashed_rocket_loot'}
         self.assertTrue(moved <= historical)
-        current = historical - moved | {key.replace(':', ':chests/') for key in moved}
+        retired = {'natures_spirit:chests/village/village_adobe_house', 'natures_spirit:chests/village/village_coconut'}
+        self.assertTrue(retired <= historical)
+        self.assertTrue(retired.isdisjoint(self.owners))
+        current = historical - moved - retired | {key.replace(':', ':chests/') for key in moved}
         current.add('creatingspace:chests/underground_mars_outpost')
         current.update('goety:chests/' + name for name in
                        ('crypt_tomb_respawn', 'ruined_monastery_barrel', 'ruined_monastery_urn'))
@@ -200,12 +203,14 @@ class Rewards(unittest.TestCase):
         rewards.expand_variants(cls.design, cls.owners, files, excluded)
 
     def test_site_roles_power_gates_and_native_exclusions(self):
-        self.assertEqual(317, len(self.design['locations']))
+        self.assertEqual(315, len(self.design['locations']))
+        self.assertFalse(any(k.startswith('natures_spirit:') for k in self.design['locations']))
         self.assertEqual('unresolved', self.owners['creatingspace:chests/ground_mars_outpost']['kind'])
         for site in ('abandoned_moon_base_loot', 'crashed_rocket_loot', 'underground_mars_outpost'):
             self.assertEqual('matched', self.owners['creatingspace:chests/' + site]['delivery'])
         self.assertEqual(24, len(self.design['variants']))
-        self.assertEqual(58, len(self.design['native_relic_matches']))
+        self.assertEqual(56, len(self.design['native_relic_matches']))
+        self.assertFalse(any(k.startswith('natures_spirit:') for k in self.design['native_relic_matches']))
         terms = read(ROOT / rewards.DATA / rewards.RELICS)['conditions'][0]
         self.assertEqual('minecraft:inverted', terms['condition'])
         self.assertEqual('minecraft:any_of', terms['term']['condition'])

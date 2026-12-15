@@ -40,7 +40,6 @@ var BC_ROCK_IDENTITY_RECIPES = [
     'better_ore_geology:crafting/ore_reassembly/tin_quartz',
     'unearthed:stone_from_stones',
     'unearthed:stone_regolith',
-    'natures_spirit:travertine_from_calcite',
     // Material-specific decoration and derived stone blocks.
     'adchimneys:cobblestone_chimney',
     'adchimneys:stone_chimney',

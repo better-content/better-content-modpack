@@ -3,7 +3,8 @@
 // not a second feed. Each native sifting recipe serves both hand and machine.
 ServerEvents.recipes(event => {
     const gravel = 'subwild:gravel_pile', sand = 'subwild:sand_pile', red = 'subwild:red_sand_pile'
-    const clay = 'minecraft:clay_ball', calcite = 'natures_spirit:calcite_shard'
+    const clay = 'minecraft:clay_ball', calcite = 'kubejs:calcite_shard'
+    event.shaped('minecraft:calcite', ['CC', 'CC'], {C: calcite}).id('kubejs:calcite_block')
     const quartz = 'minecraft:quartz'
     function roll(item, sixteenths) {
         return sixteenths === 16 ? {item: item} : {item: item, chance: sixteenths / 16}
@@ -17,9 +18,9 @@ ServerEvents.recipes(event => {
         sand: [[roll(sand,16)]], red: [[roll(red,16)]],
         fired: [[roll(sand,8)], [roll(clay,4)]],
         fines: [[roll(sand,8), roll(gravel,4)], [roll(sand,8), roll(clay,4)]],
-        mud: [[roll(sand,8)], [roll(clay,8)]], kaolin: [[roll(sand,8)], [roll(clay,16)]],
+        mud: [[roll(sand,8)], [roll(clay,8)]],
         carbonate: [[roll(calcite,12), roll(gravel,4)]], chalk: [[roll(calcite,16)]],
-        chert: [[roll('minecraft:flint',16)]], quartzite: [[roll(quartz,4)]],
+        quartzite: [[roll(quartz,4)]],
         magma: [[roll('minecraft:magma_cream',16)], null],
         prismarine: [null, [roll('minecraft:prismarine_shard',16)]]
     }
@@ -31,9 +32,8 @@ ServerEvents.recipes(event => {
             mixed: 'diorite granite', magma: 'magma_block', prismarine: 'prismarine',
             red: 'red_sandstone', sand: 'sandstone smooth_sandstone'
         },
-        natures_spirit: {
-            kaolin: 'brown_kaolin kaolin light_gray_kaolin white_kaolin yellow_kaolin',
-            chert: 'chert', carbonate: 'travertine', chalk: 'white_chalk'
+        regions_unexplored: {
+            chalk: 'chalk', mud: 'argillite', coarse: 'mossy_stone'
         },
         subwild: {
             coarse: 'hot_andesite hot_basalt hot_blackstone hot_stone molten_andesite molten_basalt molten_blackstone molten_stone mossy_andesite mossy_basalt mossy_blackstone mossy_stone wet_andesite wet_stone',

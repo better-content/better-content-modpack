@@ -48,16 +48,6 @@
     },
     "cancellers": {
       "type": "tree",
-      "namespace": "natures_spirit"
-    }
-  },
-  {
-    "select": {
-      "name": ".*",
-      "tag": "#minecraft:is_overworld"
-    },
-    "cancellers": {
-      "type": "tree",
       "namespace": "projectvibrantjourneys"
     }
   }

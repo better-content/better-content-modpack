@@ -43,11 +43,12 @@ class GroutRecipeContractTest {
                 }
             });
             const palette = JSON.parse(fs.readFileSync('kubejs/data/kubejs/tags/items/grout_linings.json', 'utf8')).values;
-            if (palette.length !== 109 || new Set(palette).size !== 109 ||
-                palette.some(id => typeof id !== 'string' || !/^(minecraft|unearthed|subwild|natures_spirit):[a-z_]+$/.test(id)))
-                throw Error('expected 109 unique exact item IDs in the approved palette');
+            if (palette.length !== 103 || new Set(palette).size !== 103 ||
+                palette.some(id => typeof id !== 'string' || !/^(minecraft|unearthed|subwild|regions_unexplored):[a-z_]+$/.test(id)))
+                throw Error('expected 103 unique exact item IDs in the approved palette');
             const eligible = new Set(palette);
-            for (const id of ['minecraft:granite', 'minecraft:magma_block', 'minecraft:mossy_cobblestone', 'unearthed:rhyolite', 'subwild:mossy_stone', 'natures_spirit:white_chalk',
+            for (const id of ['minecraft:granite', 'minecraft:magma_block', 'minecraft:mossy_cobblestone', 'unearthed:rhyolite', 'subwild:mossy_stone',
+                'regions_unexplored:chalk', 'regions_unexplored:argillite', 'regions_unexplored:mossy_stone',
                 'unearthed:gabbro', 'unearthed:slate', 'unearthed:cobbled_slate', 'unearthed:phyllite',
                 'unearthed:cobbled_phyllite', 'unearthed:quartzite', 'unearthed:schist']) {
                 if (!eligible.has(id)) throw Error('missing grout ingredient ' + id);
@@ -96,6 +97,7 @@ class GroutRecipeContractTest {
                     throw Error('bad milling or item definition: '+source);
                 byItem.set('kubejs:'+id,index);
             }
+            if (registered.get('calcite_shard')?.sprite !== 'kubejs:item/crushed_lining_base') throw Error('missing calcite shard');
             for (const retired of ['minecraft:moss_block','natures_spirit:red_moss_block']) {
                 if (!registered.has('crushed_lining_'+retired.replace(':','_')) ||
                     recipes.has('kubejs:grout_milling/'+retired.replace(':','/'))) throw Error('retired moss contract: '+retired);

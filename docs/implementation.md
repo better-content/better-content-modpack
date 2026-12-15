@@ -609,8 +609,8 @@ Generated runtimes and old profiling directories are not authorities for active 
 Bumblezone 7.20.1 remains an active Font expedition realm; Rats 8.1.3 remains installed but
 normal Ratlantis player access is retired. `better_bumblezone_crops` owns Bumblezone food flora and
 propagation. Ordinary Rats resources and creatures remain; Ratlantis rehoming into Overworld coastal or cave biomes is removed.
-Better Ratlantis Logistics, its custom components, bait restriction, abyss and vaults are removed. Nature's Spirit remains the canonical mahogany
-wood and progression authority; `better_hexerei_dynamic_trees` restores dynamic Hexerei mahogany, willow,
+Better Ratlantis Logistics, its custom components, bait restriction, abyss and vaults are removed. In the Regions Unexplored experiment, Hexerei owns mahogany
+wood and progression; `better_hexerei_dynamic_trees` restores dynamic Hexerei mahogany, willow,
 and witch hazel trees. The CurseForge Dynamic Trees addons for Aether and Twilight Forest remain
 active, along with `better_malum_dynamic_trees`.
 

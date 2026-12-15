@@ -19,7 +19,7 @@ PY
 copy_content() {
   local target="$1" path
   mkdir -p "$target"
-  for path in config defaultconfigs datapacks defaultresources globalresources kubejs mods resourcepacks shaderpacks tacz options.txt; do
+  for path in config defaultconfigs datapacks defaultresources globalresources kubejs mods resourcepacks shaderpacks tacz trees options.txt; do
     [ ! -e "$ROOT/$path" ] || cp -a "$ROOT/$path" "$target/"
   done
 }

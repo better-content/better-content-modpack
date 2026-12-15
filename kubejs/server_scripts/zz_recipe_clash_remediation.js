@@ -173,20 +173,12 @@ ServerEvents.recipes(function (event) {
             for (var i = 0; i < 3; i++) data.ingredients.push({ tag: 'forge:crops/' + crop })
         })
     })
-    bcClashFinish(event, 'hexerei:polished_mahogany_button', 'natures_spirit:mahogany_button', 1)
+    bcClashFinish(event, 'hexerei:polished_mahogany_button', 'hexerei:mahogany_button', 1)
     bcClashFinish(event, 'dawnoftimebuilder:curved_raked_gravel', 'minecraft:gravel', 1, 1)
     bcClashFinish(event, 'dawnoftimebuilder:straight_raked_gravel', 'minecraft:gravel', 2, 1)
     bcClashFinish(event, 'tconstruct:common/materials/netherite_nugget_from_ingot', 'minecraft:netherite_ingot', 1)
     // One stick is already occupied by the ordinary torch recipe.
     bcClashFinish(event, 'quark:tweaks/crafting/utility/misc/charcoal_to_black_dye', 'minecraft:charcoal', 2)
-
-    // Restore the window's native glass substrate rather than interpreting the
-    // canonical mahogany input mapping as free glass. Six native windows were
-    // three planks + three glass (two windows per plank/glass pair).
-    bcClashRewrite(event, 'hexerei:mahogany_window_pane', function (data) {
-        data.pattern = ['PGP', 'GPG']
-        data.key = { P: { item: 'natures_spirit:mahogany_planks' }, G: { tag: 'forge:glass' } }
-    })
 
     // Identical native serializers, predicates, actions and result state mean
     // the same item's remainder behavior applies to both recipes. Only the
@@ -343,15 +335,6 @@ ServerEvents.recipes(function (event) {
             data.key = { H: data.ingredients[0], W: data.ingredients[1] }
             delete data.ingredients
         })
-    })
-    bcClashRewrite(event, 'natures_spirit:sandy_soil', function (data) {
-        if (data.type !== 'minecraft:crafting_shapeless' || data.ingredients.length !== 4) {
-            throw new Error('[recipe-clash] unexpected sandy soil inputs')
-        }
-        data.type = 'minecraft:crafting_shaped'
-        data.pattern = ['DD', 'SS']
-        data.key = { D: data.ingredients[0], S: data.ingredients[2] }
-        delete data.ingredients
     })
 
     // The native cells are ordinary shapeless recipes, not state-copying upgrade

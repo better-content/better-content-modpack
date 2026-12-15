@@ -53,9 +53,9 @@
     "mods/distant-horizons.pw.toml": "ce3814dd5971edda4d04c3a42ef0df5c6cf8e10d",
     "mods/dynamic-asset-generator.pw.toml": "5f4206fc51d357aae1714aa4e8710ab9fd7a590a",
     "mods/dynamic-trees-ars-nouveau.pw.toml": "11b2f055a3222f0348c9d70c9b6b03b645bd65d2",
-    "mods/dynamic-trees-for-natures-spirit.pw.toml": "132558fd181c8af20461cf3dd91dd4132025789d",
     "mods/dynamic-trees-fruits-delight.pw.toml": "a21872e77e1ce048d0e7553efff500f4b4030e39",
     "mods/dynamic-trees-quark.pw.toml": "0568879dc700c325d9377439b3ab2006069b9dfd",
+    "mods/dynamic-trees-regions-unexplored.pw.toml": "083b5bfd85924e9e7aaf65535d776dab3bebc128",
     "mods/dynamic-trees-the-aether.pw.toml": "c50369b68158a0cefd96df5199fcbef8a0e53665",
     "mods/dynamic-trees-the-twilight-forest.pw.toml": "6f4e4958b1ab66e76ff67152ba322ebc57702941",
     "mods/dynamic-villager-trades.pw.toml": "d081e02a1e66514b4c5eca539305761ca2485921",
@@ -145,7 +145,6 @@
     "mods/morejs.pw.toml": "c460ca3e95e40894c78fd327c5ba73c7da83f6d3",
     "mods/mouse-tweaks.pw.toml": "d751153e722a4e014691c83f39f5b07c6ec5333c",
     "mods/natures-compass.pw.toml": "a8589de59cdd8fed9c29610e624063a2990e422b",
-    "mods/natures-spirit.pw.toml": "edd4d2ea52eed1ff90b412f10eb29f5e4650c147",
     "mods/no-mob-farms.pw.toml": "f4eca3557540f67e7d9e914df88d96a83e005111",
     "mods/no-more-popups.pw.toml": "7e59e5b0aa3f42142d08c2084a258670c2d54817",
     "mods/no-recipe-book-reborn.pw.toml": "0936cf19ed559ae916466d1a0814efa355b013df",
@@ -173,6 +172,7 @@
     "mods/rats.pw.toml": "dbd9b1208cb14287d32e2d53fe05459e597ead58",
     "mods/realistic-block-physics.pw.toml": "1c6a18411d5e4c53ebfd57e0b1bbaa56455ec44c",
     "mods/realistic-physics.pw.toml": "adbfd229421190f4cbe3a45d3aea5b42e8dde7c6",
+    "mods/regions-unexplored.pw.toml": "990b4b9492a8fd7cd150598e3e02a466efa913fb",
     "mods/rehooked.pw.toml": "e4fe79c242ee562364afc7e90d280d56c068ba21",
     "mods/relics-mod.pw.toml": "940358d190780a9a59a69dd7e75a5e7cf07e4209",
     "mods/resourceful-config.pw.toml": "597d40920dcc935f963842c817dcc4901862ab14",
@@ -253,15 +253,14 @@
     "mods/genetic-animals.pw.toml",
     "mods/ice-and-fire-dragons.pw.toml",
     "mods/immersive-weathering-forge.pw.toml",
-    "mods/natures-spirit.pw.toml",
     "mods/quark.pw.toml",
+    "mods/regions-unexplored.pw.toml",
     "mods/unearthed.pw.toml",
     "mods/upgrade-aquatic.pw.toml"
   ],
   "physical_units": {
     "minecraft:sand": 1,
     "minecraft:red_sand": 1,
-    "natures_spirit:pink_sand": 1,
     "minecraft:gravel": 1,
     "minecraft:dirt": 1,
     "minecraft:quartz": 1,
@@ -427,19 +426,6 @@
       "physical": [
         {
           "item": "minecraft:red_sand",
-          "fraction": 1,
-          "count": 1,
-          "chance": 0.25
-        }
-      ],
-      "chemical": []
-    },
-    "pink_sand": {
-      "route": "sifting",
-      "basis": "Loose pink sand; retained installed bulk identity",
-      "physical": [
-        {
-          "item": "natures_spirit:pink_sand",
           "fraction": 1,
           "count": 1,
           "chance": 0.25
@@ -681,19 +667,6 @@
       "physical": [
         {
           "item": "minecraft:red_sand",
-          "fraction": 1,
-          "count": 1,
-          "chance": 0.25
-        }
-      ],
-      "chemical": []
-    },
-    "pink_sandstone": {
-      "route": "crushing",
-      "basis": "Consolidated pink sand",
-      "physical": [
-        {
-          "item": "natures_spirit:pink_sand",
           "fraction": 1,
           "count": 1,
           "chance": 0.25
@@ -1433,286 +1406,6 @@
       "counterpart_of": null
     },
     {
-      "input": "natures_spirit:black_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/black_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:black_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/black_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:blue_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/blue_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:blue_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/blue_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:brown_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/brown_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:brown_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/brown_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:chert",
-      "profile": "siliceous",
-      "equivalence_group": "siliceous",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/chert.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:cobbled_travertine",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/cobbled_travertine.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:cyan_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/cyan_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:cyan_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/cyan_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:gray_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/gray_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:gray_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/gray_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:green_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/green_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:green_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/green_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:light_blue_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/light_blue_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:light_blue_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/light_blue_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:light_gray_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/light_gray_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:light_gray_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/light_gray_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:lime_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/lime_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:lime_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/lime_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:magenta_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/magenta_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:magenta_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/magenta_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:mossy_cobbled_travertine",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/mossy_cobbled_travertine.json",
-      "counterpart_of": "natures_spirit:cobbled_travertine"
-    },
-    {
-      "input": "natures_spirit:orange_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/orange_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:orange_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/orange_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:pink_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/pink_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:pink_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/pink_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:pink_sand",
-      "profile": "pink_sand",
-      "equivalence_group": "pink_sand",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/pink_sand.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:pink_sandstone",
-      "profile": "pink_sandstone",
-      "equivalence_group": "pink_sandstone",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/pink_sandstone.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:purple_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/purple_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:purple_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/purple_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:red_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/red_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:red_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/red_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:sandy_soil",
-      "profile": "sandy_soil",
-      "equivalence_group": "sandy_soil",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/sandy_soil.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:travertine",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/travertine.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:white_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/white_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:white_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/white_kaolin.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:yellow_chalk",
-      "profile": "carbonate",
-      "equivalence_group": "carbonate",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/yellow_chalk.json",
-      "counterpart_of": null
-    },
-    {
-      "input": "natures_spirit:yellow_kaolin",
-      "profile": "clay_rock",
-      "equivalence_group": "clay_rock",
-      "source": "natures_spirit-2.2.5-1.20.1.jar!assets/natures_spirit/blockstates/yellow_kaolin.json",
-      "counterpart_of": null
-    },
-    {
       "input": "quark:jasper",
       "profile": "siliceous",
       "equivalence_group": "siliceous",
@@ -1738,6 +1431,139 @@
       "profile": "clay_rock",
       "equivalence_group": "clay_rock",
       "source": "Quark-4.0-462.jar!assets/quark/blockstates/shale.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:alpha_grass_block",
+      "profile": "loam",
+      "equivalence_group": "loam",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/alpha_grass_block.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:argillite",
+      "profile": "clay_rock",
+      "equivalence_group": "clay_rock",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/argillite.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:argillite_grass_block",
+      "profile": "clay_rock",
+      "equivalence_group": "clay_rock",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/argillite_grass_block.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:ashen_dirt",
+      "profile": "mixed_soil",
+      "equivalence_group": "mixed_soil",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/ashen_dirt.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:chalk",
+      "profile": "carbonate",
+      "equivalence_group": "carbonate",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/chalk.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:chalk_grass_block",
+      "profile": "carbonate",
+      "equivalence_group": "carbonate",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/chalk_grass_block.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:deepslate_grass_block",
+      "profile": "mafic",
+      "equivalence_group": "mafic",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/deepslate_grass_block.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:mossy_stone",
+      "profile": "mafic",
+      "equivalence_group": "mafic",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/mossy_stone.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:peat_coarse_dirt",
+      "profile": "mixed_soil",
+      "equivalence_group": "mixed_soil",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/peat_coarse_dirt.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:peat_dirt",
+      "profile": "loam",
+      "equivalence_group": "loam",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/peat_dirt.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:peat_grass_block",
+      "profile": "loam",
+      "equivalence_group": "loam",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/peat_grass_block.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:peat_mud",
+      "profile": "muck",
+      "equivalence_group": "muck",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/peat_mud.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:peat_podzol",
+      "profile": "loam",
+      "equivalence_group": "loam",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/peat_podzol.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:silt_coarse_dirt",
+      "profile": "mixed_soil",
+      "equivalence_group": "mixed_soil",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/silt_coarse_dirt.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:silt_dirt",
+      "profile": "loam",
+      "equivalence_group": "loam",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/silt_dirt.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:silt_grass_block",
+      "profile": "loam",
+      "equivalence_group": "loam",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/silt_grass_block.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:silt_mud",
+      "profile": "muck",
+      "equivalence_group": "muck",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/silt_mud.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:silt_podzol",
+      "profile": "loam",
+      "equivalence_group": "loam",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/silt_podzol.json",
+      "counterpart_of": null
+    },
+    {
+      "input": "regions_unexplored:stone_grass_block",
+      "profile": "mafic",
+      "equivalence_group": "mafic",
+      "source": "RegionsUnexploredForge-0.5.6+1.20.1.jar!assets/regions_unexplored/blockstates/stone_grass_block.json",
       "counterpart_of": null
     },
     {
@@ -3133,18 +2959,6 @@
       "reason": "other-dimension-only material or derivative; not ordinary Overworld terrain"
     },
     {
-      "input": "dtnatures_spirit:rooty_chert",
-      "reason": "internal rooty block without corresponding processable item; native drops restore substrate"
-    },
-    {
-      "input": "dtnatures_spirit:rooty_pink_sand",
-      "reason": "internal rooty block without corresponding processable item; native drops restore substrate"
-    },
-    {
-      "input": "dtnatures_spirit:rooty_sandy_soil",
-      "reason": "internal rooty block without corresponding processable item; native drops restore substrate"
-    },
-    {
       "input": "dynamictrees:rooty_clay",
       "reason": "internal rooty block without corresponding processable item; native drops restore substrate"
     },
@@ -3641,14 +3455,6 @@
       "reason": "cultivated non-full-block soil, not natural full-block terrain"
     },
     {
-      "input": "natures_spirit:cut_pink_sandstone",
-      "reason": "manufactured decoration, machine, shaped block, or non-terrain material"
-    },
-    {
-      "input": "natures_spirit:red_moss_block",
-      "reason": "living moss, not a mineral substrate"
-    },
-    {
       "input": "oc2r:redstone_interface",
       "reason": "manufactured decoration, machine, shaped block, or non-terrain material"
     },
@@ -4138,9 +3944,6 @@
     "unearthed:stone_from_stones",
     "unearthed:siltstone",
     "unearthed:conglomerate",
-    "natures_spirit:sandy_soil",
-    "natures_spirit:kaolin",
-    "natures_spirit:travertine_from_calcite",
     "immersive_weathering:sandy_dirt",
     "immersive_weathering:earthen_clay",
     "immersive_weathering:loam",

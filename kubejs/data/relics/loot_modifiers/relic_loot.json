@@ -188,14 +188,6 @@
           },
           {
             "condition": "forge:loot_table_id",
-            "loot_table_id": "natures_spirit:chests/village/village_adobe_house"
-          },
-          {
-            "condition": "forge:loot_table_id",
-            "loot_table_id": "natures_spirit:chests/village/village_coconut"
-          },
-          {
-            "condition": "forge:loot_table_id",
             "loot_table_id": "the_deep_void:chests/cult_temple"
           },
           {

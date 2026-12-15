@@ -1,6 +1,6 @@
 {
   "source": {
-    "mod_pins": "08cad76b8f75f443d8e58ab20edc676b6c3d13b21a13a7ac4daadd11bf5814ca",
+    "mod_pins": "3386bd38abaf44f8bdaaa20b2e268be3b091670bff6524c5ae36cc0d4b57842c",
     "other_loot_scripts": {
       "kubejs/server_scripts/compat/retained/check__10_overworld_block_drops.js": "34ea47bd461f5f5239187f4a4ac23694245130979738ac1dd49db6209ac7398a",
       "kubejs/server_scripts/compat/retained/check__12_unearthed_regolith_identity.js": "7b6f993ab92b919019dcd09b191add597ba5290f21155325e84673e48027eb6f",
@@ -32,9 +32,9 @@
       "kubejs/data/wares/loot_tables/package/village/savanna.json": "cc10867c9a036dcd310b7e70ea5419f85603a261b9fa10d662d33095fb941c84",
       "kubejs/data/wares/loot_tables/package/village/snowy.json": "3dd502c124d4098cebacdd80a3f637e983b797fa90347c75ceb5d09564637bcb",
       "kubejs/data/wares/loot_tables/package/village/taiga.json": "c7f60de8a85d347dcdb315b59a9f7d6a1892f443853cc362389ceee1b3be25f9",
-      "kubejs/data/farmersdelight/loot_modifiers/straw_from_grass.json": "df0f1e5037c71ce8c3787dbdf5ec4445fc0d27029825f5cfefb83225a6f21e33",
+      "kubejs/data/farmersdelight/loot_modifiers/straw_from_grass.json": "ba98876fb36c414976ce7707ff95dbb6b7da78ec1ddad20284ce0a0927e683ab",
       "kubejs/data/farmersdelight/loot_modifiers/straw_from_sandy_shrub.json": "9d014c8d743d94b928c39151a81bde44d32ae0f8392e076e4e60083da0b16dfb",
-      "kubejs/data/farmersdelight/loot_modifiers/straw_from_tall_grass.json": "ec3d049e91cf5c25c1d5de44b63da65d733ff60403d47ed91cfc88c39025a91e",
+      "kubejs/data/farmersdelight/loot_modifiers/straw_from_tall_grass.json": "66d7156f02d569ea5047717c66bd7ba5c09be754e6791fd024640bed57bc61f8",
       "datapacks/epic_tinkers_construct_v9.zip": "d71d4e1797bb978831fbbddb3be24c330319f6b0d7147d29a09e5c7554a9782a",
       "datapacks/optional_tag_source_filter/data/occultism/loot_tables/blocks/lighted_air.json": "c5136aa448e075fee48767938e8a718a805a7ec8fc678aa8b46298b83fe8c9ff",
       "datapacks/worldgen_compat_fixes/data/minecraft/structures/village/common/animals/chickens_1.nbt": "cfd07a787435d95e84d6e4abee5533039dd42b81a866e472c4c42318e541aa92",
@@ -65,10 +65,10 @@
       ],
       "config/lootr-common.toml": "67a6571c1a4b6a371507cca4a71dceb710b8842d9aa1318a63751b4cf042d0a2",
       "kubejs/config/quarantined_items.json": "b4337c6922dd05223539f72fac45fae89837bd65725b33ad86f89c8985425111",
-      "kubejs/config/crafting_policy.json#families": "29c1386cc7f8862395c559c2089b1d16191978ea14ca2051019bf207d1999ca3"
+      "kubejs/config/crafting_policy.json#families": "e5d0f34d7c836c391f992925aafd50164cad0f02b35fce641d3385649383290d"
     },
     "placement_rules": "a722e48cfa083fb166ac012f71b1ddef03668243e2747f170eabcea5434fc329",
-    "bindings": "829808af4e49a2d497d975ac335ef1a70aad6886314ef1dc841034e5a44d3f6d",
+    "bindings": "fd8d60973f9914db60bf251af9d3f8fc3897a8001e4d7637e19873e9695df832",
     "matched": {
       "locations/aether/bronze.json": "c2e6b31a446283f6da0994ed819e0eb46eb91ad103d12d48ec62f229817fab6a",
       "locations/aether/gold.json": "b761863888500991341b805285866ec13b950fb10024ed5837a43ddfe33e77e4",
@@ -168,7 +168,6 @@
       "lootjs.pw.toml": "b0036e0d54047856b5bddd6058fd95737f133bcd9cff3762c51e804f72a3121e",
       "lootr.pw.toml": "ec0e7be43ed97ab16ec1d6f5faeb4899fc4d2c80be4b8cf31a0eb342b04d3d3d",
       "mantle.pw.toml": "a807c66a0491e6ce3e3fea66e56ae9cb321e406b6a4396200c47261d7ca3bda6",
-      "natures-spirit.pw.toml": "1140322548c11a594f832ed109f199f33b3ea91710ee6c86d87f77ac2d1ffabc",
       "occultism.pw.toml": "ad346ac3ad7dddb38ee0067d93d6fa3a2e7b2c5a70149f4e63de04321b7384bf",
       "pneumaticcraft-repressurized.pw.toml": "b1f269ef46248dcbe888704521e83e02e1a2892d65495e46429704bacc225e93",
       "pollution-of-the-realms.pw.toml": "45cbbf72c646b0e929112755c2789f06437430848e993ff471eb60fd84b45a45",
@@ -200,10 +199,10 @@
       "zeta.pw.toml": "1e0db5ccd57185b16be927e5897ef36510c362753e0a5a6bf042a868c3f7d512"
     },
     "layers": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-    "modifiers": "96fb24c2d89c9674fc890feafb3594b5d019779705b5bd9ac9cbde45fbfe5e58",
+    "modifiers": "c480b3fdbe2096772956f8be0310abf34648aa85fbf8a1db429ab1f341340d48",
     "selectors": "731704f2a18b08fd1abf3255388d3dbbe70e2a439459db141f30e4a7105031b7",
     "worldgen": "6207fb1438de64d8224259279e177cbb85576edc283551a5f806d7d672077df3",
-    "placements": "9a57161f3da2405897f6ec1b0877729bcfb4824cea0d4d6d34beff70a3dad265",
+    "placements": "d5f7cc7fc850e9fc412cb07a645c701c1ee93e05ecbacbbea373f9439fec71b7",
     "markers": "5a722b2bbc6c01d02084fdf0b9cea2639239875e950481466c1011e140bdf608",
     "prefilled": "a288e87801a819b4644a27c26aabf04078fbc4a9a36b36a4a1a4af1bcac54f54"
   }

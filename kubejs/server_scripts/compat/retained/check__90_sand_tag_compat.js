@@ -8,7 +8,6 @@
 var BC_SAND_IDENTITY_RECIPES = [
     'minecraft:sandstone',
     'minecraft:red_sandstone',
-    'natures_spirit:pink_sandstone',
     'immersive_weathering:sand_layer_block',
     'immersive_weathering:red_sand_layer_block',
     'create:crafting/materials/sand_paper',

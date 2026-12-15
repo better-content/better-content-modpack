@@ -1,5 +1,8 @@
 // Stable IDs retain the original rock identity through milling and storage.
 StartupEvents.registry('item', event => {
+    // Preserve the former four-shard calcite yield without the old biome provider.
+    event.create('calcite_shard').displayName('Calcite Shard')
+        .texture('kubejs:item/crushed_lining_base').color(0, '#eae7df')
     const colors = JsonIO.read('kubejs/config/grout_tints.json')
     const palette = JsonIO.read('kubejs/data/kubejs/tags/items/grout_linings.json').values
     function register(id, tint) {

@@ -3,9 +3,25 @@
   "values": [
     "minecraft:swamp",
     "minecraft:mangrove_swamp",
-    { "id": "natures_spirit:marsh", "required": false },
-    { "id": "natures_spirit:wisteria_forest", "required": false },
-    { "id": "natures_spirit:bamboo_wetlands", "required": false },
-    { "id": "natures_spirit:tropical_basin", "required": false }
+    {
+      "id": "regions_unexplored:bayou",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:fen",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:fungal_fen",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:marsh",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:old_growth_bayou",
+      "required": false
+    }
   ]
 }

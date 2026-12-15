@@ -10,12 +10,11 @@ ServerEvents.recipes(function (event) {
         'siltstone', 'slate', 'stone', 'white_granite'
     ]
     var stoneInputs = unearthedStones.map(function (stone) { return 'unearthed:' + stone })
-    stoneInputs.push('natures_spirit:chalk', 'natures_spirit:kaolin',
-        'natures_spirit:travertine', 'natures_spirit:chert')
+    stoneInputs.push('regions_unexplored:chalk', 'regions_unexplored:argillite', 'regions_unexplored:mossy_stone')
     var cobbleInputs = [
         'unearthed:cobbled_beige_limestone', 'unearthed:cobbled_grey_limestone',
         'unearthed:cobbled_limestone', 'unearthed:cobbled_phyllite',
-        'unearthed:cobbled_slate', 'natures_spirit:cobbled_travertine'
+        'unearthed:cobbled_slate'
     ]
     function convert(inputs, result, kind) {
         inputs.forEach(function (input) {

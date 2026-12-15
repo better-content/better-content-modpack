@@ -19,13 +19,19 @@ assert.deepEqual([...group.keys()], palette)
 const feed = source => 'kubejs:crushed_lining_'+source.replace(':','_')
 const recipes = new Map()
 vm.runInNewContext(read('kubejs/server_scripts/processing/lining_splits.js'), {
-    ServerEvents:{recipes:fn=>fn({custom:r=>({id:id=>{
+    ServerEvents:{recipes:fn=>fn({shaped:(result, pattern, key)=>({id:id=>{
+        assert.equal(id,'kubejs:calcite_block')
+        assert.deepEqual(JSON.parse(JSON.stringify([result,pattern,key])),['minecraft:calcite',['CC','CC'],{C:'kubejs:calcite_shard'}])
+        assert(!recipes.has(id)); recipes.set(id,result)
+    }}),custom:r=>({id:id=>{
         assert(id.startsWith(prefix) && !recipes.has(id), id)
         recipes.set(id, JSON.parse(JSON.stringify(r)))
     }})})}
 })
+assert.equal(recipes.get('kubejs:calcite_block'),'minecraft:calcite')
+recipes.delete('kubejs:calcite_block')
 const targets = {g:'subwild:gravel_pile',s:'subwild:sand_pile',r:'subwild:red_sand_pile',d:'subwild:dirt_pile',
-    c:'minecraft:clay_ball',b:'natures_spirit:calcite_shard',j:'minecraft:flint',q:'minecraft:quartz',v:'minecraft:magma_cream',a:'minecraft:prismarine_shard'}
+    c:'minecraft:clay_ball',b:'kubejs:calcite_shard',j:'minecraft:flint',q:'minecraft:quartz',v:'minecraft:magma_cream',a:'minecraft:prismarine_shard'}
 // Independent expected number of each loose item per 16 original rocks, in dry/wet order.
 const budget = {G:[{g:12,s:4}], C:[{g:16},{g:12,d:4}], F:[{s:12,g:4},{s:12,q:1}], S:[{s:16}], R:[{r:16}],
     T:[{s:8},{c:4}], L:[{s:8,g:4},{s:8,c:4}], M:[{s:8},{c:8}], K:[{s:8},{c:16}], B:[{b:12,g:4}],
@@ -42,9 +48,10 @@ for (const [source, code] of group) {
     if (code==='O' && source.startsWith('subwild:')) expected.set(prefix+'wheels/'+source.split(':')[1], {
         type:'create:crushing',ingredients:[{item:source}],processingTime:500,results:[{item:'create:powdered_obsidian',chance:0.25}]})
 }
-assert.equal(expected.size,200)
+assert.equal(group.size,103)
+assert.equal(expected.size,190)
 assert.deepEqual(recipes,expected)
-console.log('PASS source: 109 sources accounted for, 196 exact sift recipes and four whole-obsidian Wheels recipes')
+console.log('PASS source: 103 sources accounted for, 186 exact sift recipes, four whole-obsidian Wheels recipes and calcite assembly')
 
 if (process.argv.length>2) {
     assert(process.argv.length===4 && ['--reference','--loaded'].includes(process.argv[2]),'expected --reference or --loaded and a dumps directory')
@@ -64,7 +71,7 @@ if (process.argv.length>2) {
         assert.deepEqual(r.outputs.map(o=>[o.id,o.count]),[[output,count]],id)
     }
     for (const material of ['sand','red_sand','gravel','dirt']) grid('subwild:'+material,'subwild:'+material+'_pile',4,'minecraft:'+material,1)
-    grid('natures_spirit:calcite_block','natures_spirit:calcite_shard',4,'minecraft:calcite',1)
+    grid('kubejs:calcite_block','kubejs:calcite_shard',4,'minecraft:calcite',1)
     assert(!rows.has('kubejs:starcatcher/primitive_hook_flint'), 'retired fishing substitution')
     grid('upgrade_aquatic:prismarine_rod','minecraft:prismarine_shard',2,'upgrade_aquatic:prismarine_rod',1)
     grid('minecraft:magma_block','minecraft:magma_cream',4,'minecraft:magma_block',1)

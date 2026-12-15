@@ -230,8 +230,6 @@ LootJS.modifiers(event => {
         "minecraft:chests/village/village_tannery",
         "minecraft:chests/village/village_temple",
         "minecraft:chests/woodland_mansion",
-        "natures_spirit:chests/village/village_adobe_house",
-        "natures_spirit:chests/village/village_coconut",
         "pneumaticcraft:chests/mechanic_house",
         "savage_and_ravage:chests/enclosure",
         "takesapillage:chests/bastille/center",
@@ -243,7 +241,9 @@ LootJS.modifiers(event => {
         "the_deep_void:chests/hunter_cabin",
         "the_deep_void:chests/void_chest_common",
         "the_deep_void:chests/void_chest_treasure",
-        "twilightforest:chests/aurora_cache"
+        "twilightforest:chests/aurora_cache",
+        "twilightforest:chests/aurora_room",
+        "twilightforest:chests/basement"
     )
         .removeLoot('better_tinkers_loot_affixes:affixed_part_cache')
         .removeLoot('better_tinkers_loot_affixes:recasting_flux')
@@ -251,8 +251,6 @@ LootJS.modifiers(event => {
         .removeLoot('better_tinkers_loot_affixes:grafting_flux')
         .removeLoot('better_tinkers_loot_affixes:ruinous_flux')
     event.addLootTableModifier(
-        "twilightforest:chests/aurora_room",
-        "twilightforest:chests/basement",
         "twilightforest:chests/darktower_boss",
         "twilightforest:chests/darktower_cache",
         "twilightforest:chests/darktower_key",
@@ -282,14 +280,7 @@ LootJS.modifiers(event => {
         "wares:chests/village/plains_warehouse",
         "wares:chests/village/savanna_warehouse",
         "wares:chests/village/snowy_warehouse",
-        "wares:chests/village/taiga_warehouse"
-    )
-        .removeLoot('better_tinkers_loot_affixes:affixed_part_cache')
-        .removeLoot('better_tinkers_loot_affixes:recasting_flux')
-        .removeLoot('better_tinkers_loot_affixes:shearing_flux')
-        .removeLoot('better_tinkers_loot_affixes:grafting_flux')
-        .removeLoot('better_tinkers_loot_affixes:ruinous_flux')
-    event.addLootTableModifier(
+        "wares:chests/village/taiga_warehouse",
         "wythers:chests/village/forest_ruins_big_house"
     )
         .removeLoot('better_tinkers_loot_affixes:affixed_part_cache')

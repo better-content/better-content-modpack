@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "regions_unexplored:maple_forest",
+    "regions_unexplored:deciduous_forest",
+    "regions_unexplored:pine_taiga"
+  ]
+}
