@@ -11,7 +11,7 @@
     {
       "type": "spotlight",
       "item": "powergrid:generator_housing",
-      "text": "Build the Electrical Machine Block, then use it in PowerGrid's first generator housing."
+      "text": "Make the Generator Housing in a 2-bar Pressure Chamber. Check EMI for the parts. The housing holds the rotor and windings; it does not generate electricity on its own."
     }
   ]
 }

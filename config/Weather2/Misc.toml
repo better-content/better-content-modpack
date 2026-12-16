@@ -3,10 +3,10 @@
 [general]
 	#-
 	#Range: > -2147483648
-	Misc_simBoxRadiusCutoff = 1124
+	Misc_simBoxRadiusCutoff = 4096
 	#-
 	#Range: > -2147483648
-	Misc_simBoxRadiusSpawn = 1024
+	Misc_simBoxRadiusSpawn = 4096
 	#If true, lets server side do vanilla weather rules, weather2 will only make storms when server side says 'rain' is on
 	overcastMode = true
 	#Used if overcastMode is off, 1 = lock weather on, 0 = lock weather off, -1 = dont lock anything, let server do whatever

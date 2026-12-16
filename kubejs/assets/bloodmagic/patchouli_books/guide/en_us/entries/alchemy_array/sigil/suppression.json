@@ -1,0 +1,11 @@
+{
+  "name": "Sigil of Suppression",
+  "icon": "bloodmagic:sigilofsuppression",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(item)Sigil of Suppression$() is unavailable in this pack. Do not spend reagents on the original array."
+    }
+  ]
+}

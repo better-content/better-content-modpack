@@ -1,0 +1,13 @@
+{
+  "title": "Enderslime Geodes",
+  "image": {
+    "file": "tconstruct:book/images/geodes/enderslime.png",
+    "width": 180,
+    "height": 99
+  },
+  "text": [
+    {
+      "text": "Enderslime geodes normally form near the outer End islands. Normal End travel is closed here. Check EMI for available sources of the material you need."
+    }
+  ]
+}

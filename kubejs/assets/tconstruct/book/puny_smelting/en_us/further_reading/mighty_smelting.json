@@ -1,0 +1,13 @@
+{
+  "title": "Mighty Smelting",
+  "image": {
+    "file": "tconstruct:book/images/book_mighty_smelting.png",
+    "width": 128,
+    "height": 64
+  },
+  "text": [
+    {
+      "text": "Fire grout into a Seared Brick, then melt the brick. Pour 250 mB of Seared Stone over a book on a casting table to make Mighty Smelting."
+    }
+  ]
+}

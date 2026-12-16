@@ -1,0 +1,12 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_drygmy",
+  "name": "item.ars_nouveau.thread_drygmy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Drygmy thread is unavailable in this pack. Choose another thread before gathering materials."
+    }
+  ],
+  "sortnum": 99
+}

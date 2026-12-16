@@ -65,9 +65,9 @@
     },
     "brassroot": {
       "primary": "zinc",
-      "string":   {"dry": ["gravel", "copper", "iron"],    "wet": ["clay", "lead", "copper"]},
-      "andesite": {"dry": ["copper", "gravel", "lead"],    "wet": ["silver", "clay", "lead"]},
-      "zinc":     {"dry": ["lead", "copper", "cadmium"],   "wet": ["iron", "lead", "silver"]},
+      "string":   {"dry": ["gravel", "nickel", "iron"],    "wet": ["clay", "lead", "nickel"]},
+      "andesite": {"dry": ["nickel", "gravel", "lead"],    "wet": ["silver", "clay", "lead"]},
+      "zinc":     {"dry": ["lead", "nickel", "cadmium"],   "wet": ["iron", "lead", "silver"]},
       "brass":    {"dry": ["silver_dust", "lead", "cadmium"], "wet": ["cadmium", "iron", "silver_dust"]}
     },
     "highland_skarn": {

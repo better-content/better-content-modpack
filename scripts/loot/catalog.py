@@ -100,6 +100,13 @@ def chance(value):
     return str(value)
 
 
+def modifier_groups(keys, indent='    '):
+    # Bound the number of varargs per exact-ID registration, not one modifier per chest.
+    for start in range(0, len(keys), 32):
+        targets = ',\n'.join(indent + '    ' + json.dumps(k) for k in keys[start:start+32])
+        yield f'{indent}event.addLootTableModifier(\n{targets}\n{indent})'
+
+
 def lootjs(owners, root, actions):
     """Keep original file positions, guards, item-major registration order and independent rolls."""
     beetle = actions['starter_package']
@@ -135,7 +142,15 @@ def lootjs(owners, root, actions):
         items = ',\n'.join(f"            '{key}'" for key in keys)
         value = 'Object.keys(earlyTables)' if len(keys) == len(hooks) else f'[\n{items}\n        ]'
         entries.append(f'        {name}: {value}')
+    # The six original sites keep their own selections instead of rolling twice.
+    general = defaultdict(list)
+    for key, row in sorted(owners.items()):
+        if 'general' in row and 'hooks' not in row:
+            general[row['general']['hook_chance']].append(key)
+    groups = [f'{group}.addLoot(Item.of(item).withCount(1)).randomChance({chance(rate)})'
+              for rate, keys in general.items() for group in modifier_groups(keys, '        ')]
     template = (root / SOURCE / 'hooks.js.in').read_text()
+    template = template.replace('@general@', '\n'.join(groups))
     yield HOOKS, template.replace('@rates@', ',\n'.join(rates)).replace('@placements@', ',\n'.join(entries))
 
     # Only own the final loot block. Recipe and trade policy stay in the original mixed script.

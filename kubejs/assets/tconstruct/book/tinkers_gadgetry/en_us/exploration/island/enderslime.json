@@ -1,0 +1,13 @@
+{
+  "title": "Enderslime Islands",
+  "image": {
+    "file": "tconstruct:book/images/islands/enderslime.png",
+    "width": 180,
+    "height": 87
+  },
+  "text": [
+    {
+      "text": "These are Enderslime islands from the outer End. Normal travel there is closed in this pack. This picture is for identification, not a travel route."
+    }
+  ]
+}

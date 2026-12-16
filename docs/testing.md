@@ -1,16 +1,6 @@
 # Smoke, Overworld Tele Soak, Tele Soak and fresh distributions
 
-## Complete playtest suite: source closeout complete; full qualification deferred
-
-**User decision, 2026-11-16:** close out the retained source and defer further full-suite implementation. **Full-suite qualification is no longer a prerequisite to starting the friends' world.** The friends' playtest has not started. The [suite status and authoritative deferrals](playtest-suite.md#explicit-deferrals) replace the earlier all-suite-before-play requirement, without changing technical qualification standards or existing release/publication gates.
-
-The [complete playtest qualification suite](playtest-suite.md) remains **incomplete and unqualified**. Registered scenario code, narrow controls, diagnostic-only entries, regression sources and unfinished drafts are distinguished in [driver coverage](playtest-driver-coverage.md#current-closeout-inventory--2026-11-16). Repository assessments, catalogue entries and compile successes are not passing tests. Missing producers, acquisition/provider bindings, persistence coverage and broad gameplay implementations remain actual implementation gaps; `campaign`/`qualify` must continue to reject unsupported or incomplete coverage.
-
-The bounded closeout completed static review and one approved pack/native/helper compilation batch, with no source repairs or retries. All three invocations succeeded with stable expanded input manifests; native Java and helper compilation tasks were **UP-TO-DATE**, not fresh Java compiles. It ran **no tests, GameTests, catalogue/fixture generators, helper/worker execution, Minecraft, GUI/Robot, distribution packaging, staging or deployment**. The ordinary harness `:jar` dependency ran during pack compilation. See [closeout verification](playtest-suite.md#closeout-verification) for exact receipts and limits. All suite work is paused again; this closeout did not select a candidate, start the friends' world or authorize those operations.
-
-Separate future readiness work may check an exact candidate with Smoke, actual onboarding and early resource/tool/food/water progression, two-player interaction, and save–stop–restart–reconnect with inventory/container continuity. Those checks require applicable execution authorization and cannot be relabeled full-suite qualification. Smoke itself does not cover restart or two-player behavior.
-
-Existing runtime tiers, standing permissions and release markers below retain their semantics; the scoped closeout does not invoke any of them. Historical Build71 exact-pair Smoke remains historical evidence for that pair only. A future `playtest-qualified.json` is a separate full-suite result and does not reinterpret a package-ready or Smoke-ready result. The expensive CI workflow remains manual-only and requires a separately provisioned qualification runner; this closeout does not invoke it.
+The incomplete automated gameplay progression suite was removed without qualification. Existing release gates are unchanged. Smoke does not verify onboarding, early progression, two-player interaction or save continuity across restart. Check those separately on an exact candidate before drawing conclusions about them.
 
 ## Existing runtime tiers and releases
 
@@ -133,11 +123,12 @@ New candidate descriptors require **original pinned ParCool and Valkyrien Skies 
 
 **Earlier generated pairs containing a derivative are immutable local evidence**, and neither a package-ready nor Smoke-ready marker authorizes uploading them. Historical recipes and scripts remain in recovery and under `docs/historical/`; old Git history is retained, not the active pack index. No binary publication or redistribution authorization is granted by this change; review bundled dependency terms and produce fresh exact-pair runtime evidence before any release claim.
 
-Better World Management is an active runtime provider for Better Spawns and Better Discovery Guides. Its custom initial-spawn search remains removed. For the ordinary source-aware build, supply a reviewed `better-chemlib-hazards-0.2.0.jar` as the **nonshipping** feasibility API fixture. Use a directory containing only that reviewed JAR; do not put Hazards in `mods/`.
+Better World Management is an active runtime provider for Better Spawns and Better Discovery Guides. Its custom initial-spawn search remains removed. For the ordinary source-aware build, supply reviewed ChemLib Hazards and Celestial Events JARs as **nonshipping** API fixtures. Only those two JARs belong in the fixture directory; neither belongs in `mods/`. Celestial Events remains a compile input for Fonts, Spirit Commerce and World Management, not an active source repository.
 
 ```sh
 fixtures=$(mktemp -d "${TMPDIR:-/tmp}/bc-release-fixtures.XXXXXX")
 cp ../mod_source/better-chemlib-hazards/build/libs/better-chemlib-hazards-0.2.0.jar "$fixtures/"
+cp disabled/celestial-events/mods/better-celestial-events-0.1.0.jar "$fixtures/"
 BC_RELEASE_COMPILE_FIXTURE_DIR="$fixtures" BC_RELEASE_FORCE_REBUILD_ALL=1 \
   ./release.main.kts --runtime-tiers smoke
 ```

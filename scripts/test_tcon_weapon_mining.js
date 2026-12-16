@@ -11,6 +11,23 @@ vm.runInNewContext(read('kubejs/startup_scripts/policy/tcon_weapon_mining.js'), 
 })
 
 const knife = 'additionalweaponry:butcher_knife'
+const data = p => JSON.parse(read(`kubejs/data/${p}.json`))
+const cuts = new Set(data('kubejs/tags/blocks/butcher_knife_cuts').values.map(v => v.id || v))
+const straw = new Set()
+const active = data('forge/loot_modifiers/global_loot_modifiers').entries
+for (const source of ['grass', 'tall_grass', 'sandy_shrub']) {
+    const name = `straw_from_${source}`
+    assert.ok(active.includes(`farmersdelight:${name}`))
+    const loot = data(`farmersdelight/loot_modifiers/${name}`)
+    assert.equal(loot.item, 'farmersdelight:straw')
+    for (const condition of loot.conditions) {
+        for (const term of condition.terms || [condition]) {
+            if (term.condition === 'minecraft:block_state_property') straw.add(term.block)
+        }
+    }
+}
+assert.equal(straw.size, 16)
+assert.deepEqual(cuts, new Set([...straw, 'minecraft:fern', 'minecraft:large_fern']))
 for (const [type, stackAccess] of [
     ['net.minecraftforge.event.entity.player.PlayerInteractEvent$LeftClickBlock', id => ({ getItemStack: () => ({ id }) })],
     ['net.minecraftforge.event.level.BlockEvent$BreakEvent', id => ({ getPlayer: () => ({ getMainHandItem: () => ({ id }) }) })]
@@ -20,12 +37,15 @@ for (const [type, stackAccess] of [
         let canceled = false
         handlers.get(type)({
             ...stackAccess(item), getPos: () => pos,
-            getLevel: () => ({ getBlock: p => { assert.equal(p, pos); return { id: block } } }),
+            getLevel: () => ({ getBlock: p => { assert.equal(p, pos); return {
+                id: block, hasTag: tag => tag === 'kubejs:butcher_knife_cuts' && cuts.has(block)
+            } } }),
             setCanceled: flag => { assert.equal(flag, true); canceled = flag }
         })
         assert.equal(canceled, denied, `${type}: ${item} on ${block}`)
     }
-    for (const plant of ['minecraft:grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern']) {
+    for (const plant of ['minecraft:grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern',
+        'projectvibrantjourneys:short_grass', ...straw]) {
         check(knife, plant, false)
         check('additionalweaponry:cutlass', plant, true)
     }

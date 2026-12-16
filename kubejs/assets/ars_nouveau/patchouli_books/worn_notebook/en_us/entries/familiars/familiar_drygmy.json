@@ -1,0 +1,11 @@
+{
+  "category": "ars_nouveau:familiars",
+  "icon": "ars_nouveau:familiar_drygmy",
+  "name": "entity.ars_nouveau.familiar_drygmy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Drygmy familiar is unavailable in this pack. Choose another familiar before gathering materials."
+    }
+  ]
+}

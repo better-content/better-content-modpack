@@ -8,10 +8,8 @@ function bcDenyWeaponMining(stack, event) {
     const item = String(stack.id)
     if (bcNonMiningWeapons[item] !== true) return false
     if (item !== 'additionalweaponry:butcher_knife') return true
-    // Match ButcherKnifeDurability's four cut targets; leave harvesting to the normal break path.
-    const block = String(event.getLevel().getBlock(event.getPos()).id)
-    return block !== 'minecraft:grass' && block !== 'minecraft:tall_grass' &&
-        block !== 'minecraft:fern' && block !== 'minecraft:large_fern'
+    // Share cut targets with ButcherKnifeDurability; leave drops to the normal break path.
+    return !event.getLevel().getBlock(event.getPos()).hasTag('kubejs:butcher_knife_cuts')
 }
 
 // Stop the mining interaction before the block or its harvesting hooks run.

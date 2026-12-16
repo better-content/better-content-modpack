@@ -1,22 +1,22 @@
 {
-  "name": "Orbit Ritual",
+  "name": "End Ritual",
   "icon": "goety:void_block",
   "category": "goety:rituals",
   "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Requirements: $(li)Be in Creating Space orbit $(li)16 Void Blocks $(li)64 End Stone Variants $(li)32 Purpur Blocks Any"
+      "text": "Requirements: $(li)Be in the End or a biome tagged minecraft:is_end $(li)16 Void Blocks $(li)64 End Stone Variants $(li)32 Purpur Blocks Any"
     },
     {
       "type": "patchouli:image",
       "images": ["goety:textures/gui/entries/end_ritual.png"],
       "border": true,
-      "text": "An example of how the ritual can be placed. Orbit carries the End biome tag required by this ritual."
+      "text": "This example shows the block layout only. Earth Orbit uses the Space biome, which does not satisfy the End check."
     },
     {
       "type": "patchouli:text",
-      "text": "The concentrated essence of the Void channels the powers of the end of all things without opening the vanilla End."
+      "text": "Normal travel to the End is disabled. Check the biome requirement before gathering ritual materials."
     }
   ]
 }

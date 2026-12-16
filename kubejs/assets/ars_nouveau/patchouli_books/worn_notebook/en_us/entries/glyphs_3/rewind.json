@@ -1,0 +1,12 @@
+{
+  "category": "ars_nouveau:glyphs_3",
+  "icon": "ars_nouveau:rewind",
+  "name": "ars_nouveau.glyph_name.rewind",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Rewind glyph is disabled in this pack. Its original recipe is not available."
+    }
+  ],
+  "sortnum": 2
+}

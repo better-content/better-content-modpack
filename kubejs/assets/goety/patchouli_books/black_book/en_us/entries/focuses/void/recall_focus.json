@@ -1,0 +1,11 @@
+{
+  "name": "Recall Focus",
+  "icon": "goety:recall_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This focus is unavailable in this pack. Do not spend ritual materials on its original recipe."
+    }
+  ]
+}

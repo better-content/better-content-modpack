@@ -1,0 +1,11 @@
+{
+  "category": "ars_nouveau:familiars",
+  "icon": "ars_nouveau:familiar_whirlisprig",
+  "name": "entity.ars_nouveau.familiar_whirlisprig",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Whirlisprig familiar is unavailable in this pack. Choose another familiar before gathering materials."
+    }
+  ]
+}

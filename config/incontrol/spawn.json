@@ -82,15 +82,11 @@
   },
   {
     "mob": [
-      "thalassophobia:sunfish",
-      "thalassophobia:catfish",
-      "thalassophobia:big_catfish",
-      "thalassophobia:shark",
-      "thalassophobia:bull_shark",
-      "thalassophobia:goblin_shark",
-      "thalassophobia:hammerhead_shark",
-      "thalassophobia:whale_shark",
-      "thalassophobia:whale",
+      "untamedwilds:sunfish",
+      "untamedwilds:catfish",
+      "untamedwilds:shark",
+      "untamedwilds:whale_shark",
+      "untamedwilds:baleen_whale",
       "minecraft:camel",
       "minecraft:panda",
       "minecraft:polar_bear"

@@ -41,7 +41,7 @@
     "id": "field_cook",
     "title": "Field Cook",
     "blurb": "Food variety, seasonal planning, and hydration",
-    "description": "Start with varied food, rice for planting, a seasonal calendar, a waterskin, and a drinking bowl. Cabbage and tomatoes are food, not seeds.",
+    "description": "Start with varied food, rice panicles, a seasonal calendar, a waterskin and a drinking bowl. Bring cultivar seeds separately for planting.",
     "items": [
       {
         "item": "sereneseasons:calendar",

@@ -1,0 +1,19 @@
+{
+  "name": "The Endless Realm",
+  "icon": "bloodmagic:special_dungeon_seal",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:special_dungeon_seal": 0,
+    "bloodmagic:bleedingedge": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(l:bloodmagic:rituals/ritual_list/ritual_standard_dungeon)Pathway to the Endless Realm$() is the original Demon Realm ritual. An Inversion Pillar is the return point, not a way to unlock the Mines."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dungeon keys are not craftable here. Do not plan a route through locked doors around finding or making an Iron Key, Miner’s Key or Foreman’s Key."
+    }
+  ]
+}

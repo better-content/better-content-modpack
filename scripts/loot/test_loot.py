@@ -30,7 +30,9 @@ class Projections(unittest.TestCase):
         cls.actions = read(source / 'actions.json')
         cls.registry = read(source / 'forge.json')
         cls.providers = read(source / 'providers.json')
-        cls.outputs = render(ROOT, cls.owners, cls.actions, cls.registry, cls.providers)
+        cls.projected = cls.owners.copy()
+        rewards.expand_variants(read(source / 'rewards.json'), cls.projected, cls.files.copy(), cls.excluded)
+        cls.outputs = render(ROOT, cls.projected, cls.actions, cls.registry, cls.providers)
 
     def test_checked_in_projections_and_external_sources(self):
         subprocess.run([sys.executable, str(ROOT / SOURCE), 'check'], check=True)
@@ -83,7 +85,7 @@ class Projections(unittest.TestCase):
 
     def test_compiler_can_replace_a_whole_table_without_mutating_others(self):
         # Exercise authoring with the existing supply data in memory. Never write to the checkout.
-        owners = deepcopy(self.owners)
+        owners = deepcopy(self.projected)
         owners[MINE]['table'] = owners[SHIP]['table']
         owners[MINE]['delivery'] = 'override'
         rendered = render(ROOT, owners, self.actions, self.registry, self.providers)
@@ -126,10 +128,10 @@ function run(loaded, missing) {
   const calls = []
   const ctx = { Platform: {isLoaded: () => loaded},
     Item: {exists: id => id !== missing, of: (id, tag) => ({id, tag, withCount(n) {this.n = n; return this}})},
-    LootJS: {modifiers: fn => fn({ addLootTableModifier(table) {
+    LootJS: {modifiers: fn => fn({ addLootTableModifier(...tables) {
       return {addLoot(item) {this.item = item; return this},
-        randomChance(chance) { calls.push([table,this.item.id,chance,this.item.tag,this.item.n]) },
-        removeLoot(item) { calls.push([table,item]); return this }}
+        randomChance(chance) { for (const table of tables) calls.push([table,this.item.id,chance,this.item.tag,this.item.n]) },
+        removeLoot(item) { for (const table of tables) calls.push([table,item]); return this }}
     }})} }
   for (const code of scripts) vm.runInNewContext(code, ctx)
   return calls
@@ -142,10 +144,21 @@ console.log(JSON.stringify([run(true), run(false), run(true, 'better_rehooked_gr
         self.assertEqual([[MINE, 'better_rail_beetle:better_rail_beetle', .08, '{RailBeetleStarterPackage:1b}', None],
                           ['minecraft:chests/village/village_toolsmith', 'better_rail_beetle:better_rail_beetle', .04,
                            '{RailBeetleStarterPackage:1b}', None]], active[:2])
-        self.assertEqual([[MINE, 'better_rehooked_grappling:' + key, .07, None, 1]
+        self.assertEqual([[MINE, 'better_rehooked_grappling:' + key, .035, None, 1]
                           for key in ['soap_on_a_rope', 'block_and_tackle', 'grapnel_bundle']],
                          [a for a in active[2:] if a[0] == MINE])
-        self.assertEqual(2 + 21 + 2, len(active))
+        rates = {MINE: .035, SHIP: .03, 'minecraft:chests/simple_dungeon': .03,
+                 'minecraft:chests/ruined_portal': .025, 'minecraft:chests/village/village_toolsmith': .03,
+                 'minecraft:chests/village/village_taiga_house': .025}
+        self.assertEqual(21, sum(a[0] in rates for a in active[2:-2]))
+        self.assertEqual(2 + 21 + 174 * 6 + 2, len(active))
+        for key, row in self.projected.items():
+            plan = row.get('reward', {})
+            eligible = plan.get('role') == 'normal' and 'preserve' not in plan
+            names = row['hooks']['items'] if key in rates else self.actions['hook_order']
+            self.assertCountEqual([[key, 'better_rehooked_grappling:' + name, rates.get(key, .03), None, 1]
+                                   for name in names] if eligible else [],
+                                  [a for a in active[2:-2] if a[0] == key], key)
         self.assertEqual([a for a in active if not a[1].endswith(':grapnel_bundle')], missing)
         self.assertEqual([['pneumaticcraft:chests/mechanic_house', 'pneumaticcraft:' + item]
                           for item in ('amadron_tablet', 'advanced_pressure_tube')], absent)
@@ -271,7 +284,8 @@ const event = { addLootTableModifier(...ids) {
   return { removeLoot(id) {actions.push(id); return this}, apply(fn) {actions.push(fn); return this} }
 } }
 vm.runInNewContext(fs.readFileSync(0, 'utf8'), {
-  LootJS: {modifiers: fn => fn(event)}, Item: {of: (id,n) => [id,n]}
+  LootJS: {modifiers: fn => fn(event)},
+  Item: {of: (id,n) => [id,n], exists: id => id !== 'better_drinking_water:apple_juice'}
 })
 function run(groups, high) {
   const added = [], removed = []
@@ -284,16 +298,21 @@ console.log(JSON.stringify(Object.fromEntries(Object.entries(rules).map(([id,g])
 '''
         rules = json.loads(subprocess.check_output(['node', '-e', js], input=(ROOT / rewards.SUPPLEMENTS).read_text(), text=True))
         self.assertTrue(rules.keys() <= {k for k,v in self.owners.items() if v['kind'] == 'container'})
+        self.assertEqual(119, len(self.design['general']['drinks']))
         for key, row in self.owners.items():
-            if not row.get('supplement'):
+            plan = row.get('reward', {})
+            general = plan.get('role') == 'normal' and 'preserve' not in plan
+            if not (general or row.get('supplement') or key in rules):
                 continue
             for high, actual in enumerate(rules[key]):
                 expected = []
-                for name, probability in row['reward']['pools']:
+                for name, probability in (plan['pools'] if row.get('supplement') else []):
                     if high and probability < 1:
                         continue
                     item, bounds = list(self.design['themes'][name].items())[-high]
                     expected.append([item, bounds[high]])
+                if general and not high:
+                    expected.append(['better_drinking_water:bayberry_juice', 1])
                 self.assertEqual(expected, actual['added'], key)
         for root in ('simple_dungeon', 'bastion_other', 'bastion_treasure'):
             self.assertIn('minecraft:chests/' + root, rules)

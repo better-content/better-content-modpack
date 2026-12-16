@@ -11,7 +11,7 @@ import structure_loot_inputs as inputs
 import placements
 import rewards
 from audit import (archive_evidence, attach_markers, closure, items, matched_inputs,
-                   references, source_inputs)
+                   references, source_inputs, verify_drinks)
 from catalog import (ROOT, SOURCE, apply, check_outputs, encode, load_owners, read,
                      render, require)
 
@@ -154,6 +154,7 @@ def run(args):
     if args.command == 'check':
         placements.verify_outputs(ROOT, sites)
     if args.command in ('audit', 'build'):
+        verify_drinks(ROOT, design['general'])
         details = {}
         scan = inputs.load(ROOT, fetch=args.fetch, pack_tables=False, details=details, registry=forge,
                            generated_providers=providers.keys() | templates | {rewards.RELICS},

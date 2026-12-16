@@ -3,6 +3,35 @@
     "power": ["artifacts:antidote_vessel", "artifacts:cross_necklace", "artifacts:golden_hook", "artifacts:lucky_scarf", "artifacts:superstitious_hat", "artifacts:thorn_pendant", "artifacts:villager_hat", "relics:amphibian_boot", "relics:arrow_quiver", "relics:bastion_ring", "relics:blazing_flask", "relics:chorus_inhibitor", "relics:drowned_belt", "relics:elytra_booster", "relics:enders_hand", "relics:holy_locket", "relics:hunter_belt", "relics:ice_breaker", "relics:jellyfish_necklace", "relics:leather_belt", "relics:magic_mirror", "relics:magma_walker", "relics:midnight_robe", "relics:rage_glove", "relics:reflection_necklace", "relics:roller_skates", "relics:shadow_glaive", "relics:space_dissector", "relics:spore_sack", "relics:wool_mitten"],
     "bonus": ["artifacts:anglers_hat", "artifacts:charm_of_sinking", "artifacts:cowboy_hat", "artifacts:night_vision_goggles", "artifacts:novelty_drinking_hat", "artifacts:panic_necklace", "artifacts:plastic_drinking_hat", "artifacts:snorkel", "artifacts:snowshoes", "artifacts:whoopee_cushion", "relics:aqua_walker", "relics:horse_flute", "relics:ice_skates"]
   },
+  "general": {
+    "hook_chance": 0.03,
+    "drink_chance": 0.15,
+    "drinks": [
+      "apple_juice", "bayberry_juice", "beetroot_juice", "belladonna_juice", "bittergold_tonic",
+      "blackbough_cordial", "blackwake_reserve", "blueberry_juice", "bluehour_cordial", "bluewind_infusion",
+      "blushpetal_tea", "bogclear_tonic", "bramblefoot_fizz", "cabbage_juice", "cane_juice", "canefire_brew",
+      "carrot_juice", "cascara_tonic", "chorus_juice", "clearbrook_infusion", "cloudbreak_cordial",
+      "cloudwhite_remedy", "coconut_juice", "coconut_milk", "coffee_cherry_juice", "copperpetal_tea",
+      "corn_milk", "cranberry_juice", "dawnheart_cordial", "desert_turnip_juice", "dockside_bitter",
+      "dreamwalker_tea", "duneward_kvass", "durian_juice", "duskberry_cordial", "duskmelon_juice",
+      "duskmelon_tonic", "earlight_juice", "earlight_kvass", "embergold_tonic", "emberpetal_tea",
+      "enchanted_cloudbreak", "enchanted_skyberry_juice", "evening_lilac_tea", "featherfall_nectar",
+      "fig_juice", "firethorn_guard", "firethorn_juice", "garlic_juice", "ginger_juice", "glow_berry_juice",
+      "goldeneye_tonic", "goldrush_fizz", "gravebloom_draught", "greenbound_fizz", "greenward_kvass",
+      "grimberry_juice", "grimberry_rush", "groveguard_tonic", "hamimelon_juice", "harvestgold_brew",
+      "hawberry_juice", "hearthfire_ginger_tea", "hearthroot_infusion", "ivorypetal_tea", "kelp_juice",
+      "kiwi_juice", "lemon_juice", "lemongrass_infusion", "lychee_juice", "mandrake_fortifier", "mango_juice",
+      "mangosteen_juice", "marshlight_infusion", "meadowrest_tea", "melon_juice", "mulberry_juice",
+      "nightshade_veil", "olive_juice", "onion_juice", "orange_juice", "orchard_soother", "palmshelter_cordial",
+      "peach_juice", "pear_juice", "peony_heartcordial", "persimmon_juice", "pineapple_juice", "potato_juice",
+      "pumpkin_juice", "pumpkin_seed_milk", "redpetal_tea", "rice_milk", "rose_hip_juice", "salmonberry_cordial",
+      "salmonberry_juice", "skyberry_juice", "sourceberry_juice", "spellbloom_tonic", "stillwater_infusion",
+      "summerheart_cordial", "summerheart_reserve", "suncrest_tonic", "sungrain_kvass", "sunward_tea",
+      "sweet_berry_juice", "thornhide_brew", "tideward_infusion", "tomato_juice", "torchberry_juice",
+      "torchlight_tonic", "ube_milk", "violetguard_tea", "voidstep_elixir", "warped_veil", "wheat_milk",
+      "white_apple_juice", "whiteclove_tonic", "widows_whisper"
+    ]
+  },
   "themes": {
     "trail": {"better_industrial_heat:dried_beef": [2, 4, 1], "better_industrial_heat:dried_chicken": [2, 4, 1], "farmersdelight:egg_sandwich": [1, 1, 1], "minecraft:bread": [2, 4, 1]},
     "coast": {"better_industrial_heat:dried_cod": [3, 5, 3], "better_industrial_heat:dried_salmon": [2, 4, 2], "minecraft:dried_kelp": [5, 9, 1]},

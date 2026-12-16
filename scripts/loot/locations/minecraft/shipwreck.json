@@ -74,7 +74,7 @@
     ],
     "hooks": {
       "order": 2,
-      "chance": 0.06,
+      "chance": 0.03,
       "items": [
         "soap_on_a_rope",
         "grapnel_bundle",

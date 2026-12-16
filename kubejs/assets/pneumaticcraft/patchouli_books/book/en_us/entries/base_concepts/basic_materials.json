@@ -1,0 +1,37 @@
+{
+  "name": "Basic Materials",
+  "icon": "pneumaticcraft:ingot_iron_compressed",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(pncr) does not generate any extra ores in the ground. To get started, you just need $(item)Iron Ingots/$, which you will convert into $(item)Compressed Iron Ingots$(), used in many recipes throughout the mod.$(p)To do this, throw your $(item)Iron Ingots/$ on the ground, and cause a nearby explosion. $(item)TNT/$ will do the trick, but any other explosion works too."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/compressed_iron.png"
+      ],
+      "text": "$(italic)      Step back/$"
+    },
+    {
+      "type": "spotlight",
+      "anchor": "compressed_iron_ingot",
+      "item": "pneumaticcraft:ingot_iron_compressed",
+      "text": "Warning: as a side effect of the explosion you will lose around 20% of your ingots. To avoid this, you can also craft $(item)Compressed Iron Ingots/$ in a $(l:manufacturing/pressure_chamber)Pressure Chamber/$. However, to be able to craft the $(thing)Pressure Chamber/$ itself you'll need some $(item)Compressed Iron Ingots/$, so a little initial loss is unavoidable."
+    },
+    {
+      "type": "pneumaticcraft:pressure_chamber",
+      "recipe": "pneumaticcraft:pressure_chamber/compressed_iron_ingot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use the Pressure Chamber recipe on the next page, or cast 810 mB of molten Compressed Iron in a basin. The block conducts heat and gives you more faces for Heat Sinks.",
+      "anchor": "compressed_iron_block"
+    },
+    {
+      "type": "pneumaticcraft:pressure_chamber",
+      "recipe": "pneumaticcraft:pressure_chamber/compressed_iron_block"
+    }
+  ]
+}

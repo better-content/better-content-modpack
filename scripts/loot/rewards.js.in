@@ -17,4 +17,16 @@ LootJS.modifiers(event => {
         }
     }
 @assignments@
+    // Optional plant integrations register only with their ingredient mods present.
+    const drinks = [
+@drinks@
+    ].filter(id => Item.exists(id))
+    if (!drinks.length) return
+    function addDrink(ctx) {
+        const random = ctx.getRandom()
+        if (random.nextFloat() < @drink_chance@) {
+            ctx.getLoot().add(Item.of(drinks[random.nextInt(drinks.length)], 1))
+        }
+    }
+@general@
 })

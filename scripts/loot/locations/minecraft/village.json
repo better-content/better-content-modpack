@@ -527,7 +527,7 @@
   "minecraft:chests/village/village_taiga_house": {
     "kind": "container",
     "native": "vanilla",
-    "hooks": {"order": 5, "chance": 0.05, "items": ["soap_on_a_rope", "grapnel_bundle", "climbing_vine", "anglers_gaff"]},
+    "hooks": {"order": 5, "chance": 0.025, "items": ["soap_on_a_rope", "grapnel_bundle", "climbing_vine", "anglers_gaff"]},
     "delivery": "matched",
     "table": {
       "type": "minecraft:chest",
@@ -685,7 +685,7 @@
     "kind": "container",
     "native": "vanilla",
     "beetle": 0.04,
-    "hooks": {"order": 4, "chance": 0.06, "items": ["soap_on_a_rope", "block_and_tackle", "ratchet_reel", "anglers_gaff"]},
+    "hooks": {"order": 4, "chance": 0.03, "items": ["soap_on_a_rope", "block_and_tackle", "ratchet_reel", "anglers_gaff"]},
     "delivery": "matched",
     "table": {
       "type": "minecraft:chest",

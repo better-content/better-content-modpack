@@ -22,7 +22,7 @@ hash = "60167f24c9036d0ed2ca1b576ecc9a513a188c9a57bdb305ed71d5506404ad71"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "d3053c24bb973ce3fa74d29ae869132a9e96d85cbe1144a95f825c98f7fb7b14"
+hash = "d74f0e237c9a80750cd31be5d0547ff586037da50c9d4e484cd7d88a4661952a"
 
 [[files]]
 file = "config/Hexerei-client.toml"
@@ -46,7 +46,7 @@ hash = "6fc9671cbe29b2cfe41347da33cd4a2b59377be3ba9b05660efe399ca496f918"
 
 [[files]]
 file = "config/Weather2/Misc.toml"
-hash = "b18144e9f3bb213eaa805e55dfad60a86ce176aab8703c8f6a2dc58891c56d9c"
+hash = "1eed046bd83d7f9566b3136be1b0c9d5955acbb26ee9a0158e290f0fd541abb8"
 
 [[files]]
 file = "config/Weather2/Particle.toml"
@@ -2214,11 +2214,11 @@ hash = "157179ae05e065f97a07ed4d76dc5f511d63cc614f5d1ed0590d034b2700514e"
 
 [[files]]
 file = "config/better_spawns/embark.json"
-hash = "0a958688ff1043a8fa0b813f2afc05a3553836606ca5d636fe3d322319323f45"
+hash = "1ecf0e92c51d1d65d180ab510d825ae89004f23f09da9ab54f18ba683cc54074"
 
 [[files]]
 file = "config/better_spawns/kits.json"
-hash = "528a81ba2ea97d69cd7da8134fcaa7a8ee8b991e29bbddc834a030ee50f9f1eb"
+hash = "d4513cdbeea345cf4790ffed9d50b9d6d0ea0c0b7222e60773fc0f1cf176b3b6"
 
 [[files]]
 file = "config/better_spirit_commerce-common.toml"
@@ -2310,7 +2310,7 @@ hash = "89ac5893f68bf4a873701e8495d82a0e89bf35085ac8ed93d4afdb9adb614a67"
 
 [[files]]
 file = "config/coldsweat/world.toml"
-hash = "37b78e4dabc9f1fa90bd85d75d735aa7212d5a9749b2f3b0099ede0bfabc26a0"
+hash = "5be378480c387806b67552995d56cc47451a0bbeb20fb7444cf422cc55ee06c2"
 
 [[files]]
 file = "config/collective.json5"
@@ -2646,11 +2646,11 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "6a43afe1f10244b3935e44dae6918f5b33a73414c5f3490fc870942d603069d1"
+hash = "4925e104948690639a077bf9a53e8d67249dde1ae3a0c9a5de89b7cc7ab4bc20"
 
 [[files]]
 file = "config/incontrol/spawner.json"
-hash = "4b42b6bd60c47de877c46b478917668c45d6dc32c8595a52674650609ce5e86b"
+hash = "a766a674c1d80ef51c290cc0830e5596d115d5aba5d765d19c3090456bfba6d3"
 
 [[files]]
 file = "config/incontrol/structure.json"
@@ -4621,6 +4621,50 @@ file = "kubejs/assets/additionalweaponry/textures/item/tool/arrow_sling/string_t
 hash = "506e153aea32b5699bd96c54d8b7e821ef272fb36bb57a594b0400ee43feb099"
 
 [[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/certus-growth.md"
+hash = "271882a3559fdad0b0c4c575106accc90a365d58d207ba9d63a5d9510031691a"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/energy.md"
+hash = "54325cfa7be3f4a4545a409201e3e5840490bf66894e98ea3b388e85c32706d4"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/furnace-automation.md"
+hash = "07b5f749d387137bb29e0e728fe454f52023850e7c035c13028a59cd380e1dc2"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/processor-automation.md"
+hash = "ea0e19b4510d081ac02b5396ad3835f772fee25d610ec19721e18ef11d367030"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/getting-started.md"
+hash = "565a13cc095813b92b8d044765f6ea5e58f93c447dd0e73d1828d685aec02780"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/inscriber.md"
+hash = "002dc7e13f06da43594dc17e8eb5ba25e9fcb8a1d218a4031114f0b61bd2f25f"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/pattern_provider.md"
+hash = "5f10365ee6bef6d954f6d2b8a7cbf6a5092e5df8d969c70310b4d714837dfdd7"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/presses.md"
+hash = "9361eddced3b8ebe2b6848728516d12044a20cff664bfcf92e7063ad519ac138"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/processors.md"
+hash = "8af107ad72cc9892e5e8b70adf3a638803fa62439fe36660f7fbea9976f0ca9d"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/upgrade_cards.md"
+hash = "ccd1c97c6e816f407f2e3861927846abf73c3364550a2f0185715ea602c8195a"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/vibration_chamber.md"
+hash = "42beb8ece47ccc1e2651e29d28618e4b0bc419b0b60e7d3b6a95f9fee4dfaebc"
+
+[[files]]
 file = "kubejs/assets/aether/sounds.json"
 hash = "11769efaa4febd55e9c203ea622cb91b6f7afcda5fdc54bd489f37e4e3ea39a0"
 
@@ -4701,6 +4745,18 @@ file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/categories
 hash = "71908dae39ea6ab2dea5e6128e8023dbff78a5762405230bfa29540653ae06e5"
 
 [[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/armor/thread_drygmy.json"
+hash = "6c2cf301d104182ee7d9f7fde6c0fdcc69e4a94b3eb5a42bc43b3b923b23177e"
+
+[[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/armor/thread_whirlisprig.json"
+hash = "76224f320aee95154e9758c436c3c5aef1e1caf0ad3ffe58490ece11504536cc"
+
+[[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/automation/drygmy_charm.json"
+hash = "b0fbb162b99cc6b544a230469d1b300421e4d0f35508d64e4c90b2ba453ee893"
+
+[[files]]
 file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/automation/me_cells.json"
 hash = "673398096eb0cc963fb4a6fa83961c69647d76eb77c60990280fb50496b602db"
 
@@ -4709,12 +4765,36 @@ file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/au
 hash = "d8e120eac56a35b6f321ef9a84b1a53691a15858f76cb0499aea51caf8e45c1e"
 
 [[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/automation/whirlisprig_charm.json"
+hash = "2970e7948ff0069ed8ec63c892d4d7b2761e2a3810c08f64074355d6fc13b205"
+
+[[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/equipment/stable_warp_scroll.json"
+hash = "b4b44619ca98282a19c050d5af918dc2b3407612bd3e4c6f459043a30e3d3389"
+
+[[files]]
 file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/equipment/warp_scroll.json"
 hash = "886cf904a645563c897c73c1133c077c3c9be40e67f96e4d578c65f2336a2625"
 
 [[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/familiars/familiar_drygmy.json"
+hash = "9afc1385d29facbc75427232bda400a95e78c8a580d074cf893cfcc433e5e4d5"
+
+[[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/familiars/familiar_whirlisprig.json"
+hash = "19ebf492822160d869bd1dcca55df33c2b61b5946faaf58318a6a304edb3f635"
+
+[[files]]
 file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/getting_started/trinkets.json"
 hash = "fb829317bc87845304ad789ffb186158b03198c88737ec56c9310b9c479ca56a"
+
+[[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/glyphs_2/glyph_conjure_water.json"
+hash = "6fd10891305361c65f286a8c6143bd6a555a3c4c134a78848df8868a5e52384c"
+
+[[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/glyphs_3/rewind.json"
+hash = "6b3446317ec7b2f36b837db0eb3c417fb01b8d99261774d93404929bbbae4dc1"
 
 [[files]]
 file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/machines/scribes_block.json"
@@ -4743,6 +4823,14 @@ hash = "b263fc46822bf3caf9b8af08f64b3062999f1eb2027771c5663102eff69c893c"
 [[files]]
 file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/source/alchemical_sourcelink.json"
 hash = "f215d1e8134236e617309f31861dabedeb1855214d83063945881639c58af56b"
+
+[[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/source/relay_warp.json"
+hash = "961732f5586194993a1fe70a5ed776e01df714034c680e5084c1a3c98cfc3819"
+
+[[files]]
+file = "kubejs/assets/ars_nouveau/patchouli_books/worn_notebook/en_us/entries/tomeofblood/spellbooks.json"
+hash = "33243e709c1a8a901a46700b9618f9b7218a2d8592bd9e9405596d7e383f3246"
 
 [[files]]
 file = "kubejs/assets/ars_nouveau/textures/block/stripped_blue_archwood_log_top.png"
@@ -5214,19 +5302,27 @@ hash = "e6bbbfd5bc5cac7f11e560f7bf6a90b321c7f846c8d014549cc495719511ba6a"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/alchemy_array/sigil/lava.json"
-hash = "cb8376fa913f9f382c07133a23ac315e633996bba44a9f4a796f57d83746d995"
+hash = "8227147ce07f429d20915a41924e19be6a08806cadf2215da45a644350f7f84f"
+
+[[files]]
+file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/alchemy_array/sigil/suppression.json"
+hash = "0c00509c98ab20259126c7c6f8d10112af7b41bad4aa26cadd23a7a395469dfc"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/alchemy_array/sigil/teleposition.json"
-hash = "b769b9b315513edc8b9f4591e88731e248394a0fd7ea7e59f1c96bc5ee1949d1"
+hash = "82d7022f66c7bebc7e9027c73ab7822791db2bead9db18343b58506e30532b47"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/alchemy_array/sigil/water.json"
-hash = "95d5edc095a3e563f2fb88894c7bb8fb3bf5bcde9429649a2ba0b781274bb3e7"
+hash = "f97b66410419b4a4ccf3a6a33ca36f56e30e63843d9239d8a56a25fdfe06cede"
+
+[[files]]
+file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/alchemy_table/alchemy_table.json"
+hash = "3911c1c59c0f5ce169065f96cf0f78028e474491c097e1632a6555fca17b3669"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/altar/blood_altar.json"
-hash = "aab09bd5b11812f60091d31d5ca3cbdb6b931808e4dfcb9b97227843b16ca598"
+hash = "405d271e03e673b73848ab9b1bb2d6c3f729d319618ff0c6448cf0fa6e108e99"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/altar/soul_network.json"
@@ -5238,11 +5334,19 @@ hash = "1fb5334cede48815d882a1e77ceaecdbe7f64d54acf3955890e25c586e0db823"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/dungeons/demonite.json"
-hash = "efed4cf562fc9ebbef8d431fd1847f178d6670a302005db3fd2406bc71e776c4"
+hash = "a46d41af073c18497f0e0312cdbcf19f9b5e52d9eab8e79f683b6f5cf953eef3"
+
+[[files]]
+file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/dungeons/endless_realm.json"
+hash = "3e13bcbec93fc5a9e5c54d2611a0fa9bf3a1b774f6a2c69f68b3858b77dd7c0f"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/dungeons/keys.json"
-hash = "71a7a02e0fbc39e85f2cc28967484451dad750350545896b872eb32d2a6a6631"
+hash = "cefcf91fda0846ee6b1099e1a8a2cb10b9575a4a2b393c7ce5652b58abfaff4c"
+
+[[files]]
+file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/dungeons/lobby.json"
+hash = "879151780f4a113a5e4133aea546695fb44be992da89c271ac1a05a32d0bf6c2"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/dungeons/spike_trap.json"
@@ -5253,12 +5357,20 @@ file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/utility/agr
 hash = "39c4660a3d255b6bc0334da1747fa0c97ccdd7f68d23878b307d9faafee37a45"
 
 [[files]]
+file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/utility/alchemical_reaction_chamber.json"
+hash = "2390a547ab2c4046286c0831045048e714cd52d5b0d786cff5098b78ae900d4b"
+
+[[files]]
+file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/utility/getting_started.json"
+hash = "3fd0c12ef478c4727d42e97c75d5506e4cb05d9405256b6e4565f49075043b5d"
+
+[[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/utility/ore_processing.json"
-hash = "abf510138add7d7fece8902a970ffd4bb7639a5d43eb538f860d7d638958ac76"
+hash = "c9929b7dd2e530216304820fc31cc17d1da4611d65138baca6fd31c8656dbfa8"
 
 [[files]]
 file = "kubejs/assets/bloodmagic/patchouli_books/guide/en_us/entries/utility/teleposer.json"
-hash = "20f31c9bfe691e0db3d7d7a4b5dca702e022b3301bedeef52b4a0f2a39a297bf"
+hash = "7d0394bc45c1ffa4b8fa295bca3423570a27c46bd36c502470b43395dc220410"
 
 [[files]]
 file = "kubejs/assets/born_in_chaos_v1/animations/babyskeleton.animation.json"
@@ -5333,6 +5445,10 @@ file = "kubejs/assets/complicated_bees/patchouli_books/field_guide/en_us/entries
 hash = "bf4e586c814f9dae920089e730872c64449a23380173ed0ec3e243ed7356bfb5"
 
 [[files]]
+file = "kubejs/assets/complicated_bees/patchouli_books/field_guide/en_us/entries/machines/mellarium.json"
+hash = "d190da2e9d908ef18f185dd05724ff96be2444d82a013ecfe4d45298742ec221"
+
+[[files]]
 file = "kubejs/assets/complicated_bees/patchouli_books/field_guide/en_us/entries/other/foods.json"
 hash = "74048d5ed5cbc9474552fbfe630ccb1bc9ef0710ca4cb72cecbe90a82eadb880"
 
@@ -5355,6 +5471,10 @@ hash = "0c8de8e42110295ae256b073f297e9db88077666a4498475d50e6e982094908c"
 [[files]]
 file = "kubejs/assets/construct_arsenal/item_skins/quarterstaff.json"
 hash = "d31cf6e72a3c79b6368dd018450f0c47a94997bfb12f597340616c3a9b77ce57"
+
+[[files]]
+file = "kubejs/assets/create/lang/en_us.json"
+hash = "f87d0015b6ef972c0fe0591c7940c3383e237424add7665788fe1bd60bfeedfc"
 
 [[files]]
 file = "kubejs/assets/create/models/block/belt.json"
@@ -5463,6 +5583,10 @@ hash = "2d986500ea235a1414b02a367829795c86407d024d239547d3a403271c34d9ed"
 [[files]]
 file = "kubejs/assets/create_armorer/textures/gun/lod/special_melee_wrench_lod.png"
 hash = "c3364e2b4a4136a65151a98b073b0ab2b9fbfb826df0127e1cdbe4243b38112e"
+
+[[files]]
+file = "kubejs/assets/createdieselgenerators/lang/en_us.json"
+hash = "202ce5339e3dda0ef5317c9613996b76b8e94570b14cf0ce59c4ee669b4c0863"
 
 [[files]]
 file = "kubejs/assets/dawnoftimebuilder/models/item/paper_wall_flat.json"
@@ -5581,8 +5705,24 @@ file = "kubejs/assets/goety/patchouli_books/black_book/en_us/entries/crafts/equi
 hash = "97c89f932b39a437ad4f2b89f3ce02f8ba72ad9516fb9813bffbb4206f4daa6f"
 
 [[files]]
+file = "kubejs/assets/goety/patchouli_books/black_book/en_us/entries/crafts/pale_steel_ingot.json"
+hash = "11e7f0bce4d7aa49279e21e2f670d635810ee563f157a790ba894eee7f654496"
+
+[[files]]
+file = "kubejs/assets/goety/patchouli_books/black_book/en_us/entries/focuses/void/call_focus.json"
+hash = "7e18269eb3a1a7ceeef92259ae39cfc2b65b1034c1d14395f7a0c99e98f0d55e"
+
+[[files]]
+file = "kubejs/assets/goety/patchouli_books/black_book/en_us/entries/focuses/void/end_walk_focus.json"
+hash = "f37f757295de053c7efb01a9b62db840f228c44b3f94148d9ef4b775afab7ecb"
+
+[[files]]
+file = "kubejs/assets/goety/patchouli_books/black_book/en_us/entries/focuses/void/recall_focus.json"
+hash = "fef953ae6e4f44de25cad70ede57ea008da32aae87a7dfb6b01e477ae825cf20"
+
+[[files]]
 file = "kubejs/assets/goety/patchouli_books/black_book/en_us/entries/rituals/end_ritual.json"
-hash = "60d179ba0d3040ddc5332c3ffb6c99a31f8ca6cc0809161a1d8d869bffdbe72e"
+hash = "7d6d002b6c7d470247f4daf231e63245a8f4ea37f8c4c2b412266b9107e7e88f"
 
 [[files]]
 file = "kubejs/assets/gravitation/models/block/frozen_aether_grass_block.json"
@@ -6953,12 +7093,20 @@ file = "kubejs/assets/minecraft/sounds/ui/better_button_click.ogg"
 hash = "8ef2901b7f9549fbfe0e4b6e8c3a8435518009fa73ed768bb63ef9794a6d645b"
 
 [[files]]
+file = "kubejs/assets/occultism/lang/en_us.json"
+hash = "53d5e2311637649c879057f06391083a4c53dce39c6c404b60e5218ccef855ae"
+
+[[files]]
 file = "kubejs/assets/occultism/models/item/lighted_air.json"
 hash = "d04fdef30d6d12b3d258b9a2f4cf419ba19afacec62aca5c89a20d858e86252b"
 
 [[files]]
 file = "kubejs/assets/pneumaticcraft/patchouli_books/book/en_us/categories/compressors.json"
 hash = "f1f838e9b18720564229a0edd9d502319d0831eb31c7b6aaccd8d1ba2adce9a8"
+
+[[files]]
+file = "kubejs/assets/pneumaticcraft/patchouli_books/book/en_us/entries/base_concepts/basic_materials.json"
+hash = "e6eb939f7898d9d79b1e9854ac665a177d920f34396c1bc9476231846a6a9995"
 
 [[files]]
 file = "kubejs/assets/pneumaticcraft/patchouli_books/book/en_us/entries/base_concepts/upgrades.json"
@@ -7005,8 +7153,16 @@ file = "kubejs/assets/pneumaticcraft/patchouli_books/book/en_us/entries/compress
 hash = "d3ab97897c0029c2c742ac047a8c7db5b089867a9a261bb794fb133af4fc11fb"
 
 [[files]]
+file = "kubejs/assets/pneumaticcraft/patchouli_books/book/en_us/entries/industrial_air_blower.json"
+hash = "d834318f5f7153aee703cde073934665fd6863955674a9103812872f153ecd15"
+
+[[files]]
+file = "kubejs/assets/pneumaticcraft/patchouli_books/book/en_us/entries/industrial_air_blower_meshes.json"
+hash = "e064b970bb8a8c00cd201aff5e12c0e5eda5ddea300a8d2712b82ade6d0d12a6"
+
+[[files]]
 file = "kubejs/assets/pneumaticcraft/patchouli_books/book/en_us/entries/machines/pneumatic_dynamo.json"
-hash = "035ccb4c0ed7cdb471f514c8eb38fb3ac077b4066cde8e9e0116b5e8df7e97c1"
+hash = "98c859b583b239e34ad79d31bd39668206cca769c7db6d0d05c6760383d572f6"
 
 [[files]]
 file = "kubejs/assets/pneumaticcraft/patchouli_books/book/en_us/entries/machines/pneumatic_generator.json"
@@ -7073,6 +7229,10 @@ file = "kubejs/assets/presencefootstepsmono/sounds.json"
 hash = "638e733263cd018c5b3d8b52cf0e6fea2633bf9447080ebb11916cb2ad7733cc"
 
 [[files]]
+file = "kubejs/assets/prettypipes/lang/en_us.json"
+hash = "1228ad1d127ec6f0ff57a599629d3d062136c3b7ea46fcc2a898a29a79cbd1a6"
+
+[[files]]
 file = "kubejs/assets/supplementaries/models/block/hanging_flower_pot_rope.json"
 hash = "e808f393faeaee4c8bfe30140d6fc11b26bd66ca35111df4379f06c3a71bed35"
 
@@ -7099,6 +7259,18 @@ hash = "cf96b298eb695bf6b12a272ef6fbbb2e7835f9fb907edb6f9014ba639669c21c"
 [[files]]
 file = "kubejs/assets/supplementaries/sounds/item/awning_bounce_3.ogg"
 hash = "13a8f83a117a657ab974fb51afe582ad71f94a247a4e8ab2340c1c3a06290c9a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/book/puny_smelting/en_us/further_reading/mighty_smelting.json"
+hash = "cb7da3e781464008f33367d3533881e2d04a667d544f9be4b19b3d08555fe04e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/book/tinkers_gadgetry/en_us/exploration/geode/enderslime.json"
+hash = "b9b1d184aedf5cd267dfcb5bfb1ef0f7cb134605dcf3a33c4d0e7c774454a9fc"
+
+[[files]]
+file = "kubejs/assets/tconstruct/book/tinkers_gadgetry/en_us/exploration/island/enderslime.json"
+hash = "b552b500d35e6fe3d072b19c683969a0633e8a04f14754bf4622be499e1bcb02"
 
 [[files]]
 file = "kubejs/assets/tconstruct/item_skins/battlesign.json"
@@ -7263,6 +7435,10 @@ hash = "56d2c5ee8cc1fec1d22598895aef3c2e3785297ec90652891e1975bab91c21ce"
 [[files]]
 file = "kubejs/assets/the_flesh_that_hates/textures/item/plaqueblock.png"
 hash = "4b2ecf4e3b86a3c1d06f90c34fc456bb68bdbceb4130e6373b159e8e6d043a1e"
+
+[[files]]
+file = "kubejs/assets/thirst/lang/en_us.json"
+hash = "f983ff957e6de05e99366eea5499ac989c4ba23ea3c65025b81695b39f9feb74"
 
 [[files]]
 file = "kubejs/assets/tinker_rapier/item_skins/estoc_tic.json"
@@ -7641,6 +7817,10 @@ file = "kubejs/client_scripts/policy/hide_vanilla_tools.js"
 hash = "0da12b94112b647d4c9a68ed719d0458a5e3b9c85d8d2f4d3baf80adb18f9082"
 
 [[files]]
+file = "kubejs/config/brass_inputs.json"
+hash = "92100d2a9a8a95eacfaddf5f629cb799323c12bf195e0c72fe330fc769d3bce6"
+
+[[files]]
 file = "kubejs/config/client.properties"
 hash = "ca1bcfdcb5e2feb66eea14271ba8ceb5aaa1cc81fba3b5294a2cc0a14eb26b6e"
 
@@ -7654,7 +7834,7 @@ hash = "0a5b8ab4be2ca1fffe563fae8f5dd3e7c2913babe8d275f11cdb7843f776e736"
 
 [[files]]
 file = "kubejs/config/crafting_policy.json"
-hash = "b9d40241aa52d00e8d1b8649ed2a42ea037752b3649a1d084b67a6fa138b6d64"
+hash = "41ff2206dd9364dfc359fb7455a92acb5bb4536a3a07155db9f0ade6b9295897"
 
 [[files]]
 file = "kubejs/config/cross_mod_boundaries.json"
@@ -7674,7 +7854,7 @@ hash = "8657d86d20813a99f1710a95c069af0e62d474d9da1c734716253df7a87517b9"
 
 [[files]]
 file = "kubejs/config/hover_annotations.json"
-hash = "4005372a26ebf67ac4950650efc7c927a4912fa490052f235358fdb60d1e8998"
+hash = "ec491ab339878e367f67ac11c466a2bfbca593b1d68debc60edafe6e2624e656"
 
 [[files]]
 file = "kubejs/config/input_rewrites.json"
@@ -7690,7 +7870,7 @@ hash = "3acd42dd22821d918c99296eb22e55660328d82519dd1474b94284212090a426"
 
 [[files]]
 file = "kubejs/config/ore_products.json"
-hash = "0df035a9949beea438e199faa2e055a1f89c606b857750907a9402e5691a90af"
+hash = "da975752607448c634a95d8e9ed1a8724b5f14e169f9a450a00c38e4be388b5b"
 
 [[files]]
 file = "kubejs/config/quarantined_items.json"
@@ -8447,14 +8627,6 @@ hash = "ea3d015692dc8988778c3a74b9f81369a232e13de4ae3d2e861ac63447b39482"
 [[files]]
 file = "kubejs/data/better_cave_encounters/tags/blocks/geology/silver_haunt.json"
 hash = "9a3b7d9aa2682a5fc352fc64ac15fb3a0928de6b1322d4dc859c592d9a0ffb17"
-
-[[files]]
-file = "kubejs/data/better_celestial_events/tags/worldgen/biome/thin_veil_forest.json"
-hash = "59aa2039e8abd7c2e60dc034cfa04e407c06146d9871ef25ffcc558194b5f9fb"
-
-[[files]]
-file = "kubejs/data/better_celestial_events/tags/worldgen/biome/thin_veil_swamp.json"
-hash = "0cf262d990737f998bf97ff6b3de5ef36ddb60a53fda69067d2b5ba2b2b0075b"
 
 [[files]]
 file = "kubejs/data/better_compat_fixes/tags/entity_types/legacy_underground_ambient_denied.json"
@@ -11713,6 +11885,10 @@ file = "kubejs/data/kubejs/recipes/transport/thermal_pressure/better_rail_beetle
 hash = "78de69a428aef45b2b4e9cd3f8d03cbe8f68e49c50ad841e508d12c85993cb15"
 
 [[files]]
+file = "kubejs/data/kubejs/tags/blocks/butcher_knife_cuts.json"
+hash = "57067492d36909668cdc6a42c2a284f541a918c5ab45688dc391759da417dd10"
+
+[[files]]
 file = "kubejs/data/kubejs/tags/blocks/cold_sweat/constant_heat_sources.json"
 hash = "1845112e4e79e3b3110303f423b5f299e82627f405f5c8327f514c4140d88397"
 
@@ -13681,44 +13857,8 @@ file = "kubejs/data/tconstruct/tinkering/tool_definitions/war_pick.json"
 hash = "f412350267f938cecc85bd3932216049c5932a7da89b3f89939366b3c0cd581d"
 
 [[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/big_catfish_biome_modifier.json"
-hash = "5888bac9e7a116bc9958aa4c5dd9c69ae793e1e480a32c9b04bbac10e7a660b6"
-
-[[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/bull_shark_biome_modifier.json"
-hash = "32d80cdac20d638c351c1602579f53571416af2893579ada92308128f0a3cbcf"
-
-[[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/catfish_biome_modifier.json"
-hash = "3ba1f6c11478a0aef0fb1df74adacff5d49a81e26eeb2fb83d45f4ba0c84a097"
-
-[[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/goblin_shark_biome_modifier.json"
-hash = "e1f914c28303e45e5e0d283a719b14acb3bfc70c50c856aca97acb20b9f85bfb"
-
-[[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/hammerhead_shark_biome_modifier.json"
-hash = "47c268b02c08ca839243dd1e6df5a177ed461ce882ae6c99fc3869a56795bd55"
-
-[[files]]
 file = "kubejs/data/thalassophobia/forge/biome_modifier/leech_biome_modifier.json"
 hash = "57c8899b0c2b6c266bc114548695279e406eb483e5877ea29bb74775737cc950"
-
-[[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/shark_biome_modifier.json"
-hash = "8241a66ca3275303ddac211448b59048631f1b70de243a498bac68a327b03e03"
-
-[[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/sunfish_biome_modifier.json"
-hash = "92f793476f5fad49a34e03e1149501988137ee16352997fb58e2f2d4a899d34d"
-
-[[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/whale_biome_modifier.json"
-hash = "52793b0b56939331b1517abf80624590405731b80fc054da11002e497f094a0f"
-
-[[files]]
-file = "kubejs/data/thalassophobia/forge/biome_modifier/whale_shark_biome_modifier.json"
-hash = "1fb7a9eea72ca5c1c3e3bcc1957fb5652f005ea11ed5a87d68f566e40d0498b4"
 
 [[files]]
 file = "kubejs/data/the_bumblezone/advancements/teleportation/teleport_out_of_bumblezone.json"
@@ -14926,7 +15066,7 @@ hash = "c79beda30fd4533b5e0d222f75e26820f93da10e8ac362b58095b4d3511c1753"
 
 [[files]]
 file = "kubejs/server_scripts/compat/reviewed/ingot_rewrites.js"
-hash = "da4c4ccb12b836f8595d4b8f3c9dfde3835a5a899fb414726eaf891c9bad32bb"
+hash = "67fd5ba76998755d19f60f14c0c9e2ac8e5e4549173c5228032030cf77319779"
 
 [[files]]
 file = "kubejs/server_scripts/compat/reviewed/kettle_rune_swap.js"
@@ -14974,7 +15114,7 @@ hash = "93977064d27b211cfff591179b38933fbd01188d764da5e596e5b1fb000d3184"
 
 [[files]]
 file = "kubejs/server_scripts/policy/exploration_rewards.js"
-hash = "e490851f9f33caecaef68abfef4d2911bc3e56d8c1a8b7a1fbf1a7d7c564e05f"
+hash = "89ffa0234cf6fcb4fc1ec5a2b2818f325092701b2f96374683312a4b64b03d50"
 
 [[files]]
 file = "kubejs/server_scripts/policy/global_loot_progression.js"
@@ -15170,7 +15310,7 @@ hash = "e03d4cfc932831d5313a7f569a85d7c36bf03af4971527314089f00d6d2466f6"
 
 [[files]]
 file = "kubejs/server_scripts/utility/21_starter_hook_loot.js"
-hash = "d1c5d5f8f8bc7adf30176f9b2967d02c725c7d3ae4d7a19cef6a11de184437d3"
+hash = "838f7ac3ab182ba2330e0a52168d7285c14ec66e2d79414b92afa74660b18120"
 
 [[files]]
 file = "kubejs/server_scripts/utility/hooks_drones_gates.js"
@@ -15222,7 +15362,7 @@ hash = "7e72dcc1fd5a724d36dc9e7145c4f26901e282a4384ce984b7acea08c528dbe5"
 
 [[files]]
 file = "kubejs/startup_scripts/policy/tcon_weapon_mining.js"
-hash = "4c1c19f8940dbf1fac7490792b52be471f8673ddf57cfced9ba39f79be0b0964"
+hash = "721b37a982e2d774934eeb3edd040add42201edce9a5a4980cca6fe6176038be"
 
 [[files]]
 file = "kubejs/startup_scripts/progression/10_machine_blocks.js"
@@ -15344,111 +15484,103 @@ metafile = true
 
 [[files]]
 file = "mods/better-abyssal-city-0.1.0.jar"
-hash = "43d048244006241d7d015112dd2f67254c56fc286eb0ca034720bcdaa7113f1c"
+hash = "21f02f817de8df1ba34276ad4ab0257e1b274678352f3dd99c7531c053e1edf7"
 
 [[files]]
 file = "mods/better-bee-swarms-0.1.0.jar"
-hash = "7b8762e5fd5d76fd616d42015287afe81446ccdc10da398e17ef72d7eaf8d598"
+hash = "2fce5cb955064c941168612d1e7d0a75c57e9d98ad4c8418064f05912ab5985c"
 
 [[files]]
 file = "mods/better-block-placement-preview-0.1.0.jar"
-hash = "4038f5b99da147f6721a89468f75d76df9c9fc3b53951282b2da7ebcb2d4aeef"
+hash = "8c1aea3cafd59e847e9bc3a5847eabd94b6fc533c25088c115b159194c409cec"
 
 [[files]]
 file = "mods/better-bumblezone-crops-0.1.0.jar"
-hash = "a1aeb327a189bdbd60cff6138c122cbc89712b8a78b8321120c4549cbe1fe974"
+hash = "7acef63728ce8db55011fcaa70ca7cdb56aac9f2e633e5e9cb31263f2566a573"
 
 [[files]]
 file = "mods/better-cave-encounters-0.2.1.jar"
-hash = "0afcc394c64a1b0b87730f0ed9b6762592be0b15178898663ac1e0a0c35fc87a"
-
-[[files]]
-file = "mods/better-celestial-events-0.1.0.jar"
-hash = "493d5501d4c0d7b1f56d28f472ee31fd92476941a4be928c3f419f5f3a2d82c3"
+hash = "7c01abb8a6b44d554e119bcee59459da951e021d8714617b8042b9daab499467"
 
 [[files]]
 file = "mods/better-compat-fixes-0.1.9.jar"
-hash = "f03b9e1fbd7e4887feedb7174ae5aa84cd3e8fb650eb7e308228de71b20c607d"
+hash = "1df61d516ac11d8ab55de00626eff26d9a4e858da3fe346baf45541918801712"
 
 [[files]]
 file = "mods/better-craftable-bouquets-0.1.0.jar"
-hash = "d9d4e847730c0b0eba36a4a7f3c410950cea1f801b02761e9961b8570f3af9b8"
+hash = "7c2c881d7a7394891c840be431aefcf324115da7007d8c080c50b1804ef03296"
 
 [[files]]
 file = "mods/better-create-kinetic-loss-0.1.0.jar"
-hash = "ad5671e3c8bfb10d7e34aa68592723c71550e4397ec7ecbf479291b4ff083d55"
+hash = "332db14596c4d07b8b895ec7bc0b676bde4ce98b91180e25352cdc8b22d7ce18"
 
 [[files]]
 file = "mods/better-create-train-fuel-0.1.0.jar"
-hash = "e445e524d29088651ffe832db07a36515d314d5fafb08a1357ce71ff099d0768"
+hash = "554288c91c053ff5fdbb9fd7c75555f4441e91d3dabfabcead8f737b1510bf86"
 
 [[files]]
 file = "mods/better-deaths-door-1.0.0.jar"
-hash = "ff925264359239dff54104e958048831833fd1c2193abf9a14ec4d6616b470fe"
+hash = "617aa22c47d1d0323c317b1d7c0e94e001d2d15c6518b389aba03f41760ec682"
 
 [[files]]
 file = "mods/better-dimension-fonts-1.0.0.jar"
-hash = "a7077d7958191ff9454a1452c72d233ec04644c9f289163319c3b397e2bc48d3"
+hash = "1b98a11f5a45254c8df1e80158c88ab93031cef10ab979c8b85569acbb00d0a2"
 
 [[files]]
 file = "mods/better-discovery-guides-1.0.0.jar"
-hash = "00ed9f4b8c4cc2f52a4fda7d0ca4213f764cb5cb03c2442d9b46b5c0da211d81"
+hash = "542c6cf9f2b145c1bf991a93170a3876c86b60d762d6a5dc9a2d4f0a65c2d146"
 
 [[files]]
 file = "mods/better-drinking-water-1.1.0.jar"
-hash = "12a8fd9e63ae265f9c7df398c2e8637c17728918465a8dd22dcbecb19c247e37"
-
-[[files]]
-file = "mods/better-exploration-load-control-0.1.0.jar"
-hash = "3bf2b73624ecde8fa2f0cfdf55642176c3c5834823cca62e0d413348597ea330"
+hash = "5b61802eed7e541bee35cc6e4621ca58a93276bbd0381dbd882b77d657be7a05"
 
 [[files]]
 file = "mods/better-gameplay-notices-1.0.1.jar"
-hash = "b3239dc32b38cafdb5e48d56270aa497b3815c243f17ae1db0b1f5667a13f793"
+hash = "5e8538f9455f596a475df0738f8d2825759b3d56c4013255fd431530570c9a0e"
 
 [[files]]
 file = "mods/better-hexerei-dynamic-trees-1.0.1.jar"
-hash = "0c3dfa2194d2a728c1f777a4429bc1c1677b2323fe2615619f88ebee69cabd44"
+hash = "de50264c8c06f2898565bf63f76ecef4dbb78e83d7b7b1099a81a3d71f15964b"
 
 [[files]]
 file = "mods/better-industrial-heat-0.1.0.jar"
-hash = "1039ef6ee9a7170084509d4017683b91567d246b389fb56b42a392cd6ab9a9d7"
+hash = "10cc4cb88de7061fab78aaeeed66b17b2c3ec6aa59cac319aea5be8468d0a9e9"
 
 [[files]]
 file = "mods/better-journal-inventory-0.1.0.jar"
-hash = "bdf9bca7baa599907af9740a374e61cf53beae7eb61d326bf4542208f2d250ca"
+hash = "deb1a84ce2eb0a8ca41a318e92dec2750b3e54dc21641730684d697eb0df4105"
 
 [[files]]
 file = "mods/better-magic-chunk-anchors-0.1.0.jar"
-hash = "37de9258b02d83c31a20e513ba66a74d9c16922d2c7c4408e64710d12c503655"
+hash = "a1c74b886fbf31dbe7122f8c67fcca0457cc064b17463d5acd19ee6093e82c93"
 
 [[files]]
 file = "mods/better-malum-dynamic-trees-1.0.1.jar"
-hash = "8896918bff7336f6b137e7f7d0a1e3a0eb61550639afaab9d6cd49e7c540dd8d"
+hash = "de1504e4f368d4be8a1b8fd70d21d245acfa6310b846a84767157c1e2d34a18b"
 
 [[files]]
 file = "mods/better-manufacturing-0.1.0.jar"
-hash = "e24e882cd767e95bf860cfb3e470cb46b1e85ed0522036f5dffd14984697ba7d"
+hash = "a9573a78fb224ae109a1158960ff14f2acb240dfa8905d80088bf1289dc05bb7"
 
 [[files]]
 file = "mods/better-mining-lamp-0.1.0.jar"
-hash = "95f610ee91a7940980ee9c33591a08b0b5525643e43a4aeda15c10a0bb57bcde"
+hash = "80b70fcb5d70d16c21bb924a3dcd9ca52450f069f7369e1e1e4663fb9c4f03a6"
 
 [[files]]
 file = "mods/better-nuclear-engineering-0.1.0.jar"
-hash = "69d9901d7e1a0276d3ed3b008c6d58a87930580c6aeee649a7f3882f400e3137"
+hash = "fe9d84baf375a3e12683eccb5ceec54e8f5c33017f0631fc0f7d83b76d692b86"
 
 [[files]]
 file = "mods/better-oc2r-create-controls-0.1.0.jar"
-hash = "44552f359743521cff152d35a2b88e8c5c51a94b8c2268d6b6c44b5953bab4af"
+hash = "09bb42832e3bacd333ff8136ca0f57322eb282b5829c7c106b8fd7e11ccac07e"
 
 [[files]]
 file = "mods/better-oc2r-wireless-messaging-1.0.0.jar"
-hash = "b64e30d28c028209e30740e8d496662c43884612a2d94b61e9bcfab6bc6cc72c"
+hash = "5e0920bd021e1e9d4e9b9844a9871db40def6e98edb78ea72a6bfac4328b6f31"
 
 [[files]]
 file = "mods/better-ore-geology-0.3.0.jar"
-hash = "d00d61f5406275112942f643ea88c57d973ac95157319ec0f0ff4f3cb193f165"
+hash = "0a1d460245353d70385cc80fb2476fba3713e270681579a4af11bee8ca41b8b8"
 
 [[files]]
 file = "mods/better-party.pw.toml"
@@ -15457,83 +15589,83 @@ metafile = true
 
 [[files]]
 file = "mods/better-pillager-campaigns-0.5.4.jar"
-hash = "4b18d5b723a81cc60cd25abb5f24f947781ba061b55aaeb07da3dcdaa15f1760"
+hash = "c807ac81715ed40d91707d84efb3d197f1f6845d7b571760db7c55bb8cdb122a"
 
 [[files]]
 file = "mods/better-player-traces-0.1.0.jar"
-hash = "c04dac6845520c0b1e88d64af1468fc49a877a42a26db1857e0a512ec0d9807b"
+hash = "948926b1ef2b3dca1c6924bf3af785103e6827e7f28a94db14ba2c225822c735"
 
 [[files]]
 file = "mods/better-rail-beetle-0.1.0.jar"
-hash = "aa93963b70875a98c4cd28124dc344b1ab0d06900aeefa0b8b347cd96713639f"
+hash = "f26f18b3e0ba337b42f9eda3691b9fc947fdab3d6e218f1952151d0c157d3daf"
 
 [[files]]
 file = "mods/better-regolith-farming-0.1.0.jar"
-hash = "c3d27d3055a052f0a4b13cfc5a406c6a72d50c56d5ca9a818ede731c62222901"
+hash = "fe3ddd6ed812742de1bcd6dbc69e40711243a242f4e9acbae7685e14611a8462"
 
 [[files]]
 file = "mods/better-rehooked-grappling-0.1.0.jar"
-hash = "5f9b56deaf40bb9040afa639da1789c01600ce2333bb3b9e4a3d1f5ed9a34e62"
+hash = "018ac3562d85e959212e8a9969ade3335390232d45f503fecaff133cbc070078"
 
 [[files]]
 file = "mods/better-rpg-progression-1.0.1.jar"
-hash = "404232efad24c786d7e4a1adce7b1badded733f0a52fa28fd41a19318b05582b"
+hash = "9a33c779340b90f2516621228c6b6d6711eee3ed1712923570eef16e178317da"
 
 [[files]]
 file = "mods/better-runtime-diagnostics-0.1.0.jar"
-hash = "76f30917bfb9abb2e635da0cc2b0736e9540853d609e0018592e5b6b873a0007"
+hash = "4d37736224b43861eb37ddcbbac9012c9e5556f4957ff2869f75d38d3f6e8468"
 
 [[files]]
 file = "mods/better-seasonal-daylight-0.1.0.jar"
-hash = "60198eb7dbb2e7dd605598ae3420d18eaee9f8a8d7bf881ab4b28d408a533ff3"
+hash = "c5af240c29b1bbd28285183d547b3747ed927a3c6356dc3c8d3766e452b6f949"
 
 [[files]]
 file = "mods/better-seasonal-trees-0.1.0.jar"
-hash = "e2d99ef558ac4943075f1f6c98136573251852a631c15fbe513c9d785c74f4d6"
+hash = "0cf496e914c2d21afa4ae040960793b5545f5e2b1fa27a3f956b80f19c51ef5d"
 
 [[files]]
 file = "mods/better-spawns-1.0.0.jar"
-hash = "1e6a0f5e927e6185aba919d27ae37e48342416db978d9771c8ef0e1d2f5c050d"
+hash = "af4c57820c4bccfe39ec5d31de7cd681cccb8f299c0eff40dfc3806dec7b6dd4"
 
 [[files]]
 file = "mods/better-spicy-farmers-0.1.0.jar"
-hash = "f36e422d1146dedb2dd9e06681a39f76a888256147142b56bc67d14d5833368d"
+hash = "8a87ec54992e1641d949b764db015eca171a0e4ff298347ecb3816468283ab65"
 
 [[files]]
 file = "mods/better-spirit-commerce-1.0.1.jar"
-hash = "95768ea19d7c7cb9510d4992bfa24cd996cbe86d531f9db3664393afba8188dd"
+hash = "8deb07d53e8567b2773803ffe32a1263a48629f7783c20b67c041bb9af03aec2"
 
 [[files]]
 file = "mods/better-survival-hud-1.0.0.jar"
-hash = "d3a68fad45c20e6b8ad3994b32809346f4fd15a5aaf467a646ad384fd8026bff"
+hash = "baa22abcbcc812b0f1b0972bc576b9f9d1ccf7707a033cd9ceebf0d19af96e66"
 
 [[files]]
 file = "mods/better-survival-physiology-0.1.1.jar"
-hash = "6cb7662495b0a9959dbfd107ff3ceb35e4f631fa37f55e5437e2e1f108d0cba7"
+hash = "78931073ac72946e4a43a4206dfbbbf814f9f712e1626fc73692feab067c2a26"
 
 [[files]]
 file = "mods/better-tinkers-loot-affixes-1.0.0.jar"
-hash = "f35684dd16a765ed60399b04cc9e81cf12b19a12d34f2caf77af550cdf3c3a6c"
+hash = "5a221589dd4ea96f4f6f30cfdf40fc6a5f82254fd15112bb1d1757e576ef206a"
 
 [[files]]
 file = "mods/better-village-fortifications-1.0.0.jar"
-hash = "bcaaf0f129bc9e265096af2c0cd9d8db53c0f0299ad7aaf81ab9626bfeaba62e"
+hash = "1270930170f8972e499c113828ac40176080fb277150d45b8c70c2b72bd94539"
 
 [[files]]
 file = "mods/better-weathering-offline-progress-0.1.0.jar"
-hash = "06fe169f0d88c0668d42068c3dee2fe68085922136fef79d795bc8b01b8268ad"
+hash = "878a7d46d508b20750ec80db9419872c9ffabf5617e6f412e1e194036a758abd"
 
 [[files]]
 file = "mods/better-wild-fruit-trees-0.1.1.jar"
-hash = "7cd99f9071183e112c7f46d5243440d9d164760a9be992f6b811606604b19ba9"
+hash = "613d608a45863a1d8ee83073e9d892656fe05915daf3838ed2e162882042bff9"
 
 [[files]]
 file = "mods/better-wildfire-0.1.0.jar"
-hash = "e5b1e65e5f5b7d398c7cc0ea8becc4ca2948f1f9673d44999f262d7a8ffec984"
+hash = "0608cb07a1742115b8dfb7d4b3028f5e175e04cce83f30e19782cbd75495d357"
 
 [[files]]
 file = "mods/better-world-management-0.1.0.jar"
-hash = "0873cf7ffe11f763e090af6dd52d57a1e20d5bf3d4a619167273d437857057c6"
+hash = "d1dc8f831d40bad8140271c61cb81ebff885079f5f32c60d7bca08aa3446688a"
 
 [[files]]
 file = "mods/bettergrassify.pw.toml"
@@ -16367,7 +16499,7 @@ metafile = true
 
 [[files]]
 file = "mods/scalable-tnt-0.1.0.jar"
-hash = "fd24fd778374b0fd64be29b6b8cda70a41f43379bad2a73d6383641b1245bf8d"
+hash = "8c1fc46f52c9df74e9e4ecf98d92dd0e4e640d29bf956e2d74e78833b3c905e1"
 
 [[files]]
 file = "mods/searchables.pw.toml"
@@ -16686,7 +16818,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "4cfd25955e30c120d26752e23212457c1f2cd9bec4498a695e06f8d2f56cda3b"
+hash = "43c0d80e69fe6b1caf7d9ad0f442dd06924c19ea47aeb8f411360fcd943a949d"
 
 [[files]]
 file = "recipe-policies.yml"
@@ -16750,7 +16882,7 @@ hash = "f6f084ae1df2f43e4a0e70b7d361ea766a0db9be9429ef43614d3d1ad8c20be4"
 
 [[files]]
 file = "shaderpacks/Mellow-v3.5.1.zip"
-hash = "0eaa93fccccdf8b195c87ae66a4fe00c794094b3e445faa01b774f0672c8cae1"
+hash = "6bc01807b1b7792d9bbbebea33dae7d8ee7154d505e8209ae288246b8d9dcc81"
 
 [[files]]
 file = "shaderpacks/Mellow-v3.5.1.zip.txt"

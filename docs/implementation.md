@@ -16,7 +16,7 @@ For ordinary pack implementation changes, run `./gradlew test` and `git diff --c
 
 An explicitly requested fresh distribution uses `./release.main.kts`. The ordinary source-aware route stages changed active runtime sources in dependency order with `stageRuntimeJar` (not `clean` or `verifyFull`), reuses matching bundled artifacts, refreshes Packwiz and packages exactly once. By default it runs **no** runtime tier and writes `package-ready.json` for the unchanged ZIP pair. Select `--runtime-tiers smoke` for Smoke-certified `ready.json`; `--runtime-tiers overworld-tele-soak` and/or `tele-soak` opt into other complete tests on the same pair. A ready marker requires selected Smoke to pass, and never implies unrun tiers. The stricter `--fresh-source-plan` route requires a fresh qualified source and raw JAR for **every** approved active mod, including separately qualified World Management/supervisor bytes, even for a package-only candidate. The earlier permission for an **incomplete Cooking JAR** applied to the existing unchanged installed candidate, not to the next source release. Cooking is absent from the active manifest, local runtime set and Packwiz index. Candidate archives must exclude its old JAR; never mix it with the replacement owners. Historical pass-through evidence never qualified Cooking gameplay or World Condenser. There is no `--skip-tests`, legacy Debug selector or targeted-release bypass. For a real all-source rebuild on the non-strict route, set `BC_RELEASE_FORCE_REBUILD_ALL=1` and supply the nonshipping Hazards API fixture described in [fresh distributions](testing.md#fresh-distributions-explicit-optional-runtime-tiers). The current Cooking-retired source route rejects `--use-bundled-mods`. Independent visual review is a separate optional tier; see [testing](testing.md#smoke-overworld-tele-soak-tele-soak-and-fresh-distributions).
 
-The machine-readable active set is `gradle/active-custom-mods.json`. Its `dependsOn` graph orders typed providers before consumers; existing bundled providers seed release staging, and newly staged active providers replace them before consumers build. Optional compile-only fixtures can be supplied through `BC_RELEASE_COMPILE_FIXTURE_DIR`; they are recorded build inputs, never implicitly activated or deployed. Celestial Events is now an active typed provider for Fonts and is ordered before that consumer.
+The machine-readable active set is `gradle/active-custom-mods.json`. Its `dependsOn` graph orders typed providers before consumers; existing bundled providers seed release staging, and newly staged active providers replace them before consumers build. Optional compile-only fixtures can be supplied through `BC_RELEASE_COMPILE_FIXTURE_DIR`; they are recorded build inputs, never implicitly activated or deployed. Celestial Events is no longer active. Fonts, Spirit Commerce and World Management still compile against its optional API; use the [nonshipping fixtures](testing.md) rather than restoring the runtime mod.
 
 Standalone `./test.main.kts smoke` and `./test.main.kts overworld-tele-soak` consume existing packaged artifacts and never build, deploy, refresh or package. The old Dev/Dist/Debug selectors, queue and scenario targets are removed. See [testing](testing.md#smoke-overworld-tele-soak-tele-soak-and-fresh-distributions) for the lifecycle and evidence contract.
 
@@ -66,7 +66,7 @@ checkout is unchanged, changed, or based on a legacy JAR without an identity. Pr
 
 ### Canonical Active Inventory
 
-The next-source candidate manifest has **48 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City. Better Spaceflight is retired; the old local JAR is kept outside the export under `disabled/better-spaceflight/` and the merged source archive is private. Creating Space 1.7.21 is a pinned third-party download, not an active custom build. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water and Undergarden remain excluded. No gameplay qualification, world migration or source-test result follows from manifest membership.
+The next-source candidate manifest has **46 custom mods** in `gradle/active-custom-mods.json` (Cooking is retired; Better Buried Encounters is temporarily disabled under `disabled/buried-encounters/` while surface spawns are investigated. Back up existing saves and test a copy before loading without its registered blocks and structures.); this is a target inventory, not a built or Smoke-accepted distribution. Electrochemistry and Arena Trials were removed from the active checkout on 2026-11-17 at the user's request; their source repositories and previous distributions are preserved. Their former runtime JARs and the two Electrochemistry-specific recipes are retained under Packwiz-excluded `disabled/electrochemistry-arena/`. This is not an existing-save migration: do not load a save with reserved Electrochemistry inputs, its registered fluids/items, Arena blocks/rewards or pending match snapshots without a separate recovery review. The candidate also excludes Dynamic Trees Dimension Compat, includes Seasonal Daylight and Seasonal Trees, and retains experimental Abyssal City. Better Spaceflight is retired; the old local JAR is kept outside the export under `disabled/better-spaceflight/` and the merged source archive is private. Creating Space 1.7.21 is a pinned third-party download, not an active custom build. Abyssal City uses `verifyGeneration` and a controlled reobfuscated output. All included source-owned JARs, including unchanged providers, require a fresh isolated rebuild with source/provider/artifact provenance for this consolidation. Finite Water and Undergarden remain excluded. No gameplay qualification, world migration or source-test result follows from manifest membership.
 
 | Repository | Mod ID | Runtime artifact | Local validation and staging |
 |---|---|---|---|
@@ -90,7 +90,6 @@ The next-source candidate manifest has **48 custom mods** in `gradle/active-cust
 | [better-survival-hud](https://github.com/better-content/better-survival-hud) | `better_survival_hud` | `better-survival-hud-1.0.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-hexerei-dynamic-trees](https://github.com/better-content/better-hexerei-dynamic-trees) | `better_hexerei_dynamic_trees` | `better-hexerei-dynamic-trees-1.0.1.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-malum-dynamic-trees](https://github.com/better-content/better-malum-dynamic-trees) | `better_malum_dynamic_trees` | `better-malum-dynamic-trees-1.0.1.jar` | `./gradlew verifyFull stageRuntimeJar` |
-| [better-exploration-load-control](https://github.com/better-content/better-exploration-load-control) | `better_exploration_load_control` | `better-exploration-load-control-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-industrial-heat](https://github.com/better-content/better-industrial-heat) | `better_industrial_heat` | `better-industrial-heat-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-weathering-offline-progress](https://github.com/better-content/better-weathering-offline-progress) | `better_weathering_offline_progress` | `better-weathering-offline-progress-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-mining-lamp](https://github.com/better-content/better-mining-lamp) | `better_mining_lamp` | `better-mining-lamp-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
@@ -111,7 +110,6 @@ The next-source candidate manifest has **48 custom mods** in `gradle/active-cust
 | [better-tinkers-loot-affixes](https://github.com/better-content/better-tinkers-loot-affixes) | `better_tinkers_loot_affixes` | `better-tinkers-loot-affixes-1.0.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-village-fortifications](https://github.com/better-content/better-village-fortifications) | `better_village_fortifications` | `better-village-fortifications-1.0.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-drinking-water](https://github.com/better-content/better-drinking-water) | `better_drinking_water` | `better-drinking-water-1.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
-| [better-celestial-events](https://github.com/better-content/better-celestial-events) | `better_celestial_events` | `better-celestial-events-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-wild-fruit-trees](https://github.com/better-content/better-wild-fruit-trees) | `better_wild_fruit_trees` | `better-wild-fruit-trees-0.1.1.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [scalable-tnt](https://github.com/better-content/scalable-tnt) | `scalable_tnt` | `scalable-tnt-0.1.0.jar` | `./gradlew verifyFull stageRuntimeJar` |
 | [better-abyssal-city](https://github.com/better-content/better-abyssal-city) | `better_abyssal_city` | `better-abyssal-city-0.1.0.jar` | isolated `scripts/verify_generation.sh` → reobfuscated output; gameplay unqualified |
@@ -511,7 +509,7 @@ Flour/dough producers use Kaleidoscope items with old-stock alternatives and add
 
 Dynamic Trees Dimension Compat and its required Undergarden dependency are excluded from the candidate. Independent Dynamic Trees integrations remain. Their old source and evidence are retained outside the active manifest.
 
-Celestial Events' authored Thin Veil forest/swamp biome selections remain **pack-owned** under `kubejs/data/better_celestial_events/tags/worldgen/biome/`. They were restored byte-for-byte from pack revision `3900ac64` for this explicit activation. The source build already consumes and bundles those declared pack inputs; owner-local verification using them is not hermetic, and their ownership must not be moved into source merely to satisfy a test.
+Celestial Events and its Thin Veil biome tags are quarantined under `disabled/celestial-events/`, outside the pack index. Celestial Almanac and Chosen Omen retain their saved IDs but are unavailable without the mod. Release any existing draft points for them before staging succession. For an existing installation, back up first, let any special night end and return from active Font expeditions before upgrading both sides. Test a copy and preserve the original save and matching pack for rollback.
 
 This consolidation requires fresh isolated outputs for every included source-owned JAR and the existing source/unit checks, followed by one exact-artifact Smoke on a non-strict experimental candidate. Historical bundled bytes cannot satisfy that fresh rebuild. Smoke proves its recorded startup, client join, save and shutdown lifecycle only; it does not qualify Abyssal City, Spaceflight gameplay, seasonal behavior, combat, visual quality or an existing-world upgrade.
 
@@ -609,7 +607,7 @@ Generated runtimes and old profiling directories are not authorities for active 
 Bumblezone 7.20.1 remains an active Font expedition realm; Rats 8.1.3 remains installed but
 normal Ratlantis player access is retired. `better_bumblezone_crops` owns Bumblezone food flora and
 propagation. Ordinary Rats resources and creatures remain; Ratlantis rehoming into Overworld coastal or cave biomes is removed.
-Better Ratlantis Logistics, its custom components, bait restriction, abyss and vaults are removed. In the Regions Unexplored experiment, Hexerei owns mahogany
+Better Ratlantis Logistics, its custom components, bait restriction, abyss and vaults are removed. With Regions Unexplored, Hexerei owns mahogany
 wood and progression; `better_hexerei_dynamic_trees` restores dynamic Hexerei mahogany, willow,
 and witch hazel trees. The CurseForge Dynamic Trees addons for Aether and Twilight Forest remain
 active, along with `better_malum_dynamic_trees`.
@@ -696,14 +694,17 @@ last complete one.
 
 Oculus starts with [Mellow v3.5.1](https://modrinth.com/shader/mellow/version/PBhzx8fG) enabled.
 `shaderpacks/Mellow-v3.5.1.zip.txt` supplies its settings; the basename must match the bundled archive.
-To rebuild the local ZIP, run `python3 scripts/patch_mellow.py '/path/to/Mellow v3.5.1.zip'`
-with the original Modrinth download. The script verifies the upstream SHA-512. Keep the shader
-hashes in sync and leave a full Packwiz refresh to the distribution workflow.
-The archive has a local Overworld `gbuffers_particles` pass: it reuses `gbuffers_textured_lit`
+After Build 145, ship the unmodified upstream ZIP (SHA-256
+`6bc01807b1b7792d9bbbebea33dae7d8ee7154d505e8209ae288246b8d9dcc81`).
+Do not run `scripts/patch_mellow.py` on the active pack. The local DH coverage guards and
+particle pass described below are not present in stock Mellow.
+
+**Historical patched shader (Build 145).** The archive had a local Overworld
+`gbuffers_particles` pass: it reuses `gbuffers_textured_lit`
 without the Distant Horizons terrain-distance discard, since DH does not replace Weather2 cloud
 particles with LODs.
 
-Pair the patched ZIP with the Better Compat Fixes build containing `MellowLodProgramMixin`.
+The patched ZIP was paired with the Better Compat Fixes build containing `MellowLodProgramMixin`.
 On Oculus 1.8.0 / DH 3.4.1 / Embeddium 0.3.31, DH draws first. Before the DH passes the
 client supplies `bcVanillaSections`: a camera-relative 16³-block section map from Embeddium's
 main-view geometry lists and visible mesh faces. Solid/cutout and translucent availability
@@ -713,10 +714,14 @@ side uses the stock near discard, so the ZIP alone cannot provide the close fall
 
 The reverse check combines live `dhDepthTex0` with a frame-cleared R8 marker (`colortex10`)
 for DH terrain, translucency, water or a sole opaque surface. An opaque floor isn't evidence
-of water. Mellow keeps the original 8-block dither, DH bias and `DH_CUTOFF` of 16. Section
-availability isn't a per-block guarantee and cannot recover LODs clipped or never submitted.
-Check in-game: approach cached terrain before vanilla draws, repeat with an empty LOD cache,
-inspect settled leaf cutouts and shallow water across chunk edges, and check Weather2 clouds.
+of water. A DH terrain sample more than one block below vanilla terrain isn't a replacement
+just because the two occupy the same column. Where the fade selects opaque DH terrain, the
+shader also rejects later terrain and water behind it, even across a chunk boundary. Mellow
+keeps the original 8-block dither, DH bias and `DH_CUTOFF` of 16. Section availability isn't
+a per-block guarantee and cannot recover LODs clipped or never submitted.
+Check in-game: ascend over a ledge with water and terrain below it, looking straight down
+and obliquely through the handoff. Approach cached terrain before vanilla draws, repeat with
+an empty LOD cache, inspect leaf cutouts and shallow water across chunk edges, and check Weather2 clouds.
 Compare the normal handoff to stock 3.5.1 using the same camera and settings.
 
 Keep rigid host blocks and assemblies out of plant-motion mappings. Ordinary ores, including
@@ -743,17 +748,19 @@ C2ME remains active with threaded world generation and no-tick view distance. In
 for Dynamic Trees and World Lifecycle Manager recovery. Do not enable either path without a
 thread-safe compatibility change and an explicitly authorized server lifecycle gate.
 
-Distant Horizons remains enabled during compatibility validation. Server generation is bounded by
-`maxGenerationRequestDistance = 16`, synchronous load requests by
-`maxSyncOnLoadRequestDistance = 32`, and per-player transfer by 256 KiB/s with adaptive transfer
-enabled. The current pack leaves LOD transparency to DH's defaults. Check the generated
-client config rather than assuming an existing installation uses the same transparency mode.
+`config/DistantHorizons.toml` sets the client LOD render radius to 256 chunks
+(`client.advanced.graphics.quality.lodChunkRenderDistanceRadius`). This is not a server
+request limit. The pack leaves generation and sync limits, bandwidth and LOD transparency
+to DH's defaults. Check the generated config for effective settings on existing installations.
 
-`better_exploration_load_control` owns the foreground tick-budget governor. After a 100-tick sample warmup it
-temporarily overrides only Distant Horizons' optional distant generation when the sliding p95
-exceeds 50 ms or a tick exceeds 100 ms. It clears its in-memory override only after 600 consecutive
-ticks with p95 at or below 40 ms and no tick above 100 ms, and never enables a user-disabled DH
-setting. `/better_exploration_load_control performance_status` reports p50/p95/p99/max and override state.
+After Build 141, the standalone Exploration Load Control mod is retired. Remove its old JAR
+when updating both replacement mods. `better_runtime_diagnostics` reads the existing
+`better_exploration_load_control-common.toml` and monitors the tick budget without setting or
+clearing any DH generation override. DH manages its own throttling via `limitIfServerUnhealthy`.
+`/better_exploration_load_control performance_status` reports p50/p95/p99/max and the base DH
+setting. `wouldPause` is the old policy's hypothetical decision, not DH's generation status.
+The automated pack-session client disables distant generation, so its soak results cannot establish
+that unseen terrain fills in beyond vanilla render distance on a normal installation.
 
 The controlled exploration acceptance budget is measured after 60 seconds of warmup over a
 ten-minute fresh-terrain route: median at most 40 ms, p95 at most 50 ms, p99 at most 100 ms, and no
@@ -771,7 +778,7 @@ profiles, measurements, and sorted SHA-256 manifest under
 `workspace_artifacts/evidence/performance-fonts/<UTC>/`; do not treat paused time, maintenance
 commands, or the pre-event-driven Heat Sync profile as a gameplay baseline.
 
-Creating Space has range-gated Earth-orbit routes to Twilight Forest, Fallout Wastelands and Abyssal City. The Ruined Citadel encounter remains deferred; no portal or Font route is added. The Flesh That Hates is retained only in `the_deep_void:deep_void`. Six pack structure overrides target the Deep Void flesh-biome tag, and `better_exploration_load_control` gates the pinned native incubator and servant paths to that dimension. Its ordinary site search samples at most 4,096 positions in loaded chunks; its servant column walk is capped at 32 block-state reads per attempt. The native callers handle missing sites. Exact-artifact runtime verification still must prove mixin application, structure placement and exclusive habitat; no existing saved entities are removed.
+Creating Space has range-gated Earth-orbit routes to Twilight Forest, Fallout Wastelands and Abyssal City. The Ruined Citadel encounter remains deferred; no portal or Font route is added. The Flesh That Hates is retained only in `the_deep_void:deep_void`. Six pack structure overrides target the Deep Void flesh-biome tag, and `better_compat_fixes` gates the pinned native incubator and servant paths to that dimension. Its ordinary site search samples at most 4,096 positions in loaded chunks; its servant column walk is capped at 32 block-state reads per attempt. The native callers handle missing sites. Exact-artifact runtime verification still must prove mixin application, structure placement and exclusive habitat; no existing saved entities are removed.
 
 `datapacks/hyle_deep` owns the exhaustive Hyle/Unearthed deep-stone pass beginning at Y -64.
 `better_compat_fixes` moves Hyle and SGI terrain conforming to decoration tail, completes only

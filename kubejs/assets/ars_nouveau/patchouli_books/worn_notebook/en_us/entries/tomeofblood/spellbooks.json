@@ -1,0 +1,34 @@
+{
+  "name": "Tome of Blood",
+  "category": "ars_nouveau:tomeofblood",
+  "icon": "tomeofblood:archmage_tome_of_blood",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Tome of Blood",
+      "item": "tomeofblood:novice_tome_of_blood,tomeofblood:apprentice_tome_of_blood,tomeofblood:archmage_tome_of_blood",
+      "text": "Tome of Blood is a special variant of Ars Nouveau spellbook. They have a connection to the user's $(#880808)Soul Network$(). $(br)They have a special ability where they let you break through Mana cost limits of spells!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The tome will try to cast spells using player mana. $(br2) If the player doesn't have enough mana to cast the spell, it will try to use player's LP to compensate for the remaining spell cost at the rate of 10 LP per mana point"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Make all three tomes at the Blood Magic Alchemy Table after unlocking AE2. Start with the Novice Tome, then upgrade to Apprentice and Archmage. Check EMI for the ingredients and LP cost at each tier."
+    },
+    {
+      "type": "ars_nouveau:2x_crafting_alchemy_table",
+      "a.heading": "Novice Tome",
+      "a.recipe": "kubejs:tomeofblood/alchemytable/novice_tome_post_ae2",
+      "b.heading": "Apprentice Tome",
+      "b.recipe": "kubejs:tomeofblood/alchemytable/apprentice_tome_post_ae2"
+    },
+    {
+      "type": "ars_nouveau:crafting_alchemy_table",
+      "heading": "Archmage Tome",
+      "recipe": "kubejs:tomeofblood/alchemytable/archmage_tome_post_ae2"
+    }
+  ]
+}

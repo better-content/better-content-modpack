@@ -9,7 +9,7 @@ runtime logic.
 
 | System | Owner | Pack boundary |
 | --- | --- | --- |
-| Deposits, chunks, samples, Sifting/Spouting/pressure processing, canonical outputs | Realistic Ores | Physical and magical routes converge on shared products; no duplicate ore registration |
+| Deposits, chunks, samples, milling, crushing, sifting and canonical outputs | Realistic Ores | Physical and magical routes converge on shared products; no duplicate ore registration |
 | Radiation and pollution | Retained native mods, including AdPother for its pollutants | Emission, detection and protection stay with their respective systems; the pack does not supply a shared radiation simulation |
 | Heat storage/transport and Create Boiler Heater | Heat Sync | Provides era placement; native UI and hover own operating facts |
 | Dimension Font obelisks, travel sessions, charge, and arrival sites | Dimension Drink | Pack recipes and learning surfaces may point to Fonts; the mod owns neutral charge generation/drain, session lifecycle, chunk tickets, and destination placement |
@@ -21,7 +21,7 @@ runtime logic.
 | TCon alloy composition and casting | Tinkers' Construct | Removes bypasses and authors exact cross-mod alloy recipes |
 | Kinetic assembly | Create | Uses Machine Blocks only at listed direct roots |
 | Pressure, plastic, and PCB processing | PneumaticCraft | Native compressed-air, petroleum/plastic, and PCB etching routes remain; ChemLib acids and gas-containment upgrades are absent |
-| Electrical components and stationary generation | PowerGrid and MoreRed | Electrical Block starts PowerGrid's first generator/design roots; competing stationary generators are cut |
+| Electrical components and stationary generation | PowerGrid and MoreRed | Make a Generator Housing at 2 bar, independently of the Electrical Machine Block. Fit the rotor and windings; the housing alone generates no power. |
 | Dragon ecology and materials | Ice and Fire | Replaces vanilla dragon-boss products; rare Overworld ecology supplies tagged products and equal-stat Dragonsteel TCon materials |
 | Space expeditions | Creating Space | Electrical controls and native fuel/thrust checks; Twilight, Wastelands and Abyssal City are equal range-gated routes, not Fonts. Gameplay qualification is separate. |
 
@@ -220,9 +220,9 @@ The pack pins the published Forge 1.20.1 `untamedwilds-4.0.4-b004.jar` (CurseFor
 
 ### Natural wildlife
 
-Untamed Wilds' six ungated fauna worldgen modifiers are replaced by copies whose `configOption` points to `mobcontrol.masterspawner`. The common config keeps that switch false. The native underground fauna modifier already uses the switch. Flora modifiers remain active. In Control then replenishes 38 entries from the published JAR's critter, herbivore, predator, underground, ocean, and river tables, using a chance of `weight / 2000` per second, 20 placement attempts, bounded groups, and per-type caps. Land rules require sturdy ground, water rules require water, and cave rules stay below Y=48. Each In Control rule uses an `and.biometags` filter matching the species habitats in the published JAR. The filters avoid the upstream bear crash when its natural-spawn finalizer finds no valid species. Obsolete biome IDs in that JAR are omitted. Its feeder-only butterfly and benthos giant clam have no replenishment rule.
+Untamed Wilds' six ungated fauna worldgen modifiers are replaced by copies whose `configOption` points to `mobcontrol.masterspawner`. The common config keeps that switch false. The native underground fauna modifier already uses the switch. Flora modifiers remain active. In Control then replenishes 33 entries from the published JAR's critter, herbivore, predator, underground, ocean, and river tables, using a chance of `weight / 2000` per second, 20 placement attempts, bounded groups, and per-type caps. Land rules require sturdy ground, water rules require water, and cave rules stay below Y=48. Each In Control rule uses an `and.biometags` filter matching the species habitats in the published JAR. The filters avoid the upstream bear crash when its natural-spawn finalizer finds no valid species. Obsolete biome IDs in that JAR are omitted. Its feeder-only butterfly and benthos giant clam have no replenishment rule.
 
-The exact-overlap priority is Genetic Animals, then Untamed Wilds, then Thalassophobia, then vanilla. Genetic Animals' farm animals retain their existing spawn policy. Untamed's softshell turtle, tortoise, and newt are distinct from Genetic Animals' enhanced turtle and axolotl. Vanilla camel, panda, and polar bear are denied for natural spawns only. Thalassophobia's sunfish, catfish, big catfish, generic shark, bull shark, goblin shark, hammerhead shark, whale shark, and whale lose their biome add-spawns entries and have a natural-spawn denial backstop. Its basking, frilled, and cookie-cutter sharks, fantasy or prehistoric creatures, and unique systems retain their native behavior.
+Thalassophobia takes priority over Untamed Wilds for overlapping aquatic fauna. Genetic Animals' farm animals retain their existing spawn policy. Untamed's softshell turtle, tortoise, and newt are distinct from Genetic Animals' enhanced turtle and axolotl. Vanilla camel, panda, and polar bear are denied for natural spawns only. Untamed's sunfish, catfish, shark, whale shark, and baleen whale have no replenishment rules and are denied natural spawns. Thalassophobia's sunfish, catfish, big catfish, generic shark, bull shark, goblin shark, hammerhead shark, whale shark, and whale use their native spawn rules. Thalassophobia leech spawns remain disabled.
 
 Thalassophobia's naturally spawning giant clam remains because its live pearl harvest is repeatable. Untamed's giant clam is still available through non-natural means. One-way recipes convert Thalassophobia pearl to Untamed pearl and black pearl to Untamed giant pearl, preserving Untamed's pearl consumers.
 
@@ -728,10 +728,11 @@ each surface's depth. Hover stays one or two concise lines; a lesson does not re
 an unknown Thread. Native tooltips that already explain the pack model need no duplicate
 annotation. No primary surface sends players to an achievement ledger for instruction.
 
-Ore processing uses three contextual hover anchors. Chunks introduce String-Mesh
-hand Sifting, crushed feeds contrast dry and waterlogged Sifting with Spouting,
-and rinsed feeds state the four-at-2-bar pressure batch. The Encased Fan explicitly
-corrects the retired Bulk Washing model; EMI owns exact chances and recipe layouts.
+Mill or crush ore chunks before sifting the resulting feed by hand or machine.
+Mesh and water select the secondary product, not the primary. Craft a legacy
+rinsed feed alone to recover crushed feed, or a legacy concentrate alone to recover
+nuggets. The Encased Fan no longer washes items. See [ore sifting](ore-sifting.md)
+for the current choices and EMI for exact recipes.
 
 ### Authoring contract
 
@@ -790,7 +791,7 @@ documents.
   the player selects Begin or uses Enter, Space, or Escape.
   A lesson needs eight seconds of rendered exposure to advance loading history; quick
   joins and loading stalls do not count as reading. All lessons remain directly available.
-- Movement lessons display the current loaded bindings. Menus must not consume the
+- Threads, movement and display lessons show the current bindings. Menus must not consume the
   lifetime of a meal recap, and larger recaps need more reading time than a single line.
 - Show a native doorway only when its installed target can be opened. Do not substitute
   a raw resource ID, a guessed key binding, or a vague message for a working guide.
@@ -814,8 +815,8 @@ change artwork but cannot reload copy or trigger rules while running.
 
 All card and loading illustrations exclude humans, humanoids, humanlike spirits, body parts,
 silhouettes and mannequins. Use concrete objects, mechanisms, environments, and nonhumanoid
-creatures to explain the event. Card illustrations and the 18 loading/Lessons illustrations
-use reviewed Journal copperplate art.
+creatures to explain the event. The 18 lessons and the reader use mint engraving on
+dark pine. Cosmetic item art has separate masters.
 
 ### Review and validation
 
@@ -863,29 +864,29 @@ use damaged materials, medicine, impact, or shelter; they do not require anatomy
 
 ### Shared visual language
 
-Use copperplate or etched archive illustrations with precise lines, deep ink shadows,
-parchment highlights, restrained mineral pigments, and a strong physical focal point.
+For GUI art use mint etched lines on dark pine, sparse blue or violet accents,
+block-shaped landscapes and a strong physical focal point. Depict the actual parts
+and materials; do not add props that suggest a nonexistent ingredient or treatment.
 Keep mechanical relationships legible at runtime size. Avoid letters, words, numerals,
 frames, UI, logos, and watermarks. Code owns framing and typography. Do not impose
 unrelated occult symbols, forced aspect links, or recurring mystery motifs.
 
-Card masters are 2:3 portraits. Ship 256×384 full-color images and grayscale thumbnails,
-plus cosmetic item derivatives whose predicate follows the global card order 1–53.
-Loading masters are 2:1 landscapes and ship at 512×256. Seven topics organize the reader;
+Card masters are 2:3 portraits. Both portraits and simplified color thumbnails ship
+at 256×384. Cosmetic item predicates follow the active cards' order. Menu sketches
+ship at 512×342. Loading masters are 2:1 landscapes and ship at 512×256. Seven topics organize the reader;
 they do not require a whole-image tint or the retired four-suit composition rules.
 
 ### Editable source and review
 
 Card scenes and teaching definitions are maintained in
 [`authoring/discoveries.json`](../../mod_source/better-discovery-guides/authoring/discoveries.json).
-The previously cited `authoring/art-grammar.txt` is absent from the selected source;
-the [art direction above](#thread-art-direction) records the available visual rules.
-Exact prompts, original image-generation paths, reviewed masters, contact sheets, and
-hashes were cited in a historical review bundle recorded in the operation handoff;
-that citation alone does not establish current visual qualification.
+[GUI masters and crops](../../mod_source/better-discovery-guides/authoring/gui_masters/README.md)
+are separate from `authoring/masters/` for the item facsimiles. Water uses
+`authoring/lessons/water.png` rather than a sheet crop.
 
-`authoring/prepare_art.py REVIEW_BUNDLE` creates deterministic runtime derivatives and
-facsimile model overrides. It does not generate new artwork. Visually inspect every
+From the Discovery repository run `python3 authoring/prepare_art.py --gui-only`, then
+`python3 authoring/prepare_art.py --check`. These commands crop and verify existing
+masters; they do not generate new artwork. Visually inspect every
 master for forbidden figures, subject accuracy, text artifacts, and small-scale clarity,
 then review the actual compact/wide reader and loading surfaces. Preserve earlier
 review bundles as superseded evidence rather than mixing them into the shipped roster.

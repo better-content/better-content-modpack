@@ -125,6 +125,24 @@ class OreGlowDisabledTests(unittest.TestCase):
             self.assertIn('if (Layer != (bc_wants_water() ? 3 : 2)) return false;', source)
             self.assertIn('if (abs(OtherPos.y - PlayerPos.y) > 1.0) return false;', source)
 
+    def test_ascent_preserves_higher_terrain_and_occludes_rear_draws(self):
+        with ZipFile(ROOT / SHADER) as archive:
+            terrain = archive.read('shaders/program/gbuffers_terrain.fsh').decode()
+            self.assertIn('#define GBUFFERS_TERRAIN', terrain)
+            self.assertIn('if (Layer == 1 && OtherPos.y < PlayerPos.y - 1.0) return false;', terrain)
+            for name in ('gbuffers_terrain', 'gbuffers_water'):
+                with self.subTest(program=name):
+                    source = archive.read(f'shaders/program/{name}.fsh').decode()
+                    helper = source.split('bool bc_behind_fallback(', 1)[1].split('\n}', 1)[0]
+                    self.assertIn('if (Layer != 4 && Layer != 1) return false;', helper)
+                    self.assertIn('bc_live_depth(dhDepthTex0, Pixel)', helper)
+                    self.assertIn('UV -= 0.5 * taaJitter;', helper)
+                    self.assertIn('if (DHView.z <= ViewZ + 0.02) return false;', helper)
+                    self.assertIn('return Layer == 4 || transition_to_dh(view_player(DHView, true), '
+                                  'false, dither(Pixel));', helper)
+                    self.assertLess(source.index('if (bc_behind_fallback('),
+                                    source.index('if (transition_to_dh(PlayerPos, false, Dither))'))
+
     def test_mellow_is_only_shader_and_enabled(self):
         self.assertEqual({path.name for path in (ROOT / 'shaderpacks').iterdir()},
                          {Path(SHADER).name, Path(SETTINGS).name})

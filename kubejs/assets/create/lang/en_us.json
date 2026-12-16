@@ -1,0 +1,18 @@
+{
+  "create.ponder.fan_processing.text_1": "Pass air through a fueled Blaze Burner to heat it. Lava won't work.",
+  "create.ponder.fan_processing.text_2": "The heated air smelts sand into glass.",
+  "create.ponder.fan_processing.text_5": "Water no longer washes items. Check EMI for sifting and Spout recipes.",
+  "create.ponder.fan_processing.text_6": "Fan speed changes reach, not processing time.",
+  "create.ponder.fan_processing.text_7": "Heated air also smelts sand on Depots and Belts.",
+  "create.ponder.basin.text_7": "Nine ice make packed ice. Leave nine packed ice in the Basin for blue ice.",
+  "create.ponder.mechanical_press_compacting.text_2": "Nine packed ice make blue ice. Check EMI for other compacting recipes.",
+  "create.ponder.mechanical_crafter.text_1": "Arrange Mechanical Crafters to match the recipe in EMI.",
+  "create.ponder.mechanical_crafter.text_6": "Right-click to insert items. This piston uses brass in the center.",
+  "create.ponder.steam_engine.text_3": "With fueled Blaze Burners, water and enough tank space...",
+  "create.ponder.steam_engine.text_6": "Keep the burners fueled. Campfires cannot heat this boiler.",
+  "create.ponder.steam_whistle.text_2": "When a fueled Blaze Burner heats the tank...",
+  "create.ponder.hose_pulley_infinite.header": "Draining finite pools",
+  "create.ponder.hose_pulley_infinite.text_1": "Lower the hose into the fluid you want to collect.",
+  "create.ponder.hose_pulley_infinite.text_2": "Pumping removes source blocks, even in a large pool.",
+  "create.ponder.hose_pulley_infinite.text_3": "No pool is bottomless. Plan how to refill it before it runs dry."
+}

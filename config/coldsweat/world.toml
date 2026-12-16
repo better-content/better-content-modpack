@@ -51,7 +51,7 @@
 	# • highTemp: The temperature of the biome at noon
 	# • *units: The units of the temperature ("f", "c", or "mc"). Defaults to Minecraft units (mc))
 	# • *waterTemp: The temperature of water in the biome
-	# Five dry ambient baselines for common Overworld surface and travel biomes.
+	# Five standard dry baselines plus two season-safe Regions Unexplored ranges.
 	# Cold Sweat still applies elevation, weather, immersion and local sources.
 	# Unlisted biomes keep native defaults. Deep ocean is shared with Abyssal City;
 	# these rules apply to a biome ID in every dimension, so it stays native.
@@ -59,8 +59,6 @@
 	    # Freezing
 	    ["minecraft:snowy_plains,minecraft:snowy_taiga,minecraft:ice_spikes,minecraft:grove,minecraft:snowy_slopes,minecraft:frozen_peaks", 0.22, 0.32, "mc"],
 	    ["minecraft:jagged_peaks,minecraft:frozen_river,minecraft:frozen_ocean,minecraft:deep_frozen_ocean", 0.22, 0.32, "mc"],
-	    ["regions_unexplored:cold_boreal_taiga,regions_unexplored:cold_deciduous_forest,regions_unexplored:frozen_pine_taiga,regions_unexplored:frozen_tundra", 0.22, 0.32, "mc"],
-	    ["regions_unexplored:icy_heights,regions_unexplored:spires", 0.22, 0.32, "mc"],
 
 	    # Cold: normally habitable; 15.5 C midnight low crosses 10 C only near peak winter.
 	    ["minecraft:taiga,minecraft:old_growth_pine_taiga,minecraft:old_growth_spruce_taiga,minecraft:windswept_forest,minecraft:windswept_hills", 0.62, 0.71, "mc"],
@@ -93,8 +91,13 @@
 
 	    # Scorching
 	    ["minecraft:badlands,minecraft:eroded_badlands,minecraft:wooded_badlands", 1.70, 1.78, "mc"],
-	    ["regions_unexplored:arid_mountains,regions_unexplored:ashen_woodland,regions_unexplored:dry_bushland,regions_unexplored:joshua_desert", 1.70, 1.78, "mc"],
-	    ["regions_unexplored:outback,regions_unexplored:saguaro_desert", 1.70, 1.78, "mc"]
+
+	    # Regions Unexplored: 11 C minimum with peak winter (-6 C) and full shade (-2 C).
+	    ["regions_unexplored:cold_boreal_taiga,regions_unexplored:cold_deciduous_forest,regions_unexplored:frozen_pine_taiga,regions_unexplored:frozen_tundra", 19.0, 21.5, "c"],
+	    ["regions_unexplored:icy_heights,regions_unexplored:spires", 19.0, 21.5, "c"],
+	    # 36.5 C maximum in peak summer (+4 C).
+	    ["regions_unexplored:arid_mountains,regions_unexplored:ashen_woodland,regions_unexplored:dry_bushland,regions_unexplored:joshua_desert", 30.0, 32.5, "c"],
+	    ["regions_unexplored:outback,regions_unexplored:saguaro_desert", 30.0, 32.5, "c"]
 	]
 
 [Blocks]

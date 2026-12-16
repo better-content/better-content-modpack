@@ -1,20 +1,8 @@
 package com.bettercontent.tests
 
 import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
-import com.bettercontent.tests.suite.BoundFile
-import com.bettercontent.tests.suite.checkpoints.CheckpointBindings
-import com.bettercontent.tests.suite.client.ClientInputRuntime
-import com.bettercontent.tests.suite.client.HostInputProcess
-import com.bettercontent.tests.suite.client.captureHostInputProcess
-import com.bettercontent.tests.suite.client.hostNamespacePids
-import com.bettercontent.tests.suite.client.verifyHostInputRuntime
-import com.bettercontent.tests.suite.suiteMapper
-import com.bettercontent.tests.suite.jsonFingerprint
 import java.nio.file.Files
 import java.nio.file.Path
-import java.nio.file.StandardOpenOption
-import java.nio.file.LinkOption.NOFOLLOW_LINKS
-import java.nio.file.attribute.PosixFilePermission
 import java.time.Duration
 import java.time.Instant
 import java.time.ZoneOffset
@@ -109,14 +97,7 @@ internal fun sessionClientOptions(text: String): String {
 }
 
 internal class PackSession(private val evidence: SessionEvidence, private val request: SessionRequest,
-    private val replay: DiagnosticReplay? = null,
-    private val instrumentation: SuiteInstrumentation? = null,
-    private val epochRuntime: SuiteEpochRuntime? = null,
-    private val clientInstrumentation: SuiteInstrumentation? = null) : TeleSoakDriver, DimensionFontDriver, EmiPagesDriver, HeatDriver, AutoCloseable {
-    init {
-        require(epochRuntime == null || instrumentation != null) { "epoch runtime requires explicit suite instrumentation" }
-        require(clientInstrumentation == null || epochRuntime != null) { "client observer is explicitly epoch-owned" }
-    }
+    private val replay: DiagnosticReplay? = null) : TeleSoakDriver, DimensionFontDriver, EmiPagesDriver, HeatDriver, AutoCloseable {
     private val pair = evidence.pair
     private val root = evidence.root
     private val fixture = evidence.fixture
@@ -129,14 +110,12 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
     private val serverLog = evidence.directory.resolve("server.log")
     private val forgeTpsSource by lazy { TeleSoakProbes.forgeTpsSource(serverLog.readText()) }
     private val clientLog = evidence.directory.resolve("client.log")
-    private val clientRoot = epochRuntime?.restoredRoots?.getValue("client") ?: epochRuntime?.directory?.resolve("client") ?: fixture.resolve("client")
+    private val clientRoot = fixture.resolve("client")
     private lateinit var serverRoot: Path
     private var supervisedWorldLaunch = false
     private var server: ManagedProcess? = null
     private var client: ManagedProcess? = null
     private var display: ManagedProcess? = null
-    private var clientInputRuntime: Pair<ClientInputRuntime, BoundFile>? = null
-    private var boundHostClient: HostInputProcess? = null
     private var joined = false
     private var disconnected = false
     private var stopped = false
@@ -157,20 +136,11 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
 
     fun prepare() {
         check(System.getProperty("java.specification.version") == "17" && Files.isExecutable(java)) { "Java 17 is required" }
-        val restored = epochRuntime?.restoredRoots != null
-        if (restored) {
-            serverRoot = epochRuntime!!.restoredRoots!!.getValue("server")
-            require(Files.isRegularFile(serverRoot.resolve("world/level.dat"))) { "restored epoch lacks its saved world" }
-        } else {
-            val extracted = (epochRuntime?.directory ?: fixture).resolve("server")
-            ZipContracts.extract(pair.server, extracted)
-            serverRoot = extracted.resolve(ZipContracts.soleTopLevelDirectory(pair.server))
-            require(!serverRoot.resolve("world").exists()) { "server ZIP contains a world; sessions require a fresh disposable world" }
-        }
+        val extracted = fixture.resolve("server")
+        ZipContracts.extract(pair.server, extracted)
+        serverRoot = extracted.resolve(ZipContracts.soleTopLevelDirectory(pair.server))
+        require(!serverRoot.resolve("world").exists()) { "server ZIP contains a world; sessions require a fresh disposable world" }
         require(Files.isRegularFile(serverRoot.resolve("run.sh"))) { "server ZIP lacks its launcher" }
-        if (epochRuntime != null) listOf(serverRoot).forEach { runtime ->
-            listOf(".suite-home", ".suite-tmp", ".suite-cache", ".suite-data", ".suite-config").forEach { runtime.resolve(it).createDirectories() }
-        }
         val supervisor = serverRoot.resolve("better-world-management-server.sh")
         supervisedWorldLaunch = Files.isRegularFile(supervisor)
         (listOf("run.sh", "run-forge.sh") + if (supervisedWorldLaunch) listOf(supervisor.fileName.toString()) else emptyList()).forEach {
@@ -187,9 +157,9 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         // 9x9 server view can finish; a 5x5 view still loads fresh terrain on
         // every move without pre-generating it or relaxing the TPS threshold.
         val distance = if (request.tier.isTeleSoak) "2" else "4"
-        values.setProperty("view-distance", if (instrumentation != null) "10" else distance)
-        values.setProperty("simulation-distance", if (instrumentation != null) "10" else distance)
-        if (instrumentation != null || heat != null) values.setProperty("level-seed", "424242")
+        values.setProperty("view-distance", distance)
+        values.setProperty("simulation-distance", distance)
+        if (heat != null) values.setProperty("level-seed", "424242")
         Files.newOutputStream(props).use { values.store(it, "Disposable session profile; packaged inputs remain unchanged") }
         val serverHeap = if (request.tier.isTeleSoak) "-Xms4G\n-Xmx10G\n"
             else "-Xms1G\n-Xmx6G\n"
@@ -200,59 +170,31 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
                 heat != null -> "-Dbc.heat.fixture=true\n"
                 else -> ""
             })
-        instrumentation?.let {
-            val policyOverlay = it.install(serverRoot, restored)
-            serverRoot.resolve("user_jvm_args.txt").writeText(it.jvmText(if (epochRuntime != null) serverRoot else null))
-            evidence.event("test_support_installed", mapOf("sha256" to it.supportSha256,
-                "instrumented" to true, "seed" to 424242, "view_distance" to 10,
-                "simulation_distance" to 10, "server_heap_mib" to 16384) + policyOverlay)
-        }
         val backups = serverRoot.resolve("config/ftbbackups2.json")
-        if (epochRuntime == null && Files.isRegularFile(backups)) backups.writeText(backups.readText().replace("\"enabled\": true", "\"enabled\": false"))
-        if (instrumentation?.clientRequired != false || epochRuntime != null) {
-            // The materializer uses only the ZIP, its embedded artifact lock and a content-addressed cache.
-            // Origin checkpoints include an unused client installation, but never log that player in.
-            if (!restored) {
-                Commands.run(listOf("python3", root.resolve("src/main/resources/materialize_client.py").toString(), pair.client.toString(), clientRoot.toString()),
-                    fixture, evidence.directory.resolve("client-materialization.log"))
-                if (epochRuntime != null) Files.copy(clientRoot.parent.resolve("client-manifest.json"), clientRoot.resolve(".bc-client-manifest.json"))
-            }
-            if (epochRuntime != null) {
-                listOf(".suite-home", ".suite-tmp", ".suite-cache", ".suite-data", ".suite-config").forEach { clientRoot.resolve(it).createDirectories() }
-                val wheel = clientRoot.resolve(".suite-launcher.whl")
-                if (!restored) Files.copy(epochRuntime.launcherWheel, wheel)
-                require(Hashes.sha256(wheel) == epochRuntime.launcherSha256) { "restored launcher artifact changed" }
-            }
-            if (request.tier == SessionTier.EMI_PAGES) {
-                val scripts = clientRoot.resolve("kubejs/startup_scripts").createDirectories()
-                val probe = Files.copy(root.resolve("src/main/resources/emi_page_sweep.js"), scripts.resolve("emi_page_sweep.js"))
-                evidence.event("emi_probe_installed", mapOf("sha256" to Hashes.sha256(probe)))
-            }
-            clientInstrumentation?.install(clientRoot, restored)
-            if (!restored || epochRuntime != null) configureClientProfile()
-            heat?.install(serverRoot,clientRoot)
-            Commands.run(listOf("xauth", "-f", authority.toString(), "add", displayAddress, "MIT-MAGIC-COOKIE-1", UUID.randomUUID().toString().replace("-", "")),
-                fixture, evidence.directory.resolve("xauth.log"))
+        if (Files.isRegularFile(backups)) backups.writeText(backups.readText().replace("\"enabled\": true", "\"enabled\": false"))
+        Commands.run(listOf("python3", root.resolve("src/main/resources/materialize_client.py").toString(), pair.client.toString(), clientRoot.toString()),
+            fixture, evidence.directory.resolve("client-materialization.log"))
+        if (request.tier == SessionTier.EMI_PAGES) {
+            val scripts = clientRoot.resolve("kubejs/startup_scripts").createDirectories()
+            val probe = Files.copy(root.resolve("src/main/resources/emi_page_sweep.js"), scripts.resolve("emi_page_sweep.js"))
+            evidence.event("emi_probe_installed", mapOf("sha256" to Hashes.sha256(probe)))
         }
-        evidence.event("prepared", mapOf("fresh_world" to !restored, "restored_epoch" to restored, "server_port" to port,
-            "visual_profile" to epochRuntime?.visualProfile, "sandbox_sha256" to epochRuntime?.sandboxSha256,
+        configureClientProfile()
+        heat?.install(serverRoot,clientRoot)
+        Commands.run(listOf("xauth", "-f", authority.toString(), "add", displayAddress, "MIT-MAGIC-COOKIE-1", UUID.randomUUID().toString().replace("-", "")),
+            fixture, evidence.directory.resolve("xauth.log"))
+        evidence.event("prepared", mapOf("fresh_world" to true, "restored_epoch" to false, "server_port" to port,
+            "visual_profile" to null, "sandbox_sha256" to null,
             "profile" to if (request.tier == SessionTier.DIMENSION_FONTS) "disposable real-client Font round trips; charged fixture origins, native interactions, server distance 4"
                 else if (request.tier == SessionTier.EMI_PAGES) "real client; fixture-only EMI index scroll observer"
                 else if (heat != null) "instrumented heat chains; two loopback clients, chunk reload and saved-world restart"
-                else if (instrumentation == null) "loopback offline authentication, server distances 4 (both Tele Soaks 2), client render 4/simulation 5, software-rendered client; Tele Soak server heap 4-10 GiB and all client heaps 2-8 GiB; no feature scenarios"
-                else "instrumented test-support session; seed 424242; server distances 10, heap 4-16 GiB; client heap 2-8 GiB if required; not uninstrumented lifecycle evidence",
+                else "loopback offline authentication, server distances 4 (both Tele Soaks 2), client render 4/simulation 5, software-rendered client; Tele Soak server heap 4-10 GiB and all client heaps 2-8 GiB; no feature scenarios",
             "requested_connected_seconds" to request.connectedDuration.seconds,
             "diagnostic_remaining_seconds" to replay?.remainingSeconds(request)))
     }
 
     private fun configureClientProfile() {
         val options = clientRoot.resolve("options.txt")
-        if (epochRuntime != null) {
-            val existing = if (Files.isRegularFile(options)) options.readText() else ""
-            options.writeText(suiteClientOptions(existing, epochRuntime.guiScale))
-            // V3 does not silently disable production DH generation, graphics, or backup scheduling.
-            return
-        }
         if (Files.isRegularFile(options)) {
             options.writeText(sessionClientOptions(options.readText()))
         }
@@ -262,8 +204,8 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
 
     override fun startServer() {
         check(server == null) { "server may only start once" }
-        server = ManagedProcess("server", suiteCommand(listOf("./run.sh", "nogui"), serverRoot), serverRoot, serverLog,
-            mapOf("BC_JAVA" to java.toString()) + ownedEnvironment(serverRoot))
+        server = ManagedProcess("server", listOf("./run.sh", "nogui"), serverRoot, serverLog,
+            mapOf("BC_JAVA" to java.toString()))
         evidence.event("server_started", launchIdentity(server!!))
     }
 
@@ -285,14 +227,12 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
     }
 
     override fun connectClient() {
-        check(instrumentation?.clientRequired != false) { "discovery must not start a client" }
         check(client == null) { "client may only connect once; reconnect is not a recovery strategy" }
         // TCP + an explicit cookie avoids X11 sockets/lock files in /tmp.
-        val resolution = epochRuntime?.resolution ?: "1280x720"
-        display = ManagedProcess("display", suiteCommand(listOf("Xvfb", ":$displayNumber", "-screen", "0", "${resolution}x24",
-            "-nolisten", "unix", "-listen", "tcp", "-nolock", "-auth", authority.toString()), fixture, clientRoot), fixture,
-            evidence.directory.resolve("display.log"), ownedEnvironment(clientRoot))
-        if (epochRuntime != null) evidence.event("display_started", launchIdentity(display!!))
+        val resolution = "1280x720"
+        display = ManagedProcess("display", listOf("Xvfb", ":$displayNumber", "-screen", "0", "${resolution}x24",
+            "-nolisten", "unix", "-listen", "tcp", "-nolock", "-auth", authority.toString()), fixture,
+            evidence.directory.resolve("display.log"))
         Thread.sleep(1000)
         check(display!!.alive) { "Xvfb failed; see display.log" }
         client = launchClient(clientRoot, username, clientLog, resolution)
@@ -300,10 +240,8 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
     }
 
     private fun launchClient(clientRoot: Path, username: String, clientLog: Path, resolution: String): ManagedProcess {
-        val main = if (epochRuntime != null) clientRoot.resolve(".launcher").toString()
-            else System.getenv("BC_TEST_CLIENT_MAIN") ?: Path.of(System.getProperty("user.home"), ".cache/bc/client-launcher").toString()
-        val manifest = jacksonObjectMapper().readTree((if (epochRuntime != null) clientRoot.resolve(".bc-client-manifest.json")
-            else fixture.resolve("client-manifest.json")).toFile())
+        val main = System.getenv("BC_TEST_CLIENT_MAIN") ?: Path.of(System.getProperty("user.home"), ".cache/bc/client-launcher").toString()
+        val manifest = jacksonObjectMapper().readTree(fixture.resolve("client-manifest.json").toFile())
         val mc = manifest.path("minecraft").path("version").asText()
         val loader = manifest.path("minecraft").path("modLoaders").single { it.path("primary").asBoolean() }.path("id").asText()
         require(mc == "1.20.1" && loader.startsWith("forge-")) { "unsupported client manifest loader: $mc/$loader" }
@@ -312,20 +250,14 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         // and stalled the first login until Minecraft's 30-second network read timeout fired.
         // Use the existing Tele Soak heap for every tier; no continuity or TPS gate changes.
         val jvm = "-Xms2G -Xmx8G -XX:+UseG1GC -Dfile.encoding=UTF-8 -Djava.net.preferIPv6Addresses=false" +
-            (if (heat != null) " -Dbc.heat.fixture=true" else "") +
-            (if (epochRuntime != null) " \"-Duser.home=${clientRoot.resolve(".suite-home")}\" \"-Djava.io.tmpdir=${clientRoot.resolve(".suite-tmp")}\"" else "") +
-            clientInstrumentation?.javaArguments.orEmpty().joinToString("", transform = { argument ->
-                " \"${argument.replace("-Dbc.playtest.", "-Dbc.playtest.client.").replace("\\", "\\\\").replace("\"", "\\\"")}\""
-            })
-        val launcher = if (epochRuntime != null) listOf("python3", "-I", "-c",
-            "import sys; sys.path.insert(0, sys.argv.pop(1)); from portablemc.cli import main; main()", clientRoot.resolve(".suite-launcher.whl").toString())
-            else listOf("pipx", "run", "--spec", "portablemc==4.4.1", "portablemc")
-        return ManagedProcess(if (username == "HeatPeer") "heat-peer" else "client", suiteCommand(launcher + listOf(
+            (if (heat != null) " -Dbc.heat.fixture=true" else "")
+        val launcher = listOf("pipx", "run", "--spec", "portablemc==4.4.1", "portablemc")
+        return ManagedProcess(if (username == "HeatPeer") "heat-peer" else "client", launcher + listOf(
             "--main-dir", main, "--work-dir", clientRoot.toString(), "--timeout", "120", "start", "--jvm", java.toString(),
             "--jvm-args=$jvm", "--resolution", resolution, "-u", username, "-i", offlineId,
-            "-s", "127.0.0.1", "-p", port.toString(), "forge:$mc-${loader.removePrefix("forge-")}"), clientRoot), clientRoot, clientLog,
+            "-s", "127.0.0.1", "-p", port.toString(), "forge:$mc-${loader.removePrefix("forge-")}"), clientRoot, clientLog,
             mapOf("DISPLAY" to displayAddress, "XAUTHORITY" to authority.toString(), "LIBGL_ALWAYS_SOFTWARE" to "1",
-                "MESA_GL_VERSION_OVERRIDE" to "4.6", "MESA_GLSL_VERSION_OVERRIDE" to "460", "ALSOFT_DRIVERS" to "null") + ownedEnvironment(clientRoot))
+                "MESA_GL_VERSION_OVERRIDE" to "4.6", "MESA_GLSL_VERSION_OVERRIDE" to "460", "ALSOFT_DRIVERS" to "null"))
     }
 
     override fun awaitClientJoined() {
@@ -340,7 +272,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         connectionRemainder = initial.text.substringAfterLast('\n', "")
         joined = true
         evidence.event("client_joined")
-        if (instrumentation == null && request.tier == SessionTier.SMOKE) {
+        if (request.tier == SessionTier.SMOKE) {
             // A chat receipt alone can arrive before the first DH render pass.
             val gameLog = clientRoot.resolve("logs/latest.log")
             var receipt: String? = null
@@ -358,11 +290,6 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
 
     override fun ensureConnected() {
         check(joined && !disconnected && server!!.alive && client!!.alive && display!!.alive) { "session process exited or client is not connected" }
-        clientInputRuntime?.let { (runtime, bound) ->
-            verifyHostInputRuntime(runtime, requireNotNull(display), requireNotNull(client), authority,
-                originallyCapturedClient = requireNotNull(boundHostClient))
-            check(Hashes.sha256(Path.of(bound.path)) == bound.sha256) { "client input runtime binding changed during native wait" }
-        }
         val slice = readLogFrom(serverLog, connectionLogOffset)
         connectionLogOffset = slice.nextOffset
         val text = connectionRemainder + slice.text
@@ -779,123 +706,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
             "log_policy" to "warnings and nonfatal ERROR messages retained as diagnostics, not blanket failures"))
     }
 
-    /** Suite-only access; normal runtime tiers cannot bypass their client lifecycle. */
-    internal fun ensureSuiteServerAlive() {
-        check(instrumentation != null && server?.alive == true) { "instrumented server is not alive" }
-        check(!serverLog.readText().contains("Failed to start the minecraft server")) { "instrumented startup failed" }
-    }
-
-    internal fun stopDiscoveryServer() {
-        check(instrumentation?.clientRequired == false && client == null) { "not a server-only discovery" }
-        disconnected = true
-        saveAndStopServer()
-    }
-
-    internal fun suiteWorldDirectory(): Path {
-        check(instrumentation != null)
-        return serverRoot.resolve("world")
-    }
-
-    internal fun suiteRuntimeRoots(): Map<String, Path> {
-        check(epochRuntime != null)
-        return mapOf("server" to serverRoot, "client" to clientRoot)
-    }
-
-    /** Captured only after a real joined client; this file is outside both writable runtime mounts. */
-    internal fun createSuiteClientInputRuntime(bindings: CheckpointBindings, epochId: String,
-        clientRunId: String, nativeDirectory: Path, profile: String): BoundFile {
-        check(epochRuntime != null && clientInstrumentation != null && joined && clientInputRuntime == null)
-        ensureConnected()
-        require(epochId == evidence.directory.parent.fileName.toString() &&
-            profile == epochRuntime.visualProfile && nativeDirectory == evidence.directory.resolve("client-native") &&
-            clientRunId == clientInstrumentation.javaArguments.single {
-                it.startsWith("-Dbc.playtest.runId=") }.substringAfter('='))
-        val displayOwner = requireNotNull(display)
-        val clientOwner = requireNotNull(client)
-        val displayCandidates = displayOwner.trackedPids.mapNotNull { pid ->
-            runCatching { captureHostInputProcess(pid, displayOwner) }.getOrNull()
-        }.filter { process ->
-            Path.of(process.executable).fileName.toString() == "Xvfb" &&
-                ":$displayNumber" in process.arguments &&
-                process.arguments.windowed(2).any { it == listOf("-auth", authority.toString()) } &&
-                process.arguments.windowed(3).any { it == listOf("-screen", "0", "${epochRuntime.resolution}x24") }
-        }
-        val clientProperties = clientInstrumentation.javaArguments.map { it.replace("-Dbc.playtest.", "-Dbc.playtest.client.") }
-        val clientCandidates = clientOwner.trackedPids.mapNotNull { pid ->
-            runCatching { captureHostInputProcess(pid, clientOwner) }.getOrNull()
-        }.filter { process ->
-            runCatching { Files.isSameFile(Path.of(process.executable), java) }.getOrDefault(false) &&
-                process.arguments.containsAll(clientProperties)
-        }
-        require(displayCandidates.size == 1 && clientCandidates.size == 1 &&
-            Files.isRegularFile(authority, NOFOLLOW_LINKS) && !Files.isSymbolicLink(authority) &&
-            Files.size(authority) in 1..4096) {
-            "owned Xvfb/client JVM or final private Xauthority not uniquely identified"
-        }
-        val xvfb = displayCandidates.single(); val javaClient = clientCandidates.single()
-        val candidateSha = jsonFingerprint(suiteMapper.valueToTree(linkedMapOf(
-            "client_sha256" to pair.clientSha256, "server_sha256" to pair.serverSha256)))
-        val record = ClientInputRuntime("bc.playtest_client_input_runtime.v1", bindings.purpose,
-            bindings.campaignId, bindings.lineageId, epochId, clientRunId, candidateSha, bindings.supportSha256,
-            profile, displayAddress, authority.toAbsolutePath().normalize().toString(), Hashes.sha256(authority),
-            xvfb.pid, xvfb.birthEpochMillis, xvfb.executable, xvfb.argsSha256,
-            javaClient.pid, javaClient.birthEpochMillis, hostNamespacePids(javaClient.pid))
-        val file = evidence.directory.resolve("client-input-runtime.json")
-        require(!file.normalize().startsWith(epochRuntime.directory) && !Files.exists(file, NOFOLLOW_LINKS))
-        val bytes = suiteMapper.writeValueAsBytes(record)
-        require(bytes.size in 1..16_384) { "input runtime exceeds bounded single capture" }
-        Files.write(file, bytes, StandardOpenOption.CREATE_NEW, StandardOpenOption.WRITE)
-        Files.setPosixFilePermissions(file, setOf(PosixFilePermission.OWNER_READ))
-        val binding = BoundFile(file.toAbsolutePath().toString(), Hashes.sha256(file))
-        verifyHostInputRuntime(record, displayOwner, clientOwner, authority,
-            originallyCapturedClient = javaClient)
-        evidence.event("client_input_runtime_bound", mapOf("binding" to binding,
-            "host_client_pid" to record.hostClientPid, "namespace_client_pid" to record.clientNamespacePid,
-            "host_display_pid" to record.hostXvfbPid, "host_display_executable" to xvfb.executable,
-            "host_display_args" to xvfb.arguments, "host_client_executable" to javaClient.executable,
-            "host_client_args_sha256" to javaClient.argsSha256,
-            "host_client_started_at" to javaClient.startedAt.toString()))
-        boundHostClient = javaClient
-        clientInputRuntime = record to binding
-        return binding
-    }
-
-    internal fun suiteClientInputRuntime(): BoundFile? = clientInputRuntime?.second
-
-    /** Emergency failure path: eliminate the X server's physical held-key state BEFORE fixture cleanup. */
-    internal fun suiteAbortHeldClientInput() {
-        check(epochRuntime != null && clientInputRuntime != null) { "no owned client input runtime to abort" }
-        evidence.event("held_client_input_abort", mapOf("reason" to "input_action_failed_before_verified_physical_release"))
-        var failure: Throwable? = null
-        try { display?.stop(Duration.ofSeconds(5)) } catch (error: Throwable) { failure = error }
-        try { client?.stop(Duration.ofSeconds(5)) } catch (error: Throwable) {
-            if (failure == null) failure = error else failure.addSuppressed(error)
-        }
-        failure?.let { throw it }
-    }
-
-    private fun launchIdentity(process: ManagedProcess): Map<String, Any?> = mapOf("pid" to process.pid) +
-        if (epochRuntime == null) emptyMap() else mapOf("started_at" to requireNotNull(process.processStarts[process.pid]) {
-            "cannot attest launched process start identity"
-        }.toString())
-
-    internal fun suiteProcessIdentities(): List<com.bettercontent.tests.suite.checkpoints.OwnedProcessIdentity> {
-        check(epochRuntime != null)
-        return listOfNotNull(server, client, display).flatMap { process ->
-            val starts = process.processStarts
-            check(starts.keys == process.trackedPids) { "cannot attest start time for every owned process" }
-            starts.map { (pid, start) -> com.bettercontent.tests.suite.checkpoints.OwnedProcessIdentity(pid, start.toString()) }
-        }.distinct()
-    }
-
-    private fun suiteCommand(arguments: List<String>, cwd: Path, stateRoot: Path = cwd): List<String> =
-        epochRuntime?.command(arguments, cwd, evidence.directory, stateRoot,
-            evidence.directory.resolve(if (stateRoot == clientRoot) "client-native" else "native")) ?: arguments
-
-    private fun ownedEnvironment(runtime: Path): Map<String, String> = if (epochRuntime == null) emptyMap() else mapOf(
-        "HOME" to runtime.resolve(".suite-home").toString(), "TMPDIR" to runtime.resolve(".suite-tmp").toString(),
-        "XDG_CONFIG_HOME" to runtime.resolve(".suite-config").toString(), "XDG_CACHE_HOME" to runtime.resolve(".suite-cache").toString(),
-        "XDG_DATA_HOME" to runtime.resolve(".suite-data").toString())
+    private fun launchIdentity(process: ManagedProcess): Map<String, Any?> = mapOf("pid" to process.pid)
 
     private fun processTreeMemory(process: ManagedProcess): Long? = process.trackedPids.mapNotNull(::processMemory).takeIf { it.isNotEmpty() }?.sum()
 
@@ -924,10 +735,7 @@ internal class PackSession(private val evidence: SessionEvidence, private val re
         }
         server?.let(resources::add)
         cleanupFixtures(resources) { result ->
-            val identities = if (epochRuntime == null) emptyMap() else mapOf("owned_processes" to suiteProcessIdentities().map {
-                mapOf("pid" to it.pid, "started_at" to it.startedAt)
-            })
-            evidence.event("process_cleanup", result + identities)
+            evidence.event("process_cleanup", result)
         }
     }
 }

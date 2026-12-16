@@ -1,0 +1,44 @@
+{
+  "name": "I.A.B. Meshes",
+  "icon": "compressedcreativity:mesh_splashing",
+  "category": "pneumaticcraft:compressed_creativity",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Different types of $(item)Mesh$() can be used to alter the behaviour of Industrial Air Blower"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Look up the $(item)Mesh Frame$() in EMI for the Manufacturing recipe. Match the required tool part and material before assembly.",
+      "title": "Mesh Frame"
+    },
+    {
+      "type": "crafting",
+      "title": "Dense Mesh",
+      "recipe": "compressedcreativity:crafting/mesh_dense",
+      "text": "$(item)Dense Mesh$() increases heat exchange. As a result, heat drains faster, but lower temperature (100°C) is required for Blasting processing"
+    },
+    {
+      "type": "crafting",
+      "title": "Haunted Mesh",
+      "recipe": "compressedcreativity:crafting/mesh_haunted",
+      "text": "As hot air passes through $(item)Haunted Mesh$(), it starts processing Haunting recipes"
+    },
+    {
+      "type": "crafting",
+      "title": "Woven Mesh",
+      "recipe": "compressedcreativity:crafting/mesh_woven",
+      "text": "$(item)Woven Mesh$() doesn't do much on it's own, but after filling it with water it becomes $(item)Water Soaked Mesh$()"
+    },
+    {
+      "type": "spotlight",
+      "title": "Water Soaked Mesh",
+      "item": "compressedcreativity:mesh_splashing",
+      "text": "This mesh changes the air current, but the pack removes Bulk Washing recipes. Check EMI for Sifter or Spout recipes instead."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "compressedcreativity:mesh_splashing": 5
+  }
+}

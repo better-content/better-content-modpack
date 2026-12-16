@@ -4,9 +4,20 @@ from fnmatch import fnmatchcase
 import json
 import re
 import tomllib
+import zipfile
 
 from catalog import (DATA, PNCR, BEETLES, HOOKS, REGISTRY, ID, digest, read, require, table_path)
 import structure_loot_inputs as inputs
+
+
+def verify_drinks(root, general):
+    jars = list((root / 'mods').glob('better-drinking-water-*.jar'))
+    require(len(jars) == 1, 'expected one staged Better Drinking Water JAR')
+    with zipfile.ZipFile(jars[0]) as jar:
+        plants = json.loads(jar.read('plant_drinks.json'))['drinks']
+    expected = {row['item'] for row in plants if row['item'].startswith('better_drinking_water:')}
+    authored = {'better_drinking_water:' + name for name in general['drinks']}
+    require(authored == expected, f'general drink catalogue drift: {sorted(authored ^ expected)}')
 
 
 def qualify(name):
@@ -240,8 +251,14 @@ def archive_evidence(scan, details, owners, files, excluded, actions, hooks, pro
         raw_items[key].update(items(document))
         direct[key].update(raw_items[key])
         direct[key].update(items(owner.get('supplement', [])))
-        if 'hooks' in owner:
-            direct[key].update('better_rehooked_grappling:' + name for name in owner['hooks']['items'])
+        lootjs = {k: owner[k] for k in ('beetle', 'hooks', 'remove', 'supplement') if k in owner}
+        if 'general' in owner:
+            general = owner['general']
+            lootjs['drink_chance'] = general['drink_chance']
+            direct[key].update('better_drinking_water:' + name for name in general['drinks'])
+            lootjs.setdefault('hooks', {'items': actions['hook_order'], 'chance': general['hook_chance']})
+        if 'hooks' in lootjs:
+            direct[key].update('better_rehooked_grappling:' + name for name in lootjs['hooks']['items'])
         if 'beetle' in owner:
             direct[key].add(actions['starter_package']['item'])
         delivery = owner.get('delivery', 'override') if document else 'missing'
@@ -253,7 +270,7 @@ def archive_evidence(scan, details, owners, files, excluded, actions, hooks, pro
                          overrides=str(table_path(key)) if delivery == 'override' else None,
                          nested=sorted(uses), calls=owner.get('calls', []),
                          reward=owner.get('reward'),
-                         lootjs={k: owner[k] for k in ('beetle', 'hooks', 'remove', 'supplement') if k in owner},
+                         lootjs=lootjs,
                          placements=details['placements'].get(key, []), placement=owner.get('placement'),
                          worldgen=worldgen.get(key, []), config_uses=[], forge=[], sidecars=[], code_witnesses=[],
                          contributors=[], external_conditions=[], hooks=[])

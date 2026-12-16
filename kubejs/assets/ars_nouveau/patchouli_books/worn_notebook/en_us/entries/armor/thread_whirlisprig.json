@@ -1,0 +1,12 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_whirlisprig",
+  "name": "item.ars_nouveau.thread_whirlisprig",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Whirlisprig thread is unavailable in this pack. Choose another thread before gathering materials."
+    }
+  ],
+  "sortnum": 99
+}

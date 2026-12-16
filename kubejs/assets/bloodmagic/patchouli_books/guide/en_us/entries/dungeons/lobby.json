@@ -1,0 +1,21 @@
+{
+  "name": "The Antechamber",
+  "icon": "bloodmagic:dungeon_seal",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:inversion_pillar": 0,
+    "bloodmagic:dungeon_seal": 0,
+    "bloodmagic:dungeon_controller": 0,
+    "bloodmagic:inversion_pillar_cap": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)Edge of the Hidden Realm$() ritual uses an Inversion Pillar to reach the Antechamber. Keep the return pillar accessible. The original $(l:bloodmagic:dungeons/keys)Dungeon Key$() route is disabled."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dungeon keys are not craftable here. Do not plan a route through locked doors around finding or making an Iron Key, Miner’s Key or Foreman’s Key."
+    }
+  ]
+}

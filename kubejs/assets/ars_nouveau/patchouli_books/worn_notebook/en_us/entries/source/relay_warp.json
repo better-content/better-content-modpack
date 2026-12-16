@@ -1,0 +1,11 @@
+{
+  "category": "ars_nouveau:source",
+  "icon": "ars_nouveau:relay_warp",
+  "name": "block.ars_nouveau.relay_warp",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Warp Relay is disabled in this pack. Its original recipe is not available."
+    }
+  ]
+}

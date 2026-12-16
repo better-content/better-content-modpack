@@ -1,0 +1,11 @@
+{
+  "category": "ars_nouveau:automation",
+  "icon": "ars_nouveau:drygmy_charm",
+  "name": "item.ars_nouveau.drygmy_charm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Drygmy charm is unavailable in this pack. Choose another charm before gathering materials."
+    }
+  ]
+}

@@ -13,16 +13,45 @@ import java.security.MessageDigest
 class PackSpaceCompositionTest {
     private val root = Path.of(System.getProperty("bc.repo.root"))
 
+    @Test fun retiredLoadControlHooksShipInTheirNewOwnersWhenCached() {
+        val manifest = jacksonObjectMapper().readTree(root.resolve("gradle/active-custom-mods.json").toFile())
+        val owners = manifest.path("mods").associateBy { it.path("modId").asText() }
+        fun checkJar(owner: String, check: (java.util.jar.JarFile) -> Unit) {
+            val jar = root.resolve("mods").resolve(owners.getValue(owner).path("artifact").asText())
+            if (Files.exists(jar)) java.util.jar.JarFile(jar.toFile()).use(check)
+        }
+        checkJar("better_compat_fixes") { jar ->
+            val name = "better_compat_fixes.incubator.mixins.json"
+            assertTrue(name in jar.manifest.mainAttributes.getValue("MixinConfigs").split(','))
+            val config = jar.getInputStream(jar.getJarEntry(name)).use { jacksonObjectMapper().readTree(it) }
+            assertTrue(config.path("required").asBoolean())
+            assertEquals(1, config.path("injectors").path("defaultRequire").asInt())
+            val mixins = config.path("mixins").map { it.asText() }
+            for (hook in listOf("TFTHIncubatorHabitatMixin", "TFTHIncubatorSpawnMixin")) {
+                val mixin = "thefleshthathates.$hook"
+                assertTrue(mixin in mixins)
+                assertNotNull(jar.getJarEntry((config.path("package").asText() + "." + mixin).replace('.', '/') + ".class"))
+            }
+        }
+        checkJar("better_runtime_diagnostics") { jar ->
+            val base = "com/bettercontent/betterruntimediagnostics/performance/"
+            assertNotNull(jar.getJarEntry(base + "PerformanceGovernorService.class"))
+            assertNotNull(jar.getJarEntry(base + "DistantHorizonsGenerationControl\$Monitor.class"))
+            assertNull(jar.getJarEntry(base + "ApiOverrideDistantGenerationControl.class"))
+        }
+    }
+
     @Test fun activeSourcesAndPinnedCreatingSpaceAreExplicit() {
         val manifest = jacksonObjectMapper().readTree(root.resolve("gradle/active-custom-mods.json").toFile())
         val mods = manifest.path("mods")
         // Settlement Roads retired after World Management replaced Buried Encounters.
-        // ChemLib Hazards is a compile-only fixture and must not ship.
-        assertEquals(48, mods.size())
+        // ChemLib Hazards and Celestial Events are compile-only fixtures and must not ship.
+        // Compat Fixes and Runtime Diagnostics now own the former Load Control hooks.
+        assertEquals(46, mods.size())
         val rows = mods.associateBy { it.path("repository").asText() }
         assertEquals(mods.size(), rows.size, "active repository identities must be unique")
         val indexed = Files.readString(root.resolve("index.toml"))
-        for (repository in listOf("better-electrochemistry", "better-arena-trials", "better-buried-encounters", "better-chemlib-hazards", "better-settlement-roads", "better-spaceflight")) {
+        for (repository in listOf("better-electrochemistry", "better-arena-trials", "better-buried-encounters", "better-celestial-events", "better-chemlib-hazards", "better-exploration-load-control", "better-settlement-roads", "better-spaceflight")) {
             assertFalse(rows.containsKey(repository), "$repository must remain inactive")
             assertFalse(indexed.contains("mods/$repository-"), "$repository must not be exported")
             Files.list(root.resolve("mods")).use { files ->
@@ -30,6 +59,8 @@ class PackSpaceCompositionTest {
                     "$repository must not remain in the runtime mods directory")
             }
         }
+        assertFalse(indexed.contains("kubejs/data/better_celestial_events/"))
+        assertFalse(mods.any { mod -> mod.path("dependsOn").any { it.asText() == "better-celestial-events" } })
         for (recipe in listOf("aqueous_copper_ii_sulfate", "copper_sheet_deposition")) {
             val relative = "kubejs/data/better_content/recipes/chemistry/electrical/$recipe.json"
             assertFalse(Files.exists(root.resolve(relative)), "retired Electrochemistry recipe: $recipe")
@@ -41,6 +72,7 @@ class PackSpaceCompositionTest {
             "better-compat-fixes" to "better_compat_fixes",
             "better-manufacturing" to "better_manufacturing",
             "better-nuclear-engineering" to "better_nuclear_engineering",
+            "better-runtime-diagnostics" to "better_runtime_diagnostics",
             "better-seasonal-daylight" to "better_seasonal_daylight",
             "better-seasonal-trees" to "better_seasonal_trees",
             "better-world-management" to "better_world_management"
@@ -75,6 +107,7 @@ class PackSpaceCompositionTest {
         val policy = jacksonObjectMapper().readTree(root.resolve("kubejs/config/crafting_policy.json").toFile()).path("namespaces")
         assertEquals("world", policy.path("better_abyssal_city").path("primary_role").asText())
         assertEquals("gameplay_system", policy.path("creatingspace").path("primary_role").asText())
+        assertFalse(policy.has("better_exploration_load_control"))
         assertFalse(policy.has("better_spaceflight"))
         assertFalse(policy.has("better_electrochemistry"))
         assertFalse(policy.has("better_arena_trials"))

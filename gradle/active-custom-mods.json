@@ -38,8 +38,7 @@
       "dependsOn": [
         "better-compat-fixes",
         "better-gameplay-notices",
-        "better-dimension-fonts",
-        "better-celestial-events"
+        "better-dimension-fonts"
       ]
     },
     {
@@ -201,7 +200,6 @@
         "stageRuntimeJar"
       ],
       "dependsOn": [
-        "better-celestial-events",
         "better-compat-fixes",
         "better-gameplay-notices"
       ]
@@ -241,15 +239,6 @@
       "repository": "better-malum-dynamic-trees",
       "modId": "better_malum_dynamic_trees",
       "artifact": "better-malum-dynamic-trees-1.0.1.jar",
-      "tasks": [
-        "verifyFull",
-        "stageRuntimeJar"
-      ]
-    },
-    {
-      "repository": "better-exploration-load-control",
-      "modId": "better_exploration_load_control",
-      "artifact": "better-exploration-load-control-0.1.0.jar",
       "tasks": [
         "verifyFull",
         "stageRuntimeJar"
@@ -478,15 +467,6 @@
       ]
     },
     {
-      "repository": "better-celestial-events",
-      "modId": "better_celestial_events",
-      "artifact": "better-celestial-events-0.1.0.jar",
-      "tasks": [
-        "verifyFull",
-        "stageRuntimeJar"
-      ]
-    },
-    {
       "repository": "better-wild-fruit-trees",
       "modId": "better_wild_fruit_trees",
       "artifact": "better-wild-fruit-trees-0.1.1.jar",
@@ -533,7 +513,6 @@
         "better-dimension-fonts",
         "better-ore-geology",
         "better-bumblezone-crops",
-        "better-celestial-events",
         "better-spirit-commerce"
       ]
     },

@@ -23,7 +23,8 @@ COVERAGE = '''// Better Content: DH runs first. Its input is the current terrain
     uniform sampler2D colortex10;
     #ifdef BC_TRANSLUCENT
         bool bc_wants_water();
-    #elif TAA_MODE >= 2
+    #endif
+    #if TAA_MODE >= 2
         uniform vec2 taaJitter;
     #endif
 #endif
@@ -37,14 +38,6 @@ float bc_live_depth(sampler2D DepthTex, vec2 Pixel) {
 // Cleared each frame: absent, terrain, translucent, water, sole opaque surface.
 int bc_layer(vec2 Pixel) {
     return int(round(texelFetch(colortex10, ivec2(Pixel), 0).r * 4.0));
-}
-
-bool bc_behind_fallback(vec2 Pixel, float ViewZ) {
-    // DH has a separate depth attachment. A later vanilla hillside or seabed
-    // must not overwrite a nearer, otherwise missing, opaque surface.
-    if (bc_layer(Pixel) != 4) return false;
-    float Depth = bc_live_depth(dhDepthTex0, Pixel);
-    return Depth > 0.0 && Depth < 1.0 && screen_view(vec3(Pixel * resolutionInv, Depth), true).z > ViewZ + 0.02;
 }
 #endif
 
@@ -61,6 +54,10 @@ bool bc_has_replacement(vec3 PlayerPos, vec2 Pixel, float Depth, bool OtherIsDH)
     #endif
     vec3 OtherView = screen_view(vec3(Pixel * resolutionInv, Depth), OtherIsDH);
     vec3 OtherPos = view_player(OtherView, OtherIsDH);
+    #ifdef GBUFFERS_TERRAIN
+        // Looking down, a lower LOD in the same column need not be this surface.
+        if (Layer == 1 && OtherPos.y < PlayerPos.y - 1.0) return false;
+    #endif
     #ifdef BC_TRANSLUCENT
         if (Layer != (bc_wants_water() ? 3 : 2)) return false;
         if (Layer == 3) {
@@ -76,6 +73,27 @@ bool bc_has_replacement(vec3 PlayerPos, vec2 Pixel, float Depth, bool OtherIsDH)
     return false;
 #endif
 }
+
+#if defined DISTANT_HORIZONS && !defined VOXY && (defined GBUFFERS_TERRAIN || defined BC_TRANSLUCENT)
+bool transition_to_dh(vec3 PlayerPos, const bool IsDHPass, float Dither);
+
+bool bc_behind_fallback(vec2 Pixel, float ViewZ) {
+    // DH writes a different depth buffer. Keep later terrain and water behind
+    // the opaque foreground, including pixels that just faded over to DH.
+    int Layer = bc_layer(Pixel);
+    if (Layer != 4 && Layer != 1) return false;
+    float Depth = bc_live_depth(dhDepthTex0, Pixel);
+    if (!(Depth > 0.0 && Depth < 1.0)) return false;
+    vec2 UV = Pixel * resolutionInv;
+    #if TAA_MODE >= 2
+        UV -= 0.5 * taaJitter;
+    #endif
+    vec3 DHView = screen_view(vec3(UV, Depth), true);
+    if (DHView.z <= ViewZ + 0.02) return false;
+    // Test the foreground's fade, not the rear fragment's distance or column.
+    return Layer == 4 || transition_to_dh(view_player(DHView, true), false, dither(Pixel));
+}
+#endif
 
 '''
 

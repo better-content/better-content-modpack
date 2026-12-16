@@ -1,0 +1,11 @@
+{
+  "category": "ars_nouveau:automation",
+  "icon": "ars_nouveau:whirlisprig_charm",
+  "name": "item.ars_nouveau.whirlisprig_charm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Whirlisprig charm is unavailable in this pack. Choose another charm before gathering materials."
+    }
+  ]
+}

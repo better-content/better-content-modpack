@@ -62,11 +62,11 @@ Generated from [ore products](../kubejs/config/ore_products.json) by `node scrip
 
 | Mesh | State | Primary (100%) | Secondary (100%) | Supplementary A (10%) | Supplementary B (5%) |
 |---|---|---|---|---|---|
-| String | Dry | Zinc nugget | Gravel pile | Copper nugget | Iron nugget |
-| String | Wet | Zinc nugget | Clay ball | Lead nugget | Copper nugget |
-| Andesite | Dry | Zinc nugget | Copper nugget | Gravel pile | Lead nugget |
+| String | Dry | Zinc nugget | Gravel pile | Nickel nugget | Iron nugget |
+| String | Wet | Zinc nugget | Clay ball | Lead nugget | Nickel nugget |
+| Andesite | Dry | Zinc nugget | Nickel nugget | Gravel pile | Lead nugget |
 | Andesite | Wet | Zinc nugget | Silver nugget | Clay ball | Lead nugget |
-| Zinc | Dry | Zinc nugget | Lead nugget | Copper nugget | Cadmium nugget |
+| Zinc | Dry | Zinc nugget | Lead nugget | Nickel nugget | Cadmium nugget |
 | Zinc | Wet | Zinc nugget | Iron nugget | Lead nugget | Silver nugget |
 | Brass | Dry | Zinc nugget | Silver Dust | Lead nugget | Cadmium nugget |
 | Brass | Wet | Zinc nugget | Cadmium nugget | Iron nugget | Silver Dust |

@@ -3,7 +3,7 @@ from collections import defaultdict
 import json
 import re
 
-from catalog import DATA, JS, chance, encode, read, require, resource
+from catalog import DATA, JS, chance, encode, modifier_groups, read, require, resource
 
 SUPPLEMENTS = JS / 'policy/exploration_rewards.js'
 RELICS = 'relics/loot_modifiers/relic_loot.json'
@@ -76,11 +76,16 @@ def assign(key, owner, plan, design):
         table['pools'] = [p for i, p in enumerate(original, 1) if i not in omit] + additions
         require(table['pools'], f'empty result: {key}')
     owner['reward'] = plan
+    if role == 'normal' and 'preserve' not in plan:
+        owner['general'] = design['general']
 
 
 def apply_design(source, owners):
     design = read(source / 'rewards.json')
     sites = design['locations']
+    drinks = design['general']['drinks']
+    require(drinks and len(set(drinks)) == len(drinks) and all(re.fullmatch('[a-z0-9_]+', d) for d in drinks),
+            'invalid general drink catalogue')
     require(sites.keys() == {k for k, v in owners.items() if v['kind'] == 'container'},
             'reward assignments must cover exactly the container catalogue')
     tiers = design['accessories']
@@ -164,9 +169,13 @@ def projections(source, owners, design):
         'affixed_part_cache', 'recasting_flux', 'shearing_flux', 'grafting_flux', 'ruinous_flux'))] = affixes
     lines = []
     for items, keys in remove.items():
-        for start in range(0, len(keys), 32):
-            targets = ',\n        '.join(json.dumps(k) for k in keys[start:start+32])
-            lines += [f'    event.addLootTableModifier(\n        {targets}\n    )']
+        for group in modifier_groups(keys):
+            lines.append(group)
             lines += [f"        .removeLoot('{item}')" for item in items]
+    general = design['general']
+    keys = sorted(k for k, row in owners.items() if 'general' in row)
+    drinks = ',\n'.join(f"        'better_drinking_water:{name}'" for name in general['drinks'])
     js = (source / 'rewards.js.in').read_text().replace('@assignments@', '\n'.join(lines + additions))
+    js = js.replace('@drinks@', drinks).replace('@drink_chance@', chance(general['drink_chance']))
+    js = js.replace('@general@', '\n'.join(group + '.apply(addDrink)' for group in modifier_groups(keys)))
     return {SUPPLEMENTS: js, DATA / RELICS: encode(relic_override(design, owners))}

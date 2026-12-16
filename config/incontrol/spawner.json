@@ -418,24 +418,6 @@
     }
   },
   {
-    "mob": "untamedwilds:shark",
-    "persecond": 0.002,
-    "attempts": 20,
-    "amount": {
-      "minimum": 1,
-      "maximum": 1
-    },
-    "conditions": {
-      "dimension": "minecraft:overworld",
-      "and": { "biometags": "kubejs:untamed_spawn/shark" },
-      "mindist": 24,
-      "maxdist": 96,
-      "maxthis": 3,
-      "maxlocal": 2,
-      "inwater": true
-    }
-  },
-  {
     "mob": "untamedwilds:manatee",
     "persecond": 0.002,
     "attempts": 20,
@@ -446,24 +428,6 @@
     "conditions": {
       "dimension": "minecraft:overworld",
       "and": { "biometags": "kubejs:untamed_spawn/manatee" },
-      "mindist": 24,
-      "maxdist": 96,
-      "maxthis": 8,
-      "maxlocal": 4,
-      "inwater": true
-    }
-  },
-  {
-    "mob": "untamedwilds:sunfish",
-    "persecond": 0.002,
-    "attempts": 20,
-    "amount": {
-      "minimum": 1,
-      "maximum": 3
-    },
-    "conditions": {
-      "dimension": "minecraft:overworld",
-      "and": { "biometags": "kubejs:untamed_spawn/sunfish" },
       "mindist": 24,
       "maxdist": 96,
       "maxthis": 8,
@@ -504,42 +468,6 @@
       "maxdist": 96,
       "maxthis": 8,
       "maxlocal": 4,
-      "inwater": true
-    }
-  },
-  {
-    "mob": "untamedwilds:whale_shark",
-    "persecond": 0.0005,
-    "attempts": 20,
-    "amount": {
-      "minimum": 1,
-      "maximum": 1
-    },
-    "conditions": {
-      "dimension": "minecraft:overworld",
-      "and": { "biometags": "kubejs:untamed_spawn/whale_shark" },
-      "mindist": 24,
-      "maxdist": 96,
-      "maxthis": 3,
-      "maxlocal": 2,
-      "inwater": true
-    }
-  },
-  {
-    "mob": "untamedwilds:baleen_whale",
-    "persecond": 0.0005,
-    "attempts": 20,
-    "amount": {
-      "minimum": 1,
-      "maximum": 1
-    },
-    "conditions": {
-      "dimension": "minecraft:overworld",
-      "and": { "biometags": "kubejs:untamed_spawn/baleen_whale" },
-      "mindist": 24,
-      "maxdist": 96,
-      "maxthis": 3,
-      "maxlocal": 2,
       "inwater": true
     }
   },
@@ -608,24 +536,6 @@
     "conditions": {
       "dimension": "minecraft:overworld",
       "and": { "biometags": "kubejs:untamed_spawn/arowana" },
-      "mindist": 24,
-      "maxdist": 96,
-      "maxthis": 8,
-      "maxlocal": 4,
-      "inwater": true
-    }
-  },
-  {
-    "mob": "untamedwilds:catfish",
-    "persecond": 0.003,
-    "attempts": 20,
-    "amount": {
-      "minimum": 1,
-      "maximum": 1
-    },
-    "conditions": {
-      "dimension": "minecraft:overworld",
-      "and": { "biometags": "kubejs:untamed_spawn/catfish" },
       "mindist": 24,
       "maxdist": 96,
       "maxthis": 8,

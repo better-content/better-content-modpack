@@ -1,0 +1,12 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_conjure_water",
+  "name": "ars_nouveau.glyph_name.glyph_conjure_water",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Conjure Water glyph is disabled in this pack. Its original recipe is not available."
+    }
+  ],
+  "sortnum": 2
+}

@@ -1,6 +1,9 @@
 _version = 6
 
-# Let DH populate its stock defaults, including hardware-dependent thread counts.
+[client.advanced.graphics.quality]
+lodChunkRenderDistanceRadius = 256
+
+# Let DH populate all other defaults, including hardware-dependent thread counts.
 [common.logging.warning]
 showModCompatibilityWarningsOnStartup = false
 showLowMemoryWarningOnStartup = false
